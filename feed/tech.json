@@ -1,6 +1,22 @@
 {
-"updated": "2026-11-29T05:59:46+00:00",
+"updated": "2026-11-29T06:09:56+00:00",
 "jobs": [
+{
+"title": "Front Desk Administrator",
+"company": "",
+"location": "Port Moody, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e",
+"salary": "$18.25",
+"skills": [
+"Excel",
+"Google Workspace"
+]
+},
 {
 "title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
 "company": "",
@@ -16,22 +32,6 @@
 "Agile / Scrum",
 "Jira",
 "SDLC"
-]
-},
-{
-"title": "Front Desk Administrator",
-"company": "",
-"location": "Port Moody, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e",
-"salary": "$18.25",
-"skills": [
-"Excel",
-"Google Workspace"
 ]
 },
 {
@@ -1614,6 +1614,42 @@
 "source": "Sun Life careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Fraud Prevention Analyst",
+"company": "Punt",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4496008712",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mid-Level Software Developer – Azure & AI Integration",
+"company": "Procentrix",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=aafe401044f01271",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://procentrix.powerappsportals.com/VacancyDetails/?id=4dd6541f-f7e1-f111-84ea-000d3a594a6e",
+"salary": "$105,000 - $135,000 USD per year",
+"skills": [
+"TypeScript",
+"C",
+"React",
+".NET",
+"REST APIs",
+"Azure",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Microsoft 365",
+"Agile / Scrum",
+"Azure certification"
+]
 },
 {
 "title": "Visier Developer & Implementation Specialist, Deloitte Global Technology",
@@ -11796,6 +11832,256 @@
 "years": null
 },
 {
+"title": "Software developer",
+"company": "Workada",
+"location": "Quesnel, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828844",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Truro, Nova Scotia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830243",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Stratford, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828842",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Fort Frances, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828843",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Ramara, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829369",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Madawaska, New Brunswick, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829498",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "South Huron, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830254",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Agassiz, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829501",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "St. Marys, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830260",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Cardinal, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830282",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Stonewall, Manitoba, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828741",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Creston, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828786",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "La Nation, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828767",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Russell, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828822",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828827",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Morinville, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828834",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Kamloops, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828839",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Revelstoke, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828879",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Grand Valley, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829584",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829001",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "King, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829218",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Powell River, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829115",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Hampton, New Brunswick, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829170",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "SAP Consultant",
+"company": "KPMG Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495885563",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Development Representative, Toronto",
+"company": "Okta",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4477317129",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Professional, Project Engineering",
 "company": "Bombardier",
 "location": "Mississauga, ON, CA, L5S 1W1",
@@ -18175,7 +18461,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 6,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619522&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18522069-help-desk-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D01487deb-ea4d-11f1-8d8a-b126786ac8d7%26rx_job%3D2619522%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T040403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619522",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619522&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18522069-help-desk-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D01487deb-ea4d-11f1-8d8a-b126786ac8d7%26rx_job%3D2619522%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T060404Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619522",
 "salary": "$40,001 - $80,000 USD per year",
 "skills": [
 "Help desk / troubleshooting",
