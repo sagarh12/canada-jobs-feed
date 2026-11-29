@@ -1,10 +1,10 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,44%,3404,688,4523,2026-11-29
-2,SQL,Language,24%,1868,370,2481,2026-11-29
+1,Help desk / troubleshooting,IT support,44%,3405,689,4524,2026-11-29
+2,SQL,Language,24%,1869,371,2482,2026-11-29
 3,REST APIs,Framework,23%,1792,334,2396,2026-11-29
-4,Python,Language,22%,1734,326,2312,2026-11-29
+4,Python,Language,22%,1735,327,2313,2026-11-29
 5,Excel,Data & AI,21%,1646,342,2158,2026-11-29
-6,Hardware setup,IT support,18%,1387,257,1871,2026-11-29
+6,Hardware setup,IT support,18%,1388,258,1872,2026-11-29
 7,System design,Practice,17%,1354,251,1830,2026-11-29
 8,Microsoft 365,IT support,16%,1233,247,1630,2026-11-29
 9,Azure,Cloud & DevOps,15%,1206,220,1613,2026-11-29
@@ -12,20 +12,20 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 11,Git,Cloud & DevOps,14%,1076,222,1406,2026-11-29
 12,CI/CD,Cloud & DevOps,13%,1003,194,1325,2026-11-29
 13,Windows,IT support,13%,998,213,1321,2026-11-29
-14,AWS,Cloud & DevOps,12%,959,190,1303,2026-11-29
-15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,919,173,1213,2026-11-29
+14,AWS,Cloud & DevOps,12%,960,191,1304,2026-11-29
+15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,920,174,1214,2026-11-29
 16,IAM,Security,11%,885,174,1148,2026-11-29
 17,Cybersecurity,Security,11%,883,176,1178,2026-11-29
-18,"Ticketing (ServiceNow, Jira)",IT support,11%,846,151,1111,2026-11-29
+18,"Ticketing (ServiceNow, Jira)",IT support,11%,847,152,1112,2026-11-29
 19,"Testing (unit, automated)",Practice,10%,757,158,981,2026-11-29
 20,JavaScript,Language,10%,748,146,1003,2026-11-29
-21,Statistics,Data & AI,9%,724,138,960,2026-11-29
-22,Power BI,Data & AI,9%,722,132,984,2026-11-29
+21,Statistics,Data & AI,9%,725,139,961,2026-11-29
+22,Power BI,Data & AI,9%,723,133,985,2026-11-29
 23,Linux,Cloud & DevOps,9%,699,158,929,2026-11-29
-24,LLMs / GenAI,Data & AI,9%,667,134,923,2026-11-29
+24,LLMs / GenAI,Data & AI,9%,668,135,924,2026-11-29
 25,Java,Language,8%,631,114,860,2026-11-29
 26,Jira,Practice,7%,564,110,751,2026-11-29
-27,ETL / data pipelines,Data & AI,7%,557,107,763,2026-11-29
+27,ETL / data pipelines,Data & AI,7%,558,108,764,2026-11-29
 28,C,Language,7%,538,95,736,2026-11-29
 29,Docker,Cloud & DevOps,7%,525,105,675,2026-11-29
 30,Machine learning,Data & AI,6%,500,88,673,2026-11-29
@@ -48,7 +48,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 47,Data structures & algorithms,Practice,5%,353,67,492,2026-11-29
 48,Google Workspace,IT support,4%,329,57,385,2026-11-29
 49,Incident response,Security,4%,325,70,442,2026-11-29
-50,Tableau,Data & AI,4%,322,61,430,2026-11-29
+50,Tableau,Data & AI,4%,323,62,431,2026-11-29
 51,ITIL,Certification,4%,304,63,412,2026-11-29
 52,Terraform,Cloud & DevOps,4%,302,62,401,2026-11-29
 53,C++,Language,4%,295,52,402,2026-11-29
@@ -58,7 +58,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 57,SAP,Practice,4%,280,54,366,2026-11-29
 58,Infrastructure as code,Cloud & DevOps,4%,279,62,365,2026-11-29
 59,Node.js,Framework,3%,273,52,350,2026-11-29
-60,PostgreSQL,Database,3%,267,49,377,2026-11-29
+60,PostgreSQL,Database,3%,268,50,378,2026-11-29
 61,macOS,IT support,3%,253,60,347,2026-11-29
 62,Mobile (iOS / Android),Practice,3%,249,39,349,2026-11-29
 63,VMware / virtualization,IT support,3%,242,54,326,2026-11-29
@@ -68,7 +68,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 67,Spark,Data & AI,3%,210,43,273,2026-11-29
 68,Databricks,Data & AI,3%,206,43,288,2026-11-29
 69,EDR,Security,3%,197,38,257,2026-11-29
-70,MySQL,Database,2%,189,39,262,2026-11-29
+70,MySQL,Database,2%,190,40,263,2026-11-29
 71,Object-oriented programming,Practice,2%,188,25,268,2026-11-29
 72,Angular,Framework,2%,188,37,260,2026-11-29
 73,CompTIA A+,Certification,2%,183,36,250,2026-11-29
@@ -101,7 +101,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 100,Elasticsearch,Database,1%,80,21,98,2026-11-29
 101,Azure certification,Certification,1%,79,10,100,2026-11-29
 102,Vue,Framework,1%,77,18,103,2026-11-29
-103,Looker,Data & AI,1%,74,19,104,2026-11-29
+103,Looker,Data & AI,1%,75,20,105,2026-11-29
 104,GraphQL,Framework,1%,74,16,92,2026-11-29
 105,Figma,Practice,1%,73,17,92,2026-11-29
 106,Penetration testing,Security,1%,72,17,96,2026-11-29
@@ -117,23 +117,23 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 116,FastAPI,Framework,1%,57,10,70,2026-11-29
 117,MATLAB,Language,1%,56,8,67,2026-11-29
 118,Scala,Language,1%,56,18,67,2026-11-29
-119,Pandas,Data & AI,1%,52,10,70,2026-11-29
+119,Pandas,Data & AI,1%,53,11,71,2026-11-29
 120,TensorFlow,Data & AI,1%,52,14,62,2026-11-29
-121,dbt,Data & AI,1%,48,7,71,2026-11-29
-122,Deep learning,Data & AI,1%,48,8,59,2026-11-29
-123,Computer vision,Data & AI,1%,48,10,57,2026-11-29
-124,NLP,Data & AI,1%,47,17,76,2026-11-29
+121,dbt,Data & AI,1%,49,8,72,2026-11-29
+122,NLP,Data & AI,1%,48,18,77,2026-11-29
+123,Deep learning,Data & AI,1%,48,8,59,2026-11-29
+124,Computer vision,Data & AI,1%,48,10,57,2026-11-29
 125,jQuery,Framework,1%,47,7,61,2026-11-29
 126,Rust,Language,1%,46,11,71,2026-11-29
-127,DynamoDB,Database,1%,44,10,63,2026-11-29
-128,A/B testing,Data & AI,1%,44,10,62,2026-11-29
+127,DynamoDB,Database,1%,45,11,64,2026-11-29
+128,A/B testing,Data & AI,1%,45,11,63,2026-11-29
 129,Kotlin,Language,1%,43,10,63,2026-11-29
 130,Django,Framework,1%,42,6,59,2026-11-29
 131,scikit-learn,Data & AI,1%,40,11,46,2026-11-29
 132,LangChain,Data & AI,0%,39,6,55,2026-11-29
 133,React Native,Framework,0%,37,6,50,2026-11-29
-134,Hadoop,Data & AI,0%,29,5,43,2026-11-29
-135,NumPy,Data & AI,0%,29,6,41,2026-11-29
+134,NumPy,Data & AI,0%,30,7,42,2026-11-29
+135,Hadoop,Data & AI,0%,29,5,43,2026-11-29
 136,Flask,Framework,0%,29,4,40,2026-11-29
 137,Tailwind,Framework,0%,27,2,35,2026-11-29
 138,Express,Framework,0%,24,1,32,2026-11-29
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,C#,Language,0%,3,0,4,2026-11-29
 155,Keras,Data & AI,0%,3,1,3,2026-11-29
 
-,Based on 7823 postings in the last 30 days (10314 all time)
+,Based on 7825 postings in the last 30 days (10316 all time)
