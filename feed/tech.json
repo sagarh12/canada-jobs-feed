@@ -1,18 +1,44 @@
 {
-"updated": "2026-12-01T01:49:44+00:00",
+"updated": "2026-12-01T01:59:51+00:00",
 "jobs": [
 {
-"title": "Assistant Registrar",
-"company": "Reed College",
+"title": "Customer Service Representative",
+"company": "TOWN AUTOBODY AND CAR SALES",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=070f745a7d171149",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/customer-service-representative-070f745a7d171149",
+"salary": "$19.00-$25.00 per hour",
+"req": "Any experience in Accounting? Work Location: In person"
+},
+{
+"title": "Linux Cloud Engineers",
+"company": "DMS International",
 "location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=73dc48c6778bbcc0",
+"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://reed-college.breezy.hr/p/0029a896626b-assistant-registrar?source=indeed",
-"salary": "$25 - $28 USD per hour",
-"req": "You are committed to upholding policies and enforcing accountability consistently and fairly. What You'll Do  Responsible for the following focus areas: curriculum management and academic scheduling  "
+"years": 4,
+"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed",
+"skills": [
+"Python",
+"Bash/Shell",
+"AWS",
+"Azure",
+"Docker",
+"Kubernetes",
+"Terraform",
+"Ansible",
+"Git",
+"Linux",
+"Windows",
+"Jira"
+],
+"req": "DMS International (DMS) is a professional services firm headquartered in Silver Spring, Maryland, with work locations throughout the continental United States. We prepare managers and executives to le\nLearning and adapting to new Azure cloud resources, with opportunities for formal training. Basic Qualifications  U.S. Citizenship (no dual or Green Card/Permanent Resident Card).\nAbility to obtain a DoD Secret-level Security Clearance.\n4+ years of experience in Azure and RHEL technologies.\nExperience architecting & designing Azure-based solutions.\nExperience working with software development pipelines and Docker/Kubernetes (K8s) deployments.\nStrong documentation and communication skills to work effectively with varied stakeholders. Preferred Qualifications  Microsoft Azure, Amazon Web Services (AWS), RHEL, and/or Windows Server certificat\nExperience with managed Anti-virus tools like McAfee and Trellix ePolicy Orchestrator.\nAtlassian Tools Suite experience (Jira, Confluence, Bamboo and Bitbucket). Position Type  Contract (Full-time) Location  Remote"
 },
 {
 "title": "Back-End JavaScript Developer",
@@ -43,43 +69,17 @@
 "req": "Push back constructively in product and solutioning sessions - ask why we're building something and co-author the answer  Have a clear checklist for validating your work before you call it done, and o"
 },
 {
-"title": "Linux Cloud Engineers",
-"company": "DMS International",
+"title": "Assistant Registrar",
+"company": "Reed College",
 "location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
+"link": "https://www.indeed.com/viewjob?jk=73dc48c6778bbcc0",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed",
-"skills": [
-"Python",
-"Bash/Shell",
-"AWS",
-"Azure",
-"Docker",
-"Kubernetes",
-"Terraform",
-"Ansible",
-"Git",
-"Linux",
-"Windows",
-"Jira"
-],
-"req": "DMS International (DMS) is a professional services firm headquartered in Silver Spring, Maryland, with work locations throughout the continental United States. We prepare managers and executives to le\nLearning and adapting to new Azure cloud resources, with opportunities for formal training. Basic Qualifications  U.S. Citizenship (no dual or Green Card/Permanent Resident Card).\nAbility to obtain a DoD Secret-level Security Clearance.\n4+ years of experience in Azure and RHEL technologies.\nExperience architecting & designing Azure-based solutions.\nExperience working with software development pipelines and Docker/Kubernetes (K8s) deployments.\nStrong documentation and communication skills to work effectively with varied stakeholders. Preferred Qualifications  Microsoft Azure, Amazon Web Services (AWS), RHEL, and/or Windows Server certificat\nExperience with managed Anti-virus tools like McAfee and Trellix ePolicy Orchestrator.\nAtlassian Tools Suite experience (Jira, Confluence, Bamboo and Bitbucket). Position Type  Contract (Full-time) Location  Remote"
-},
-{
-"title": "Customer Service Representative",
-"company": "TOWN AUTOBODY AND CAR SALES",
-"location": "Winnipeg, MB, CA",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=070f745a7d171149",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/customer-service-representative-070f745a7d171149",
-"salary": "$19.00-$25.00 per hour",
-"req": "Any experience in Accounting? Work Location: In person"
+"years": 2,
+"apply": "https://reed-college.breezy.hr/p/0029a896626b-assistant-registrar?source=indeed",
+"salary": "$25 - $28 USD per hour",
+"req": "You are committed to upholding policies and enforcing accountability consistently and fairly. What You'll Do  Responsible for the following focus areas: curriculum management and academic scheduling  "
 },
 {
 "title": "Technical Sourcer - Data Science/Machine Learning",
@@ -14618,76 +14618,6 @@
 "source": "EY careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Student Intern, Planning Associate",
-"company": "Celestica",
-"location": "Newmarket, ON, CA",
-"posted": "2026-11-28T02:01:00+00:00",
-"link": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Planning-Associate-ON/1443371833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Engineering New Graduate (Niagara, ON)",
-"company": "OPG",
-"location": "Niagara, ON, CA, L0S 1L0",
-"posted": "2026-11-28T02:00:00+00:00",
-"link": "https://jobs.opg.com/job/Niagara-Engineering-New-Graduate-%28Niagara%2C-ON%29-ON-L0S-1L0/607573817/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "OPG careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Technical Business Analyst (xVA Technology)",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1H1",
-"posted": "2026-11-28T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-%28xVA-Technology%29-ON-M5H-1H1/606659917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Site Reliability Engineer (SRE)",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5V2T3",
-"posted": "2026-11-28T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Site-Reliability-Engineer-%28SRE%29-ON-M5V2T3/598813017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 7
-},
-{
-"title": "Security Operator, Security Operations Centre",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1H1",
-"posted": "2026-11-28T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Security-Operator%2C-Security-Operations-Centre-ON-M5H-1H1/607558617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Analyst or Associate, Investment Banking, Corporate Finance Advisory - Toronto, ON",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H0B4",
-"posted": "2026-11-28T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Analyst-or-Associate%2C-Investment-Banking%2C-Corporate-Finance-Advisory-Toronto%2C-ON-ON-M5H0B4/606471617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Business Analyst with Murex Migration",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1H1",
-"posted": "2026-11-28T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Business-Analyst-with-Murex-Migration-ON-M5H-1H1/605774717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 7
 }
 ]
 }
