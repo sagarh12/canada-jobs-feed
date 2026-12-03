@@ -1,6 +1,117 @@
 {
-"updated": "2026-12-03T02:09:50+00:00",
+"updated": "2026-12-03T02:19:50+00:00",
 "jobs": [
+{
+"title": "Online Middle School Science Teacher",
+"company": "CiCi English",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=5e11983362da2ae8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/online-middle-school-science-teacher-5e11983362da2ae8",
+"salary": "$30 - $35 USD per hour"
+},
+{
+"title": "Salesforce Developer (Remote – Federal / DHS FEMA)",
+"company": "ETC Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=1460d0c33aecd6db",
+"source": "Indeed",
+"country": "US",
+"years": 10,
+"apply": "http://www.indeed.com/job/salesforce-developer-remote-federal-dhs-fema-1460d0c33aecd6db",
+"salary": "$85,000 - $98,000 USD per year",
+"skills": [
+"REST APIs",
+"Git",
+"Help desk / troubleshooting",
+"Testing (unit, automated)",
+"Salesforce"
+],
+"req": "Are you able to obtain and maintain a DHS/FEMA security clearance (Public Trust)?\nDo you have a Bachelor's degree + 5 years of directly related IT/software development experience (or 10 years of directly related experience in lieu of a degree), including 3+ years of hands-on Salesf"
+},
+{
+"title": "Associate Studio Artist, Summer 2027",
+"company": "Klick Health",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=36c3680b702edc0b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/Klick1/744000164941098-associate-studio-artist-summer-2027",
+"salary": "CAD 55,000 per year",
+"skills": [
+"HTML/CSS",
+"Git",
+"Figma"
+],
+"req": "Company Description The Klick Group — comprising Klick Health (including Oxford PharmaGenesis, Klick Katalyst, and btwelve), Klick Media, Klick Applied Sciences (including Klick Labs), and Klick Consu\nWhat to send: your updated resume, plus a portfolio or work samples if the role asks for them. If you move forward, we’ll ask for a current transcript in English, or your diploma if you’ve graduated."
+},
+{
+"title": "Clerical Assistant",
+"company": "CUPE - Canadian Union of Public Employees - Manitoba",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=c197257fbb9dbb09",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/clerical-assistant-c197257fbb9dbb09",
+"salary": "$23.93 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Executive Assistant",
+"company": "CUPE - Canadian Union of Public Employees - Manitoba",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=d1fe2498ab9bc0d2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/executive-assistant-d1fe2498ab9bc0d2",
+"salary": "$31.21 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "IT Business Specialist",
+"company": "Trillium Health Resources",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=3e1a22cb038e9a3a",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=595892&source=IN&lang=en_US",
+"salary": "$84,405 - $110,761 USD per year",
+"quals": [
+"Must reside within North Carolina."
+],
+"skills": [
+"Excel"
+],
+"req": "Download reports requiring corrections, share with IT and Business teams for updates, and resubmit within required timeframes.\nDownload updated technical documents to maintain up-to-date documentation internally.\nWork-from-home options available for most positions  Health Insurance with no premium for employee coverage  Flexible Spending Accounts  24 days of Paid Time Off (PTO) plus 12 paid holidays in your fi\nCertification in International Institute of Business Analysis (IIBA), CCBA or CBAP, Lean Six Sigma White Belt or above, or an equivalent certification will be accepted.\nMust have a valid driver’s license.\nMust reside within North Carolina.\nMust be legally authorized to work in the United States without requiring sponsorship for employment now or in the future (ex: OPT F-1, J-1). Preferred: Proficiency in Microsoft products, including Ex"
+},
+{
+"title": "Administrative Assistant/Receptionist",
+"company": "Novella Wealth Corporation",
+"location": "Richmond, BC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=b47457a701602de1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/administrative-assistantreceptionist-b47457a701602de1",
+"salary": "$43,000.00 per year"
+},
 {
 "title": "Platform Infrastructure Engineer",
 "company": "",
@@ -44,65 +155,34 @@
 "req": "Job Overview FriendFinder Networks is hiring a full-time DevOps Engineer to run and harden the production platform behind the dating and lifestyle brands, including AdultFriendFinder, Cams, Passion an\nDocument runbooks and automate anything done twice. Required qualifications  5+ years in DevOps, SRE or infrastructure engineering running production systems at scale.\n3+ years operating Kubernetes in production, including cluster upgrades, networking (CNI, ingress) and persistent storage; experience on bare metal or self-managed clusters, not only managed cloud off\nHands-on MySQL operations: replication topologies, backup/restore (XtraBackup or equivalent), failover, query and InnoDB tuning. Percona experience strongly preferred.\nObject storage experience: AWS S3 and at least one S3-compatible system (Ceph RGW, MinIO or similar), including IAM/bucket policies, lifecycle management and large-scale data migration.\nWilling to join an on-call rotation. Nice to have  Solid experience with strace, tcpdump, and GDB  Ceph cluster administration (RBD, CephFS, RGW) beyond the S3 interface.\nExperience with ProxySQL, Orchestrator, Patroni or similar HA/proxy layers.\nExperience modernizing legacy Perl/PHP platforms or supporting a migration to Python services.\nPrior work in high-traffic consumer web, media or payments environments. Our environment Area What you'll work with Compute Bare-metal and cloud Kubernetes clusters; Linux hosts Databases Percona MySQ"
 },
 {
-"title": "Administrative Assistant/Receptionist",
-"company": "Novella Wealth Corporation",
-"location": "Richmond, BC, CA",
-"posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=b47457a701602de1",
-"source": "Indeed",
+"title": "HR Systems and Process Specialist (9-month contract)",
+"company": "EY",
+"location": "Toronto, ON, CA, M5H 0B3",
+"posted": "2026-12-03T02:02:00+00:00",
+"link": "https://careers.ey.com/ey/job/Toronto-HR-Systems-and-Process-Specialist-%289-month-contract%29-ON-M5H-0B3/1454490833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "EY careers",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/administrative-assistantreceptionist-b47457a701602de1",
-"salary": "$43,000.00 per year"
+"years": 1
 },
 {
-"title": "IT Business Specialist",
-"company": "Trillium Health Resources",
-"location": "Remote · United States",
-"posted": "2026-12-03",
-"link": "https://www.indeed.com/viewjob?jk=3e1a22cb038e9a3a",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=595892&source=IN&lang=en_US",
-"salary": "$84,405 - $110,761 USD per year",
-"quals": [
-"Must reside within North Carolina."
-],
-"skills": [
-"Excel"
-],
-"req": "Download reports requiring corrections, share with IT and Business teams for updates, and resubmit within required timeframes.\nDownload updated technical documents to maintain up-to-date documentation internally.\nWork-from-home options available for most positions  Health Insurance with no premium for employee coverage  Flexible Spending Accounts  24 days of Paid Time Off (PTO) plus 12 paid holidays in your fi\nCertification in International Institute of Business Analysis (IIBA), CCBA or CBAP, Lean Six Sigma White Belt or above, or an equivalent certification will be accepted.\nMust have a valid driver’s license.\nMust reside within North Carolina.\nMust be legally authorized to work in the United States without requiring sponsorship for employment now or in the future (ex: OPT F-1, J-1). Preferred: Proficiency in Microsoft products, including Ex"
+"title": "Student Intern, Corporate Sustainability",
+"company": "Celestica",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03T02:02:00+00:00",
+"link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Corporate-Sustainability-ON/1454470533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Celestica careers",
+"country": "CA",
+"years": null
 },
 {
-"title": "Executive Assistant",
-"company": "CUPE - Canadian Union of Public Employees - Manitoba",
-"location": "Winnipeg, MB, CA",
-"posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=d1fe2498ab9bc0d2",
-"source": "Indeed",
+"title": "Student Intern, Aerospace & Defense",
+"company": "Celestica",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03T02:01:00+00:00",
+"link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Aerospace-&-Defense-ON/1444872533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Celestica careers",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/executive-assistant-d1fe2498ab9bc0d2",
-"salary": "$31.21 per hour",
-"skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Clerical Assistant",
-"company": "CUPE - Canadian Union of Public Employees - Manitoba",
-"location": "Winnipeg, MB, CA",
-"posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=c197257fbb9dbb09",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/clerical-assistant-c197257fbb9dbb09",
-"salary": "$23.93 per hour",
-"skills": [
-"Google Workspace"
-]
+"years": null
 },
 {
 "title": "Assistant Professor - Aerospace Engineering (Aeronautics)",
@@ -121,6 +201,26 @@
 "posted": "2026-12-03T02:00:00+00:00",
 "link": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor%2C-Teaching-Stream-Aerospace-Engineering-ON/606764017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "University of Toronto careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Operator, Security Operations Centre (9 months FT Contract)",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 1H1",
+"posted": "2026-12-03T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Security-Operator%2C-Security-Operations-Centre-%289-months-FT-Contract%29-ON-M5H-1H1/607730517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "SOAR: New Graduate Development Experience - Summer 2027",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-SOAR-New-Graduate-Development-Experience-Summer-2027-ON/606801017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
 "country": "CA",
 "years": null
 },
@@ -5657,7 +5757,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://bestbuyorganic.broadbeanapply.com/Job/605145327?etd=MUVP6CXQ22IN5CHORDLRXKGD3MBC6LQTOD4WD45OJC7GIGNWLBZY6XV6PMKSJLHM5Q2ZMICZOZR3ZXYTIG3URIBOYTRJERLUB6BYXMA3OWGEMDDZIVDA%3d%3d%3d%3d",
+"apply": "https://bestbuyorganic.broadbeanapply.com/Job/605145327?etd=MUVP6CXQ22IN5CHORDLRXKGD3MBC6LQTOD4WD45OJC7GIGNWLBZY6XV6PMKSJLHM5Q2ZMICZOZR3ZXYTIG3URIBOYTRJERLUB6BYXMCVGHBQEEGCMRSQ%3d%3d%3d%3d",
 "salary": "$55,250 - $98,650 USD per year",
 "skills": [
 "Excel",
@@ -6735,6 +6835,91 @@
 "Google Cloud"
 ],
 "req": "Independent coordination: Independently manage assigned study activities, anticipate operational challenges, prioritize competing deadlines, and proactively communicate progress, risks, and required a\nCTMS documentation: Maintain accurate, complete, and timely study records in the Clinical Trial Management System (CTMS), including participant enrollment, study visits, milestones, and financial trac\nFoundational clinical research training and experience, including TCPS 2, Good Clinical Practice (GCP), Health Canada Division 5, and N2 Standard Operating Procedures.\nDemonstrated experience obtaining informed consent and applying Good Documentation Practices and source-document management requirements within a regulated research environment.\nExperience working with MEDITECH Expanse, Clinical Trial Management Systems (CTMS), Electronic Data Capture (EDC) systems, Trial Master Files (TMF), and Investigational Product (IP) management is cons\nA valid Class 5 BC Driver's License and unrestricted access to a personal vehicle are required, as travel to various Fraser Health sites is necessary to support research activities and collaborate wit\nAssists the Leader in the design and implementation of research protocol, with the cooperation of the study sponsor.\nCoordinates and implements all aspects of data collection and source documentation for each study. Ensures study related administrative tasks and correspondence are completed such as the preparation a\nProvides direction and leadershi"
+},
+{
+"title": "Physical Security Systems Engineer",
+"company": "IREN",
+"location": "BC, CA (remote)",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=8fb8649561ae3ab8",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://iren.careers.hibob.com/jobs/31bc1d6f-fb31-4c94-ae07-0f285c8e6d5c",
+"salary": "$93,500 CAD",
+"skills": [
+"Python",
+"SQL",
+"PowerShell",
+"REST APIs",
+"SQL Server",
+"Ansible",
+"Git",
+"Monitoring",
+"Cybersecurity",
+"SOC",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"NIST / ISO 27001",
+"Windows",
+"Hardware setup",
+"SAP",
+"Embedded systems",
+"CompTIA Network+",
+"CompTIA Security+"
+],
+"req": "Job Type: Full-time | Location: Vancouver, BC | Department: Innovation | Reporting to: Vice President, Physical Security | Work Location: remote IREN is a vertically integrated AI Cloud provider, deli\n3+ years administering enterprise physical security systems: at least one major PACS/PIAM platform (for example Genetec, Lenel OnGuard, Software House C•CURE, Honeywell, AMAG, Brivo, Avigilon/Alta) an\nExperience fixing systems remotely across multiple sites and time zones, with a documented change and ticket trail.\nProduce the evidence: uptime, MTTR, open vulnerabilities by age, access reviews completed, for customer audits, SOC 2 style attestations and internal KPIs.\nTotal Compensation package may be inclusive of annual incentive bonus, and equity (long-term incentive) Health & Wellness  Medical, dental, and vision insurance coverage – 100% company paid for employ"
+},
+{
+"title": "Registered Nurse 13 West Inpatient Oncology",
+"company": "Humber River Health",
+"location": "Greater Toronto Area, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=61270beb5cb4ff51",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careersen-hrrh.icims.com/jobs/28011/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$41.15 - $58.98",
+"req": "Participation in project teams or Hospital committees as required.\nPreceptorship of nursing students and Mentorship of new nursing staff. Qualifications: Current RN registration with the College of Nurses of Ontario.\n2 years recent experience in oncology.\nAn understanding of equity, diversity, and inclusion principles as they relate to health practices is an asset. Humber River Health values lived and learned experiences in addressing systemic barriers"
+},
+{
+"title": "MES Solutions Advisor",
+"company": "Novaspect",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=482b3fa4e800ca8b",
+"source": "Indeed",
+"country": "US",
+"years": 10,
+"apply": "https://novaspect.wd501.myworkdayjobs.com/External_Careers_SG/job/1124-Tower-Road-Schaumburg-IL-60173/MES-Solutions-Advisor_JR100145-1",
+"salary": "$115,000 - $140,000 USD per year",
+"skills": [
+"Help desk / troubleshooting",
+"System design"
+],
+"req": "Novaspect Inc., an Emerson Local Business Partner and industrial automation solutions provider, is currently offering an opportunity for an MES Solutions Advisor to join our customer-oriented team. Th\nSupport sales teams in developing, qualifying, and closing MES opportunities.\nSupport development of business cases and communicate the operational value of MES solutions. Solution Development & Technical Leadership  Serve as Novaspect’s subject matter expert for TrakSYS soluti\nApply a “see one, do one, teach one” approach to develop MES capability across the organization, consistent with the development approach used in Novaspect’s  Delegate and review technical work to dev\nHelp shape Novaspect’s MES offering based on customer needs, project experience, and market opportunities. Sales Enablement & Knowledge Sharing  Provide MES and TrakSYS technical expertise throughout \nConduct internal technical training and knowledge-sharing sessions.\nEnsure appropriate technical involvement in MES proposals, demonstrations, and strategic pursuits. Requirements Education and/or Experience  Bachelor’s degree in engineering, Computer Science, Informa\n10+ years of experience in industrial automation, manufacturing systems, MES, or related manufacturing technology roles.\nSignificant experience designing and delivering MES solutions.\nStrong technical expertise with TrakSYS.\nDemonstrated experience leading complex technical implementations.\nExperience translating manufacturing and operational requ"
+},
+{
+"title": "Actuarial Analyst",
+"company": "Porch Group Media",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=53ce0bdadc1c4cb9",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://porch.wd1.myworkdayjobs.com/en-US/careers/job/US-WA-Remote---Non-Seattle/Actuarial-Analyst_JR101826",
+"salary": "$86,300 - $120,800 USD per year",
+"skills": [
+"Python",
+"SQL",
+"Machine learning",
+"Excel",
+"Statistics"
+],
+"req": "Porch Group is a leading vertical software and insurance platform and is positioned to be the best partner to help homebuyers move, maintain, and fully protect their homes. We offer differentiated pro\nConduct actuarial analyses and investigate results under the guidance of senior team members.\nWhat You Will Bring As An Actuarial Analyst -----------------------------------------------  Bachelor's degree in Actuarial Science, Mathematics, Statistics, or a related field.\n0–2 years of relevant actuarial experience, including internships or entry-level actuarial positions.\nExperience with Python and/or R is a plus.\nLI-ED1 LI-Remote What’s next? Submit your application and our Porch Group Talent Acquisition team will be reviewing your application shortly! If your resume gets us intrigued, we will look to connect "
 },
 {
 "title": "Customer Success Engineer, Northeast",
@@ -12223,7 +12408,7 @@
 "Help desk / troubleshooting",
 "Agile / Scrum"
 ],
-"req": "Tuknik Government Services, LLC, a Koniag Government Services company, is seeking a Developer – Power Platform with a Secret security clearance to support TGS and our government customer. The position\nStay current with new Power Platform features, updates, and best practices. Education and Experience:Required:  Bachelor's degree in Computer Science, Information Technology, or a related field, or eq\n2-4 years of experience developing solutions using Microsoft Power Platform (Power Apps, Power Automate, Power BI).\nExperience working with Dataverse or other relational data sources. Required Skills and Competencies:  Hands-on experience building Canvas and/or Model-Driven Power Apps.\nExperience creating and managing Power Automate flows for process automation.\nAbility to work both independently and collaboratively within a team environment. Clearance Requirement:  Ability to obtain and maintain a Secret clearance. Desired Skills and Competencies:  Experienc\nExperience working in a federal government or regulated enterprise IT environment. Knowledge of Microsoft Power Platform governance, security roles, and environment management.\nMicrosoft Power Platform certification(s) (e.g., PL-900, PL-100, or PL-400). Our Equal Employment Opportunity Policy The company is an equal opportunity employer. The company shall not discriminate ag"
+"req": "Applications for this position will be accepted through December 31, 20226. Tuknik Government Services, LLC, a Koniag Government Services company, is seeking a Developer – Power Platform with a Secret\nStay current with new Power Platform features, updates, and best practices. Education and Experience:Required:  Bachelor's degree in Computer Science, Information Technology, or a related field, or eq\n2-4 years of experience developing solutions using Microsoft Power Platform (Power Apps, Power Automate, Power BI).\nExperience working with Dataverse or other relational data sources. Required Skills and Competencies:  Hands-on experience building Canvas and/or Model-Driven Power Apps.\nExperience creating and managing Power Automate flows for process automation.\nAbility to work both independently and collaboratively within a team environment. Clearance Requirement:  Ability to obtain and maintain a Secret clearance. Desired Skills and Competencies:  Experienc\nExperience working in a federal government or regulated enterprise IT environment. Knowledge of Microsoft Power Platform governance, security roles, and environment management.\nMicrosoft Power Platform certification(s) (e.g., PL-900, PL-100, or PL-400). Our Equal Employment Opportunity Policy The company is an equal opportunity employer. The company shall not discriminate ag"
 },
 {
 "title": "Business Operations Analyst I",
@@ -13904,7 +14089,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 7,
-"apply": "https://careers.mckesson.com/en/job/mississauga/azure-data-platform-compliance-engineering/733/104053748848",
+"apply": "https://dsp.prng.co/18VQ0yb",
 "salary": "$81,500 - $108,600",
 "skills": [
 "Unity",
@@ -14712,7 +14897,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 0,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619564&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18531041-logistics-associate%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D6d245ed4-edd6-11f1-8f41-07a70264885a%26rx_job%3D2619564%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619564",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619564&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18531041-logistics-associate%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D6d245ed4-edd6-11f1-8f41-07a70264885a%26rx_job%3D2619564%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T020402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619564",
 "salary": "$40,001 - $80,000 USD per year",
 "skills": [
 "Excel",
@@ -17337,6 +17522,26 @@
 "location": "Vaughan, Ontario, Canada",
 "posted": "2026-12-01",
 "link": "https://www.linkedin.com/jobs/view/4412409020",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Development Co-op Student (Temporary)",
+"company": "GoodMorning",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4489659045",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Software Developer, DevOps",
+"company": "Coveo",
+"location": "",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496683301",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -25346,7 +25551,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2641404&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fcustomer-service-representative%2Fjob%2F2641404%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D54d496c2-edc6-11f1-863f-d53bc9d127ec%26rx_job%3D2641404%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T000422Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2641404&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fcustomer-service-representative%2Fjob%2F2641404%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D54d496c2-edc6-11f1-863f-d53bc9d127ec%26rx_job%3D2641404%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T020417Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
 "salary": "$17 - $23 USD per hour",
 "skills": [
 "Networking (TCP/IP, DNS)",
