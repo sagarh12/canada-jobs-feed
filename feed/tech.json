@@ -1,35 +1,59 @@
 {
-"updated": "2026-12-03T01:39:58+00:00",
+"updated": "2026-12-03T01:49:54+00:00",
 "jobs": [
 {
-"title": "Clerical Assistant",
-"company": "CUPE - Canadian Union of Public Employees - Manitoba",
-"location": "Winnipeg, MB, CA",
+"title": "Platform Infrastructure Engineer",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=c197257fbb9dbb09",
+"link": "https://www.indeed.com/viewjob?jk=579c207cfd0427bf",
 "source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/clerical-assistant-c197257fbb9dbb09",
-"salary": "$23.93 per hour",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/platform-infrastructure-engineer-579c207cfd0427bf",
+"salary": "$135,000 - $145,000 USD per year",
 "skills": [
-"Google Workspace"
-]
+"Python",
+"Java",
+"PHP",
+"Bash/Shell",
+"Node.js",
+"FastAPI",
+"LLMs / GenAI",
+"PostgreSQL",
+"MySQL",
+"MongoDB",
+"Redis",
+"AWS",
+"Kubernetes",
+"CI/CD",
+"GitHub Actions",
+"Jenkins",
+"GitLab",
+"Git",
+"Linux",
+"Infrastructure as code",
+"Monitoring",
+"Incident response",
+"Vulnerability management",
+"IAM",
+"NIST / ISO 27001",
+"Encryption / PKI",
+"Help desk / troubleshooting"
+],
+"req": "Job Overview FriendFinder Networks is hiring a full-time DevOps Engineer to run and harden the production platform behind the dating and lifestyle brands, including AdultFriendFinder, Cams, Passion an\nDocument runbooks and automate anything done twice. Required qualifications  5+ years in DevOps, SRE or infrastructure engineering running production systems at scale.\n3+ years operating Kubernetes in production, including cluster upgrades, networking (CNI, ingress) and persistent storage; experience on bare metal or self-managed clusters, not only managed cloud off\nHands-on MySQL operations: replication topologies, backup/restore (XtraBackup or equivalent), failover, query and InnoDB tuning. Percona experience strongly preferred.\nObject storage experience: AWS S3 and at least one S3-compatible system (Ceph RGW, MinIO or similar), including IAM/bucket policies, lifecycle management and large-scale data migration.\nWilling to join an on-call rotation. Nice to have  Solid experience with strace, tcpdump, and GDB  Ceph cluster administration (RBD, CephFS, RGW) beyond the S3 interface.\nExperience with ProxySQL, Orchestrator, Patroni or similar HA/proxy layers.\nExperience modernizing legacy Perl/PHP platforms or supporting a migration to Python services.\nPrior work in high-traffic consumer web, media or payments environments. Our environment Area What you'll work with Compute Bare-metal and cloud Kubernetes clusters; Linux hosts Databases Percona MySQ"
 },
 {
-"title": "Executive Assistant",
-"company": "CUPE - Canadian Union of Public Employees - Manitoba",
-"location": "Winnipeg, MB, CA",
+"title": "Administrative Assistant/Receptionist",
+"company": "Novella Wealth Corporation",
+"location": "Richmond, BC, CA",
 "posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=d1fe2498ab9bc0d2",
+"link": "https://ca.indeed.com/viewjob?jk=b47457a701602de1",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/executive-assistant-d1fe2498ab9bc0d2",
-"salary": "$31.21 per hour",
-"skills": [
-"Google Workspace"
-]
+"apply": "http://ca.indeed.com/job/administrative-assistantreceptionist-b47457a701602de1",
+"salary": "$43,000.00 per year"
 },
 {
 "title": "IT Business Specialist",
@@ -51,16 +75,34 @@
 "req": "Download reports requiring corrections, share with IT and Business teams for updates, and resubmit within required timeframes.\nDownload updated technical documents to maintain up-to-date documentation internally.\nWork-from-home options available for most positions  Health Insurance with no premium for employee coverage  Flexible Spending Accounts  24 days of Paid Time Off (PTO) plus 12 paid holidays in your fi\nCertification in International Institute of Business Analysis (IIBA), CCBA or CBAP, Lean Six Sigma White Belt or above, or an equivalent certification will be accepted.\nMust have a valid driver’s license.\nMust reside within North Carolina.\nMust be legally authorized to work in the United States without requiring sponsorship for employment now or in the future (ex: OPT F-1, J-1). Preferred: Proficiency in Microsoft products, including Ex"
 },
 {
-"title": "Administrative Assistant/Receptionist",
-"company": "Novella Wealth Corporation",
-"location": "Richmond, BC, CA",
+"title": "Executive Assistant",
+"company": "CUPE - Canadian Union of Public Employees - Manitoba",
+"location": "Winnipeg, MB, CA",
 "posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=b47457a701602de1",
+"link": "https://ca.indeed.com/viewjob?jk=d1fe2498ab9bc0d2",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/administrative-assistantreceptionist-b47457a701602de1",
-"salary": "$43,000.00 per year"
+"apply": "http://ca.indeed.com/job/executive-assistant-d1fe2498ab9bc0d2",
+"salary": "$31.21 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Clerical Assistant",
+"company": "CUPE - Canadian Union of Public Employees - Manitoba",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=c197257fbb9dbb09",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/clerical-assistant-c197257fbb9dbb09",
+"salary": "$23.93 per hour",
+"skills": [
+"Google Workspace"
+]
 },
 {
 "title": "Learning Specialist, Forward-Deployed Engineering",
@@ -6603,6 +6645,78 @@
 ]
 },
 {
+"title": "Marketing Business Analyst",
+"company": "Norsat International Inc.",
+"location": "Richmond, BC, CA (remote)",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=2949eb266fb22c84",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5b36c411-2caf-42bb-add4-63afc8e7706c&ccId=9200686826445_2&jobId=562174&source=IN&lang=en_CA",
+"salary": "$2,000 per year",
+"skills": [
+"JavaScript",
+"HTML/CSS",
+"Power BI"
+],
+"req": "About Us: Norsat International Inc., founded in 1977, is a leading provider of innovative communication solutions that enable the transmission of data, audio, and video for remote and challenging appl\nCollaborate with internal teams and external partners on website-related projects and initiatives. Marketing Systems & Data Support  Analyze ERP and CRM data to support business and marketing decision"
+},
+{
+"title": "Robotics & Mechatronics Engineering Student",
+"company": "Calian",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=52323311587c17d0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.calian.com/careers/sf-robotics-mechatronics-engineering-student-2691/",
+"salary": "$27.74-$30.74/hour",
+"skills": [
+"Python",
+"C++",
+"C",
+"Networking (TCP/IP, DNS)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Testing (unit, automated)",
+"Embedded systems"
+],
+"req": "About Calian At Calian, we help organizations overcome obstacles, manage risks, and drive progress. Since 1982, we’ve grown from a small consulting firm into a trusted global company across defence, s\nImpact Calian is a publicly traded company that keeps the world moving forward.We inspire confidence in our customers’ ability to communicate, innovate, learn, and lead safe and healthy lives.This con\nStock purchase plan with additional contribution from Calian  RRSP Matching Program  CEO Quote And according to our CEO... “A freaking awesome team!”  Calian Students & Interns  Work on interesting pr"
+},
+{
+"title": "Analyst, Revenue Management - Pricing",
+"company": "Porter Airlines Inc.",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=e43f8829caf0d336",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.flyporter.com/jobs/5957/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Excel"
+],
+"req": "Liaise with internal commercial and operational stakeholders to ensure policy and required customer experiences are realized on a day-to-day basis  Support all commercial and/or applicable operational\nPassenger/Customer Service: Providing service excellence to internal and/or external customers (passengers).\nFostering Communication: Listening and communicating openly, honestly, and respectfully with different audiences, promoting dialogue and building consensus. Qualifications:  Previous airline pricing a"
+},
+{
+"title": "Coordinator, Clinical Research",
+"company": "Fraser Health",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=027d1b220d8d9df3",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.fraserhealth.ca/jobs/158759/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$35.36 - $50.83 / hour",
+"skills": [
+"Google Cloud"
+],
+"req": "Independent coordination: Independently manage assigned study activities, anticipate operational challenges, prioritize competing deadlines, and proactively communicate progress, risks, and required a\nCTMS documentation: Maintain accurate, complete, and timely study records in the Clinical Trial Management System (CTMS), including participant enrollment, study visits, milestones, and financial trac\nFoundational clinical research training and experience, including TCPS 2, Good Clinical Practice (GCP), Health Canada Division 5, and N2 Standard Operating Procedures.\nDemonstrated experience obtaining informed consent and applying Good Documentation Practices and source-document management requirements within a regulated research environment.\nExperience working with MEDITECH Expanse, Clinical Trial Management Systems (CTMS), Electronic Data Capture (EDC) systems, Trial Master Files (TMF), and Investigational Product (IP) management is cons\nA valid Class 5 BC Driver's License and unrestricted access to a personal vehicle are required, as travel to various Fraser Health sites is necessary to support research activities and collaborate wit\nAssists the Leader in the design and implementation of research protocol, with the cooperation of the study sponsor.\nCoordinates and implements all aspects of data collection and source documentation for each study. Ensures study related administrative tasks and correspondence are completed such as the preparation a\nProvides direction and leadershi"
+},
+{
 "title": "Customer Success Engineer, Northeast",
 "company": "Cribl",
 "location": "Remote · United States",
@@ -10216,7 +10330,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://app.loxo.co/job/OTAzOC1vOGpla2RxZHAzMWF4MWow?source_type=indeed&t=1796238525",
+"apply": "https://app.loxo.co/job/OTAzOC1vOGpla2RxZHAzMWF4MWow?source_type=indeed&t=1796260095",
 "skills": [
 "Excel",
 "Google Workspace"
@@ -17193,6 +17307,16 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-12-01",
 "link": "https://www.linkedin.com/jobs/view/4497064500",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Business Analyst (Finance)",
+"company": "REDPATH MINING",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4412409020",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
