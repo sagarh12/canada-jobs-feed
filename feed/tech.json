@@ -1,6 +1,49 @@
 {
-"updated": "2026-12-03T22:30:35+00:00",
+"updated": "2026-12-03T22:39:47+00:00",
 "jobs": [
+{
+"title": "Technical Support Engineer - Mobile",
+"company": "Iterable",
+"location": "Remote · United States",
+"posted": "2026-12-03T22:33:20.223+00:00",
+"link": "https://jobs.ashbyhq.com/iterable/a2ac2d86-9a21-47b6-aed6-dc189bb4c1ca",
+"source": "Iterable careers",
+"country": "US",
+"years": 1,
+"quals": [
+"1–3 years of experience in a technical support engineering, mobile support, or solutions engineering role.",
+"Hands-on familiarity with mobile development ecosystems (iOS/Swift/Objective-C and/or Android/Kotlin/Java) and ability to read, build, or de",
+"Strong understanding of mobile messaging concepts, including push notification services (APNs, FCM), device tokens, rich push payloads, deep",
+"Strong understanding of REST APIs and debugging tools, including Charles Proxy, Proxyman, browser developer tools, Postman, or similar netwo"
+],
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"C",
+"Kotlin",
+"Swift",
+"SQL",
+"HTML/CSS",
+"React Native",
+"Node.js",
+"Flutter",
+"REST APIs",
+"Snowflake",
+"PostgreSQL",
+"MySQL",
+"Elasticsearch",
+"NoSQL",
+"Monitoring",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Jira",
+"Mobile (iOS / Android)",
+"Postman",
+"Embedded systems"
+],
+"req": "Iterable is the AI customer engagement platform, built for enterprise scale, loved by teams, and trusted by global brands like Redfin, SeatGeek, Priceline, Calm, and Box. Our platform empowers organiz\nWe are looking for a Technical Support Engineer (TSE) with a strong focus on Mobile to join our world-class Technical Support team. This role is ideal for someone who thrives at the intersection of te\nThese activities directly impact the customer experience by supporting the teams that support our users. You'll also work alongside some of the most passionate, driven, and collaborative teammates in \nBecome a subject matter expert on the Iterable platform, mobile SDKs (iOS, Android, React Native, Flutter), and web application.\nServe as a primary internal escalation point for high-complexity mobile and web escalations—including push notifications, in-app messages, embedded messaging, deep linking, and SDK integrations—and pr\nCollaborate closely with Mobile Engineering, Product, and Support teams to surface SDK or platform bugs, validate fixes, and support internal API integrations and custom tooling development.\nQUALIFICATIONS:\n1–3 years of experience in a technical support engineering, mobile support, or solutions engineering role.\nPassion for building internal tools, reproduction environments, and automation to improve operational efficiency.\nExperience with cross-platform mobile frameworks such as React Native, Flutter, or Cordova.\nExperience with customer engagement, push notif"
+},
 {
 "title": "AI Deployment Strategist",
 "company": "Snowflake",
@@ -26905,16 +26948,6 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 3
-},
-{
-"title": "Analyst, Risk Independence",
-"company": "KPMG",
-"location": "Toronto, Canada; Vaughan, Canada",
-"posted": "2026-11-30T22:35:00+00:00",
-"link": "https://careers.kpmg.ca/jobs/39138?lang=en-us",
-"source": "KPMG careers",
-"country": "CA",
-"years": null
 }
 ]
 }
