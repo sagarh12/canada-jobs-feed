@@ -1,27 +1,27 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,44%,3544,747,5019,2026-12-03
+1,Help desk / troubleshooting,IT support,44%,3546,749,5021,2026-12-03
 2,SQL,Language,24%,1921,359,2720,2026-12-03
-3,REST APIs,Framework,23%,1816,340,2626,2026-12-03
-4,Python,Language,22%,1792,326,2544,2026-12-03
-5,Excel,Data & AI,21%,1709,370,2398,2026-12-03
-6,Hardware setup,IT support,18%,1427,268,2057,2026-12-03
+3,REST APIs,Framework,22%,1816,340,2626,2026-12-03
+4,Python,Language,22%,1793,327,2545,2026-12-03
+5,Excel,Data & AI,21%,1711,372,2400,2026-12-03
+6,Hardware setup,IT support,18%,1428,269,2058,2026-12-03
 7,System design,Practice,17%,1388,272,2029,2026-12-03
-8,Microsoft 365,IT support,16%,1293,278,1810,2026-12-03
-9,Azure,Cloud & DevOps,15%,1230,241,1770,2026-12-03
+8,Microsoft 365,IT support,16%,1294,279,1811,2026-12-03
+9,Azure,Cloud & DevOps,15%,1231,242,1771,2026-12-03
 10,Agile / Scrum,Practice,15%,1205,270,1738,2026-12-03
 11,Git,Cloud & DevOps,13%,1086,208,1539,2026-12-03
 12,CI/CD,Cloud & DevOps,13%,1046,234,1485,2026-12-03
-13,Windows,IT support,13%,1036,213,1460,2026-12-03
-14,AWS,Cloud & DevOps,12%,974,179,1418,2026-12-03
-15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,971,203,1347,2026-12-03
+13,Windows,IT support,13%,1037,214,1461,2026-12-03
+14,AWS,Cloud & DevOps,12%,975,180,1419,2026-12-03
+15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,972,204,1348,2026-12-03
 16,Cybersecurity,Security,11%,906,189,1302,2026-12-03
-17,IAM,Security,11%,902,187,1262,2026-12-03
-18,"Ticketing (ServiceNow, Jira)",IT support,11%,873,167,1225,2026-12-03
+17,IAM,Security,11%,903,188,1263,2026-12-03
+18,"Ticketing (ServiceNow, Jira)",IT support,11%,874,168,1226,2026-12-03
 19,"Testing (unit, automated)",Practice,9%,762,140,1070,2026-12-03
-20,Power BI,Data & AI,9%,748,142,1085,2026-12-03
+20,Power BI,Data & AI,9%,749,143,1086,2026-12-03
 21,JavaScript,Language,9%,747,140,1096,2026-12-03
-22,Linux,Cloud & DevOps,9%,742,162,1031,2026-12-03
-23,Statistics,Data & AI,9%,737,137,1051,2026-12-03
+22,Linux,Cloud & DevOps,9%,743,163,1032,2026-12-03
+23,Statistics,Data & AI,9%,738,138,1052,2026-12-03
 24,LLMs / GenAI,Data & AI,9%,693,135,1016,2026-12-03
 25,Java,Language,8%,629,96,922,2026-12-03
 26,Jira,Practice,7%,577,97,815,2026-12-03
@@ -37,12 +37,12 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 36,Salesforce,Practice,5%,442,93,613,2026-12-03
 37,TypeScript,Language,5%,438,75,628,2026-12-03
 38,SDLC,Practice,5%,430,78,605,2026-12-03
-39,PowerShell,Language,5%,408,82,568,2026-12-03
-40,SQL Server,Database,5%,391,70,594,2026-12-03
-41,Google Cloud,Cloud & DevOps,5%,391,85,563,2026-12-03
-42,Firewalls,Security,5%,384,86,543,2026-12-03
+39,PowerShell,Language,5%,409,83,569,2026-12-03
+40,Google Cloud,Cloud & DevOps,5%,392,86,564,2026-12-03
+41,SQL Server,Database,5%,391,70,594,2026-12-03
+42,Firewalls,Security,5%,385,87,544,2026-12-03
 43,Oracle,Database,5%,379,69,577,2026-12-03
-44,Bash/Shell,Language,5%,374,73,533,2026-12-03
+44,Bash/Shell,Language,5%,375,74,534,2026-12-03
 45,.NET,Framework,5%,369,67,525,2026-12-03
 46,Data structures & algorithms,Practice,4%,359,60,530,2026-12-03
 47,Embedded systems,Practice,4%,355,69,494,2026-12-03
@@ -60,7 +60,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 59,Node.js,Framework,3%,273,55,385,2026-12-03
 60,PostgreSQL,Database,3%,264,51,410,2026-12-03
 61,Mobile (iOS / Android),Practice,3%,254,48,384,2026-12-03
-62,macOS,IT support,3%,251,52,373,2026-12-03
+62,macOS,IT support,3%,252,53,374,2026-12-03
 63,VMware / virtualization,IT support,3%,247,51,355,2026-12-03
 64,Microservices,Cloud & DevOps,3%,226,41,339,2026-12-03
 65,Jenkins,Cloud & DevOps,3%,218,42,315,2026-12-03
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Keras,Data & AI,0%,3,0,3,2026-12-03
 155,C#,Language,0%,1,0,4,2026-12-03
 
-,Based on 8069 postings in the last 30 days (11387 all time)
+,Based on 8072 postings in the last 30 days (11390 all time)
