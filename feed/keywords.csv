@@ -1,17 +1,17 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,44%,3541,744,5016,2026-12-03
-2,SQL,Language,24%,1919,357,2718,2026-12-03
-3,REST APIs,Framework,23%,1814,338,2624,2026-12-03
-4,Python,Language,22%,1789,323,2541,2026-12-03
-5,Excel,Data & AI,21%,1708,369,2397,2026-12-03
+2,SQL,Language,24%,1920,358,2719,2026-12-03
+3,REST APIs,Framework,23%,1815,339,2625,2026-12-03
+4,Python,Language,22%,1791,325,2543,2026-12-03
+5,Excel,Data & AI,21%,1709,370,2398,2026-12-03
 6,Hardware setup,IT support,18%,1426,267,2056,2026-12-03
-7,System design,Practice,17%,1386,270,2027,2026-12-03
+7,System design,Practice,17%,1387,271,2028,2026-12-03
 8,Microsoft 365,IT support,16%,1292,277,1809,2026-12-03
-9,Azure,Cloud & DevOps,15%,1228,239,1768,2026-12-03
-10,Agile / Scrum,Practice,15%,1203,268,1736,2026-12-03
+9,Azure,Cloud & DevOps,15%,1229,240,1769,2026-12-03
+10,Agile / Scrum,Practice,15%,1204,269,1737,2026-12-03
 11,Git,Cloud & DevOps,13%,1085,207,1538,2026-12-03
 12,CI/CD,Cloud & DevOps,13%,1045,233,1484,2026-12-03
-13,Windows,IT support,13%,1034,211,1458,2026-12-03
+13,Windows,IT support,13%,1035,212,1459,2026-12-03
 14,AWS,Cloud & DevOps,12%,974,179,1418,2026-12-03
 15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,970,202,1346,2026-12-03
 16,Cybersecurity,Security,11%,905,188,1301,2026-12-03
@@ -20,16 +20,16 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 19,"Testing (unit, automated)",Practice,9%,761,139,1069,2026-12-03
 20,Power BI,Data & AI,9%,748,142,1085,2026-12-03
 21,JavaScript,Language,9%,747,140,1096,2026-12-03
-22,Linux,Cloud & DevOps,9%,741,161,1030,2026-12-03
+22,Linux,Cloud & DevOps,9%,742,162,1031,2026-12-03
 23,Statistics,Data & AI,9%,737,137,1051,2026-12-03
-24,LLMs / GenAI,Data & AI,9%,691,133,1014,2026-12-03
+24,LLMs / GenAI,Data & AI,9%,693,135,1016,2026-12-03
 25,Java,Language,8%,629,96,922,2026-12-03
 26,Jira,Practice,7%,577,97,815,2026-12-03
-27,ETL / data pipelines,Data & AI,7%,572,102,839,2026-12-03
+27,ETL / data pipelines,Data & AI,7%,573,103,840,2026-12-03
 28,C,Language,7%,538,93,799,2026-12-03
-29,Docker,Cloud & DevOps,7%,527,104,738,2026-12-03
+29,Docker,Cloud & DevOps,7%,528,105,739,2026-12-03
 30,Vulnerability management,Security,6%,514,121,691,2026-12-03
-31,Machine learning,Data & AI,6%,512,94,740,2026-12-03
+31,Machine learning,Data & AI,6%,513,95,741,2026-12-03
 32,HTML/CSS,Language,6%,501,100,745,2026-12-03
 33,Monitoring,Cloud & DevOps,6%,491,104,695,2026-12-03
 34,Kubernetes,Cloud & DevOps,6%,453,96,672,2026-12-03
@@ -112,13 +112,13 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 111,Airflow,Data & AI,1%,63,6,97,2026-12-03
 112,AWS certification,Certification,1%,63,7,95,2026-12-03
 113,Ruby on Rails,Framework,1%,62,16,82,2026-12-03
-114,Scala,Language,1%,59,15,77,2026-12-03
-115,Vector databases,Database,1%,58,10,92,2026-12-03
+114,Vector databases,Database,1%,59,11,93,2026-12-03
+115,Scala,Language,1%,59,15,77,2026-12-03
 116,Redis,Database,1%,58,11,81,2026-12-03
 117,Deep learning,Data & AI,1%,58,15,71,2026-12-03
 118,FastAPI,Framework,1%,54,11,77,2026-12-03
 119,MATLAB,Language,1%,54,6,70,2026-12-03
-120,Pandas,Data & AI,1%,52,9,77,2026-12-03
+120,Pandas,Data & AI,1%,53,10,78,2026-12-03
 121,TensorFlow,Data & AI,1%,51,6,65,2026-12-03
 122,NLP,Data & AI,1%,50,17,85,2026-12-03
 123,dbt,Data & AI,1%,49,7,76,2026-12-03
@@ -130,7 +130,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 129,scikit-learn,Data & AI,1%,41,4,48,2026-12-03
 130,Computer vision,Data & AI,0%,40,8,62,2026-12-03
 131,Kotlin,Language,0%,39,3,65,2026-12-03
-132,LangChain,Data & AI,0%,38,6,59,2026-12-03
+132,LangChain,Data & AI,0%,39,7,60,2026-12-03
 133,React Native,Framework,0%,37,3,52,2026-12-03
 134,Flask,Framework,0%,34,9,49,2026-12-03
 135,NumPy,Data & AI,0%,29,6,45,2026-12-03
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Keras,Data & AI,0%,3,0,3,2026-12-03
 155,C#,Language,0%,1,0,4,2026-12-03
 
-,Based on 8062 postings in the last 30 days (11380 all time)
+,Based on 8064 postings in the last 30 days (11382 all time)
