@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04T23:09:50+00:00",
+"updated": "2026-12-04T23:19:48+00:00",
 "jobs": [
 {
 "title": "Software Engineer, Safety Data Flywheel",
@@ -45,7 +45,7 @@
 "link": "https://www.okta.com/company/careers/opportunity/8447941?gh_jid=8447941",
 "source": "Okta careers",
 "country": "CA",
-"years": null
+"years": 3
 },
 {
 "title": "Software Engineer, Toast Delivery Services",
@@ -5255,6 +5255,464 @@
 "Embedded systems"
 ],
 "req": "Job ID: 2619700-OTHLOC-100000771109976 Location: Remote Work, NY, US Date Posted: 2026-12-04 Category: Software Subcategory: SW Engineer Schedule: Full-Time Shift: Day Job Travel: Yes - 10% of the tim\nFederal Compliance: Maintain strict adherence to Federal, DoD, and DHS security controls when processing controlled unclassified information (CUI) and mission-sensitive operational data. Qualification\nLakehouse / Database Fundamentals: Experience querying relational or tabular data (SQL, Delta Lake, or Databricks SQL).\nPortfolio: Verifiable portfolio or code repository demonstrating deployed, user-facing full-stack or data applications. Preferred Qualifications  Databricks Apps Deployment: Hands-on experience config\nDatabricks Model Serving: Experience invoking foundation models, custom MLflow models, and vector search indexes from web applications.\nData Visualization & GIS: Experience with Plotly, Dash Cytoscape, Mapbox, or the arcgis.gis Python module for operational and geospatial mapping."
+},
+{
+"title": "Software Engineer II, - Ads",
+"company": "Instacart",
+"location": "ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=ca38176472aaf595",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://instacart.careers/job/?gh_jid=8435070",
+"salary": "$145,000 - $153,000 CAD",
+"skills": [
+"Python",
+"Go",
+"Ruby",
+"REST APIs",
+"Kafka",
+"AWS",
+"Google Cloud",
+"Monitoring"
+],
+"req": "Use AI-assisted developer tools to move faster without lowering the bar on quality or security. About You ------------- You work well in ambiguity, like owning features end to end, and want the surfac\nExperience debugging across service boundaries and collaborating across cross-functional teams.\nBachelor's degree in Computer Science or a related field, or equivalent practical experience. Preferred Qualifications  Experience in ad tech, retail media, or other publisher- or partner-facing platf\nCloud infrastructure experience with AWS or GCP, including data or measurement-adjacent systems.\nExperience with data reconciliation, attribution, or catalog and entity mapping."
+},
+{
+"title": "AI Developer",
+"company": "Intact",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=508d6fa5ed5b6109",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.intactfc.com/ai-developer/job/R157074",
+"skills": [
+"Python",
+"Machine learning",
+"Microsoft 365",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Ensure operational continuity: Contribute to the support of AI applications in production under a 24/7 service model, ensuring continuity of services for the organization and its customers. What you b\nAt least 5 years of experience in software development.\nNo Canadian work experience required however must be eligible to work in Canada. LIHybrid Il s'agit d'un nouveau rôle au sein de notre équipe en pleine croissance | This role is a new member of our gr"
+},
+{
+"title": "Junior Software Developer, Salesforce - 12 Month Term",
+"company": "ATB Financial",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=c6e9c1bf92ec0b85",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://careers.atb.com/careers/job/1125899907745435",
+"skills": [
+"REST APIs",
+"CI/CD",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"Salesforce"
+],
+"req": "Job ID 3619 Work Type Hybrid Business unit Client Experience and Technology Pay grade J - OTH Apply before 15 December 2026 Number of openings 1 Posting type Internal & External At ATB, we exist to ma\nReview Salesforce release notices and updates to help identify potential impacts to our instances and custom workflows. Skills, Experience & Requirements --------------------------------------  A mini\nDirect experience building and maintaining REST/SOAP API integrations in Apex.\nPractical experience using Git for source control and deploying Salesforce metadata via CI/CD pipelines (Gearset or Copado experience preferred)  Ability to write effective unit tests, debug code, and\nExperience with Salesforce in the finance industry is an asset. Don’t meet all the requirements on the list? A resume only goes so far in expressing who you are and the unique perspectives you bring. "
+},
+{
+"title": "BI/Data Analyst Intern",
+"company": "Kensington",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=0ebbcd56dec7439a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/4bt1w5gx7us",
+"salary": "$20 per hour",
+"skills": [
+"Python",
+"SQL",
+"Power BI",
+"Excel",
+"Data visualization"
+],
+"req": "Kensington delivers the world's most personal travel experiences. We bring to life each client's desire to travel in a way that's tailored specifically for them, in the company of local private guides\nPresent insights that help shape strategic decisions. We're Looking For  Students with a passion for analytics and data storytelling.\nCurious, collaborative individuals who are eager to learn. This internship is ideal for someone looking to develop critical thinking, hypothesis testing, stakeholder engagement, and data visualization\nExcellent communication and collaboration skills. What You'll Gain  Hands-on experience with enterprise BI tools and real-world datasets.\nMentorship from experienced analysts in a fast-paced, supportive environment."
+},
+{
+"title": "Bridge Systems and Data Analyst",
+"company": "Government Of Alberta",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=3fd8bae27492e78f",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobpostings.alberta.ca/job/Edmonton-Bridge-Systems-and-Data-Analyst/608714117/",
+"salary": "$3,148.20 to $4,126.82",
+"req": "Identifies and implements improvements to enhance data quality, system functionality, and overall efficiency, including engaging with stakeholders to translate business needs into system requirements \nDevelop Self and Others: The analyst builds knowledge and capability in data and system use, both personally and across TEC by providing training and guidance, developing documentation, and seeking op\nThe successful applicant must also demonstrate experience in:  Databases and Data quality processes,  Enterprise systems or Asset management platforms  Supporting users and providing technical guidanc\nLocation: Twin Atria Building, Edmonton Recruitment Process:  A cover letter is required and should clearly demonstrate how your experience aligns with the qualifications of the role.\nFinal candidates will be required to undergo a criminal records check (CRC).\nAny costs associated with obtaining the required documents/checks as noted or interview travel expenses will be the responsibility of the candidate. Out-of-province applicants can obtain the required \nWorking for the Alberta Public Service  Public Service Pension Plan (PSPP)  Alberta Public Service Benefit Information  Professional learning and development  Research Alberta Public Service Careers t"
+},
+{
+"title": "HRIS Analyst",
+"company": "Ryder System",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=26f8015049683d57",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/CAN---Remote-ON/HRIS-Analyst_R191035",
+"salary": "$80,000 - $90,000",
+"skills": [
+"Excel"
+]
+},
+{
+"title": "Security Intelligence Analyst",
+"company": "Government Of Alberta",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=86c7f2be256b0215",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobpostings.alberta.ca/job/Edmonton-Security-Intelligence-Analyst/608714617/",
+"salary": "$3,148.20 - $4,126.82",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Power BI",
+"Excel",
+"Microsoft 365"
+],
+"req": "Build and maintain strong internal and external relationships to support intelligence exchange and the development of proactive strategies that promote the safety and security of correctional centres \nContributing to strategic approaches to continuously enhance security intelligence analysis and its use in CSD and with external partners. The Job Description is provided for Further details on this p\nDrive for Results - You have an ability to create an environment that inspires and motivates others to maintain focus on the achieving positive results for the branch. Qualifications -----------------\nKnowledge of analytical and research principles and practices with expertise in combining and analyzing multiple data sources to provide comprehensive insights.\nProfessional intelligence training or qualifications, such as SIAC, TIAC, or FIAC through the Canadian Police College, or the Intelligence Analysis Certificate through the Justice Institute of British\nKnowledge of correctional and criminal justice systems. All aplicants must submit a cover letter. Applications without a cover letter will not be considered. In your cover letter, please provide a bri"
+},
+{
+"title": "IT Support Specialist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=c841935246106599",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-support-specialist-c841935246106599",
+"salary": "$6,500.00-$8,000.00 per month",
+"skills": [
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Previous IT support, technical assistance, or customer service experience is an asset."
+},
+{
+"title": "Security Specialist",
+"company": "",
+"location": "High Prairie, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=6f6cc7d91ac94d88",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/security-specialist-6f6cc7d91ac94d88",
+"salary": "$81,111.00 per year",
+"skills": [
+"Monitoring",
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"SIEM",
+"Incident response",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"NIST / ISO 27001",
+"Encryption / PKI",
+"Agile / Scrum"
+]
+},
+{
+"title": "Systems Implementation Consultant (AI Solutions & Client Delivery)",
+"company": "MGR INFOTECH LIMITED",
+"location": "Moose Jaw, SK, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9f974edffa4f20ed",
+"source": "Indeed",
+"country": "CA",
+"years": 10,
+"apply": "http://ca.indeed.com/job/systems-implementation-consultant-ai-solutions-client-delivery-9f974edffa4f20ed",
+"salary": "$44.00 per hour",
+"skills": [
+".NET",
+"REST APIs",
+"LLMs / GenAI",
+"Azure",
+"Firewalls",
+"Microsoft 365",
+"Hardware setup",
+"Agile / Scrum",
+"ITIL"
+]
+},
+{
+"title": "Quality Engineer - AIML Testing",
+"company": "LTM Limited",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=1d9bbd716d1fe56d",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://ltm.ripplehire.com/candidate/?token=Ep5B4EuL3vAb7alHC3RR&lang=en&source=INDEED&ref=INDEED#detail/job/909213",
+"salary": "$90,000.00 to $125,000.00 per year",
+"skills": [
+"REST APIs",
+"Machine learning",
+"Microservices",
+"Testing (unit, automated)"
+]
+},
+{
+"title": "HRIS Analyst, Workday",
+"company": "SCAN Health Plan",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=d3dca0e210923fb4",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Home-Office---California/HRIS-Analyst--Workday_JR3925",
+"salary": "$92,400 - $133,671 USD per year",
+"skills": [
+"Help desk / troubleshooting",
+"System design"
+],
+"req": "Other duties as assigned. Your Qualifications  Bachelor's Degree in Human Resources, Information Systems, Business, or a related field, or equivalent experience  Minimum of 3 years of Workday HCM expe\nKnowledge of Adaptive Planning and Vndly strongly preferred  Workday Pro certifications in Core HCM, Security, Reporting, or Talent and Performance are preferred  Experience configuring and supporting\nCollaboration & Communication: Ability to translate business requirements into Workday configuration. Excellent communication skills, with the ability to explain technical concepts to non-technical st"
+},
+{
+"title": "Epic Application Analyst",
+"company": "Mass General Brigham Health Plan",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=1b12b83d622df278",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://massgeneralbrigham.wd1.myworkdayjobs.com/MGBExternal/job/Somerville-MA/Epic-Application-Analyst_RQ4087646",
+"salary": "$75,275 - $109,553 USD per year",
+"skills": [
+"Microsoft 365"
+],
+"req": "Site: Mass General Brigham Health Plan Holding Company, Inc. Mass General Brigham relies on a wide range of professionals, including doctors, nurses, business people, tech experts, researchers, and sy\nParticipates in regular team meetings to discuss team activities, issues, and updates. Qualifications Education  Bachelor's Degree Information Systems required; experience can be considered in lieu of"
+},
+{
+"title": "Specialist I Solution Center",
+"company": "Lehigh Valley Health Network",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=37a9d339fa56546d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.lvhn.org/job/specialist-i-solution-center-3",
+"skills": [
+"HTML/CSS",
+"Cybersecurity",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Full-Time Day Shift Department CSS-Info Services Customer Service Shift Details Day Shift, Monday-Friday; 8:00a-4:30p Job ID wd-JR145492 Posted December 4, 2026 Specialist I Solution Center ==========\nParticipates in continual improvement efforts aimed at improving IS&T and service desk systems and workflows to enhance operational efficiency. Minimum Qualifications High School Diploma/GED  Less tha\nMaintains the ability to manage multiple and changing priorities in a fast-paced environment while delivering high-quality results. Physical Demands Lift and carry 25 lbs. frequent sitting/standing, f"
+},
+{
+"title": "Site Reliability Engineer",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=5c998f7589f040d2",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.employmenthero.com/application_jobs/f0b937e5-5af4-486e-9115-bd141ab1c102/view?source=INDEED",
+"skills": [
+"REST APIs",
+"Machine learning",
+"Vector databases",
+"Google Cloud",
+"Docker",
+"Kubernetes",
+"Terraform",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Microservices",
+"Monitoring",
+"Incident response",
+"Agile / Scrum",
+"System design"
+],
+"req": "\"We are searching for an exceptional Site Reliability Engineer to join our growing engineering team! This role is perfect for someone passionate about architecting scalable cloud infrastructure, maint\nDesigns, implements, and maintains robust CI/CD pipelines to enable continuous, automated, and zero-downtime deployment of microservices and internal tools.\nDefines, tracks, and enforces Service Level Indicators (SLIs), Service Level Objectives (SLOs), and Error Budgets for internal and external platform services.\nPartners with the Director, Engineering to establish long-term technological roadmap and software development strategies. Qualifications: -------------------  Post-Secondary Degree in Computer Science\nA modern office located in downtown Edmonton, Alberta. How to Apply ---------------- We’re excited to add a new member to the Amii team for this role! We are keeping the door open to new applicants un"
+},
+{
+"title": "Consulting TMT Project Leaders (Contract) New",
+"company": "ALTMAN SOLON",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=b1e9f7379d629007",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.altmansolon.com/careers/job-opportunities?gh_jid=5059440101",
+"salary": "$120 - $350 USD per hour",
+"skills": [
+"Excel"
+],
+"req": "Consulting TMT Project Leaders Contract opportunity | Remote, United States | Potential for permanent employment Altman Solon is seeking experienced consulting professionals to lead high-impact strate\nDirect market sizing, financial and operational modeling, business model development, primary and secondary research, survey analysis, and expert interviews.\nEngage effectively with internal and external clients, communicate progress and findings, and serve as a day-to-day or primary client contact as appropriate to the engagement.\nQuality-check analyses, coach analysts and consultants, and foster a strong team environment. What We’re Looking For  Experienced consulting professionals with strong strategy, analytical, and problem\nExperience guiding junior team members, maintaining high standards of accuracy and quality, and adapting to changing timelines or client priorities."
+},
+{
+"title": "AI Platform Engineering Specialist, Product Factory",
+"company": "Intact",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=c894233082263cee",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.intactfc.com/ai-platform-engineering-specialist-product-factory/job/R157070",
+"skills": [
+"Python",
+"Java",
+"TypeScript",
+"C",
+"Machine learning",
+"LLMs / GenAI",
+"RAG",
+"Vector databases",
+"AWS",
+"Kubernetes",
+"Terraform",
+"CI/CD",
+"Git",
+"Serverless",
+"Infrastructure as code",
+"Monitoring",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Microsoft 365",
+"Jira",
+"Testing (unit, automated)",
+"SDLC"
+],
+"req": "Hands-on experience building LLM or agent systems in production: you have shipped at least one that calls tools, handles failure and is evaluated, and you can show the evaluation approach and results.\nExtensive knowledge of good software engineering practices: clean design, automated testing, code review, CI/CD, observability, security and maintainability. You have built production services and int\nProfessional experience in more than one programming language (for example Python, TypeScript or Java), with depth in at least one, and the judgment to pick the right language for the job.\nProduction experience on AWS (Amazon Bedrock and AgentCore, or comparable managed agent and model services on another cloud), including IAM, secrets, networking and containers.\nFor candidates located in Quebec, bilingualism is required considering the necessity to interact on a regular basis with English-speaking colleagues across the country.\nNo Canadian work experience required, but you must be eligible to work in Canada. Nice to have:  Experience in insurance technology or the insurance industry (P&C, claims, policy, billing or broker sy\nExperience with model risk, third-party risk or audit processes. Familiarity with OSFI B-10, B-13 or E-23.\nExperience with durable execution or workflow engines, or building an agent harness or orchestration layer.\nExperience with Claude Code, Devin, OpenCode or GitHub Copilot coding agent in a team setting, and with Kubernetes or serverless.\nExperience integr"
+},
+{
+"title": "AI Platform Engineering Specialist, Product Factory",
+"company": "Intact",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=7f42a7f6e957aa2c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.intactfc.com/ai-platform-engineering-specialist-product-factory/job/R157070",
+"skills": [
+"Python",
+"Java",
+"TypeScript",
+"C",
+"Machine learning",
+"LLMs / GenAI",
+"RAG",
+"Vector databases",
+"AWS",
+"Kubernetes",
+"Terraform",
+"CI/CD",
+"Git",
+"Serverless",
+"Infrastructure as code",
+"Monitoring",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Microsoft 365",
+"Jira",
+"Testing (unit, automated)",
+"SDLC"
+],
+"req": "Hands-on experience building LLM or agent systems in production: you have shipped at least one that calls tools, handles failure and is evaluated, and you can show the evaluation approach and results.\nExtensive knowledge of good software engineering practices: clean design, automated testing, code review, CI/CD, observability, security and maintainability. You have built production services and int\nProfessional experience in more than one programming language (for example Python, TypeScript or Java), with depth in at least one, and the judgment to pick the right language for the job.\nProduction experience on AWS (Amazon Bedrock and AgentCore, or comparable managed agent and model services on another cloud), including IAM, secrets, networking and containers.\nFor candidates located in Quebec, bilingualism is required considering the necessity to interact on a regular basis with English-speaking colleagues across the country.\nNo Canadian work experience required, but you must be eligible to work in Canada. Nice to have:  Experience in insurance technology or the insurance industry (P&C, claims, policy, billing or broker sy\nExperience with model risk, third-party risk or audit processes. Familiarity with OSFI B-10, B-13 or E-23.\nExperience with durable execution or workflow engines, or building an agent harness or orchestration layer.\nExperience with Claude Code, Devin, OpenCode or GitHub Copilot coding agent in a team setting, and with Kubernetes or serverless.\nExperience integr"
+},
+{
+"title": "C#.NET Entry/Intermediate Developer",
+"company": "State of Arizona",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=c5e249a3fcb974dd",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.azstatejobs.gov/jobs/c-net-entry-intermediate-developer-phoenix-arizona-united-states",
+"salary": "$74,000 - $81,000 USD per year",
+"skills": [
+"C",
+"SQL",
+".NET",
+"REST APIs",
+"SQL Server",
+"Azure",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"SDLC"
+],
+"req": "545521  PHOENIX  AHCCCS  Full-time AHCCCS ========== Arizona Health Care Cost Containment System Accountability, Community, Innovation, Leadership, Passion, Quality, Respect, Courage, Teamwork The Ari\nAssist in analyzing user requirements and translating business needs into functional, solutions under the guidance of senior developers and business analysts. Intermediate  Analyze business requiremen\nCollaborate directly with stakeholders, business analysts, project managers, and technical teams to define requirements and recommend solutions. Knowledge, Skills & Abilities (KSAs): Knowledge:  C, .N\nA top-ranked retirement program with lifetime pension benefits  A robust and affordable insurance plan, including medical, dental, life, and disability insurance  Participation eligibility in the Publ\nRequired participation for Long-Term Disability (LTD) and ASRS Retirement plan."
+},
+{
+"title": "Environmental Health and Safety Program Analyst",
+"company": "Vitalant",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=3ccb19deb305298d",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://vitalant.wd12.myworkdayjobs.com/Careers/job/AZ-Remote/Environmental-Health-and-Safety-Program-Analyst-1_R26_0000003583",
+"salary": "$49,400 - $80,000 USD per year",
+"skills": [
+"Excel"
+],
+"req": "Perform responsibilities in accordance with organizational policies, standard operating procedures, and applicable regulations while providing quality service to internal and external customers. REQUI\nOSHA, ASP, GSP, CAPM, Lean Six Sigma, CHSP, ARM, or similar certification preferred. EXPERIENCE --------------  One year of experience in safety, compliance, healthcare, administration, operations, re\nInternship, co-op, military, volunteer, or applicable academic project experience may be considered.\nExperience working with databases, spreadsheets, reporting tools, or document management systems preferred.\nExperience in healthcare, laboratory, transportation, manufacturing, logistics, or other regulated environments preferred.\nAbility to travel up to 15%. Location: Vitalant Remote Work Phoenix, AZ 85007 Job Category: Information Technology (IT)Contact Information: careers@vitalant.org If you are impact-inspired to help othe"
+},
+{
+"title": "Associate Data Engineer",
+"company": "Dover Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=da1b8f2e23bd67a8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://dover.wd103.myworkdayjobs.com/Dover/job/Watertown-Massachusetts-USA/Associate-Data-Engineer_JR103603",
+"salary": "$90,000 - $100,000 USD per year",
+"skills": [
+"Python",
+"Java",
+"SQL",
+"Machine learning",
+"LLMs / GenAI",
+"ETL / data pipelines",
+"Data visualization",
+"AWS",
+"Azure",
+"Google Cloud",
+"Git",
+"Linux",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Agile / Scrum",
+"System design"
+],
+"req": "Contribute to documentation, standards, and reusable components to improve maintainability and team effectiveness. Required Qualifications  Bachelor’s degree or equivalent in computer science, informa\nStrong communication skills and the ability to explain technical concepts to nontechnical stakeholders. Preferred Qualifications  Master’s degree in computer science, data science, information technol\nExperience building or supporting data pipelines in modern cloud data environments."
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
@@ -15199,6 +15657,36 @@
 "location": "Etobicoke, Ontario, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4498249651",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Summer Intern",
+"company": "Trimble Inc.",
+"location": "Richmond Hill, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497348226",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Firewall Security Engineer",
+"company": "Apptoza Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495726914",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II - Core Experience, Growth",
+"company": "Instacart",
+"location": "",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498258155",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -27324,21 +27812,6 @@
 "source": "City of Toronto careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "RVP, Solution Engineering - Southwest",
-"company": "Snowflake",
-"location": "Remote · United States",
-"posted": "2026-12-01T23:25:18.715+00:00",
-"link": "https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c",
-"source": "Snowflake careers",
-"country": "US",
-"years": null,
-"skills": [
-"Machine learning",
-"Snowflake"
-],
-"req": "Coach and develop SE managers and senior ICs into future leaders\nExtensive experience leading a Solution Engineering or technical pre-sales organization at scale, or equivalent experience\nDeep knowledge of modern data platforms and cloud architecture, with the credibility to engage technically with senior customer stakeholders\nExperience building and scaling distributed technical teams across a large geographic territory\nA bachelor's degree in a technical field or equivalent practical experience\nExperience building or scaling an SE motion focused on expansion/upsell (as distinct from new-logo acquisition)\nExperience partnering with Customer Success and Professional Services on post-sale technical handoffs\nPrior experience at a high-growth data, cloud, or platform company"
 }
 ]
 }
