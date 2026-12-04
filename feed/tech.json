@@ -1,55 +1,59 @@
 {
-"updated": "2026-12-04T03:29:45+00:00",
+"updated": "2026-12-04T03:39:47+00:00",
 "jobs": [
 {
-"title": "Curation Internship - Summer 2027",
-"company": "OpenSesame",
-"location": "Remote · United States",
+"title": "GitHub Platform Consultant",
+"company": "Lantern",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=2464d41f6ad272cf",
+"link": "https://ca.indeed.com/viewjob?jk=c11e17cd85d21c45",
 "source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/1m35jh6u1us",
-"salary": "$20 an hour",
-"start": "June 17, 2027",
+"country": "CA",
+"years": 4,
+"apply": "https://grnh.se/tmwi0pqf8us",
 "skills": [
-"Embedded systems"
+"REST APIs",
+"Azure",
+"CI/CD",
+"GitHub Actions",
+"GitLab",
+"Git",
+"IAM",
+"Help desk / troubleshooting",
+"System design"
 ],
-"req": "About OpenSesame OpenSesame is the trusted partner for Workforce Reinvention in the age of AI. OpenSesame delivers integrated software, curated and customizable content, and expert services – embedded\nGet set up with our internal AI tools and learn how the team uses them day to day.\nJoin the intern hackathon team and build a working prototype (see above).\nLearn more about our organization-wide training program, OpenSesame Qualified. By 60 Days  Take ownership of a focused project such as optimizing catalog categories, developing internal documentation,\nPresent your project outcomes and recommendations to your team or leadership group. Application and Creative Project Before you start, check out our Creative Project guide. It walks through what we're"
+"req": "At Lantern, our company culture stands as the bedrock of our success and a source of pride for our teams. We firmly believe that a culture founded on trust forms the basis for enduring relationships w\nInternal contributions: Improve internal migration playbooks and automation scripts to speed up delivery and standardize best practices.\nSkills, Knowledge and Expertise  4+ years of professional experience in DevOps, platform engineering, software development or technical consulting.\nHands-on experience delivering at least one enterprise source-control or CI/CD migration to GitHub, where you personally performed the migration and pipeline work.\nProven expertise with GitHub Enterprise (Cloud or Server) and Azure DevOps (Repos and Pipelines).\nStrongly preferred: consulting or client-facing delivery experience, meaning you have led technical work for external clients and not only internal teams."
 },
 {
-"title": "Transportation Analyst / Technologist",
-"company": "Bunt & Associates Engineering Ltd.",
-"location": "Kelowna, BC, CA (remote)",
+"title": "CNC Machinist/Programmer",
+"company": "RAMSTAR CARBIDE TOOL INC",
+"location": "Oldcastle, ON, CA",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
+"link": "https://ca.indeed.com/viewjob?jk=b5adb55674911ed2",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/cnc-machinistprogrammer-b5adb55674911ed2",
+"salary": "$25.00-$35.00 per hour",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "About Company Ramstar is a growing industrial distribution and manufacturing company based in Windsor, Ontario. As we continue to expand, we are seeking a CNC Machinist/Programmer to join our manufact"
+},
+{
+"title": "SME - Monitoring Tools, Event Monitoring",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=6a9c0a8d65d2fbf2",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204",
-"salary": "$67,000.00-$75,000.00 per year",
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201554&lang=en_US&jobPipeline=Indeed",
 "skills": [
-"Excel"
-]
-},
-{
-"title": "IT Support (Tier 2) - Remote",
-"company": "FIRST CALL",
-"location": "Remote · United States",
-"posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://ht-jobs.net/h3cqjuk?s=in",
-"salary": "$28 - $33 USD per hour",
-"skills": [
-"Microsoft 365",
-"Help desk / troubleshooting",
-"Mobile (iOS / Android)"
+"Help desk / troubleshooting"
 ],
-"req": "Certification assistance & continuing education benefits  Cell phone reimbursement  Personal IT purchasing employee discount  Team bonding events  Work-life balanceflexibility Position Roles & Respons\nIntermediate and/or advanced Microsoft 365 Tennant administration experience  Intermediate and/or advanced networking skills  Advanced overall troubleshooting skills  Advance customer service skills  "
+"req": "Job Summary --------------- Role OverviewrnThe key requirements are technical knowledge, preferably previous Help Desk or Field Services experience, and strong reporting skills. They also want to auto"
 },
 {
 "title": "Python Engineer",
@@ -82,58 +86,54 @@
 "req": "Overview Join our innovative team as a Data Engineer and become a vital driver of our data-driven decision-making process! In this role, you will design, develop, and maintain robust data pipelines an\nMonitor system performance, troubleshoot issues promptly, and ensure high availability of critical data services. Experience  Proven experience working as a Data Engineer or in a similar role with a s\nHands-on expertise with cloud platforms like AWS for deploying scalable data solutions.\nExperience working within Agile methodologies to deliver continuous value through iterative development cycles."
 },
 {
-"title": "SME - Monitoring Tools, Event Monitoring",
-"company": "HCLTech",
-"location": "Mississauga, ON, CA",
+"title": "IT Support (Tier 2) - Remote",
+"company": "FIRST CALL",
+"location": "Remote · United States",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=6a9c0a8d65d2fbf2",
+"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ht-jobs.net/h3cqjuk?s=in",
+"salary": "$28 - $33 USD per hour",
+"skills": [
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Mobile (iOS / Android)"
+],
+"req": "Certification assistance & continuing education benefits  Cell phone reimbursement  Personal IT purchasing employee discount  Team bonding events  Work-life balanceflexibility Position Roles & Respons\nIntermediate and/or advanced Microsoft 365 Tennant administration experience  Intermediate and/or advanced networking skills  Advanced overall troubleshooting skills  Advance customer service skills  "
+},
+{
+"title": "Transportation Analyst / Technologist",
+"company": "Bunt & Associates Engineering Ltd.",
+"location": "Kelowna, BC, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201554&lang=en_US&jobPipeline=Indeed",
+"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204",
+"salary": "$67,000.00-$75,000.00 per year",
 "skills": [
-"Help desk / troubleshooting"
-],
-"req": "Job Summary --------------- Role OverviewrnThe key requirements are technical knowledge, preferably previous Help Desk or Field Services experience, and strong reporting skills. They also want to auto"
+"Excel"
+]
 },
 {
-"title": "CNC Machinist/Programmer",
-"company": "RAMSTAR CARBIDE TOOL INC",
-"location": "Oldcastle, ON, CA",
+"title": "Curation Internship - Summer 2027",
+"company": "OpenSesame",
+"location": "Remote · United States",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=b5adb55674911ed2",
+"link": "https://www.indeed.com/viewjob?jk=2464d41f6ad272cf",
 "source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/cnc-machinistprogrammer-b5adb55674911ed2",
-"salary": "$25.00-$35.00 per hour",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/1m35jh6u1us",
+"salary": "$20 an hour",
+"start": "June 17, 2027",
 "skills": [
-"Help desk / troubleshooting"
+"Embedded systems"
 ],
-"req": "About Company Ramstar is a growing industrial distribution and manufacturing company based in Windsor, Ontario. As we continue to expand, we are seeking a CNC Machinist/Programmer to join our manufact"
-},
-{
-"title": "GitHub Platform Consultant",
-"company": "Lantern",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=c11e17cd85d21c45",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://grnh.se/tmwi0pqf8us",
-"skills": [
-"REST APIs",
-"Azure",
-"CI/CD",
-"GitHub Actions",
-"GitLab",
-"Git",
-"IAM",
-"Help desk / troubleshooting",
-"System design"
-],
-"req": "At Lantern, our company culture stands as the bedrock of our success and a source of pride for our teams. We firmly believe that a culture founded on trust forms the basis for enduring relationships w\nInternal contributions: Improve internal migration playbooks and automation scripts to speed up delivery and standardize best practices.\nSkills, Knowledge and Expertise  4+ years of professional experience in DevOps, platform engineering, software development or technical consulting.\nHands-on experience delivering at least one enterprise source-control or CI/CD migration to GitHub, where you personally performed the migration and pipeline work.\nProven expertise with GitHub Enterprise (Cloud or Server) and Azure DevOps (Repos and Pipelines).\nStrongly preferred: consulting or client-facing delivery experience, meaning you have led technical work for external clients and not only internal teams."
+"req": "About OpenSesame OpenSesame is the trusted partner for Workforce Reinvention in the age of AI. OpenSesame delivers integrated software, curated and customizable content, and expert services – embedded\nGet set up with our internal AI tools and learn how the team uses them day to day.\nJoin the intern hackathon team and build a working prototype (see above).\nLearn more about our organization-wide training program, OpenSesame Qualified. By 60 Days  Take ownership of a focused project such as optimizing catalog categories, developing internal documentation,\nPresent your project outcomes and recommendations to your team or leadership group. Application and Creative Project Before you start, check out our Creative Project guide. It walks through what we're"
 },
 {
 "title": "Student Intern, Commodity Management Associate",
