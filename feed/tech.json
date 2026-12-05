@@ -1,20 +1,49 @@
 {
-"updated": "2026-12-05T02:00:05+00:00",
+"updated": "2026-12-05T02:09:51+00:00",
 "jobs": [
 {
-"title": "UBC Winter Camps Coding Instructor",
-"company": "Code Ninjas Richmond",
-"location": "Vancouver, BC, CA",
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
-"salary": "$20.00-$23.00 per hour",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
 "skills": [
-"C"
-]
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
 },
 {
 "title": "Engineer II, Full Stack",
@@ -49,48 +78,29 @@
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
 },
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"years": null,
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
 "skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+"C"
+]
 },
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
-"source": "Indeed",
+"title": "Analyst or Associate, Debt Capital Advisory",
+"company": "EY",
+"location": "Toronto, ON, CA, M5H 0B3",
+"posted": "2026-12-05T02:01:00+00:00",
+"link": "https://careers.ey.com/ey/job/Toronto-Analyst-or-Associate%2C-Debt-Capital-Advisory-ON-M5H-0B3/1445832833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "EY careers",
 "country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+"years": 4
 },
 {
 "title": "ServiceNow Platform Developer",
@@ -29344,29 +29354,6 @@
 "CI/CD"
 ],
 "req": "5+ years of experience in solutions engineering, sales engineering, or technical consulting, ideally in developer tools, application security, or DevOps\nHands-on experience working with channel partners, such as resellers, distributors, managed security providers, or system integrators, in a technical pre-sales or enablement capacity\nA proven record of delivering demos, workshops, and proofs of concept to developers, security practitioners, and senior technical and business leaders\nNice to have: a developer background or hands-on coding experience, or deep security expertise\nSnyk is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national or"
-},
-{
-"title": "Security Operations Analyst",
-"company": "Cerebras",
-"location": "Remote · United States",
-"posted": "2026-12-02T02:06:23.595+00:00",
-"link": "https://jobs.ashbyhq.com/cerebras/197ab2bf-2079-4487-aacb-9ebca2848318",
-"source": "Cerebras careers",
-"country": "US",
-"years": null,
-"skills": [
-"Python",
-"SQL",
-".NET",
-"Cybersecurity",
-"SIEM",
-"SOC",
-"Incident response",
-"EDR",
-"Threat intelligence",
-"Hardware setup"
-],
-"req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nWe are seeking a Security Operations Analyst to join our Joint Security Operations group in North America, which monitors and responds to cyber and physical security incidents as one function. The gro\nSkills And Qualifications — Required\n3-5 years in security operations, incident response, or a closely related operational security environment, incl. hands-on alert monitoring and response.\nExperience triaging/investigating alerts in a SIEM and an EDR platform, incl. log analysis across endpoint, identity, network, email, and cloud.\nWorking knowledge of physical security monitoring (alarm triage, CCTV review, badge/access data) or closely comparable experience and the ability to become proficient quickly.\nExperience executing response actions against SOPs/runbooks, documenting incidents, and escalating to the appropriate team.\nSkills And Qualifications — Preferred\nGenetec Security Center experience, particularly Security Desk, Synergis (access control), and Omnicast (video management).\nData center or critical infrastructure experience, incl. restricted areas, visitor management, and escorting requirements.\nExperience in a follow-the-sun or multi-region operations team working across global sites and time zones."
 }
 ]
 }
