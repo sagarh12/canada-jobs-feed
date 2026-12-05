@@ -1,6 +1,50 @@
 {
-"updated": "2026-12-05T01:29:49+00:00",
+"updated": "2026-12-05T01:39:43+00:00",
 "jobs": [
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+},
 {
 "title": "Engineer II, Full Stack",
 "company": "",
@@ -32,50 +76,6 @@
 "Testing (unit, automated)"
 ],
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
 },
 {
 "title": "Software Engineer, Safety Data Flywheel",
@@ -6824,6 +6824,16 @@
 "years": null,
 "apply": "https://careers.kimley-horn.com/jobs/31351/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
 "req": "Overview: Kimley-Horn is looking for a CAD Drafter Intern to join our Mesa, AZ office! This is not a remote position. Responsibilities:  This person will use basic computer drafting software to genera"
+},
+{
+"title": "Photonics Test and Measurement Engineer, onsite Lab role",
+"company": "Ciena",
+"location": "Ottawa",
+"posted": "2026-12-04",
+"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Photonics-Test-and-Measurement-Engineer--onsite-Lab-role_R032142",
+"source": "Ciena careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
