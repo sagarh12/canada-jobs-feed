@@ -1,49 +1,20 @@
 {
-"updated": "2026-12-05T02:29:51+00:00",
+"updated": "2026-12-05T02:39:45+00:00",
 "jobs": [
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"years": null,
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
 "skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+"C"
+]
 },
 {
 "title": "Engineer II, Full Stack",
@@ -78,19 +49,48 @@
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
 },
 {
-"title": "UBC Winter Camps Coding Instructor",
-"company": "Code Ninjas Richmond",
-"location": "Vancouver, BC, CA",
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
-"salary": "$20.00-$23.00 per hour",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
 "skills": [
-"C"
-]
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
 },
 {
 "title": "Analyst or Associate, Debt Capital Advisory",
