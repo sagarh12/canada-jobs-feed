@@ -1,42 +1,97 @@
 {
-"updated": "2026-12-05T04:19:50+00:00",
+"updated": "2026-12-05T04:29:50+00:00",
 "jobs": [
 {
-"title": "Pricing Analyst",
-"company": "Johnson Controls",
-"location": "Remote · United States",
+"title": "QA Automation Engineer",
+"company": "",
+"location": "Remote, CA",
 "posted": "2026-12-05",
-"link": "https://www.indeed.com/viewjob?jk=05f2ae9d9576cce2",
-"source": "Indeed",
-"country": "US",
-"years": 6,
-"apply": "https://click.appcast.io/t/c_eW9WNfZs6jFSwo1e0ZE673HUSkpm9X5xh6B8M9Qw0=",
-"salary": "$76,000 - $104,000 USD per year",
-"skills": [
-"Python",
-"R",
-"SQL",
-"Tableau",
-"Excel",
-"Statistics",
-"Data visualization",
-"System design"
-]
-},
-{
-"title": "UBC Winter Camps Coding Instructor",
-"company": "Code Ninjas Richmond",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
+"link": "https://ca.indeed.com/viewjob?jk=c2db1dc732726b22",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
-"salary": "$20.00-$23.00 per hour",
+"apply": "http://ca.indeed.com/job/qa-automation-engineer-c2db1dc732726b22",
+"salary": "$62,800.00-$128,000.00 per year",
 "skills": [
-"C"
-]
+"Python",
+"Java",
+"JavaScript",
+"SQL",
+"REST APIs",
+"AWS",
+"Azure",
+"CI/CD",
+"Jenkins",
+"Git",
+"Jira",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "QA Automation Engineer – AI-Powered Software Testing Something to think about Can someone who has never written an automated test build a reliable regression suite in 10 minutes? We believe the future\nEvaluate emerging technologies that reduce test maintenance and improve QA productivity. Requirements  Practical experience in software testing and test automation.\nExperience with Playwright, Selenium, TestNG, Java, JavaScript, Python, REST APIs, or SQL is preferred."
+},
+{
+"title": "Bilingual Customer Support Representative (French Canadian)",
+"company": "OpenTable",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=b1d2faf2710b9fd9",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://grnh.se/r1uw73tg2us",
+"salary": "$38,600 - $41,600 CAD",
+"skills": [
+"Windows",
+"macOS",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Mobile (iOS / Android)"
+],
+"req": "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc. (NASDAQ: BKNG), is an industry leader with a passion for helping restaurants\nThis is a full-time, 40-hour-per-week position structured as either five 8-hour shifts or four 10-hour shifts. Candidates must demonstrate full scheduling flexibility, with the ability to work rotatin\nOnce you join, you'd be assigned a set shift, so it's important to be fully flexible with the days & times you can work. You'll be required to work public holidays & on weekends too Start Date:  The i\nSuccessful candidates must attend all days of training for the 5 weeks. Responsibilities  Resolve complex customer inquiries across phone, email, chat, and community channels to ensure a high-quality \nAdapt communication styles to effectively support and connect with a diverse, global customer base. Minimum Qualifications  1+ years of experience providing customer support via phone, email, or chat.\nExperience operating and troubleshooting modern Windows and macOS operating systems.\nAbility to work flexible schedules, including potential shifts overtime, or holidays as needed. Preferred Qualifications  Prior experience in a software support or technical helpdesk environment.\nExperience in or a strong passion for the restaurant or hospitality industry.\nDemonstrated experience resolving customer issues in a dynamic, script-free support environment  This posting is for an existing vacancy"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
 },
 {
 "title": "Engineer II, Full Stack",
@@ -71,96 +126,41 @@
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
 },
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
-},
-{
-"title": "Bilingual Customer Support Representative (French Canadian)",
-"company": "OpenTable",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=b1d2faf2710b9fd9",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://grnh.se/r1uw73tg2us",
-"salary": "$38,600 - $41,600 CAD",
-"skills": [
-"Windows",
-"macOS",
-"Help desk / troubleshooting",
-"Hardware setup",
-"Mobile (iOS / Android)"
-],
-"req": "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc. (NASDAQ: BKNG), is an industry leader with a passion for helping restaurants\nThis is a full-time, 40-hour-per-week position structured as either five 8-hour shifts or four 10-hour shifts. Candidates must demonstrate full scheduling flexibility, with the ability to work rotatin\nOnce you join, you'd be assigned a set shift, so it's important to be fully flexible with the days & times you can work. You'll be required to work public holidays & on weekends too Start Date:  The i\nSuccessful candidates must attend all days of training for the 5 weeks. Responsibilities  Resolve complex customer inquiries across phone, email, chat, and community channels to ensure a high-quality \nAdapt communication styles to effectively support and connect with a diverse, global customer base. Minimum Qualifications  1+ years of experience providing customer support via phone, email, or chat.\nExperience operating and troubleshooting modern Windows and macOS operating systems.\nAbility to work flexible schedules, including potential shifts overtime, or holidays as needed. Preferred Qualifications  Prior experience in a software support or technical helpdesk environment.\nExperience in or a strong passion for the restaurant or hospitality industry.\nDemonstrated experience resolving customer issues in a dynamic, script-free support environment  This posting is for an existing vacancy"
-},
-{
-"title": "QA Automation Engineer",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=c2db1dc732726b22",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/qa-automation-engineer-c2db1dc732726b22",
-"salary": "$62,800.00-$128,000.00 per year",
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
+"skills": [
+"C"
+]
+},
+{
+"title": "Pricing Analyst",
+"company": "Johnson Controls",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=05f2ae9d9576cce2",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://click.appcast.io/t/c_eW9WNfZs6jFSwo1e0ZE673HUSkpm9X5xh6B8M9Qw0=",
+"salary": "$76,000 - $104,000 USD per year",
 "skills": [
 "Python",
-"Java",
-"JavaScript",
+"R",
 "SQL",
-"REST APIs",
-"AWS",
-"Azure",
-"CI/CD",
-"Jenkins",
-"Git",
-"Jira",
-"Testing (unit, automated)",
-"Selenium / Cypress"
-],
-"req": "QA Automation Engineer – AI-Powered Software Testing Something to think about Can someone who has never written an automated test build a reliable regression suite in 10 minutes? We believe the future\nEvaluate emerging technologies that reduce test maintenance and improve QA productivity. Requirements  Practical experience in software testing and test automation.\nExperience with Playwright, Selenium, TestNG, Java, JavaScript, Python, REST APIs, or SQL is preferred."
+"Tableau",
+"Excel",
+"Statistics",
+"Data visualization",
+"System design"
+]
 },
 {
 "title": "Analyst or Associate, Debt Capital Advisory",
