@@ -1,49 +1,20 @@
 {
-"updated": "2026-12-05T01:58:26+00:00",
+"updated": "2026-12-05T02:00:05+00:00",
 "jobs": [
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"years": null,
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
 "skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+"C"
+]
 },
 {
 "title": "Engineer II, Full Stack",
@@ -78,19 +49,58 @@
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
 },
 {
-"title": "UBC Winter Camps Coding Instructor",
-"company": "Code Ninjas Richmond",
-"location": "Vancouver, BC, CA",
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
-"salary": "$20.00-$23.00 per hour",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
 "skills": [
-"C"
-]
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+},
+{
+"title": "ServiceNow Platform Developer",
+"company": "OPG",
+"location": "Oshawa, ON, CA, L1H 8W8",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.opg.com/job/Oshawa-ServiceNow-Platform-Developer-ON-L1H-8W8/606237717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "OPG careers",
+"country": "CA",
+"years": 6
 },
 {
 "title": "Software Engineer, Safety Data Flywheel",
@@ -7162,6 +7172,16 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Software Engineer (Python)",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H4A6",
+"posted": "2026-12-04T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-%28Python%29-ON-M5H4A6/606840217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": 7
 },
 {
 "title": "Hardware Design Engineer, AI for Chip Design",
@@ -29347,76 +29367,6 @@
 "Hardware setup"
 ],
 "req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nWe are seeking a Security Operations Analyst to join our Joint Security Operations group in North America, which monitors and responds to cyber and physical security incidents as one function. The gro\nSkills And Qualifications — Required\n3-5 years in security operations, incident response, or a closely related operational security environment, incl. hands-on alert monitoring and response.\nExperience triaging/investigating alerts in a SIEM and an EDR platform, incl. log analysis across endpoint, identity, network, email, and cloud.\nWorking knowledge of physical security monitoring (alarm triage, CCTV review, badge/access data) or closely comparable experience and the ability to become proficient quickly.\nExperience executing response actions against SOPs/runbooks, documenting incidents, and escalating to the appropriate team.\nSkills And Qualifications — Preferred\nGenetec Security Center experience, particularly Security Desk, Synergis (access control), and Omnicast (video management).\nData center or critical infrastructure experience, incl. restricted areas, visitor management, and escorting requirements.\nExperience in a follow-the-sun or multi-region operations team working across global sites and time zones."
-},
-{
-"title": "Student Intern, Buyer",
-"company": "Celestica",
-"location": "Newmarket, ON, CA",
-"posted": "2026-12-02T02:01:00+00:00",
-"link": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Buyer-ON/1454027433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Student Intern, Program Management",
-"company": "Celestica",
-"location": "Newmarket, ON, CA",
-"posted": "2026-12-02T02:01:00+00:00",
-"link": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Program-Management-ON/1453951233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Student Intern, Human Resources Information Systems (HRIS)",
-"company": "Celestica",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-02T02:01:00+00:00",
-"link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Human-Resources-Information-Systems-%28HRIS%29-ON/1454028033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Engineer (Java / Python)",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H4A6",
-"posted": "2026-12-02T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-%28Java-Python%29-ON-M5H4A6/606726317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 7
-},
-{
-"title": "Business Analyst, Toronto",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 0B4",
-"posted": "2026-12-02T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Business-Analyst%2C-Toronto-ON-M5H-0B4/606727217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Specialist, Software Engineering (SDET)",
-"company": "CMHC",
-"location": "Ottawa",
-"posted": "2026-12-02T02:00:00+00:00",
-"link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Specialist%2C-Software-Engineering-%28SDET%29/606746617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "CMHC careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Business Systems Analyst - Microsoft D365 Customer Engagement",
-"company": "EY",
-"location": "Toronto, ON, CA, M5H 0B3",
-"posted": "2026-12-02T02:00:00+00:00",
-"link": "https://careers.ey.com/ey/job/Toronto-Business-Systems-Analyst-Microsoft-D365-Customer-Engagement-ON-M5H-0B3/1444507833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "EY careers",
-"country": "CA",
-"years": 2
 }
 ]
 }
