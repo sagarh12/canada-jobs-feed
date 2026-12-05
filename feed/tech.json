@@ -1,20 +1,69 @@
 {
-"updated": "2026-12-05T02:39:45+00:00",
+"updated": "2026-12-05T02:49:53+00:00",
 "jobs": [
 {
-"title": "UBC Winter Camps Coding Instructor",
-"company": "Code Ninjas Richmond",
-"location": "Vancouver, BC, CA",
+"title": "Bilingual Customer Support Representative (French Canadian)",
+"company": "OpenTable",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
+"link": "https://ca.indeed.com/viewjob?jk=b1d2faf2710b9fd9",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
-"salary": "$20.00-$23.00 per hour",
+"years": 1,
+"apply": "https://grnh.se/r1uw73tg2us",
+"salary": "$38,600 - $41,600 CAD",
 "skills": [
-"C"
-]
+"Windows",
+"macOS",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Mobile (iOS / Android)"
+],
+"req": "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc. (NASDAQ: BKNG), is an industry leader with a passion for helping restaurants\nThis is a full-time, 40-hour-per-week position structured as either five 8-hour shifts or four 10-hour shifts. Candidates must demonstrate full scheduling flexibility, with the ability to work rotatin\nOnce you join, you'd be assigned a set shift, so it's important to be fully flexible with the days & times you can work. You'll be required to work public holidays & on weekends too Start Date:  The i\nSuccessful candidates must attend all days of training for the 5 weeks. Responsibilities  Resolve complex customer inquiries across phone, email, chat, and community channels to ensure a high-quality \nAdapt communication styles to effectively support and connect with a diverse, global customer base. Minimum Qualifications  1+ years of experience providing customer support via phone, email, or chat.\nExperience operating and troubleshooting modern Windows and macOS operating systems.\nAbility to work flexible schedules, including potential shifts overtime, or holidays as needed. Preferred Qualifications  Prior experience in a software support or technical helpdesk environment.\nExperience in or a strong passion for the restaurant or hospitality industry.\nDemonstrated experience resolving customer issues in a dynamic, script-free support environment  This posting is for an existing vacancy"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
 },
 {
 "title": "Engineer II, Full Stack",
@@ -49,48 +98,19 @@
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
 },
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"years": null,
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
 "skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+"C"
+]
 },
 {
 "title": "Analyst or Associate, Debt Capital Advisory",
@@ -7275,6 +7295,147 @@
 "req": "Look for opportunities to simplify processes, improve the employee experience, and make HR technology work better.\nContribute to HR technology projects and continuous improvement initiatives across the organization. What You'll Bring:  3+ years of Workday configuration experience required.\nBachelor's degree in Human Resources, Business, Information Systems, or a related field preferred."
 },
 {
+"title": "Software Engineer",
+"company": "Broadcom",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=17d1b4a57422932a",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://broadcom.wd1.myworkdayjobs.com/es/External_Career/job/Ottawa-March-Road/Software-Engineer_R028179",
+"salary": "CAD 76,300.00 To CAD 122,000.00",
+"skills": [
+"C++",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Hardware setup",
+"Embedded systems"
+],
+"req": "Please Note: 1. If you are a first time user, please create your candidate login account before you apply for a job. 2. If you already have a Candidate Account, please Sign-In before you apply. Job De\nOS & Firmware: Experience with Linux/Yocto, OpenBMC, and/or ZephyrOS.\nBring-Up & Debug: Deep expertise in early-stage development, including silicon, chip, board, and full-system bring-up. Proven ability in driver development and low-level/silicon debugging.\nHardware Interfaces & Buses: Hands-on experience writing software for low-level interfaces including I2C, PMBus, AVSbus, MDIO, PCIe, SPI, USB, and SERDES.\nTesting & Automation: Expertise with debugging tools, testing techniques, and driving system-level validation and automation."
+},
+{
+"title": "Corporate MRO Inventory Management Analyst",
+"company": "IKO Industries",
+"location": "Brampton, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=ca6d0e145a5a9fec",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://iko.wd3.myworkdayjobs.com/en-US/IKO_Careers/job/Brampton-ON/Corporate-MRO-Inventory-Management-Analyst_REQ-14297",
+"salary": "$63,000 - $74,000",
+"skills": [
+"Excel",
+"Oracle",
+"SAP"
+],
+"req": "Audit existing MRO material master records to identify, merge, and archive duplicate or obsolete spare parts across multiple plant locations.\nProcess new material creation and modification requests within SLA timelines, ensuring strict adherence to corporate master data governance rules before approving entries into the ERP/CMMS. Required Q\n2+ years of hands-on experience in MRO materials, spare parts cataloging, inventory control or master data management in an industrial setting (manufacturing, mining, oil and gas, utilities or similar\nExperience working with ERP/CMMS systems such as SAP, JD Edwards, Oracle, or Maximo and asset.\nExperience with data standardization, material master records, duplicate identification, and data governance. Benefits of Employment: IKO recognizes that its success is due to the strength of its empl"
+},
+{
+"title": "DevOps & DevSecOps Engineer – Embedded Systems",
+"company": "Mecademic",
+"location": "CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=5e9a79817cb3ca25",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.glowinthecloud.com/mecademic/20261204001?l=en",
+"skills": [
+"Python",
+"C++",
+"C",
+"Bash/Shell",
+"AWS",
+"Azure",
+"Google Cloud",
+"Docker",
+"CI/CD",
+"GitHub Actions",
+"Jenkins",
+"GitLab",
+"Git",
+"Linux",
+"Cybersecurity",
+"Vulnerability management",
+"Hardware setup",
+"Testing (unit, automated)",
+"Embedded systems"
+],
+"req": "Mecademic develops compact, precise and innovative robotic automation solutions for the electronics and life sciences industries. Our ultra-compact robot arms are used worldwide by OEMs, system integr\nHDL / FPGA Team Support: Help HDL developers automate their builds, simulations and regression tests. Manage the required runners and artifacts.\nDeployment: Contribute to the architecture and automation of the deployment infrastructure (containers, hybrid or cloud environments). What We're Looking For Required Qualifications  Linux: Strong com\nCI/CD: Experience setting up and managing pipelines (GitLab CI, GitHub Actions, Jenkins or Azure DevOps).\nCybersecurity: Basic knowledge of secrets management, system hardening and vulnerability management. Nice-to-Have  PLCs & Industrial Protocols: Experience setting up CI/CD for PLCs (builds, automated \nFunctional Safety: Experience with IEC 61508 or a derived standard.\nCloud & Containers: Experience with cloud technologies (AWS, Azure, GCP) and containers (Docker).\nAutonomy and curiosity about technological innovation in Industry 4.0. Position Details Full-time position (40 hours/week), available immediately, at our site located at 1300 Saint-Patrick Street, Mon"
+},
+{
+"title": "Product Operations Project Intern (Search Model Data) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+"company": "TikTok",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=75fc5af696a74593",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://lifeattiktok.com/search/7715247750312544517",
+"salary": "$25- $25",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"LLMs / GenAI"
+]
+},
+{
+"title": "Computer Engineering - Intern (Spring 2027)",
+"company": "Parsons",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=966dcf341c733d8c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.parsons.com/jobs/computer-engineering-intern-spring-2027-virtual-r-189303-jobs--internship-program--",
+"salary": "$22 - $40 USD per hour",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"TypeScript",
+"C",
+"Bash/Shell",
+"PowerShell",
+"REST APIs",
+"AWS",
+"Azure",
+"Docker",
+"CI/CD",
+"Git",
+"Linux",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Object-oriented programming",
+"System design",
+"SDLC"
+]
+},
+{
+"title": "M365 Copilot Platform Business Analyst - 71536361",
+"company": "Cognizant",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=b1f17958b0af5850",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071536361/m365-copilot-platform-business-analyst-71536361/",
+"salary": "$115,500 - $135,500 per year",
+"skills": [
+"REST APIs",
+"Microsoft 365",
+"Agile / Scrum",
+"System design"
+],
+"req": "Collaborate with product, engineering, architecture, and compliance teams to ensure platform solutions are scalable, secure, compliant, and aligned with business objectives. Work Model We believe hybr\nStrong experience working within Agile and Scrum environments, including requirements elicitation, backlog management, user story creation, and acceptance criteria definition.\nExperience with business process analysis, process modeling, stakeholder management, requirements documentation, and solution validation.\nExperience supporting Life and Annuities Insurance business processes, policy administration, customer servicing, or related insurance operations. These Will Help You Stand Out  Experience supporting \nExperience conducting user acceptance testing (UAT), training, and rollout planning activities.\nExperience working with multinational organizations and distributed teams."
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -11013,7 +11174,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0317&BRID=1355284&sbdid=936",
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0317&BRID=1355285&sbdid=936",
 "salary": "$50,000–$85,000",
 "skills": [
 "Azure",
@@ -17573,6 +17734,46 @@
 "location": "Greater Vancouver, British Columbia, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4497320180",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supply Chain Intern",
+"company": "McCain Foods",
+"location": "Florenceville-Bristol, New Brunswick, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4482120029",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automations Engineering Intern",
+"company": "Give and Go Prepared Foods",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498249647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Support Engineer",
+"company": "ElevateOS (formerly Elevated Living)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498244330",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "WebOps Specialist",
+"company": "GHD",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497115171",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
