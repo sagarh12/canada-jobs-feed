@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T23:09:46+00:00",
+"updated": "2026-12-05T23:19:51+00:00",
 "jobs": [
 {
 "title": "Quality Assurance Officer",
@@ -22953,37 +22953,6 @@
 "Hardware setup"
 ],
 "req": "This role is based in San Francisco. We use a hybrid work model of 3 days in the office per week. We offer relocation assistance. Travel up to 50% is required.\nBring 5+ years of engineering or technical deployment experience that includes customer-facing work\nHave built or deployed systems powered by LLMs or generative models and understand how model behaviour affects product experience\nHave hands-on experience with applied machine learning, model evaluation, data quality, experimentation, or model-behavior analysis\nAre comfortable learning unfamiliar technical domains and working closely with researchers, product engineers and customer engineers. Experience in semiconductor development, data-center systems or in\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems an\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with th"
-},
-{
-"title": "Security Engineer, AI Native Development",
-"company": "Cerebras",
-"location": "Remote · United States",
-"posted": "2026-12-02T23:12:30.322+00:00",
-"link": "https://jobs.ashbyhq.com/cerebras/7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd",
-"source": "Cerebras careers",
-"country": "US",
-"years": null,
-"quals": [
-"REQUIRED QUALIFICATIONS",
-"Strong software engineering skills in Python, TypeScript, or Go.",
-"Hands-on experience building with LLMs: tool calling, structured outputs, agent loops, and agentic development frameworks.",
-"Enough security grounding to judge agent output critically: common vulnerability classes, authentication/authorization and IAM failures, and"
-],
-"skills": [
-"Python",
-"TypeScript",
-"Go",
-".NET",
-"LLMs / GenAI",
-"CI/CD",
-"Git",
-"Vulnerability management",
-"IAM",
-"Hardware setup",
-"System design",
-"SDLC"
-],
-"req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nAs AI coding assistants and autonomous development agents become integral to software development, traditional application security approaches must evolve. This role will focus on building the securit\nREQUIRED QUALIFICATIONS\nHands-on experience building with LLMs: tool calling, structured outputs, agent loops, and agentic development frameworks.\nExperience researching or mitigating  agentic AI security threats.\nPREFERRED QUALIFICATIONS\nHands-on application security experience, including secure code review, vulnerability discovery, and threat modeling.\nExperience building developer tools, automation frameworks, or CI/CD integrations.\nAI is fundamentally changing how software is written. Application security must evolve from reviewing code after it is generated to shaping how secure code is generated in the first place."
 }
 ]
 }
