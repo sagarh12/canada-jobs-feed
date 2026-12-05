@@ -1,49 +1,20 @@
 {
-"updated": "2026-12-05T02:09:51+00:00",
+"updated": "2026-12-05T02:19:50+00:00",
 "jobs": [
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"years": null,
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
 "skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+"C"
+]
 },
 {
 "title": "Engineer II, Full Stack",
@@ -78,19 +49,48 @@
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
 },
 {
-"title": "UBC Winter Camps Coding Instructor",
-"company": "Code Ninjas Richmond",
-"location": "Vancouver, BC, CA",
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
-"salary": "$20.00-$23.00 per hour",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
 "skills": [
-"C"
-]
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
 },
 {
 "title": "Analyst or Associate, Debt Capital Advisory",
@@ -103,6 +103,26 @@
 "years": 4
 },
 {
+"title": "Intern, Quality Project (Winter 2027)",
+"company": "Bombardier",
+"location": "Mississauga, ON, CA, L5S 1W1",
+"posted": "2026-12-05T02:01:00+00:00",
+"link": "https://jobs.bombardier.com/job/Mississauga-Intern%2C-Quality-Project-%28Winter-2027%29-ON-L5S-1W1/1445732833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Engineering Program Management",
+"company": "Bombardier",
+"location": "Mississauga, ON, CA, L5S 1W1",
+"posted": "2026-12-05T02:01:00+00:00",
+"link": "https://jobs.bombardier.com/job/Mississauga-Analyst%2C-Engineering-Program-Management-ON-L5S-1W1/1445827133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "ServiceNow Platform Developer",
 "company": "OPG",
 "location": "Oshawa, ON, CA, L1H 8W8",
@@ -111,6 +131,56 @@
 "source": "OPG careers",
 "country": "CA",
 "years": 6
+},
+{
+"title": "Engineer",
+"company": "Toronto Hydro",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.torontohydro.com/job/Toronto-Engineer-ON/607805417/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Toronto Hydro careers",
+"country": "CA",
+"years": 7
+},
+{
+"title": "Data Scientist",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5C2V9",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Data-Scientist-ON-M5C2V9/607817017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Senior Financial Advisor Trainee - Whitehorse, Yukon, Territory",
+"company": "Scotiabank",
+"location": "Whitehorse, YT, CA, Y1A2B1",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Whitehorse-Senior-Financial-Advisor-Trainee-Whitehorse%2C-Yukon%2C-Territory-YT-Y1A2B1/607817517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Platform Engineer",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 1H1",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Platform-Engineer-ON-M5H-1H1/606884017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Business Quality Assurance- Global Payments Engineering ( Future Opportunites)",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Business-Quality-Assurance-Global-Payments-Engineering-%28-Future-Opportunites%29-ON/605929917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Software Engineer, Safety Data Flywheel",
@@ -7084,6 +7154,127 @@
 "req": "About the Organization Tenom Technologies (www.tenom.ca) is a national IT managed services provider delivering cost-efficient, high-quality technology solutions to clients across Canada. We're in an e\nProven experience (3+ years) in a Tier II or equivalent technical support role, preferably within the IT services industry.\nStrong technical knowledge and experience in networking, endpoint and server hardware, systems administration, or related areas."
 },
 {
+"title": "Analyst, Enterprise Data Trust & Certification",
+"company": "",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=1220da60d458c397",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://conaservices.jobs2web.com/canada/job/Toronto-Analyst%2C-Enterprise-Data-Trust-&-Certification-ON-M5A-1L1/1456139600/",
+"salary": "$70,650- $78,500",
+"skills": [
+"Python",
+"SQL",
+"Unity",
+"Databricks",
+"Snowflake",
+"Data visualization"
+],
+"req": "Dec 4, 2026 BUILD YOUR FUTURE WITH COKE CANADA BOTTLING At Coke Canada Bottling, we’re shaping the future of one of Canada’s most iconic companies. Proudly Canadian and family-owned, we’re powered by \nSupport business and technology teams in understanding and using trusted enterprise data while contributing to continuous improvements in data governance, certification processes and monitoring tools.\n3+ years of experience in data analysis, data quality, data governance or a related field.\nExperience with modern data platforms and governance tools such as Databricks, Snowflake, Microsoft Purview, Alation or Unity Catalog.\nKnowledge of Master Data Management (MDM), reference data, data mapping or data modelling.\nExperience using Python or data visualization tools for data analysis, quality monitoring or reporting.\nFamiliarity with geospatial data or basic spatial analysis concepts. LI-KS1 WHY JOIN COKE CANADA BOTTLING  Grow your skills through meaningful work and experienced colleagues.\nBring your curiosity. Build your expertise. Make your mark. OUR COMMITMENT TO INCLUSION Coke Canada Bottling is committed to creating an inclusive workplace where everyone feels respected, valued and "
+},
+{
+"title": "Software Engineer, Missions Software",
+"company": "Planet",
+"location": "Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497360293",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Web & Marketing",
+"company": "micro1",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=7bcf1974b9a5cec3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.micro1.ai/post/97f9565e-9b91-45f3-82f4-ef9bb38af1d3",
+"salary": "$240,000 - $300,000 USD per year",
+"skills": [
+"TypeScript",
+"React",
+"Next.js",
+"REST APIs",
+"LLMs / GenAI",
+"A/B testing",
+"AWS",
+"CI/CD",
+"System design",
+"Figma"
+],
+"req": "Build immersive web experiences using advanced animations, scroll-driven storytelling, and interactive 3D visuals.\nImplement A/B testing and conversion-focused experiments without compromising performance or user experience.\nTranslate Figma designs into polished, pixel-perfect, accessible web experiences.\nOwn projects end to end, moving quickly and making sound engineering decisions in ambiguous environments. What We're Looking For  Strong hands-on experience with Next.js (App Router), React, and TypeS\nExperience with backend development, APIs, webhooks, and third-party integrations.\nExperience with headless CMS platforms, block-based content models, design systems, and Storybook.\nStrong expertise in Core Web Vitals, technical SEO, accessibility (WCAG), and conversion-focused UX.\nExperience with advanced web animations using Framer Motion, GSAP, Lottie, Canvas, WebGL/Three.js, or similar technologies.\nHands-on experience with agentic development tools such as Claude Code, Cursor, or Copilot.\nExperience building agentic systems using LLM APIs, tool calling, MCP, orchestration, evaluations, and guardrails.\nExperience with workflow automation tools such as n8n or Zapier."
+},
+{
+"title": "Research Technician",
+"company": "Appalachian Mountain Club",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=0f014de4e0554d71",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/BBCC05572F3551CD7692FCADEA3B8414/jobs/317427?source=Indeed",
+"salary": "$40,000 - $45,000 USD per year",
+"skills": [
+"Statistics"
+],
+"req": "Ready to dive into epic outdoor adventures and make a positive impact on the environment? Look no further than the Appalachian Mountain Club (AMC) - the oldest conservation, education, and recreation \nOther duties as assigned What we’re looking for:  BS plus at least one-year relevant experience (MS preferred) in a natural resource-related field.\nExperience in working with large data sets.\nExperience in field data and sample collection.\nExtensive experience and comfort with backcountry navigation and working in remote field settings.\nOther Team Member Perks:  30% discount on AMC Merchandise Free Annual AMC Membership  10 Free nights at AMC locations  Educational Assistance  Pro deal discounts on equipment & gear and more! To Apply"
+},
+{
+"title": "Actuarial Analyst Associate, Geisinger Health Plan (Eastern Standard Time Zone resident)",
+"company": "Geisinger",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=42ca522fb0b8bbd3",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jobs.geisinger.org/job/danville/actuarial-analyst-associate-geisinger-health-plan-eastern-standard-time-zone-resident/12064/104185783600",
+"skills": [
+"Statistics",
+"Microsoft 365"
+],
+"req": "Location Work from Home Job Category Actuarial Services & Underwriting, Geisinger Health Plan Schedule Days Work Type Full time Department GHP Actuarial Services Division Date posted 12/04/2026 Job ID\nRelevant experience may be a combination of related work experience and/or Master's degree obtained or Actuarial Exams completed (Master's Degree = 2 years relevant experience, 1 Actuarial Exam = 1 ye\nEducation Bachelor's Degree-Related Field of Study (Required)  Experience  Relevant experience (Required)  Skills Insurance Finance And Actuarial Concepts; Organizing; Communication; Leadership; Actua\nEqual Opportunity Employer All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, p\nOur Vision & Values Everything we do is about making better health easier for our patients, our members, our students, our Geisinger family and our communities. KINDNESS: We strive to treat everyone a"
+},
+{
+"title": "Service Desk Technician",
+"company": "Iridium Satellite, LLC",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=be6d3866b7ca8d01",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers-iridium.icims.com/jobs/5156/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$60,000 - $80,000 USD per year",
+"skills": [
+"Azure",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA Network+",
+"CCNA",
+"ITIL"
+]
+},
+{
+"title": "People Technology Analyst (Workday)",
+"company": "Lithia & Driveway",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=a83fe1e67189d9c5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://lithia.wd504.myworkdayjobs.com/LithiaCareers/job/Remote---USA/People-Technology-Analyst--Workday-_R122268",
+"salary": "$50,000 - $95,000 USD per year",
+"req": "Look for opportunities to simplify processes, improve the employee experience, and make HR technology work better.\nContribute to HR technology projects and continuous improvement initiatives across the organization. What You'll Bring:  3+ years of Workday configuration experience required.\nBachelor's degree in Human Resources, Business, Information Systems, or a related field preferred."
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -8114,7 +8305,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194004&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194004%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da99cca41-ee8e-11f1-9098-cb836abc65a5%26rx_job%3DR-0000194004%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194004&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194004%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da99cca41-ee8e-11f1-9098-cb836abc65a5%26rx_job%3DR-0000194004%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020505Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "C++",
@@ -8545,7 +8736,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020505Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "React",
 "Excel",
@@ -14496,7 +14687,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 7,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619673&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18540738-cloud-network-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De2190731-ef57-11f1-ae30-a5836f9b518e%26rx_job%3D2619673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619673",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619673&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18540738-cloud-network-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De2190731-ef57-11f1-ae30-a5836f9b518e%26rx_job%3D2619673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020436Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619673",
 "salary": "$80,001 - $120,000 USD per year",
 "skills": [
 "AWS",
@@ -17362,6 +17553,26 @@
 "location": "North Bay, Ontario, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4412197409",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Systems Administrator",
+"company": "Telesat",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498185979",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Integration Specialist (ID#5622)",
+"company": "New Value Solutions",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497320180",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -25412,7 +25623,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 9,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619631&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18536814-visualization-and-metrics-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f32aac-ee8e-11f1-a97d-cb836abc65a5%26rx_job%3D2619631%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619631",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619631&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18536814-visualization-and-metrics-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f32aac-ee8e-11f1-a97d-cb836abc65a5%26rx_job%3D2619631%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020436Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619631",
 "salary": "$140,001 - $180,000 USD per year",
 "skills": [
 "ETL / data pipelines",
@@ -28918,7 +29129,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000405Z%26rx_vp%3Dcpc",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020507Z%26rx_vp%3Dcpc",
 "salary": "$119,100",
 "skills": [
 "Java",
