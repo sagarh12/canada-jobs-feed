@@ -1,97 +1,42 @@
 {
-"updated": "2026-12-05T04:09:52+00:00",
+"updated": "2026-12-05T04:19:50+00:00",
 "jobs": [
 {
-"title": "QA Automation Engineer",
-"company": "",
-"location": "Remote, CA",
+"title": "Pricing Analyst",
+"company": "Johnson Controls",
+"location": "Remote · United States",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=c2db1dc732726b22",
+"link": "https://www.indeed.com/viewjob?jk=05f2ae9d9576cce2",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://click.appcast.io/t/c_eW9WNfZs6jFSwo1e0ZE673HUSkpm9X5xh6B8M9Qw0=",
+"salary": "$76,000 - $104,000 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Tableau",
+"Excel",
+"Statistics",
+"Data visualization",
+"System design"
+]
+},
+{
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/qa-automation-engineer-c2db1dc732726b22",
-"salary": "$62,800.00-$128,000.00 per year",
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
 "skills": [
-"Python",
-"Java",
-"JavaScript",
-"SQL",
-"REST APIs",
-"AWS",
-"Azure",
-"CI/CD",
-"Jenkins",
-"Git",
-"Jira",
-"Testing (unit, automated)",
-"Selenium / Cypress"
-],
-"req": "QA Automation Engineer – AI-Powered Software Testing Something to think about Can someone who has never written an automated test build a reliable regression suite in 10 minutes? We believe the future\nEvaluate emerging technologies that reduce test maintenance and improve QA productivity. Requirements  Practical experience in software testing and test automation.\nExperience with Playwright, Selenium, TestNG, Java, JavaScript, Python, REST APIs, or SQL is preferred."
-},
-{
-"title": "Bilingual Customer Support Representative (French Canadian)",
-"company": "OpenTable",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=b1d2faf2710b9fd9",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://grnh.se/r1uw73tg2us",
-"salary": "$38,600 - $41,600 CAD",
-"skills": [
-"Windows",
-"macOS",
-"Help desk / troubleshooting",
-"Hardware setup",
-"Mobile (iOS / Android)"
-],
-"req": "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc. (NASDAQ: BKNG), is an industry leader with a passion for helping restaurants\nThis is a full-time, 40-hour-per-week position structured as either five 8-hour shifts or four 10-hour shifts. Candidates must demonstrate full scheduling flexibility, with the ability to work rotatin\nOnce you join, you'd be assigned a set shift, so it's important to be fully flexible with the days & times you can work. You'll be required to work public holidays & on weekends too Start Date:  The i\nSuccessful candidates must attend all days of training for the 5 weeks. Responsibilities  Resolve complex customer inquiries across phone, email, chat, and community channels to ensure a high-quality \nAdapt communication styles to effectively support and connect with a diverse, global customer base. Minimum Qualifications  1+ years of experience providing customer support via phone, email, or chat.\nExperience operating and troubleshooting modern Windows and macOS operating systems.\nAbility to work flexible schedules, including potential shifts overtime, or holidays as needed. Preferred Qualifications  Prior experience in a software support or technical helpdesk environment.\nExperience in or a strong passion for the restaurant or hospitality industry.\nDemonstrated experience resolving customer issues in a dynamic, script-free support environment  This posting is for an existing vacancy"
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+"C"
+]
 },
 {
 "title": "Engineer II, Full Stack",
@@ -126,19 +71,96 @@
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
 },
 {
-"title": "UBC Winter Camps Coding Instructor",
-"company": "Code Ninjas Richmond",
-"location": "Vancouver, BC, CA",
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
+},
+{
+"title": "Bilingual Customer Support Representative (French Canadian)",
+"company": "OpenTable",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=b1d2faf2710b9fd9",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://grnh.se/r1uw73tg2us",
+"salary": "$38,600 - $41,600 CAD",
+"skills": [
+"Windows",
+"macOS",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Mobile (iOS / Android)"
+],
+"req": "With millions of diners, 70,000+ restaurant partners and 25+ years of experience, OpenTable, part of Booking Holdings, Inc. (NASDAQ: BKNG), is an industry leader with a passion for helping restaurants\nThis is a full-time, 40-hour-per-week position structured as either five 8-hour shifts or four 10-hour shifts. Candidates must demonstrate full scheduling flexibility, with the ability to work rotatin\nOnce you join, you'd be assigned a set shift, so it's important to be fully flexible with the days & times you can work. You'll be required to work public holidays & on weekends too Start Date:  The i\nSuccessful candidates must attend all days of training for the 5 weeks. Responsibilities  Resolve complex customer inquiries across phone, email, chat, and community channels to ensure a high-quality \nAdapt communication styles to effectively support and connect with a diverse, global customer base. Minimum Qualifications  1+ years of experience providing customer support via phone, email, or chat.\nExperience operating and troubleshooting modern Windows and macOS operating systems.\nAbility to work flexible schedules, including potential shifts overtime, or holidays as needed. Preferred Qualifications  Prior experience in a software support or technical helpdesk environment.\nExperience in or a strong passion for the restaurant or hospitality industry.\nDemonstrated experience resolving customer issues in a dynamic, script-free support environment  This posting is for an existing vacancy"
+},
+{
+"title": "QA Automation Engineer",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=c2db1dc732726b22",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
-"salary": "$20.00-$23.00 per hour",
+"apply": "http://ca.indeed.com/job/qa-automation-engineer-c2db1dc732726b22",
+"salary": "$62,800.00-$128,000.00 per year",
 "skills": [
-"C"
-]
+"Python",
+"Java",
+"JavaScript",
+"SQL",
+"REST APIs",
+"AWS",
+"Azure",
+"CI/CD",
+"Jenkins",
+"Git",
+"Jira",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "QA Automation Engineer – AI-Powered Software Testing Something to think about Can someone who has never written an automated test build a reliable regression suite in 10 minutes? We believe the future\nEvaluate emerging technologies that reduce test maintenance and improve QA productivity. Requirements  Practical experience in software testing and test automation.\nExperience with Playwright, Selenium, TestNG, Java, JavaScript, Python, REST APIs, or SQL is preferred."
 },
 {
 "title": "Analyst or Associate, Debt Capital Advisory",
@@ -2274,7 +2296,7 @@
 },
 {
 "title": "Platform Site Reliability Engineer (SRE) / DevSecOps Engineer",
-"company": "",
+"company": "THUNDERYARD SOLUTIONS",
 "location": "Remote · United States",
 "posted": "2026-12-04",
 "link": "https://www.indeed.com/viewjob?jk=a0c84584d223bed8",
@@ -2476,7 +2498,7 @@
 },
 {
 "title": "OCI Cloud Engineer",
-"company": "",
+"company": "Senture",
 "location": "Remote · United States",
 "posted": "2026-12-04",
 "link": "https://www.indeed.com/viewjob?jk=28e7627693a2a494",
@@ -3248,7 +3270,7 @@
 },
 {
 "title": "AI Solutions Engineer",
-"company": "",
+"company": "Baker Tilly Canada",
 "location": "Remote · United States",
 "posted": "2026-12-04",
 "link": "https://www.indeed.com/viewjob?jk=d95647bdb64a8cc5",
@@ -4340,7 +4362,7 @@
 },
 {
 "title": "Cloud Engineer - FedRAMP",
-"company": "",
+"company": "Delinea",
 "location": "Remote · United States",
 "posted": "2026-12-04",
 "link": "https://www.indeed.com/viewjob?jk=4e19944550f68700",
@@ -7625,6 +7647,166 @@
 "years": null
 },
 {
+"title": "Network administrator",
+"company": "PCL Construction",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867963",
+"source": "Job Bank",
+"country": "CA",
+"years": 7
+},
+{
+"title": "Business Process Analyst",
+"company": "Compugen Inc",
+"location": "CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=a7435cc86d9eff1d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://compugen-pc.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN10114&portal=Standard",
+"salary": "$58600-$78600",
+"skills": [
+"Vue"
+],
+"req": "Assess workflows to uncover bottlenecks, duplication, manual effort, gaps in controls, and issues affecting service quality or the customer experience.\nLead discovery sessions and working groups, resolve differing perspectives, and communicate findings and recommendations clearly to operational teams and leaders. Skills & Qualifications:  Experience \nStrong analytical and problem-solving skills, including experience using operational data to investigate issues, prioritize opportunities, and measure results.\nExperience in product or device lifecycle services, managed services, field support, repair operations, logistics, or supply chain is an asset.\nExperience with ERP, CRM, IT service management, or asset management systems is an asset.\nExperience supporting system implementations, workflow automation, or operational change initiatives is an asset. What Compugen Offers You:  Exciting, fast-paced challenging work environment  A cultur\nDirigez des sessions de découverte et des groupes de travail, éclairez les divergences de point de vue et communiquez clairement les conclusions et recommandations aux équipes opérationnelles et aux r"
+},
+{
+"title": "ERP & Business Systems Analyst",
+"company": "Mikelle Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497367932",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Laboratory Surveillance Data Analyst",
+"company": "Public Health Ontario",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4495736987",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Help Desk Agent I",
+"company": "SAIC",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=2c3f31eec0cdd015",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619723&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547600-help-desk-agent-i%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D029060c1-f021-11f1-8b64-0dfe9a75e7a4%26rx_job%3D2619723%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T040403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619723",
+"salary": "$40,000",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Windows",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Mobile (iOS / Android)",
+"CompTIA A+",
+"CompTIA Security+",
+"CCNA",
+"ITIL"
+],
+"req": "Job ID: 2619723 Location: Remote Work, VA, US Date Posted: 2026-12-04 Category: Information Technology Subcategory: Technical Support Schedule: Full-Time Shift: Day Job Travel: No Minimum Clearance Re\nMinimum 6 months of experience with computer hardware/software support.\nExperience in desktop support, IT concepts, and help desk software.\nHardware/software troubleshooting experience.\nProven experience providing effective and professional communication addressing moderately complex technical issues via telephone, email, and person-to-person.\nExperience with Microsoft Office Products, Internet Explorer, and Windows."
+},
+{
+"title": "Information Security Analyst (Remote)",
+"company": "Kohl's",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=8adaf6b66702b27c",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://click.appcast.io/t/qNlU5TA_HpSPHYG9h2zF3e56NzHqnKUU-OA1LVm2bbo=",
+"skills": [
+"Python",
+"Bash/Shell",
+"PowerShell",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"SIEM",
+"Incident response",
+"IAM",
+"EDR",
+"Threat intelligence",
+"Encryption / PKI",
+"Windows",
+"macOS"
+],
+"req": "Monitors and researches new and emerging threats and stays current on information security websites  Additional tasks may be assigned. What Skills You Have Required  Two to three years of hands-on Cro\nHands on experience with creating, updating, and implementing Crowdstrike automation.\nExperience investigating alerts with EDR and SIEM technologies, including log correlation across endpoint, network, identity, cloud, and email sources.\nKnowledge of TCP/IP networking, web-development fundamentals, and Windows, Linux, and macOS security internals.\nExperience using Python, PowerShell, Bash, or similar scripting languages to automate analysis, parse logs, or improve security workflows.\nFamiliarity with safely handling and detonating malware in approved analysis environments. Preferred  Experience with security automation and detection engineering.\nExperience investigating cloud-security events, including IAM abuse and misconfigurations."
+},
+{
+"title": "Food Services Assistant (Food Service Assistant)",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=f61ecb86af669668",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895375400",
+"salary": "$55,307 - $75,510 USD per year",
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FDC Honolulu, HI Duties ---------- Types and proof reads a wide range of correspond\nSelective Service Requirement  Qualifications Education: GL-06 and GL-07: As a general rule, education is not creditable above GS-5 for most positions covered by this standard; however, graduate educa\nExperience typing and proof reading a wide range of correspondence, memorandums, reports and other written materials.\nExperience tracking and preparing reports, tracking and maintaining budget and typing budget requests. GL-07:  Experience that provided a basic knowledge of arithmetic and the ability to perform respo\nExperience recording and transcribing minutes of various meetings, and compiling minutes for distribution.\nExperience utilizing a financial management budget computer program, coordinating budget data and information and keeping an updated budget account for the department. If applicable, credit will be gi\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcripts as verification of educational requirement. Transcripts MUST be uploaded\nAdditional information GEOGRAPHIC LOCATION INFORMATION: This announce"
+},
+{
+"title": "Data Engineer",
+"company": "SAIC",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=9a816778394a0f14",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619704-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547763-data-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0290bcda-f021-11f1-86cb-0dfe9a75e7a4%26rx_job%3D2619704-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T040403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619704-OTHLOC-100000771109976",
+"salary": "$120,001 - $160,000 USD per year",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"Machine learning",
+"ETL / data pipelines",
+"Databricks",
+"Data visualization",
+"CI/CD",
+"Infrastructure as code",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"Object-oriented programming",
+"System design",
+"Embedded systems"
+],
+"req": "Job ID: 2619704-OTHLOC-100000771109976 Location: Remote Work, NY, US Date Posted: 2026-12-04 Category: Information Technology Subcategory: Data Scientist Schedule: Full-Time Shift: Day Job Travel: Yes\nContribute to backlog refinement, acceptance criteria, and continuous improvement through agile ceremonies. Qualifications Education Requirements  Bachelor's degree in computer science, software engin\n3+ years of experience in data pipeline development. Preferred Qualifications  Experience with Developing Data Pipelines in Databricks or equivalent.\nExperience with cloud data warehouses and lakehouse architectures.\nExperience with object-oriented programming and event-driven development.\nExperience with CI/CD, infrastructure as code, and automated testing for data systems. Desired Qualifications  Experience supporting DHS, USCG, DoD, or other Federal clients.\nExperience building data infrastructure that supports ML or AI workloads."
+},
+{
+"title": "Intern, Enterprise Risk Management",
+"company": "First Financial Bank",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=5f6aa532c73a4afc",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://bankatfirst.wd1.myworkdayjobs.com/en-US/FFB/job/OH---Cincinnati---5th-St/Intern--Enterprise-Risk-Management_R9464",
+"skills": [
+"Python",
+"R",
+"MATLAB",
+"Excel",
+"Statistics"
+],
+"req": "We do the right things, right now. We do them in a way that is relevant to our clients. Become a part of our history as it continues to be written! If you are interested and qualified for this role, w\nWe are dedicated to diversity. We know a workforce that represents differing opinions, experiences, backgrounds, and ideas makes us stronger.\nWe’ve adopted a workplace culture centered around investing in you. Developing our associates and promoting from within is one of our favorite things to do because we know your success is our success.\nFrequently sits, stands, walks and drives Compliance Statement The associate is responsible for meeting all compliance requirements imposed on First Financial Bank by State and Federal law and regulat"
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -8645,7 +8827,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194004&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194004%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da99cca41-ee8e-11f1-9098-cb836abc65a5%26rx_job%3DR-0000194004%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020505Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194004&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194004%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da99cca41-ee8e-11f1-9098-cb836abc65a5%26rx_job%3DR-0000194004%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T040422Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "C++",
@@ -9076,7 +9258,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020505Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T040422Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "React",
 "Excel",
@@ -15027,7 +15209,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 7,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619673&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18540738-cloud-network-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De2190731-ef57-11f1-ae30-a5836f9b518e%26rx_job%3D2619673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020436Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619673",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619673&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18540738-cloud-network-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De2190731-ef57-11f1-ae30-a5836f9b518e%26rx_job%3D2619673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T040403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619673",
 "salary": "$80,001 - $120,000 USD per year",
 "skills": [
 "AWS",
@@ -17998,6 +18180,56 @@
 "years": null
 },
 {
+"title": "Deep Learning Applied Research Intern – Summer 2027",
+"company": "NVIDIA",
+"location": "Canada, Toronto",
+"posted": "2026-12-03",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+"source": "NVIDIA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+"company": "NVIDIA",
+"location": "2 Locations, Canada",
+"posted": "2026-12-03",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+"source": "NVIDIA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Test Coordinator",
+"company": "Hays",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498236614",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Co-operators",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498256776",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Scientist & Engineer, Assurance Innovation Lab",
+"company": "BDO Canada",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498258603",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Digital Solution Area Specialist - AI Workforce",
 "company": "Microsoft",
 "location": "Toronto, ON, CA; Vancouver, BC, CA; Calgary, AB, CA",
@@ -18428,26 +18660,6 @@
 "posted": "2026-12-02",
 "link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Edmonton-AB-CAN/Senior-Data-Analytics---Performance-Engineer_73700-1",
 "source": "Enbridge careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Deep Learning Applied Research Intern – Summer 2027",
-"company": "NVIDIA",
-"location": "Canada, Toronto",
-"posted": "2026-12-02",
-"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
-"source": "NVIDIA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-"company": "NVIDIA",
-"location": "2 Locations, Canada",
-"posted": "2026-12-02",
-"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
-"source": "NVIDIA careers",
 "country": "CA",
 "years": null
 },
@@ -29539,7 +29751,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020507Z%26rx_vp%3Dcpc",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T040423Z%26rx_vp%3Dcpc",
 "salary": "$119,100",
 "skills": [
 "Java",
@@ -29945,6 +30157,16 @@
 "Power BI",
 "Excel"
 ]
+},
+{
+"title": "Deep Learning Software Engineering Intern - Summer 2027",
+"company": "NVIDIA",
+"location": "2 Locations, Canada",
+"posted": "2026-12-02",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+"source": "NVIDIA careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Customer Success Engineer, Northeast",
