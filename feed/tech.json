@@ -1,49 +1,20 @@
 {
-"updated": "2026-12-05T01:39:43+00:00",
+"updated": "2026-12-05T01:49:48+00:00",
 "jobs": [
 {
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
+"title": "UBC Winter Camps Coding Instructor",
+"company": "Code Ninjas Richmond",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"link": "https://ca.indeed.com/viewjob?jk=9d9c9e7f5bb0cf3b",
 "source": "Indeed",
 "country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"years": null,
+"apply": "http://ca.indeed.com/job/ubc-winter-camps-coding-instructor-9d9c9e7f5bb0cf3b",
+"salary": "$20.00-$23.00 per hour",
 "skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
-},
-{
-"title": "Data Business Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
-"skills": [
-"SQL",
-"Databricks",
-"Power BI",
-"Data visualization",
-"Cybersecurity",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Jira"
-],
-"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+"C"
+]
 },
 {
 "title": "Engineer II, Full Stack",
@@ -76,6 +47,50 @@
 "Testing (unit, automated)"
 ],
 "req": "Production health. The team carries a 24/7 on-call rotation for a live public system. Observability is instrumented through OpenTelemetry and surfaced in New Relic and Splunk; security findings come i\nAWS - Or equivalent cloud experience Nice to have ----------------  Terraform - Infrastructure as code utilized throughout the application  CI/CD pipeline experience — Jenkins, GitHub Actions, GitLab,\nOpenTelemetry instrumentation, or equivalent experience making a system observable by design.\nExperience responding to automated security findings - SAST, SCA, container scanning and remediating rather than suppressing them.\nExperience delivering in a FedRAMP or ATO-governed environment.\nScreen reader testing experience (JAWS, NVDA, VoiceOver).\nSecurity Clearance Requirements  US Citizenship or Green Card only - we do not offer Sponsorship  US Residency for at least the past 3 years  Able to meet the requirements to hold a position of Public"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=0c5e16ed2380e86e",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549578-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Edmonton, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear,"
+},
+{
+"title": "Data Business Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=447bd387cd20f7d5",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://jobs.ledcor.com/jobs/18549579-data-business-analyst",
+"skills": [
+"SQL",
+"Databricks",
+"Power BI",
+"Data visualization",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Location: Calgary, AB, Canada Date Posted: Dec 5, 2026 Job ID: R32018 Job Status: Full-Time Description Are you a Data Business Analyst who excels at translating complex business problems into clear, "
 },
 {
 "title": "Software Engineer, Safety Data Flywheel",
@@ -6834,6 +6849,219 @@
 "source": "Ciena careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Intermediate Azure Software Developer",
+"company": "Quest Software",
+"location": "NS, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=cc534d31684b2a44",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers-quest.icims.com/jobs/13731/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"TypeScript",
+"C",
+"React",
+"Angular",
+".NET",
+"REST APIs",
+"LLMs / GenAI",
+"Azure",
+"Kubernetes",
+"CI/CD",
+"Jenkins",
+"Git",
+"Serverless",
+"Monitoring",
+"Cybersecurity",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Overview: Quest Software is seeking an intermediate Azure SaaS Software Developer to help define and advance AI-first software development practices for our industry-leading On Demand Migration produc\nContribute to architecture, technical decision-making, code reviews, CI/CD, release readiness, and ownership of critical product components in an Agile SCRUM environment. Qualifications: Required: Mic\nthree or more years of professional software development experience, including strong hands-on C and .NET experience.\nDemonstrated professional experience using AI coding agents, AI-assisted development tools, or agentic development workflows as a substantial part of real software development work.\nAdvanced practical experience with GitHub Copilot, Claude Code, Windsurf, or comparable AI-powered development platforms.\nExperience building Azure cloud applications using event-driven, service-based, or microservice architectures.\nExperience building scalable backend services and distributed systems. Nice to Have: SharePoint development or administration experience.\nExperience with O365, CSOM, Microsoft SharePoint Migration API, or Microsoft Graph API.\nExperience with Microsoft 365, CSOM, or Microsoft Graph API is a strong advantage.\nAsynchronous programming  Experience developing and maintaining YAML CI/CD pipelines using Azure DevOps, Jenkins, or similar systems.\nExperience with Azure OpenAI Service, large language model APIs, evaluation frameworks, observability, or AI application s"
+},
+{
+"title": "DevOps Engineer",
+"company": "PAL Group of Companies",
+"location": "St. John's, NL, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=46f773210087324e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06351502-0666-4c6f-9a0b-165c5faeab35&ccId=19000101_000001&jobId=754898&source=IN&lang=en_CA",
+"skills": [
+"Python",
+"Bash/Shell",
+"Azure",
+"Kubernetes",
+"CI/CD",
+"Help desk / troubleshooting",
+"VMware / virtualization",
+"Agile / Scrum"
+],
+"req": "CarteNav Solutions, a PAL company, is an international leader in situational awareness solutions for the maritime, land, and air environments. We deliver leading-edge software solutions that support m\nSupport customer deployments and collaborate on project initiatives. Qualifications:  Degree in Computer Science, Software Engineering, or related field.\nExperience with:  + Kubernetes (MicroK8s preferred) + Argo CD / GitOps + Azure DevOps Server (TFS) + Helm and Kustomize + HashiCorp Vault + CI/CD practices and automation + Bash scripting and/or Pytho\nExperience working in Agile environments is considered an asset. What CarteNav offers you:  Personal travel privileges with PAL and interline agreements with other airlines  Comprehensive health benef"
+},
+{
+"title": "Analyst, Enterprise Data Trust & Certification",
+"company": "Coca-Cola Canada Bottling Limited",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=c4ee33c00b504de5",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://conaservices.jobs2web.com/canada/job/Toronto-Analyst%2C-Enterprise-Data-Trust-&-Certification-ON-M5A-1L1/1456139600/?feedId=331200&utm_source=Indeed&utm_campaign=CONA_Indeed",
+"salary": "$70,650- $78,500",
+"skills": [
+"Python",
+"SQL",
+"Unity",
+"Databricks",
+"Snowflake",
+"Data visualization"
+],
+"req": "BUILD YOUR FUTURE WITH COKE CANADA BOTTLING At Coke Canada Bottling, we’re shaping the future of one of Canada’s most iconic companies. Proudly Canadian and family-owned, we’re powered by our people, \nSupport business and technology teams in understanding and using trusted enterprise data while contributing to continuous improvements in data governance, certification processes and monitoring tools.\n3+ years of experience in data analysis, data quality, data governance or a related field.\nExperience with modern data platforms and governance tools such as Databricks, Snowflake, Microsoft Purview, Alation or Unity Catalog.\nKnowledge of Master Data Management (MDM), reference data, data mapping or data modelling.\nExperience using Python or data visualization tools for data analysis, quality monitoring or reporting.\nFamiliarity with geospatial data or basic spatial analysis concepts. LI-KS1 WHY JOIN COKE CANADA BOTTLING  Grow your skills through meaningful work and experienced colleagues.\nBring your curiosity. Build your expertise. Make your mark. OUR COMMITMENT TO INCLUSION Coke Canada Bottling is committed to creating an inclusive workplace where everyone feels respected, valued and "
+},
+{
+"title": "Academic Assistant - CPS209 - Computer Science II",
+"company": "Toronto Metropolitan University",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=87238faf66108c71",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.torontomu.ca/psc/hrcgprd/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=399513&PostingSeq=1",
+"salary": "$52.45 per hour",
+"skills": [
+"Java"
+]
+},
+{
+"title": "DevOps Engineer",
+"company": "PAL Group of Companies",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=0ddb029ac40f8e1f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06351502-0666-4c6f-9a0b-165c5faeab35&ccId=19000101_000001&jobId=754898&source=IN&lang=en_CA",
+"skills": [
+"Python",
+"Bash/Shell",
+"Azure",
+"Kubernetes",
+"CI/CD",
+"Help desk / troubleshooting",
+"VMware / virtualization",
+"Agile / Scrum"
+],
+"req": "CarteNav Solutions, a PAL company, is an international leader in situational awareness solutions for the maritime, land, and air environments. We deliver leading-edge software solutions that support m\nSupport customer deployments and collaborate on project initiatives. Qualifications:  Degree in Computer Science, Software Engineering, or related field.\nExperience with:  + Kubernetes (MicroK8s preferred) + Argo CD / GitOps + Azure DevOps Server (TFS) + Helm and Kustomize + HashiCorp Vault + CI/CD practices and automation + Bash scripting and/or Pytho\nExperience working in Agile environments is considered an asset. What CarteNav offers you:  Personal travel privileges with PAL and interline agreements with other airlines  Comprehensive health benef"
+},
+{
+"title": "Registered Mental Health Counselor Intern (RMHCI) - Remote - Spanish Speaking",
+"company": "Brave Health",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=793c915941c28f92",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/bravehealth/3c9132de-4b0d-4889-9bbe-5bcbfab2e37a?utm_source=LP2GmdZ3Qm",
+"salary": "$55,100 - $57,000 USD per year",
+"req": "We not only partner with commercial health plans, but are also a licensed Medicaid and Medicare provider and see patients across the lifespan Requirements:  Master's level degree and licensure  Candid"
+},
+{
+"title": "Software Engineer",
+"company": "Ford Motor Company",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=03ecbb11f46ebca9",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.careers.ford.com/en/job/united-states/software-engineer/48560/104191292480",
+"salary": "$65,100 - $166,200 USD per year",
+"skills": [
+"Java",
+"JavaScript",
+"C++",
+"C",
+"SQL",
+"Google Cloud",
+"Incident response",
+"Object-oriented programming",
+"System design"
+],
+"req": "Job Type: Full time  Work Type: Remote We made history and now we work to transform the future – for our customers, our communities and our families. You'll see your work on the road every day, helpin\nBachelor’s degree in Computer Science, Computer Engineering, Electrical Engineering or a related field, or a combination of education and equivalent work experience.\n2+ years of experience with object-oriented programming languages such as JavaScript, Java, C or C++.\nExperience with software design practices and the full delivery lifecycle, including requirements gathering, development, testing, debugging, deployment, documentation and production support.\nExperience with Planisware software.\nExperience interpreting and implementing security requirements and controls at the application and data levels."
+},
+{
+"title": "HIM Data Integrity Analyst",
+"company": "Hennepin Healthcare",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=0dc6d7a1a554b107",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://hcmc.taleo.net/careersection/1/jobdetail.ftl?job=261714&tz=GMT-06%3A00&tzname=America%2FChicago",
+"salary": "$24 - $37 USD per hour",
+"skills": [
+"Excel"
+],
+"req": "Hennepin Healthcare is an integrated system of care that includes HCMC, a nationally recognized Level I Adult Trauma Center and Level I Pediatric Trauma Center and acute care hospital, as well as a cl"
+},
+{
+"title": "Data Engineer",
+"company": "Boomerang Healthcare",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=c23873fad5502e0a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbef0b40-088d-40e6-89e4-d960777c96e1&ccId=19000101_000001&jobId=622388&source=IN&lang=en_US",
+"salary": "$105,000 - $140,000 USD per year",
+"skills": [
+"Python",
+"SQL",
+"dbt",
+"ETL / data pipelines",
+"Snowflake",
+"SQL Server",
+"Networking (TCP/IP, DNS)",
+"Testing (unit, automated)"
+],
+"req": "Routine requests & fixes - Take ownership of the steady flow of minor data requests, corrections, and enhancements in the RCM and Finance domain so the senior engineer’s time goes to platform and arch\nPHI handling & documentation - Apply HIPAA-compliant practices in every pipeline: minimum necessary access, no PHI in logs, role-based permissions, and auditability. Keep models, lineage, and source n\nExperience with transactional healthcare or financial data where accuracy is audited: claims, remittances, payments, ledgers, or similar."
+},
+{
+"title": "Bilingual Technical Support Specialist - Tier II",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=1d1d47d8020c3292",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0303e4b7-487b-4425-954f-7755c870395d&ccId=19000101_000001&jobId=11660&source=IN&lang=en_CA",
+"salary": "$55,000 - $65,000",
+"skills": [
+"Swift",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Azure certification",
+"CompTIA Network+",
+"CCNA",
+"ITIL"
+],
+"req": "About the Organization Tenom Technologies (www.tenom.ca) is a national IT managed services provider delivering cost-efficient, high-quality technology solutions to clients across Canada. We're in an e\nProven experience (3+ years) in a Tier II or equivalent technical support role, preferably within the IT services industry.\nStrong technical knowledge and experience in networking, endpoint and server hardware, systems administration, or related areas."
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
@@ -17078,6 +17306,32 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4497349443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HEALTH PHYSICIST",
+"company": "U.S. Pacific Fleet",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=d8ce49c0a87be1b0",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895121400",
+"salary": "$56,715 - $90,190 USD per year",
+"skills": [
+"Statistics"
+],
+"req": "Summary ----------- This is a public notice flyer to notify interested applicants of anticipated vacancies. Applications will not be accepted through this flyer. Interested applicants must follow the \nClarification from the agency U.S. Citizens Duties ----------  You will evaluate radiation survey data to determine radiation hazards and compliance with established radiation level requirements.\nYou will perform basic cleaning and adjusting of radiation health equipment. Requirements ----------------  Conditions of employment  Must be a US Citizen.\nMust be determined suitable for federal employment.\nMust participate in the direct deposit pay program.\nNew employees to the Department of the Navy will be required to successfully pass the E-Verify employment verification check. To learn more about E-Verify, including your rights and responsibilities, \nMales born after 12-31-59 must be registered for Selective Service.\nLifting and carrying items up to 50 pounds may be required.\nYou will be required to successfully complete a pre-appointment physical examination.\nYou will be required to obtain and maintain an interim and/or final security clearance prior to entrance on duty. Failure to obtain and maintain the required level of clearance may result in the withd\nYou will be required to wear personal protective equipment such as helmets, gloves, coveralls, glasses, goggles, respirators and safety shoes continuously for the duration of the work shift.\nWork is performed in areas where pot"
+},
+{
+"title": "IT Business Analyst (Finance)",
+"company": "REDPATH MINING",
+"location": "North Bay, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4412197409",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -29163,16 +29417,6 @@
 "source": "EY careers",
 "country": "CA",
 "years": 2
-},
-{
-"title": "Software Engineer I, Fullstack (Disputes Platform)",
-"company": "Affirm",
-"location": "Remote · United States",
-"posted": "2026-12-01T20:53:33-05:00",
-"link": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-"source": "Affirm careers",
-"country": "US",
-"years": null
 }
 ]
 }
