@@ -1,25 +1,77 @@
 {
-"updated": "2026-12-06T13:19:45+00:00",
+"updated": "2026-12-06T13:29:53+00:00",
 "jobs": [
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984",
+"salary": "$50.00-$60.00 per hour",
+"start": "January 2027",
+"skills": [
+"Oracle",
+"Azure",
+"Kubernetes",
+"Ansible",
+"Linux",
+"Vulnerability management",
+"Windows",
+"Help desk / troubleshooting"
+],
+"req": "System Administrator Term: Start Date: January 2027. six-month term (potential for extension). Location: Services would be carried out as remote work. We are open to individuals across Canada provided\nEscalate incidents and engage vendors for support as required. Necessary Knowledge, Skills, and Experience:  Solaris 11.4 Operating System administration and server support.\nCohesity NetBackup experience preferred."
+},
+{
+"title": "Seasonal Office Administrator/Bookkeeper",
+"company": "Rockwood Accounting & Tax Services",
+"location": "Rockwood, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
+"salary": "$20.00-$26.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
+},
+{
+"title": "Financial Analyst",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
-"salary": "$95,000 - $105,500 USD per year",
+"years": null,
+"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
+"salary": "$69,970 - $84,265 USD per year",
 "skills": [
-"JavaScript",
-"HTML/CSS",
-"Cybersecurity",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)"
+"Excel"
 ],
-"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
+"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
+"salary": "$106,812 - $128,634 USD per year",
+"skills": [
+"Unity"
+],
+"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
 },
 {
 "title": "Blockchain Engineer",
@@ -49,76 +101,24 @@
 ]
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
-"salary": "$106,812 - $128,634 USD per year",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
+"salary": "$95,000 - $105,500 USD per year",
 "skills": [
-"Unity"
+"JavaScript",
+"HTML/CSS",
+"Cybersecurity",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)"
 ],
-"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
-},
-{
-"title": "Financial Analyst",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
-"salary": "$69,970 - $84,265 USD per year",
-"skills": [
-"Excel"
-],
-"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
-},
-{
-"title": "Seasonal Office Administrator/Bookkeeper",
-"company": "Rockwood Accounting & Tax Services",
-"location": "Rockwood, ON, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
-"salary": "$20.00-$26.00 per hour",
-"skills": [
-"Excel"
-],
-"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
-},
-{
-"title": "Server Administrator",
-"company": "ThirdEye CyberSecurity",
-"location": "Remote, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984",
-"salary": "$50.00-$60.00 per hour",
-"start": "January 2027",
-"skills": [
-"Oracle",
-"Azure",
-"Kubernetes",
-"Ansible",
-"Linux",
-"Vulnerability management",
-"Windows",
-"Help desk / troubleshooting"
-],
-"req": "System Administrator Term: Start Date: January 2027. six-month term (potential for extension). Location: Services would be carried out as remote work. We are open to individuals across Canada provided\nEscalate incidents and engage vendors for support as required. Necessary Knowledge, Skills, and Experience:  Solaris 11.4 Operating System administration and server support.\nCohesity NetBackup experience preferred."
+"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
 },
 {
 "title": "Network Engineer, Network Security, Deloitte Global Technology",
@@ -1752,6 +1752,126 @@
 "location": "Prince George, British Columbia, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4490761277",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer Embedded Systems I (Co-op) - Canada",
+"company": "Cisco",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4468300804",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer, AWS - Amazon EKS",
+"company": "Amazon Web Services (AWS)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4455783963",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer II, Intelligent Cloud Hosting (ICON)",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498899248",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GCAN Customer Experience Intern",
+"company": "Grainger Canada",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491001948",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GCAN Field Operations Analyst Intern",
+"company": "Grainger Canada",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491006713",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer, Route 53 Health Checks and Console Core",
+"company": "Amazon Web Services (AWS)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4455905352",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Dev Engineer II, Offers Platform, Catalog Systems, ASCS",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4455799352",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer, Audio Processing",
+"company": "Ford Motor Company",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491006578",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GCAN OET Analyst Intern",
+"company": "Grainger Canada",
+"location": "Caledon, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491008692",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Analyst Wholesale, Operations",
+"company": "Nissan Motor Corporation",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491065269",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Community Investment Coordinator",
+"company": "Regional Municipality of Wood Buffalo",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497746367",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Trader",
+"company": "MiQ",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4472826587",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -14067,6 +14187,86 @@
 "years": null
 },
 {
+"title": "Cloud Engineer",
+"company": "Siri InfoSolutions, Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498559762",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "UiPath RPA Platform Engineer",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496136877",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "Cisco",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4482169743",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Release Engineer",
+"company": "TekStaff IT Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498801183",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "VMware Platform Specialist",
+"company": "KTek Resourcing",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498567306",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Exploration Summer Student",
+"company": "SSR Mining Inc.",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496985462",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Plant Finance Analyst",
+"company": "WK Kellogg Co",
+"location": "Belleville, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4480086959",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Contracts & Commercial Operations Analyst",
+"company": "BD",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498574681",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -25356,16 +25556,6 @@
 "posted": "2026-12-03",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856785",
 "source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Digital Solution Area Specialist - AI Workforce",
-"company": "Microsoft",
-"location": "Toronto, ON, CA; Vancouver, BC, CA; Calgary, AB, CA",
-"posted": "2026-12-03T13:30:11+00:00",
-"link": "https://apply.careers.microsoft.com/careers/job/1970393557110025",
-"source": "Microsoft careers",
 "country": "CA",
 "years": null
 }
