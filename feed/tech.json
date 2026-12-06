@@ -1,25 +1,77 @@
 {
-"updated": "2026-12-06T07:49:43+00:00",
+"updated": "2026-12-06T07:59:47+00:00",
 "jobs": [
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984",
+"salary": "$50.00-$60.00 per hour",
+"start": "January 2027",
+"skills": [
+"Oracle",
+"Azure",
+"Kubernetes",
+"Ansible",
+"Linux",
+"Vulnerability management",
+"Windows",
+"Help desk / troubleshooting"
+],
+"req": "System Administrator Term: Start Date: January 2027. six-month term (potential for extension). Location: Services would be carried out as remote work. We are open to individuals across Canada provided\nEscalate incidents and engage vendors for support as required. Necessary Knowledge, Skills, and Experience:  Solaris 11.4 Operating System administration and server support.\nCohesity NetBackup experience preferred."
+},
+{
+"title": "Seasonal Office Administrator/Bookkeeper",
+"company": "Rockwood Accounting & Tax Services",
+"location": "Rockwood, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
+"salary": "$20.00-$26.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
+},
+{
+"title": "Financial Analyst",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
-"salary": "$95,000 - $105,500 USD per year",
+"years": null,
+"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
+"salary": "$69,970 - $84,265 USD per year",
 "skills": [
-"JavaScript",
-"HTML/CSS",
-"Cybersecurity",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)"
+"Excel"
 ],
-"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
+"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
+"salary": "$106,812 - $128,634 USD per year",
+"skills": [
+"Unity"
+],
+"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
 },
 {
 "title": "Blockchain Engineer",
@@ -49,52 +101,24 @@
 ]
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
-"salary": "$106,812 - $128,634 USD per year",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
+"salary": "$95,000 - $105,500 USD per year",
 "skills": [
-"Unity"
+"JavaScript",
+"HTML/CSS",
+"Cybersecurity",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)"
 ],
-"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
-},
-{
-"title": "Financial Analyst",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
-"salary": "$69,970 - $84,265 USD per year",
-"skills": [
-"Excel"
-],
-"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
-},
-{
-"title": "Seasonal Office Administrator/Bookkeeper",
-"company": "Rockwood Accounting & Tax Services",
-"location": "Rockwood, ON, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
-"salary": "$20.00-$26.00 per hour",
-"skills": [
-"Excel"
-],
-"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
+"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
 },
 {
 "title": "Professional Engineering - Project Management, Sustaining Platforms",
@@ -1243,6 +1267,26 @@
 "posted": "2026-12-05",
 "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Photonics-Test-and-Measurement-Engineer--onsite-Lab-role_R032142",
 "source": "Ciena careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868949",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Clinical Research Analyst",
+"company": "University Health Network",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497712566",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -12965,16 +13009,6 @@
 "years": null
 },
 {
-"title": "Laboratory Surveillance Data Analyst",
-"company": "Public Health Ontario",
-"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
-"posted": "2026-12-04",
-"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
-"source": "Public Health Ontario careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Landscape Architecture Analyst",
 "company": "Kimley-Horn",
 "location": "Remote · United States",
@@ -13301,6 +13335,16 @@
 "posted": "2026-12-04",
 "link": "https://cdw.wd5.myworkdayjobs.com/Careers/job/Toronto---West-Mall---ON-17/Microsoft-Security-PreSales-Specialist_R26_00003603",
 "source": "CDW careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Enterprise Operations & Business Transformation",
+"company": "Glasslake Funding",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496132774",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -13718,6 +13762,16 @@
 "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8430190",
 "source": "Pinterest careers",
 "country": "US",
+"years": null
+},
+{
+"title": "Laboratory Surveillance Data Analyst",
+"company": "Public Health Ontario",
+"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
+"posted": "2026-12-03",
+"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
+"source": "Public Health Ontario careers",
+"country": "CA",
 "years": null
 },
 {
@@ -24558,6 +24612,26 @@
 "req": "This job is available in 2 locations See all Category Executive Leadership & Administration UVA Community Health Job Id 7758 Job Type Full time JOB DESCRIPTION This position supports medical group pra\nJOB TYPE  Classification: Exempt  Supervises Positions:  JOB SUMMARY The Director UVACH Medical Group Operations provides operational oversight for the UVA Community Health (UVA CH) Medical Group phys\nCustomer Service: Builds relationships and maintains strategic partnerships with key internal and external stakeholders. + Understands the importance of quality service. Is able to adjust and adapt se\nDirect Reports? Yes  QUALIFICATIONS  Education: Graduate Degree in healthcare administration, business administration or related fieldBachelor’s Degree in healthcare administration, business administr\nLicensure: N/A   Additional Skills/Requirements Required: Knowledge of principles and practices of healthcare management sufficient to oversee and coordinate the operation of physician practices to pr"
 },
 {
+"title": "User support technician",
+"company": "TEKsystems",
+"location": "Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50864067",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data input clerk",
+"company": "Native Counselling Services of Alberta",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856785",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
 "title": "Digital Solution Area Specialist - AI Workforce",
 "company": "Microsoft",
 "location": "Toronto, ON, CA; Vancouver, BC, CA; Calgary, AB, CA",
@@ -24566,16 +24640,6 @@
 "source": "Microsoft careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Release Train Engineer, Deloitte Global Technology",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-03T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Release-Train-Engineer%2C-Deloitte-Global-Technology-ON-M5H-0A9/1425214300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": 4
 }
 ]
 }
