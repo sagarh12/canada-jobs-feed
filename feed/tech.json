@@ -1,25 +1,77 @@
 {
-"updated": "2026-12-06T12:19:44+00:00",
+"updated": "2026-12-06T12:29:49+00:00",
 "jobs": [
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984",
+"salary": "$50.00-$60.00 per hour",
+"start": "January 2027",
+"skills": [
+"Oracle",
+"Azure",
+"Kubernetes",
+"Ansible",
+"Linux",
+"Vulnerability management",
+"Windows",
+"Help desk / troubleshooting"
+],
+"req": "System Administrator Term: Start Date: January 2027. six-month term (potential for extension). Location: Services would be carried out as remote work. We are open to individuals across Canada provided\nEscalate incidents and engage vendors for support as required. Necessary Knowledge, Skills, and Experience:  Solaris 11.4 Operating System administration and server support.\nCohesity NetBackup experience preferred."
+},
+{
+"title": "Seasonal Office Administrator/Bookkeeper",
+"company": "Rockwood Accounting & Tax Services",
+"location": "Rockwood, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
+"salary": "$20.00-$26.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
+},
+{
+"title": "Financial Analyst",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
-"salary": "$95,000 - $105,500 USD per year",
+"years": null,
+"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
+"salary": "$69,970 - $84,265 USD per year",
 "skills": [
-"JavaScript",
-"HTML/CSS",
-"Cybersecurity",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)"
+"Excel"
 ],
-"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
+"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
+"salary": "$106,812 - $128,634 USD per year",
+"skills": [
+"Unity"
+],
+"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
 },
 {
 "title": "Blockchain Engineer",
@@ -49,76 +101,24 @@
 ]
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
-"salary": "$106,812 - $128,634 USD per year",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
+"salary": "$95,000 - $105,500 USD per year",
 "skills": [
-"Unity"
+"JavaScript",
+"HTML/CSS",
+"Cybersecurity",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)"
 ],
-"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
-},
-{
-"title": "Financial Analyst",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
-"salary": "$69,970 - $84,265 USD per year",
-"skills": [
-"Excel"
-],
-"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
-},
-{
-"title": "Seasonal Office Administrator/Bookkeeper",
-"company": "Rockwood Accounting & Tax Services",
-"location": "Rockwood, ON, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
-"salary": "$20.00-$26.00 per hour",
-"skills": [
-"Excel"
-],
-"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
-},
-{
-"title": "Server Administrator",
-"company": "ThirdEye CyberSecurity",
-"location": "Remote, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984",
-"salary": "$50.00-$60.00 per hour",
-"start": "January 2027",
-"skills": [
-"Oracle",
-"Azure",
-"Kubernetes",
-"Ansible",
-"Linux",
-"Vulnerability management",
-"Windows",
-"Help desk / troubleshooting"
-],
-"req": "System Administrator Term: Start Date: January 2027. six-month term (potential for extension). Location: Services would be carried out as remote work. We are open to individuals across Canada provided\nEscalate incidents and engage vendors for support as required. Necessary Knowledge, Skills, and Experience:  Solaris 11.4 Operating System administration and server support.\nCohesity NetBackup experience preferred."
+"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
 },
 {
 "title": "Network Engineer, Network Security, Deloitte Global Technology",
@@ -523,7 +523,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193687&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193687%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8121e0d5-f042-11f1-ac16-a78acd1c8dde%26rx_job%3DR-0000193687%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193687&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193687%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8121e0d5-f042-11f1-ac16-a78acd1c8dde%26rx_job%3DR-0000193687%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T120404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "salary": "$55,000.00 - $90,000.00",
 "skills": [
 "Agile / Scrum"
@@ -539,7 +539,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81221a41-f042-11f1-80ea-a78acd1c8dde%26rx_job%3DR-0000194180%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81221a41-f042-11f1-80ea-a78acd1c8dde%26rx_job%3DR-0000194180%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T120404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Cybersecurity",
 "Penetration testing",
@@ -559,7 +559,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81222a84-f042-11f1-bd5a-a78acd1c8dde%26rx_job%3DR-0000194180_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81222a84-f042-11f1-bd5a-a78acd1c8dde%26rx_job%3DR-0000194180_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T120404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Cybersecurity",
 "Penetration testing",
@@ -1712,6 +1712,26 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4483161401",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer Embedded Systems I (Co-op) - Canada",
+"company": "Cisco",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4468290893",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Backend Engineer, Client Portal",
+"company": "EvenUp",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4472384527",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -9249,7 +9269,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619723&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547600-help-desk-agent-i%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D029060c1-f021-11f1-8b64-0dfe9a75e7a4%26rx_job%3D2619723%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619723",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619723&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547600-help-desk-agent-i%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D029060c1-f021-11f1-8b64-0dfe9a75e7a4%26rx_job%3D2619723%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T120402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619723",
 "salary": "$40,000",
 "skills": [
 "Networking (TCP/IP, DNS)",
@@ -9315,7 +9335,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 6,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619704-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547763-data-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0290bcda-f021-11f1-86cb-0dfe9a75e7a4%26rx_job%3D2619704-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619704-OTHLOC-100000771109976",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619704-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547763-data-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0290bcda-f021-11f1-86cb-0dfe9a75e7a4%26rx_job%3D2619704-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T120402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619704-OTHLOC-100000771109976",
 "salary": "$120,001 - $160,000 USD per year",
 "skills": [
 "Python",
@@ -9363,7 +9383,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 6,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619701&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547158-front-end-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D029037ca-f021-11f1-b4e9-0dfe9a75e7a4%26rx_job%3D2619701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619701",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619701&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547158-front-end-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D029037ca-f021-11f1-b4e9-0dfe9a75e7a4%26rx_job%3D2619701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T120402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619701",
 "salary": "$120,001 - $160,000 USD per year",
 "skills": [
 "Python",
@@ -13992,6 +14012,26 @@
 "location": "Edmonton, Alberta, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4498807062",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Engineer I (18-Month Contract)",
+"company": "Vancity",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496525067",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Quality Coordinator",
+"company": "Yardstick Technologies Inc.",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498833265",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
