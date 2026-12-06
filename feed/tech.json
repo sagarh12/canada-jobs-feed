@@ -1,6 +1,38 @@
 {
-"updated": "2026-12-06T01:49:49+00:00",
+"updated": "2026-12-06T01:59:52+00:00",
 "jobs": [
+{
+"title": "Financial Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
+"salary": "$69,970 - $84,265 USD per year",
+"skills": [
+"Excel"
+],
+"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
+"salary": "$106,812 - $128,634 USD per year",
+"skills": [
+"Unity"
+],
+"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
+},
 {
 "title": "Blockchain Engineer",
 "company": "Blockdaemon",
@@ -916,6 +948,16 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4497702131",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Collaborative Planning, Forecasting & Replenishment Analyst",
+"company": "Lactalis Canada",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498829795",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -4819,7 +4861,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://careers.amrize.com/amrize/job/Dallas-ERP-Business-Analyst-TX-75237/1455922400/",
+"apply": "https://careers.amrize.com/Amrize/job/Dallas-ERP-Business-Analyst-TX-75237/1455922400/",
 "salary": "$105,000 - $135,000 USD per year",
 "skills": [
 "Microsoft 365"
@@ -12347,6 +12389,180 @@
 "location": "North York, Ontario, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4463553098",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Software Developer, DevOps",
+"company": "Coveo",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496123550",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual CASP Support Specialist",
+"company": "Compugen Inc",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4490111133",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Accounting Support Rep II",
+"company": "CentralSquare Technologies",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497574205",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Staging Technician",
+"company": "Levata",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497586246",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Analyst, Prosthetics ROES (SCM DSO)",
+"company": "TISTA Science and Technology Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=6778dfe1a82f8918",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers.tistatech.com/jobs/7374/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Python",
+"Java",
+"SQL",
+"Bash/Shell",
+"PowerShell",
+"REST APIs",
+"Docker",
+"CI/CD",
+"GitHub Actions",
+"Jenkins",
+"Git",
+"Cybersecurity",
+"IAM",
+"NIST / ISO 27001",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Jira",
+"Testing (unit, automated)",
+"Data structures & algorithms"
+],
+"req": "Overview: TISTA Science and Technology Corporation is seeking an experienced Technical Analyst to support the Department of Veterans Affairs (VA) Supply Chain Management DevSecOps (SCM DSO) program, w\nBranching and check-in: Define a branching strategy that fits the VistA patch cadence, with release and hotfix branches. Set naming and commit conventions, branch protection, required reviews, and cod\nSupport: Be the escalation point for repository, build, and release problems, and work with developers, testers, security staff, and the Caché/IRIS database administrators. Qualifications:  Bachelor's\nExperience as a Technical Analyst, Systems Analyst, IT Analyst, or similar technical role.\nExperience gathering, analyzing, and documenting technical requirements.\nExperience developing technical specifications, process flows, and system documentation.\nExperience working in Agile Scrum or SAFe environments.\nExperience supporting system testing, defect management, and deployment activities.\nAt least two years of hands-on experience with Git and GitHub, including defining and enforcing branching and merging strategies across multi-developer teams.\nExperience working with MUMPS (M) code and InterSystems Caché or IRIS, including routines, globals, and namespaces.\nExperience building CI/CD pipelines using GitHub Actions, Jenkins, or equivalent.\nKnowledge of configuration management principles, including baselines, change control, and audits. Preferred Qualifications: Experience in software"
+},
+{
+"title": "VistA / MUMPS Developer (Integration Engineer), Prosthetics ROES (SCM DSO)",
+"company": "TISTA Science and Technology Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=a2ea4ba2eff10a1b",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://careers.tistatech.com/jobs/7375/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Oracle",
+"Cybersecurity",
+"Vulnerability management",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Jira",
+"Data structures & algorithms",
+"SDLC"
+],
+"req": "Overview: TISTA Science and Technology Corporation is seeking an experienced VistA / MUMPS Developer (Integration Engineer) to support the Department of Veterans Affairs (VA) Supply Chain Management D\nIdentify opportunities to improve application performance, reliability, maintainability, and security. Qualifications:  Minimum four years of experience developing and maintaining applications using M\nDemonstrated experience working with VA VistA applications or comparable MUMPS-based enterprise systems.\nExperience developing, modifying, testing, and maintaining MUMPS routines and application functionality.\nExperience developing and troubleshooting HL7 messaging and RPC interfaces.\nExperience working with VistA FileMan and Kernel utilities.\nExperience troubleshooting application defects, interface errors, and production issues.\nExperience supporting application patching, maintenance, and software releases.\nExperience performing database updates, data extraction, and validation activities.\nAbility to manage multiple technical assignments and competing priorities. Preferred Qualifications: Hands-on experience with the VistA Prosthetics package or the Remote Order Entry System (ROES).\nExperience supporting Department of Veterans Affairs (VA) healthcare IT programs.\nExperience developing or maintaining VistA supply chain and logistics applications, including IFCAP or AEMS/MERS.\nExperience supporting VistA application modernization, migration, or decommissioning initiatives.\nExperien"
+},
+{
+"title": "Entry Level Business Analyst",
+"company": "Asset Capital Market",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=ac03d18dde34fd96",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "http://www.indeed.com/job/entry-level-business-analyst-ac03d18dde34fd96",
+"salary": "$70,000 - $80,000 USD per year",
+"skills": [
+"SQL",
+"Excel",
+"AWS",
+"Azure",
+"Google Cloud",
+"SDLC"
+],
+"req": "Job Title: Entry-Level Business Analyst Location: New York, NY, USA Experience: 0–2 Years Job Type: Full-Time / Contract Job Description We are looking for a motivated and detail-oriented Entry-Level \nSupport UAT and help identify and track system issues. Required Skills  Basic understanding of Business Analysis concepts and SDLC."
+},
+{
+"title": "Technical Editor",
+"company": "TISTA Science and Technology Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=7bc2a385d81cc638",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://careers.tistatech.com/jobs/7410/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$70,546 - $81,875 USD per year",
+"skills": [
+"Excel"
+],
+"req": "Overview: Introduction: ================= Every report, plan, and briefing we send our Federal customer speaks for our whole team. As a Technical Editor on a large Federal IT infrastructure contract, \nEnsures every assigned deliverable is complete, accurate, consistent, Section 508 compliant, and ready for Government review by its internal due date.\nRaises any risk to a deliverable’s date early with the Senior Technical Editor.\nReduces customer comments and rejections over time by applying lessons learned and helping workstreams understand what is required to be compliant.\nProtects sensitive and pre-decisional information, ensuring the correct document handling markings are maintained. At TISTA, you’ll do meaningful, mission‑driven work that improves lives alongside tea\nRecord the causes of customer comments and rejections, and share them with the Senior Technical Editor.\nCover the work of other editors on the desk when needed. Qualifications:  At least 4 years of experience in technical editing or technical writing, including editing deliverables for Federal Governmen\nBachelor’s degree in English, communications, journalism, technical communication, or a related field.\nHands-on Section 508 compliance experience building and checking accessible documents, presentations, spreadsheets, and PDFs, including headings, alternative text, table headers, reading order, and co\nAbility to manage many deadlines at once and stay calm under time pressure. Preferred Qualifications: ========"
+},
+{
+"title": "Process Consultant",
+"company": "TEKsystems",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497562120",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Deductions Specialist, North America",
+"company": "McCain Foods",
+"location": "Florenceville-Bristol, New Brunswick, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4466002937",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrator, Data Admin",
+"company": "Nutrien",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496145633",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Service Representative 1",
+"company": "First Nations University of Canada",
+"location": "Prince Albert, Saskatchewan, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497379447",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -23658,76 +23874,6 @@
 "Salesforce"
 ],
 "req": "In this individual contributor role, you’ll support the full sales commission cycle. You’ll set up employees in our incentive compensation system and issue their plan documents. Before each payout, yo\nHave 5+ years of experience in sales compensation administration, including system setup, testing, and payout review.\nCan balance competing priorities and consistently meet tight deadlines while ensuring accurate payouts and following required controls.\nNice to have: Experience with Salesforce Spiff or a similar incentive compensation platform. Familiarity with Salesforce or Workday data is also a plus.\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems an\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with th"
-},
-{
-"title": "HR Systems and Process Specialist (9-month contract)",
-"company": "EY",
-"location": "Toronto, ON, CA, M5H 0B3",
-"posted": "2026-12-03T02:02:00+00:00",
-"link": "https://careers.ey.com/ey/job/Toronto-HR-Systems-and-Process-Specialist-%289-month-contract%29-ON-M5H-0B3/1454490833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "EY careers",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Student Intern, Corporate Sustainability",
-"company": "Celestica",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-03T02:02:00+00:00",
-"link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Corporate-Sustainability-ON/1454470533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Student Intern, Aerospace & Defense",
-"company": "Celestica",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-03T02:01:00+00:00",
-"link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Aerospace-&-Defense-ON/1444872533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Assistant Professor - Aerospace Engineering (Aeronautics)",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-03T02:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Aerospace-Engineering-%28Aeronautics%29-ON/606764117/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Assistant Professor, Teaching Stream - Aerospace Engineering",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-03T02:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor%2C-Teaching-Stream-Aerospace-Engineering-ON/606764017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Security Operator, Security Operations Centre (9 months FT Contract)",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1H1",
-"posted": "2026-12-03T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Security-Operator%2C-Security-Operations-Centre-%289-months-FT-Contract%29-ON-M5H-1H1/607730517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "SOAR: New Graduate Development Experience - Summer 2027",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-03T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-SOAR-New-Graduate-Development-Experience-Summer-2027-ON/606801017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
 }
 ]
 }
