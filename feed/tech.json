@@ -1,54 +1,6 @@
 {
-"updated": "2026-12-06T03:19:48+00:00",
+"updated": "2026-12-06T03:29:47+00:00",
 "jobs": [
-{
-"title": "Seasonal Office Administrator/Bookkeeper",
-"company": "Rockwood Accounting & Tax Services",
-"location": "Rockwood, ON, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
-"salary": "$20.00-$26.00 per hour",
-"skills": [
-"Excel"
-],
-"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
-},
-{
-"title": "Financial Analyst",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
-"salary": "$69,970 - $84,265 USD per year",
-"skills": [
-"Excel"
-],
-"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
-},
-{
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
-"salary": "$106,812 - $128,634 USD per year",
-"skills": [
-"Unity"
-],
-"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
-},
 {
 "title": "Blockchain Engineer",
 "company": "Blockdaemon",
@@ -75,6 +27,54 @@
 "System design",
 "Blockchain"
 ]
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
+"salary": "$106,812 - $128,634 USD per year",
+"skills": [
+"Unity"
+],
+"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
+},
+{
+"title": "Financial Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
+"salary": "$69,970 - $84,265 USD per year",
+"skills": [
+"Excel"
+],
+"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
+},
+{
+"title": "Seasonal Office Administrator/Bookkeeper",
+"company": "Rockwood Accounting & Tax Services",
+"location": "Rockwood, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
+"salary": "$20.00-$26.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
 },
 {
 "title": "Professional Engineering - Project Management, Sustaining Platforms",
@@ -1027,6 +1027,47 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Customer Support Specialist",
+"company": "Haystack",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497706318",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst",
+"company": "Volkswagen Group",
+"location": "Ajax, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497584890",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Automation Developer/ Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=092a935f4ff8ac2a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://suretest.health/blog/job-opening/test-automation-developer-engineer/",
+"skills": [
+"Python",
+"JavaScript",
+"SQL",
+"VMware / virtualization",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "Overview ------------ SureTest, Inc. is seeking individuals with backgrounds in healthcare, business analysis, quality assurance, or software testing who are interested in growing their careers in tes\nCollaborate with a remote team in an agile, fast-paced environment. Preferred Qualifications ----------------------------  Industry & Domain Experience  Hospital or Healthcare Setting: Experience as a\nExperience with system testing, integration testing, or regression testing, whether in EHR or other enterprise platforms.\nEHR Systems (Preferred, but not required)  Experience with Epic, Cerner, MEDITECH, Allscripts, or other EHR platforms is beneficial.\nBroad-spectrum experience with EHR is valued more than deep specialization.\nTest Automation Tools: Prior experience with Eggplant Functional is ideal; certification a plus.\nAlternative Tools: In lieu of Eggplant, experience with test automation tools such as Selenium is highly relevant.\nCoding Skills (e.g., Python, JavaScript, Selenium)  In the absence of Eggplant experience, a solid foundation in coding or scripting is essential.\nExperience with other automation frameworks, such as Selenium, is strongly relevant.\nKnowledge of supporting technologies (such as DevOps platforms, virtualization, or device testing) is a plus, though not required.\nStrong organizational skills or project management experience. Why Join SureTest? ---------------------- At SureTest, we’re a team of driven professionals revolutionizing the way EHR, third-pa"
 },
 {
 "title": "Data Analyst",
@@ -12725,6 +12766,26 @@
 "ITIL"
 ],
 "req": "Tuition assistance for qualifying team members.\nRemote work opportunity in approved states (equipment provided). What We're Looking For:  Education: High School Diploma or GED, required. 4 Year / Bachelors Degree, preferred. Information Technology \nExperience: + 2 years Experience in a collaborative, customer-facing environment involving professional coordination, stakeholder engagement, documentation review, process analysis, risk management, h\nAdditional Skills (required): + Strong interpersonal skills and ability to work effectively in a team environment. + Ability to communicate clearly and professionally with technical and non-technical \nAdditional Skills (preferred): + Exposure to healthcare operations, information technology, project management, audit/compliance, emergency management, business continuity, disaster recovery, or risk "
+},
+{
+"title": "SME- GPP Payments",
+"company": "Finastra",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4429961839",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Embedded Linux QA Specialist",
+"company": "Corinex",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498813906",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
