@@ -1,25 +1,77 @@
 {
-"updated": "2026-12-06T09:19:49+00:00",
+"updated": "2026-12-06T09:29:49+00:00",
 "jobs": [
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984",
+"salary": "$50.00-$60.00 per hour",
+"start": "January 2027",
+"skills": [
+"Oracle",
+"Azure",
+"Kubernetes",
+"Ansible",
+"Linux",
+"Vulnerability management",
+"Windows",
+"Help desk / troubleshooting"
+],
+"req": "System Administrator Term: Start Date: January 2027. six-month term (potential for extension). Location: Services would be carried out as remote work. We are open to individuals across Canada provided\nEscalate incidents and engage vendors for support as required. Necessary Knowledge, Skills, and Experience:  Solaris 11.4 Operating System administration and server support.\nCohesity NetBackup experience preferred."
+},
+{
+"title": "Seasonal Office Administrator/Bookkeeper",
+"company": "Rockwood Accounting & Tax Services",
+"location": "Rockwood, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
+"salary": "$20.00-$26.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
+},
+{
+"title": "Financial Analyst",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
-"salary": "$95,000 - $105,500 USD per year",
+"years": null,
+"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
+"salary": "$69,970 - $84,265 USD per year",
 "skills": [
-"JavaScript",
-"HTML/CSS",
-"Cybersecurity",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)"
+"Excel"
 ],
-"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
+"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
+"salary": "$106,812 - $128,634 USD per year",
+"skills": [
+"Unity"
+],
+"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
 },
 {
 "title": "Blockchain Engineer",
@@ -49,76 +101,24 @@
 ]
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f",
-"salary": "$106,812 - $128,634 USD per year",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed",
+"salary": "$95,000 - $105,500 USD per year",
 "skills": [
-"Unity"
+"JavaScript",
+"HTML/CSS",
+"Cybersecurity",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)"
 ],
-"req": "Overview (This is a Revshare Project) We are a startup game development company who is getting ready to launch our first title on mobile. The game will be a pvp turn-based strategy game that will have"
-},
-{
-"title": "Financial Analyst",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=91177f834cfae111",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-91177f834cfae111",
-"salary": "$69,970 - $84,265 USD per year",
-"skills": [
-"Excel"
-],
-"req": "Support corporate accounting, financial management, sales and financial sales analysis, and strategic planning; apply financial concepts to business questions. Experience  Experience in finance, accou\nKnowledge of GAAP (Generally Accepted Accounting Principles), IFRS (International Financial Reporting Standards), SOX (Sarbanes-Oxley), technical accounting, and regulatory requirements is valued."
-},
-{
-"title": "Seasonal Office Administrator/Bookkeeper",
-"company": "Rockwood Accounting & Tax Services",
-"location": "Rockwood, ON, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=6e9d17e398f5c4ac",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/seasonal-office-administratorbookkeeper-6e9d17e398f5c4ac",
-"salary": "$20.00-$26.00 per hour",
-"skills": [
-"Excel"
-],
-"req": "Provide general administrative support to the team. Qualifications  Strong communication and interpersonal skills.\nExperience with accounting software such as QuickBooks, Excel, etc."
-},
-{
-"title": "Server Administrator",
-"company": "ThirdEye CyberSecurity",
-"location": "Remote, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984",
-"salary": "$50.00-$60.00 per hour",
-"start": "January 2027",
-"skills": [
-"Oracle",
-"Azure",
-"Kubernetes",
-"Ansible",
-"Linux",
-"Vulnerability management",
-"Windows",
-"Help desk / troubleshooting"
-],
-"req": "System Administrator Term: Start Date: January 2027. six-month term (potential for extension). Location: Services would be carried out as remote work. We are open to individuals across Canada provided\nEscalate incidents and engage vendors for support as required. Necessary Knowledge, Skills, and Experience:  Solaris 11.4 Operating System administration and server support.\nCohesity NetBackup experience preferred."
+"req": "About Viderity Viderity is a HUBZone-certified and Woman-Owned Small Business (WOSB) delivering award-winning IT, digital, and creative solutions across federal and commercial markets. Our services sp\nFive years of professional, expert level experience in web development and web design  At least 3 years working in Drupal, using components and Layout Builder to design web pages  Familiarity with the"
 },
 {
 "title": "Network Engineer, Network Security, Deloitte Global Technology",
@@ -1365,6 +1365,86 @@
 "Help desk / troubleshooting"
 ],
 "req": "Non-Federal work experience may be creditable for leave purposes.\nStudent loan repayment may be authorized. Learn more about this agency This job is open to -----------------------  The public U.S. Citizens, Nationals or those who owe allegiance to the U.S. Duties -\nReview records and contacts other offices to determine the status of pending actions, the reasons for delays or changes, and what actions or additional information are required to resolve the case.\nA Personnel Security Investigation is required.\nSelectees will be required to sign a statement (Condition of Employment) consenting to seasonal influenza vaccinations or must provide a recognized exemption.\nImmunization screening is required. Hepatitis B immunization is required for all positions with direct patient contact. Applicants may be required to show proof of other immunizations depending on the\nPosition is designated as Mission Essential. The incumbent will be required to report to work during times of contingency operations, natural disasters, extreme weather or other emergency situations.\nQualifications Who May Apply: US Citizens In order to qualify, you must meet the experience requirements described below. Experience refers to paid and unpaid experience, including volunteer work done\nEducation This job does not have an education qualification requirement.\nAdditional information  Male applicants born after December 31, 1959 must complete a Pre-Employment Certification Statement for Selective Service Registr"
+},
+{
+"title": "Software Engineer II (Fullstack), Growth Platform",
+"company": "Scribd, Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4472842943",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II (Fullstack), Growth Platform",
+"company": "Scribd, Inc.",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4472866028",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Category Business Analyst ( Evergreen)",
+"company": "Canadian Tire Corporation",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/3889603562",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern Full Stack Developer (C#)",
+"company": "Kinaxis",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4465045403",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Power Systems Engineering (4-12 month) - Kitchener, ON",
+"company": "Eaton",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4488915691",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Engineer",
+"company": "Branch",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4456338793",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engineering Intern",
+"company": "Aptiv",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4483303995",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Software Engineer",
+"company": "Manulife",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489801404",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Analyst",
