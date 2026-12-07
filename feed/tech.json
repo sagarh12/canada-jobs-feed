@@ -1,28 +1,60 @@
 {
-"updated": "2026-12-07T03:29:44+00:00",
+"updated": "2026-12-07T03:39:51+00:00",
 "jobs": [
 {
-"title": "Mobile Application Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
+"title": "Remote Software Engineer",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
+"link": "https://www.indeed.com/viewjob?jk=da5d330b60f8b81d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/remote-software-engineer-da5d330b60f8b81d",
+"salary": "$50,000 - $90,000 USD per year",
+"skills": [
+"Google Cloud",
+"Git"
+],
+"req": "RED Technologies International is looking for a full-time software engineer who’s comfortable working across the front end and back end. You’ll build user interfaces, write the server-side code that p\nTest Question: A business signs in to its dashboard using a single Firebase Authentication account. From the dashboard, the business creates accounts for its customers. Each customer must be able to s"
+},
+{
+"title": "Growth & Business Development Intern",
+"company": "HESPER",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=0ed0fe6455f12061",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/growth-business-development-intern-0ed0fe6455f12061",
+"salary": "$100 a month"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
 "source": "Indeed",
 "country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d",
-"salary": "$100,000.00-$120,000.00 per year",
+"years": null,
+"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb",
+"salary": "$50,000.00-$70,000.00 per year",
 "skills": [
-"Kotlin",
-"Swift",
-"Dart",
-"Flutter",
-"REST APIs",
-"Git",
-"Testing (unit, automated)",
-"Mobile (iOS / Android)"
-],
-"req": "About the opportunity egridSMART is an emerging technology venture in its formative stages, seeking expressions of interest from experienced and forward-thinking technology professionals who are inter"
+"Python",
+"PyTorch",
+"Machine learning",
+"LLMs / GenAI",
+"Computer vision",
+"Hugging Face",
+"ETL / data pipelines",
+"Google Cloud",
+"Linux",
+"SOC",
+"NIST / ISO 27001",
+"Hardware setup"
+]
 },
 {
 "title": "Full-Stack Software Developer",
@@ -58,59 +90,27 @@
 "req": "About the opportunity egridSMART is an emerging technology venture in its formative stages, seeking expressions of interest from experienced and forward-thinking technology professionals who are inter\nExperience with responsive web design and mobile-compatible user interfaces.\nExperience with modern frontend frameworks such as React, Angular or Vue.js.\nExperience with browser debugging, frontend performance optimization and client-side validation.\nExperience with ASP.NET Core MVC, Razor Pages or comparable server-side application frameworks.\nExperience developing and integrating RESTful APIs and distributed application services."
 },
 {
-"title": "Data Scientist",
-"company": "",
-"location": "Calgary, AB, CA",
+"title": "Mobile Application Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
+"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb",
-"salary": "$50,000.00-$70,000.00 per year",
+"years": 4,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d",
+"salary": "$100,000.00-$120,000.00 per year",
 "skills": [
-"Python",
-"PyTorch",
-"Machine learning",
-"LLMs / GenAI",
-"Computer vision",
-"Hugging Face",
-"ETL / data pipelines",
-"Google Cloud",
-"Linux",
-"SOC",
-"NIST / ISO 27001",
-"Hardware setup"
-]
-},
-{
-"title": "Growth & Business Development Intern",
-"company": "HESPER",
-"location": "Remote · United States",
-"posted": "2026-12-07",
-"link": "https://www.indeed.com/viewjob?jk=0ed0fe6455f12061",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/growth-business-development-intern-0ed0fe6455f12061",
-"salary": "$100 a month"
-},
-{
-"title": "Remote Software Engineer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-07",
-"link": "https://www.indeed.com/viewjob?jk=da5d330b60f8b81d",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/remote-software-engineer-da5d330b60f8b81d",
-"salary": "$50,000 - $90,000 USD per year",
-"skills": [
-"Google Cloud",
-"Git"
+"Kotlin",
+"Swift",
+"Dart",
+"Flutter",
+"REST APIs",
+"Git",
+"Testing (unit, automated)",
+"Mobile (iOS / Android)"
 ],
-"req": "RED Technologies International is looking for a full-time software engineer who’s comfortable working across the front end and back end. You’ll build user interfaces, write the server-side code that p\nTest Question: A business signs in to its dashboard using a single Firebase Authentication account. From the dashboard, the business creates accounts for its customers. Each customer must be able to s"
+"req": "About the opportunity egridSMART is an emerging technology venture in its formative stages, seeking expressions of interest from experienced and forward-thinking technology professionals who are inter"
 },
 {
 "title": "2027 UK Finance Summer Internship (London (UK), ENG, GB)",
