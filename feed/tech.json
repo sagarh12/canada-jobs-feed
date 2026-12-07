@@ -1,28 +1,100 @@
 {
-"updated": "2026-12-07T04:49:46+00:00",
+"updated": "2026-12-07T04:59:53+00:00",
 "jobs": [
 {
-"title": "Mobile Application Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
+"title": "Architecte de solution infonuagique AWS et sécurité",
+"company": "Liary solutions",
+"location": "Remote, CA",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
+"link": "https://ca.indeed.com/viewjob?jk=5ed1df7f32b97fa6",
 "source": "Indeed",
 "country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d",
-"salary": "$100,000.00-$120,000.00 per year",
+"years": null,
+"apply": "http://ca.indeed.com/job/architecte-de-solution-infonuagique-aws-et-s%C3%A9curit%C3%A9-5ed1df7f32b97fa6",
 "skills": [
-"Kotlin",
-"Swift",
-"Dart",
-"Flutter",
-"REST APIs",
+"TypeScript",
+"PostgreSQL",
+"AWS",
+"Terraform",
+"GitHub Actions",
 "Git",
-"Testing (unit, automated)",
-"Mobile (iOS / Android)"
+"Infrastructure as code",
+"AWS certification",
+"CISSP"
+]
+},
+{
+"title": "Practice Initiatives Coordinator",
+"company": "Osler, Hoskin & Harcourt LLP",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=a30005f075b83cdb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/CAR5001CARS/JobBoard/048eb299-c116-4fad-8152-4015b53361bb/OpportunityDetail?opportunityId=f2e30b5a-310d-450b-9b90-7face89615fd&postingId=74f3d7e1-866e-44ce-8e18-3ed520641986",
+"salary": "$60,000 – 70,000",
+"skills": [
+"LLMs / GenAI",
+"Microsoft 365",
+"System design",
+"Embedded systems"
+]
+},
+{
+"title": "Remote Software Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=da5d330b60f8b81d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/remote-software-engineer-da5d330b60f8b81d",
+"salary": "$50,000 - $90,000 USD per year",
+"skills": [
+"Google Cloud",
+"Git"
 ],
-"req": "About the opportunity egridSMART is an emerging technology venture in its formative stages, seeking expressions of interest from experienced and forward-thinking technology professionals who are inter"
+"req": "RED Technologies International is looking for a full-time software engineer who’s comfortable working across the front end and back end. You’ll build user interfaces, write the server-side code that p\nTest Question: A business signs in to its dashboard using a single Firebase Authentication account. From the dashboard, the business creates accounts for its customers. Each customer must be able to s"
+},
+{
+"title": "Growth & Business Development Intern",
+"company": "HESPER",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=0ed0fe6455f12061",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/growth-business-development-intern-0ed0fe6455f12061",
+"salary": "$100 a month"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb",
+"salary": "$50,000.00-$70,000.00 per year",
+"skills": [
+"Python",
+"PyTorch",
+"Machine learning",
+"LLMs / GenAI",
+"Computer vision",
+"Hugging Face",
+"ETL / data pipelines",
+"Google Cloud",
+"Linux",
+"SOC",
+"NIST / ISO 27001",
+"Hardware setup"
+]
 },
 {
 "title": "Full-Stack Software Developer",
@@ -58,77 +130,27 @@
 "req": "About the opportunity egridSMART is an emerging technology venture in its formative stages, seeking expressions of interest from experienced and forward-thinking technology professionals who are inter\nExperience with responsive web design and mobile-compatible user interfaces.\nExperience with modern frontend frameworks such as React, Angular or Vue.js.\nExperience with browser debugging, frontend performance optimization and client-side validation.\nExperience with ASP.NET Core MVC, Razor Pages or comparable server-side application frameworks.\nExperience developing and integrating RESTful APIs and distributed application services."
 },
 {
-"title": "Data Scientist",
-"company": "",
-"location": "Calgary, AB, CA",
+"title": "Mobile Application Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
+"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb",
-"salary": "$50,000.00-$70,000.00 per year",
+"years": 4,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d",
+"salary": "$100,000.00-$120,000.00 per year",
 "skills": [
-"Python",
-"PyTorch",
-"Machine learning",
-"LLMs / GenAI",
-"Computer vision",
-"Hugging Face",
-"ETL / data pipelines",
-"Google Cloud",
-"Linux",
-"SOC",
-"NIST / ISO 27001",
-"Hardware setup"
-]
-},
-{
-"title": "Growth & Business Development Intern",
-"company": "HESPER",
-"location": "Remote · United States",
-"posted": "2026-12-07",
-"link": "https://www.indeed.com/viewjob?jk=0ed0fe6455f12061",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/growth-business-development-intern-0ed0fe6455f12061",
-"salary": "$100 a month"
-},
-{
-"title": "Remote Software Engineer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-07",
-"link": "https://www.indeed.com/viewjob?jk=da5d330b60f8b81d",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/remote-software-engineer-da5d330b60f8b81d",
-"salary": "$50,000 - $90,000 USD per year",
-"skills": [
-"Google Cloud",
-"Git"
+"Kotlin",
+"Swift",
+"Dart",
+"Flutter",
+"REST APIs",
+"Git",
+"Testing (unit, automated)",
+"Mobile (iOS / Android)"
 ],
-"req": "RED Technologies International is looking for a full-time software engineer who’s comfortable working across the front end and back end. You’ll build user interfaces, write the server-side code that p\nTest Question: A business signs in to its dashboard using a single Firebase Authentication account. From the dashboard, the business creates accounts for its customers. Each customer must be able to s"
-},
-{
-"title": "Practice Initiatives Coordinator",
-"company": "Osler, Hoskin & Harcourt LLP",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=a30005f075b83cdb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://recruiting.ultipro.ca/CAR5001CARS/JobBoard/048eb299-c116-4fad-8152-4015b53361bb/OpportunityDetail?opportunityId=f2e30b5a-310d-450b-9b90-7face89615fd&postingId=74f3d7e1-866e-44ce-8e18-3ed520641986",
-"salary": "$60,000 – 70,000",
-"skills": [
-"LLMs / GenAI",
-"Microsoft 365",
-"System design",
-"Embedded systems"
-]
+"req": "About the opportunity egridSMART is an emerging technology venture in its formative stages, seeking expressions of interest from experienced and forward-thinking technology professionals who are inter"
 },
 {
 "title": "2027 UK Finance Summer Internship (London (UK), ENG, GB)",
@@ -615,6 +637,26 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Site Reliability Engineer | Teleradiology",
+"company": "Harrison.AI",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=0519e4baaa5f9b45",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/Harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a?utm_source=r8BEa1mMLv",
+"salary": "US$240",
+"skills": [
+"Google Cloud",
+"Kubernetes",
+"Monitoring",
+"Incident response",
+"System design"
+],
+"req": "What we’re about -------------------- At Harrison.ai, we’re redefining what’s possible in healthcare. Through our diagnostic AI solutions, we’re building tools that support clinicians to deliver earli\nGenuinely excellent written communication. Most of your colleagues will be in Australia, which means the default is asynchronous and written. You’ll hand incidents across a timezone gap and need the p\nExperience running production in a regulated industry — somewhere audit trails, change control and validated environments were part of the job.\nHealthcare or medical device experience, particularly anywhere touching ISO 13485, IEC 62304 or ISO 14971. What we care about is whether you can move quickly within a quality system instead of treatin\nExperience on a team split across widely separated timezones."
 },
 {
 "title": "Network Engineer, Network Security, Deloitte Global Technology",
@@ -1648,7 +1690,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/cae9OizbFvXWFgQkSnSXMqtiB3pqnJBwcxtUx-_ld9o#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/hykNPVsn39XQlpESvEnH6w-okCKJFDkkHMnn9wcTLm0#.job_boards.Indeed",
 "skills": [
 "Agile / Scrum"
 ],
@@ -1685,7 +1727,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 7,
-"apply": "https://candidateportal.ceipal.com/job-details/cll7PfdMvXVQzQ_G_WekX1Rg3ipCT4VLcncvLsD7ziI#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/LobS7I6k2g1djde2vepCWdIxDcEM2nR9bbFbInw4fk4#.job_boards.Indeed",
 "skills": [
 "LLMs / GenAI",
 "Agile / Scrum",
