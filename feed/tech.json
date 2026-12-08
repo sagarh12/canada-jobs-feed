@@ -1,19 +1,6 @@
 {
-"updated": "2026-12-08T01:09:58+00:00",
+"updated": "2026-12-08T01:19:48+00:00",
 "jobs": [
-{
-"title": "ECE / IT Educator",
-"company": "Kids Town Childcare",
-"location": "Mission, BC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=37c56da93b3726ab",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ece-it-educator-37c56da93b3726ab",
-"salary": "$19.25 per hour",
-"req": "32559 Logan Ave, Mission, BC V3V 1E1 Overview We are seeking passionate and dedicated Early Childhood Educators (ECE) and Infant Toddler Educators (IT) to join our team. The ideal candidates will crea\nUtilize technology to support and enhance children’s learning experiences, as well as to efficiently manage administrative tasks. Qualifications  Experience working with young children in an education"
-},
 {
 "title": "High School Mathematics Tutor",
 "company": "Tutor Sphere Academia",
@@ -29,6 +16,52 @@
 "Statistics"
 ],
 "req": "Job Summary We are seeking a dedicated and knowledgeable Tutor to provide personalized educational support to students of various ages and backgrounds. The ideal candidate will possess a strong unders\nUtilize various learning technologies and resources to enhance the tutoring experience.\nAssist students in understanding complex concepts through clear explanations and practical examples.\nMonitor student progress and adjust teaching strategies accordingly to ensure effective learning outcomes.\nFoster a positive learning environment that encourages student engagement and confidence.\nCollaborate with parents or guardians to discuss student progress and areas for improvement.\nStay updated on educational best practices and curriculum development trends. Qualifications  Proven experience in tutoring or teaching with a strong background in relevant subjects such as Mechanical\nExperience working with children or adults in an educational setting; prior experience in special education or early childhood education is a plus."
+},
+{
+"title": "ECE / IT Educator",
+"company": "Kids Town Childcare",
+"location": "Mission, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=37c56da93b3726ab",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ece-it-educator-37c56da93b3726ab",
+"salary": "$19.25 per hour",
+"req": "32559 Logan Ave, Mission, BC V3V 1E1 Overview We are seeking passionate and dedicated Early Childhood Educators (ECE) and Infant Toddler Educators (IT) to join our team. The ideal candidates will crea\nUtilize technology to support and enhance children’s learning experiences, as well as to efficiently manage administrative tasks. Qualifications  Experience working with young children in an education"
+},
+{
+"title": "Offensive Security Engineer - AMER",
+"company": "ClickHouse",
+"location": "Remote · United States",
+"posted": "2026-12-08T01:17:43.194+00:00",
+"link": "https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6",
+"source": "ClickHouse careers",
+"country": "US",
+"years": 7,
+"salary": "$500",
+"quals": [
+"7+ years of experience in pentesting, red teaming and product security",
+"Experience supporting engineering and product implementation efforts by performing threat assessments, assurance activities, advisory as wel",
+"Hands-on experience conducting offensive security engagements - internal red teaming, penetration testing and adversary simulation - across ",
+"Ability to design adversary scenarios grounded in real threat intelligence (e.g. ransomware operators, supply chain attackers, insider threa"
+],
+"skills": [
+"REST APIs",
+"LLMs / GenAI",
+"AWS",
+"Azure",
+"Google Cloud",
+"Kubernetes",
+"Git",
+"Cybersecurity",
+"Incident response",
+"Vulnerability management",
+"Penetration testing",
+"Threat intelligence",
+"System design"
+],
+"req": "The Security Team is responsible for providing key security capabilities covering application, cloud and enterprise security, incident response, detection and GRC. Our team is looking for an experienc\nPlan and execute internal red team assessments and penetration tests against ClickHouse infrastructure, cloud environments, designing realistic adversary scenarios to test detection, response and cont\nAssess AI/LLM-specific attack surface across ClickHouse's own AI-powered features and internal AI tooling, including prompt injection, model/data exfiltration, and unsafe agentic tool-use patterns\n7+ years of experience in pentesting, red teaming and product security\nExperience supporting engineering and product implementation efforts by performing threat assessments, assurance activities, advisory as well as, in some cases, implementation work across distributed \nHands-on experience conducting offensive security engagements - internal red teaming, penetration testing and adversary simulation - across cloud, network and application environments\nExperience building or adapting agentic and LLM-assisted tooling for offensive security use cases (recon automation, exploit chaining, fuzzing harnesses), with judgment on where AI genuinely speeds up\nStrong knowledge of and experience with one or more cloud service providers (e.g. AWS, GCP, Azure), Kubernetes, Cilium\nExperience implementing and operating engineering security tools and processes (e.g. static / dynamic code analysis, software"
 },
 {
 "title": "Engineering Leader, Agent Kernel",
