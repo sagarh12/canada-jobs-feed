@@ -1,6 +1,42 @@
 {
-"updated": "2026-12-08T16:30:59+00:00",
+"updated": "2026-12-08T16:59:48+00:00",
 "jobs": [
+{
+"title": "AI Solutions Strategist",
+"company": "Ramp",
+"location": "Remote · United States",
+"posted": "2026-12-08T16:53:52.968+00:00",
+"link": "https://jobs.ashbyhq.com/ramp/cbdf2857-1675-4b68-8cb5-2f92a20faa75",
+"source": "Ramp careers",
+"country": "US",
+"years": 4,
+"salary": "$275",
+"quals": [
+"4+ years of relevant experience",
+"Strong customer empathy and the ability to earn trust quickly with senior stakeholders.",
+"Excellent problem framing: you can turn messy workflows into clear systems and priorities.",
+"Comfort operating in ambiguity and iterating quickly while keeping quality high."
+],
+"skills": [
+"SQL",
+"REST APIs",
+"Machine learning",
+"ETL / data pipelines",
+"System design",
+"Embedded systems"
+],
+"req": "The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nThis role is for someone who can listen carefully, structure ambiguity, and turn on-the-ground learnings into scalable solutions. This role required high proactivity and bias to action.\nCommunicate impact and guide executives. Present status, outcomes, and recommendations to customer operators, executives, and internal stakeholders. Quantify impact through time saved, error reduction\n4+ years of relevant experience\nStrong customer empathy and the ability to earn trust quickly with senior stakeholders.\nExperience in solutions, implementation, product strategy, consulting, or technical program management.\nExperience translating finance requirements into system design and configuration (e.g., ERP/accounting, procurement, expense management, payments), including integrations, data mapping, and controls.\nWe collaborate best when we’re close to the work and close to each other. This role is hybrid in New York, with time in-office to partner tightly with product and engineering teams. Importantly, this \nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records."
+},
+{
+"title": "Software Engineer",
+"company": "Coinbase",
+"location": "Remote · United States",
+"posted": "2026-12-08T11:36:22-05:00",
+"link": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+"source": "Coinbase careers",
+"country": "US",
+"years": null
+},
 {
 "title": "CNC Set-up Operator/Programmer (Afternoon Shift)",
 "company": "Hansen Industries Ltd",
@@ -1556,16 +1592,6 @@
 "years": 5
 },
 {
-"title": "Help desk analyst",
-"company": "Department of Social Development",
-"location": "Fredericton, New Brunswick, Canada",
-"posted": "2026-12-08",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881344",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Business Analyst",
 "company": "Quad Infotech",
 "location": "North York, ON, CA (remote)",
@@ -2026,6 +2052,299 @@
 "req": "Position Title: Help Desk Specialist Position Overview: S2Technologies is actively seeking S2Technologies is currently seeking personnel with help desk support experience. As a Client Service Technici\nExperience involving the receipt, installation, configuration, connection, management, maintenance, reconnection, replacement, upgrading, updating, investigation, troubleshooting, repair, verification\nExperience with two or more of the following; desktop computers, laptop computers, tablets, smart-phones, Voice-over-Internet Protocol (VoIP) and analog/digital telephones, printers, scanners, multi-f\nAbility to work with people and varied organizations via email or telephone and calmly extract knowledge of the issue to determine the root cause of the problem. Position Requirements:  Possess at lea"
 },
 {
+"title": "Data Engineer, Guidepoint Labs",
+"company": "Guidepoint",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=c9a87a3448ef1891",
+"source": "Indeed",
+"country": "CA",
+"years": 7,
+"apply": "https://grnh.se/h9k0xf9w2us",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"Airflow",
+"dbt",
+"Databricks",
+"PostgreSQL",
+"BigQuery",
+"SOC",
+"NIST / ISO 27001"
+],
+"req": "About Guidepoint Labs: Frontier models have already absorbed most of the public internet and generalist tasks, but they still lack the tacit judgment of experts who do complex professional work for a \nBuild one view of the expert. Create a single expert identity across systems, , quality scores and earnings in one place.\nClose the loop on payments. Reconcile accepted work against expert payouts so every dollar out maps to a unit of work that passed QA. Partner with central ops on payout accuracy and audit trails.\nMedia types. Projects can be text, image, audio or video. The delivery pipeline bullet only implies text. What you have:  5-7+ years in data engineering, with a record of owning production pipelines e\nBachelor's Degree in Computer Science, Engineering or related field.\nHands-on experience with a modern data stack: a cloud warehouse (Databricks, BigQuery, Redshift or Postgres at scale), orchestration (Airflow, Dagster or similar) and transformation (dbt or similar).\nExperience integrating internal and third-party systems through APIs, webhooks and event streams, including messy sources with no clean schema.\nYou see a broken handoff and fix it without waiting for a ticket. Nice to have:  Experience at a human data, data labeling or AI training data company, or a marketplace with a large contractor workfor\nExperience with payments data, contractor payouts or financial reconciliation  Experience with security and compliance frameworks such as SOC 2 or HIPAA."
+},
+{
+"title": "VIE - Financial Analyst",
+"company": "ALSTOM",
+"location": "Thunder Bay, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=ee1323d0519dcf42",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobsearch.alstom.com/job/Thunder-Bay-VIE-Financial-Analyst-ON/1464357533/",
+"skills": [
+"Excel"
+],
+"req": "Req ID: 533640 At Alstom, we understand transport networks and what moves people. From high-speed trains, metros, monorails, and trams, to turnkey systems, services, infrastructure, signalling and dig"
+},
+{
+"title": "Project Cost Controller",
+"company": "Nutrien",
+"location": "Rocanville, SK, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=a49755c7c95562d2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career17.sapsf.com/career?company=nutrien&career_ns=job_listing&career_job_req_id=35641&lang=en_US&jobPipeline=Indeed",
+"skills": [
+"Excel",
+"Oracle",
+"Jira"
+]
+},
+{
+"title": "Financial Planning & Analysis (FP&A) Analyst",
+"company": "RHI Magnesita",
+"location": "Brantford, ON, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=6a46c3533b04366e",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://career.successfactors.eu/career?company=rhimagnesi&career_ns=job_listing&career_job_req_id=15764&lang=en_US&jobPipeline=Indeed",
+"salary": "$90,000– 120,000 CAD",
+"skills": [
+"Power BI",
+"Excel",
+"SAP"
+],
+"req": "Provide financial guidance, analytical expertise, and decision support for strategic initiatives and operational activities.\nDevelop executive-level presentations and communicate financial results, forecasts, and business insights to senior leadership.\nPerform ad hoc financial analyses and support special projects, strategic initiatives, and executive requests as needed. Qualifications  Bachelor's degree in Finance, Accounting, Economics, Business A\nMinimum of 5 years of progressive experience in Financial Planning & Analysis (FP&A), Corporate Finance, Commercial Finance, or a related business partnering role.\nProven expertise in budgeting, forecasting, financial modeling, management reporting, variance analysis, and performance management.\nExperience working with ERP systems, preferably SAP S/4HANA.\nExcellent analytical, problem-solving, communication, and presentation skills, with experience presenting financial results and recommendations to senior leadership.\nExperience supporting manufacturing, industrial, steel, mining, or similar sectors is considered a strong asset. About RHI Magnesita RHI Magnesita is the leading global supplier of high-grade refracto"
+},
+{
+"title": "Front Desk Receptionist",
+"company": "MR.LUBE + TIRES",
+"location": "Squamish, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=e8c95d9b6216ad7e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-receptionist-e8c95d9b6216ad7e",
+"salary": "$21.00-$24.00 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "PeopleSoft HRMS Functional Consultant",
+"company": "SSI",
+"location": "Remote, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=93378de74faaea19",
+"source": "Indeed",
+"country": "CA",
+"years": 8,
+"apply": "http://ca.indeed.com/job/peoplesoft-hrms-functional-consultant-93378de74faaea19",
+"salary": "$60.00-$65.00 per hour",
+"skills": [
+"SQL",
+"Help desk / troubleshooting",
+"Agile / Scrum"
+],
+"req": "1. Job Summary We are looking for an experienced PeopleSoft HRMS Functional Consultant with strong expertise in PeopleSoft HCM modules. The candidate will be responsible for requirement gathering, fun\nStrong hands-on PeopleSoft HRMS functional experience.\nExperience in implementation, rollout, upgrade, or production support.\nExperience in requirement gathering, functional documentation, and testing.\nExcellent communication and stakeholder management skills. 6. Preferred Skills  PeopleSoft HCM implementation experience.\nExperience in PeopleSoft 9.2 upgrades.\nExperience with interfaces and third-party HR applications."
+},
+{
+"title": "Workday HRIS Analyst",
+"company": "LKQ Corporation",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=0a1fa301def5781b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://lkqcorp.wd5.myworkdayjobs.com/ExternalCareerSite-LKQ/job/HMON-Home-Ontario-Canada/Workday-Operations-Analyst_R73920",
+"salary": "$90,200 CAD",
+"skills": [
+"Excel",
+"Networking (TCP/IP, DNS)",
+"Help desk / troubleshooting"
+],
+"req": "Results are defined; sets personal own goals and determines how to achieve results with few or no guidelines to follow; supervisor/manager provides broad guidance and overall direction. Essential Phys\nThe employee must occasionally lift and/or move up to 25 pounds.\nTravel may be required periodically, including overnight stays (contingent on position requirements). Benefits:  Health/Dental/Vision Insurance  Paid Time Off  401k with Generous Company Match  Compan"
+},
+{
+"title": "Access Control Technician (Installation & Programming)",
+"company": "Trackcess",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=882e4c503f046cbd",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/access-control-technician-installation-programming-882e4c503f046cbd",
+"salary": "$30 - $37 per hour",
+"skills": [
+"Help desk / troubleshooting",
+"Hardware setup"
+]
+},
+{
+"title": "Business Analyst-Fraud",
+"company": "NTT DATA",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=f903887b50caaa21",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=vtjdnw5v1z1v2psgylbu76nbkkhb0y080epfxtsjq71b065808wxj6cim4ud5upr&SearchString=&StatesString=&source=indeed.com&id=33716146&compid=1,",
+"salary": "$60 - $70 USD per hour",
+"skills": [
+"Agile / Scrum"
+],
+"req": "At NTT DATA, we know that with the right people on board, anything is possible. The quality, integrity, and commitment of our employees have been key factors in our company's growth and market presenc"
+},
+{
+"title": "Data Analyst",
+"company": "REDIANT",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=72cb61fec9724843",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-72cb61fec9724843",
+"salary": "$85,600 - $114,900 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Bash/Shell",
+"VBA",
+"ETL / data pipelines",
+"Power BI",
+"Tableau",
+"Looker",
+"Excel",
+"Data visualization",
+"SQL Server",
+"Oracle",
+"Linux",
+"Agile / Scrum",
+"SDLC"
+],
+"req": "Collaborate on database design, linked data, and software development lifecycle (SDLC) analysis within Agile projects; use project management and documentation tools such as Visio as needed. Qualifica\nExperience with data analytics tools, data visualization, dashboard development, reporting and dashboarding tools, and business intelligence."
+},
+{
+"title": "Data Engineer (Azure Data Factory)",
+"company": "USA Infotech",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=b87f8b797bbdae1b",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ab83711-e8b5-47a4-baef-a41c4880bed6&ccId=19000101_000001&jobId=98161&source=IN&lang=en_US",
+"skills": [
+"SQL",
+"REST APIs",
+"ETL / data pipelines",
+"SQL Server",
+"Azure",
+"Git",
+"SDLC"
+],
+"req": "We believe that great work starts with great people-and we ARE doing great work, so we need more great people! Come join a mission-driven team, building systems that support Americans by improving our\nFlexibility in schedule based on business need. While night and weekend work is generally not required, critical deliverables must go out on time Required minimum qualifications:  Bachelor's degree OR\n7 additional years of relevant experience  Must be a US Citizen Candidates that do not meet the required qualifications will not be considered."
+},
+{
+"title": "Junior Data Analyst",
+"company": "GuruSchools",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=03158dfac36f4e61",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://guruschools.oorwin.ai/#/careers/index.html/job/details/c515feb26bfc5cbb33b8d8d2c4f46f5c90a2dab9?source=indeed&postedby=11",
+"salary": "$80 - $85 USD per hour",
+"skills": [
+"Python",
+"SQL",
+"Pandas",
+"NumPy",
+"Power BI",
+"Tableau",
+"Excel",
+"Statistics",
+"Data visualization",
+"Agile / Scrum"
+],
+"req": "Job Description - Junior Data Analyst ========================================== Position: Junior Data Analyst Location: New Johnsonville, TN Experience: 0-2 Years Employment Type: Full-Time Work Mode\nRole Overview We are seeking motivated recent graduates and entry-level professionals with 0-2 years of experience to join our Data Analytics team. Candidates should have an interest in data analysis,\nRequired Skills and Qualifications  Bachelor//'s degree in Computer Science, Information Technology, Mathematics, Statistics, Engineering, or a related field preferred.\nHands-on experience with real-world data analytics projects.\nPractical experience in generating business insights through data.\nMentorship from experienced Data Analysts and technical professionals."
+},
+{
+"title": "Enterprise Account Executive",
+"company": "Rundoo",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=1519caca0a4c074b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/rundoo/e080a394-d05c-4bf7-b8bc-8c31a9a6845d?utm_source=Vk6Gq1QYa3",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Hardware setup"
+],
+"req": "Create qualified enterprise pipeline through outbound, referrals, buying groups, partner channels, and executive engagement — not just manage inbound interest.\nRun disciplined sales cycles from first engagement through close, using rigorous discovery, qualification, stakeholder mapping, close planning, and mutual action plans / JEPs.\nBuild executive alignment around measurable business impact, rollout risk, and the operational change required to successfully move to Rundoo.\nHelp define objective enterprise qualification standards, routing rules, account ownership boundaries, escalation paths, and list hygiene between Enterprise and Territory.\nCreate repeatable enterprise sales artifacts such as account plans, JEPs, discovery templates, qualification standards, and playbooks.\nBring strong enterprise sales process discipline, including discovery, qualification, stakeholder mapping, account planning, mutual action plans, and close planning.\nStrong discovery, qualification, stakeholder mapping, and close-planning skills.\nExperience multi-threading across executives, operators, finance, IT, procurement, and implementation stakeholders.\nHigh ownership and willingness to help build the enterprise motion from scratch. Bonus Points ================  Experience selling vertical SaaS, ERP, POS, payments, or implementation-heavy software.\nExperience selling to multi-location operators or similarly complex customers.\nExperience selling into building materials, distribution, retail, restau"
+},
+{
+"title": "Research Associate (Mid) – Running Protein Generation and AI Pipeline Dev.",
+"company": "",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=ad8a71e8c5e74800",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.glowinthecloud.com/kisoji-biotechnology/20261127001?l=fr&source=Indeed",
+"skills": [
+"Python",
+"Bash/Shell",
+"Vue",
+"Pandas",
+"NumPy",
+"PyTorch",
+"Docker",
+"Git",
+"Linux",
+"Agile / Scrum"
+],
+"req": "Vous souhaitez contribuer à des innovations scientifiques porteuses de sens au sein d’une entreprise de biotechnologie en pleine croissance? Kisoji Biotech pourrait avoir l’opportunité qu’il vous faut"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "ADECCO",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881374",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Thermon",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881352",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -2203,6 +2522,16 @@
 "source": "Deloitte careers",
 "country": "CA",
 "years": 2
+},
+{
+"title": "Software Engineer (Mid-Level)",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-08T00:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Software-Engineer-%28Mid-Level%29-ON-M5H-0A9/1456819600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "GTM Engineer",
@@ -9009,7 +9338,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/fETgNRPlXc6VF5bzLMJG2bMXVIlLmfB3DYBf47xtpuw#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/cg7iZacoIs1usnIcjIKFNh8f5WiCR4lYHmENn8RJ1-8#.job_boards.Indeed",
 "skills": [
 "Python",
 "Java",
@@ -10469,6 +10798,260 @@
 "years": null
 },
 {
+"title": "L3 SOC Analyst - Calgary",
+"company": "Integrity360",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4453592265",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Firewall Engineer",
+"company": "LanceSoft, Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4495330755",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Developer II",
+"company": "Konica Minolta Business Solutions",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=54d8b17912c53ac8",
+"source": "Indeed",
+"country": "CA",
+"years": 8,
+"apply": "https://careers.konicaminoltaus.com/jobs/15391/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"SQL",
+"Bash/Shell",
+"PowerShell",
+"REST APIs",
+"gRPC",
+"Azure",
+"Docker",
+"Kubernetes",
+"CI/CD",
+"Microservices",
+"Agile / Scrum",
+"Object-oriented programming"
+],
+"req": "Writes documentation for implementation and operational use  Participates in the agile development process  Upholds a strong ethic for systems management that leverages a holistic approach that consid\nBS in Computer Science or equivalent experience  Experience developing and maintaining applications which leverage both modern, object-oriented back-end frameworks and single-page front-end frameworks"
+},
+{
+"title": "AI Developer",
+"company": "CAA Club Group",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496489242",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Lab Engineer – Intermediate",
+"company": "Global Connect Technologies",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496494236",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst II - Treasury Management",
+"company": "First Citizens Bank",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=8e857fbd78fcfcc5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.firstcitizens.com/jobs/40815/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$67,000 - $116,480 USD per year",
+"skills": [
+"Power BI",
+"Tableau"
+],
+"req": "Overview: This is remote role that may be hired in NC, SC, VA, CA, or AZ, The Business Analyst II - Treasury Management performs advanced data analysis to identify factors that affect business profita\nReporting - Produces reports based on data analysis, industry trends, and process capabilities. Conveys patterns, problems, and areas of improvement. Position Specific Skills: Analytical Skills-Data P\nExperience with data query, ad-hoc reporting, building dashboards, and leading projects."
+},
+{
+"title": "Data Analyst I (ERIB)",
+"company": "Goldbelt",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=7ded770809f541f6",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://talent.goldbelt.com/jobs/22853/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$80,000 - $90,000 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Spark",
+"Databricks",
+"Excel",
+"Statistics",
+"Microsoft 365"
+],
+"req": "Overview: Goldbelt Professional Services specializes in providing expert resources for Public Health missions including scientific, technical, and administrative support from junior staff to high-leve\nCommunicate with internal and external project leaders and partners.\nParticipate during CDC response activities and training exercises under direction of the DHQP Team Lead; duties include staffing the EOC desk to help support CDC's mission. Qualifications: Necessary S\nHighly organized with great attention to detail. Minimum Qualifications: 1–2 years of relevant work experience in a relevant public health or quantitative field.\nPrevious experience working with the government procedures and guidelines.\nAbility to obtain and maintain CDC Public Trust Clearance. Preferred Qualifications: Master’s degree in Statistics, Data Science, Public Health, or related field.\n3 – 5 years of experience providing public health data analysis and manipulating, cleaning, and reporting data using a variety of statistical functions."
+},
+{
+"title": "Functional Business Analyst (Journeyman)",
+"company": "ITC Federal",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=f77ad7fd7132de7a",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers-itcfederal.icims.com/jobs/1809/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$140,000 - $170,000 USD per year",
+"skills": [
+"Azure",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Overview: JOB TITLE: Functional Business Analyst GOVERNMENT AGENCY: U.S. Marshals Service (USMS)POSITION INFORMATION: Full-Time Position; Government contractor supporting a federal clientLOCATION: 100\nGrow on a leading platform. Pega experience is a plus, not a requirement. If you’re coming from a similar SaaS platform, you’ll build Pega knowledge on a live implementation.\nA small company where you’re visible. You’ll work directly with client stakeholders, including senior leaders — and your recommendations get acted on. Responsibilities: RESPONSIBILITIES: Requirements \nTesting, Validation & Collaboration  + Develop and execute test scenarios and test cases. + Support solution validation activities throughout the project lifecycle. + Collaborate across project teams \nExperience documenting business and functional requirements.\nExperience supporting testing and validation activities.\nAbility to effectively engage with client stakeholders, including senior leaders.\nStrong written and verbal communication skills. PREFERRED: Experience working on Pega projects (or similar SaaS platforms).\nExperience working in Agile delivery environments.\nExperience supporting federal government software programs. SECURITY CLEARANCE REQUIREMENTS: Selected candidate must obtain a U.S. Marshals Service (USMS) clearance, which typically takes 4–6 weeks to\nU.S. Citizenship is required due to the nature of this government contract. WORK ENVIRONMENT AND PHYSICAL DEMANDS: This is a 100% remote position."
+},
+{
+"title": "Structural Analyst - Water/Wastewater",
+"company": "Kimley-Horn",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=f69f83e381906c47",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.kimley-horn.com/jobs/31648/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"req": "Overview: Kimley-Horn's Fort Worth, Texas (TX) office is looking for Engineering graduates to join their Structural Water/Wastewater team in 2027! This is not a remote position. Responsibilities:  You\nFinancial Wellness: Student loan matching in our 401(k), and performance-based bonuses.\nProfessional Development: Tuition reimbursement and extensive internal training programs."
+},
+{
+"title": "Customer Assistance Agent (Remote)",
+"company": "Morley",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=4c240eb176a08397",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://careers.morleycompanies.com/jobs/7184/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "About the Role: Location: Remote – Michigan residents Work from home in a remote, structured contact center role supporting a major commercial vehicle manufacturer. You’ll act as a liaison between veh\nMultiple channels: Phone is the primary channel, with chat, email and other communications used as needed. People who tend to do well in this role stay steady, patient and emotionally regulated over t"
+},
+{
+"title": "Remote Automotive Customer Service Agent (Dealer Assistance)",
+"company": "Morley",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=a0de0be0eed9ab67",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.morleycompanies.com/jobs/7217/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$13 per hour",
+"skills": [
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Specialist, Claims Operations - Archimedes",
+"company": "Navitus Health Solutions / Lumicera Health Services",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=53a9ca8229ec7d33",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://careers-navitus.icims.com/jobs/7384/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"SQL",
+"IAM",
+"Ticketing (ServiceNow, Jira)",
+"Jira"
+],
+"req": "Company: Archimedes About Us: Archimedes - Transforming the Specialty Drug Benefit - Archimedes is the industry leader in specialty drug management solutions. Founded with the goal of transforming the\nReview daily claim reject, quality assurance, and other operational reports; research identified exceptions; complete approved corrective actions; and escalate patterns, high-impact issues, or unresol\nResearch routine claim processing questions and escalations received from Member Services, Account Management, pharmacies, or internal teams using claim history, member and plan information, system re\nSupport client readiness and operational change activities by completing assigned testing, reviewing operational impacts, updating procedures, and confirming required documentation is available before\nCommunicate clearly with internal partners regarding ticket status, required information, resolution steps, and escalations while maintaining appropriate ownership through closure.\nOther duties as assigned. Qualifications: What our team expects from you? High school diploma or GED required. Associate’s degree in business, healthcare administration, information systems, or a rela\n1+ year of experience in claims processing, healthcare operations, pharmacy benefit management, customer service operations, or a related transaction-processing environment preferred.\nExperience researching and resolving work items through a ticketing or case management system preferred.\nAbility to follow documen"
+},
+{
+"title": "Junior Data Analyst",
+"company": "Kids Help Phone",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4495970949",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Community Investment Coordinator",
+"company": "Regional Municipality of Wood Buffalo",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4498600303",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate, Client Delivery (Fund Administration)",
+"company": "MUFG Investor Services",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4498455880",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Transportation Planning EIT",
+"company": "WSP in Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4498497307",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Associate / Entry level (QA)(IT Domain)",
+"company": "Yochana",
+"location": "",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496480525",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coop Student",
+"company": "TricorBraun",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499281354",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Calibration & Maintenance Technician",
+"company": "Gastops",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4483069554",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "AI Incubation & Platform Specialist",
 "company": "Snowflake",
 "location": "Remote · United States",
@@ -11092,7 +11675,7 @@
 "Jira",
 "Azure certification"
 ],
-"req": "What You'll Do  Own the Microsoft 365 tenant — Exchange Online, Teams, SharePoint, OneDrive, licensing, retention, and security and compliance settings  Administer Azure and Entra ID — identity and ac\nThe KEV Way – At KEV, you’ll never feel stuck in the status quo. You’ll be part of a team that’s constantly questioning, improving, and innovating—always with one guiding focus: How does this help our\nCelebrate Community and Culture – At KEV, we connect, recognize, and celebrate our people. Hear directly from customers in our Voice of Customer Series, stay aligned with Townhalls, and be inspired by"
+"req": "What You'll Do  Own the Microsoft 365 tenant — Exchange Online, Teams, SharePoint, OneDrive, licensing, retention, and security and compliance settings  Administer Azure and Entra ID — identity and ac\nThe KEV Way – At KEV, you’ll never feel stuck in the status quo. You’ll be part of a team that’s constantly questioning, improving, and innovating—always with one guiding focus: How does this help our"
 },
 {
 "title": "Quality Assurance",
@@ -12414,6 +12997,36 @@
 "posted": "2026-12-06",
 "link": "https://www.linkedin.com/jobs/view/4473434329",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data engineer",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873750",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873763",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Gestalt Communications",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881101",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
