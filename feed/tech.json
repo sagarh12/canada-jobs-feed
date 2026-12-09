@@ -1,6 +1,43 @@
 {
-"updated": "2026-12-09T21:39:46+00:00",
+"updated": "2026-12-09T21:49:49+00:00",
 "jobs": [
+{
+"title": "Research Engineer, Notion Labs",
+"company": "Notion",
+"location": "Remote · United States",
+"posted": "2026-12-09T21:42:33.618+00:00",
+"link": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da",
+"source": "Notion careers",
+"country": "US",
+"years": null,
+"salary": "$214,000 - $300,000 per year",
+"skills": [
+"Python",
+"Machine learning",
+"Statistics"
+],
+"req": "Hands-on experience training or fine-tuning machine learning models and a working understanding of training and evaluation infrastructure.\nExperience in one or more of the following areas is especially valuable:\nModel architectures such as mixture-of-experts (MoE), or low-level computational performance optimization (e.g., GPU/CUDA).\nYou don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their wor\nWe hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and do\nNotion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbi"
+},
+{
+"title": "RTL Design Engineer – Interconnect & Network Datapath",
+"company": "OpenAI",
+"location": "Remote · United States",
+"posted": "2026-12-09T21:41:29.996+00:00",
+"link": "https://jobs.ashbyhq.com/openai/6cf91ff5-a811-435c-bf93-f3d958896599",
+"source": "OpenAI careers",
+"country": "US",
+"years": null,
+"skills": [
+"Verilog/VHDL",
+"Networking (TCP/IP, DNS)",
+"SOC",
+"Hardware setup",
+"VMware / virtualization",
+"System design",
+"Embedded systems"
+],
+"req": "We are looking for a highly experienced, hands-on RTL engineer with deep packet-networking and interconnect expertise to own critical on- and off-chip communication components for our custom AI accele\nThis is a senior engineering role with broad technical ownership and substantial direct RTL work. You will drive designs from requirements and performance analysis through microarchitecture, SystemVer\nExtensive industry experience with recent, hands-on ownership of complex networking, packet-processing, or packet-switched interconnect RTL.\nDemonstrated networking expertise in one or more of the following: Ethernet switching, NIC/SmartNIC/DPU datapaths, network accelerators, RDMA/RoCE, InfiniBand, traffic management, or custom scale-up/s\nDeep expertise in Verilog/SystemVerilog and the development of clean, parameterized, production-quality RTL.\nExperience designing queues, arbiters, schedulers, buffers, routing logic, virtual channels, credit-based flow control, congestion management, quality of service, ordering, or deadlock-avoidance mecha\nExperience with relevant on-chip, chip-to-chip, or host interfaces such as AXI, CHI, CXL, PCIe, or Ethernet, alongside deeper networking or packet-datapath expertise.\nExperience designing custom networking protocols, protocol extensions, or hardware datapaths for large-scale RDMA/RoCE, HPC, or AI systems.\nExperience collaborating with architecture, verification, physical design, firmware, performance, and post-silicon teams to deliver complex"
+},
 {
 "title": "Software Development Engineer 3",
 "company": "Twilio",
@@ -3647,6 +3684,340 @@
 "years": null
 },
 {
+"title": "Compliance Component Engineer",
+"company": "Ciena",
+"location": "Remote-Canada",
+"posted": "2026-12-09",
+"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Canada/Compliance-Component-Engineer_R032227",
+"source": "Ciena careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "McKesson",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=89921c23a95c8925",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://careers.mckesson.com/en/job/mississauga/software-developer/733/104396972288",
+"salary": "$81,500 - $108,600",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"TypeScript",
+"React",
+"GraphQL",
+"REST APIs",
+"LLMs / GenAI",
+"RAG",
+"Vector databases",
+"Azure",
+"Docker",
+"Kubernetes",
+"CI/CD",
+"Microservices",
+"Infrastructure as code",
+"Monitoring",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Basic Requirements  4+ years of professional software engineering experience with Full Stack developing enterprise-scale applications.\nExperience with at least one modern programming language such as Java, Python, JavaScript, or TypeScript.\nHands-on experience building APIs, microservices, or distributed application integrations.\nExperience with CI/CD pipelines, version control, automated testing, and Agile software delivery.\nExperience with cloud platforms or containerized environments such as Azure, Kubernetes, Docker, or similar technologies.\nExperience applying secure software development practices in a production environment.\nPreferred Skills/Experience  Experience developing AI applications using LLMs, RAG, embeddings, vector databases, prompt orchestration, or model integration patterns.\nExperience with event-driven systems, messaging, streaming platforms, or asynchronous architecture.\nFull-stack development experience with React, REST/GraphQL APIs, Java/Python back ends, and API-first delivery.\nExperience working in regulated, healthcare, financial, or enterprise technology environments.\nOccasional travel may be required for team meetings, planning sessions, or business priorities."
+},
+{
+"title": "Business Analyst (Product & Discovery)",
+"company": "Pakfactory",
+"location": "Markham, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=dcf16f1ab155dfb4",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://pakfac.bamboohr.com/careers/35?source=indeed&src=indeed&postedDate=2026-12-09",
+"salary": "$65,000 – $85,000 per year",
+"skills": [
+"REST APIs",
+"System design"
+],
+"req": "Measure Outcomes: Define success metrics for every initiative and validate that delivered solutions actually solve the original problem. Who You Are  3+ years of experience as a Business Analyst, Busi\nAbility to push back: Comfortable saying \"not yet\" or proposing simpler alternatives to senior stakeholders using logic, data, and clear trade-offs.\nClear, concise communicator: Skilled at distilling complex discussions into crisp documentation, diagrams, and actionable specs. Why PakFactory  Join us as we evolve from a proven custom packaging par\nWork alongside passionate problem-solvers across design, sales, operations, and technology who take pride in delivering exceptional work. Benefits & Work Conditions  Extended Health, Dental, and Visio"
+},
+{
+"title": "Telecom Expense Analyst",
+"company": "McKesson",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=c50453877261db84",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.mckesson.com/en/job/mississauga/telecom-expense-analyst/733/104388111232",
+"salary": "$81,500 - $108,600",
+"skills": [
+"SQL",
+"PowerShell",
+"REST APIs",
+"Power BI",
+"Excel",
+"AWS",
+"Azure",
+"Networking (TCP/IP, DNS)",
+"Ticketing (ServiceNow, Jira)",
+"SAP"
+],
+"req": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible \nSupport enterprise telecom services including MPLS, SD-WAN, Internet circuits, VoIP, SIP trunking, and wireless services.\nDrive process improvements through automation using Power Automate, APIs, PowerShell, and related workflow technologies. Basic Requirements ======================  3-5 years of experience in telecommu\nExperience managing telecom invoices, billing reconciliation, carrier billing disputes, or telecom expense management platforms.\nExperience supporting telecom services including VoIP, SIP trunking, MPLS, SD-WAN, Internet circuits, or wireless services.\nExperience creating reports, dashboards, or financial analyses using Power BI, SQL, Excel, or similar tools.\nExperience managing vendor relationships, carrier contracts, or service-level agreements (SLAs).\nExperience maintaining telecom inventories, circuit records, or telecom asset management systems.\nBachelor's degree in Information Technology, Telecommunications, Business, Finance, or a related field, or equivalent combination of education and experience. Preferred Skills/Experience =============\nExperience with spend analytics, forecasting, cost modeling, and budget management.\nExperience integrating telecom platforms through APIs and workflow automation solutions.\nExperience supporting Microsoft Teams Voice, "
+},
+{
+"title": "Service Desk Administrator 1",
+"company": "Convergence Networks",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=a0d11580ba212e0f",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-administrator-1-a0d11580ba212e0f",
+"salary": "$16.65-$22.50 per hour",
+"skills": [
+"Unity",
+"Azure",
+"IAM",
+"Firewalls",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Mobile (iOS / Android)"
+],
+"req": "SERVICE DESK ADMINISTRATOR - LEVEL 1 MANAGED SERVICES | TECHNICAL SUPPORT Winnipeg, Manitoba, Canada Convergence Networks is one of North America’s leading managed service and managed security provide\nFamiliarity with Active Directory and MS 365 Portal  Understanding of networking  Familiarity with Group Policy  Technical prowess  Documenting  Familiarity with a ticketing and RMM system  Familiarit\nExperience using a triaging or priority system to gauge client issues and impact.\nApple OSX and iOS experience.\nSelf-starter with a positive attitude. WHAT QUALIFICATIONS DO I NEED TO HAVE?\nHigh school diploma or equivalent.\n2+ years of relevant experience which may include Service Desk Support Specialist, Help Desk Technician, Help Desk Analyst, or Tier 2 (or similar) in a tiered environment.\nPrevious experience providing both onsite and remote/phone support in a fast paced, high volume environment. WHAT QUALIFICATIONS WOULD REALLY HELP SET ME APART FROM OTHER APPLICANTS?\nAssociate’s degree/College diploma or higher in Information Technology.\nExperience with ConnectWise, Kaseya, or other similar MSP tools and software.\nKnowledge and experience working with Microsoft Office 365, Microsoft Azure and other Cloud service offerings. WHAT IS THE WORK ENVIRONMENT LIKE?"
+},
+{
+"title": "Customer Service Specialist (12 month contract)",
+"company": "Future Transfer Co. Inc.",
+"location": "Regina, SK, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=e3f6d17349ef6fc2",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/customer-service-specialist-12-month-contract-e3f6d17349ef6fc2",
+"salary": "$23.00-$24.00 per hour",
+"skills": [
+"Excel"
+]
+},
+{
+"title": "IP/Routing Specialist",
+"company": "telMAX Inc.",
+"location": "Markham, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=e9123c76032b3953",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1036e8b8-54d5-4483-a474-294291879890&ccId=19000101_000001&jobId=958928&source=IN&lang=en_CA",
+"skills": [
+"Python",
+"Bash/Shell",
+"Spark",
+"Git",
+"Networking (TCP/IP, DNS)",
+"Windows",
+"Microsoft 365",
+"CCNA"
+],
+"req": "IP/ROUTING SPECIALIST About telMAX Inc. Based in York Region, telMAX is a private equity-backed all fibre digital infrastructure platform that provides a 21st century alternative to traditional teleco\nInternet Exchange & CDN Coordination: Coordinate with Internet exchanges, CDNs and content partners to enhance how traffic reaches our customers, and support new peering as it comes online.\nCollegial Expertise: Shares knowledge patiently and constructively, never abrasively.\nWilling to Learn: Picks up new tools and our environment quickly, and asks before taking risks with production. Experience & Technical Expertise Working experience with eBGP, routing policy and filter\nExperience with IPAM tooling or disciplined address management, and with NetFlow or IPFIX analysis.\nJunos experience an asset, as is familiarity with Internet exchanges, CDNs and capacity planning. Able to work hybrid, with occasional on-site attendance. Education Diploma or degree in Networking, Co"
+},
+{
+"title": "Medical Economics Analyst II",
+"company": "Trillium Health Resources",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=3b43429b2025269b",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=596139&source=IN&lang=en_US",
+"salary": "$67,524 - $85,222 USD per year",
+"quals": [
+"Must reside within North Carolina.",
+"Must be able to travel within catchment as required."
+],
+"skills": [
+"SQL",
+"Excel"
+],
+"req": "Work-from-home options available for most positions  Health Insurance with no premium for employee coverage  Flexible Spending Accounts  24 days of Paid Time Off (PTO) plus 12 paid holidays in your fi\nMust have a valid driver’s license.\nMust reside within North Carolina.\nMust be able to travel within catchment as required.\nMust be legally authorized to work in the United States without requiring sponsorship for employment now or in the future (ex: OPT F-1, J-1). Preferred: Two (2) years or more experience in Managed Car"
+},
+{
+"title": "QA/QC Traffic Data Analyst",
+"company": "Rekor Systems, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=22b6a49c86a54dd4",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86e68749-0311-4187-875b-9884bbc57a8d&ccId=19000101_000001&jobId=668683&source=IN&lang=en_US",
+"salary": "$50,000 - $65,000 USD per year",
+"skills": [
+"Machine learning",
+"Excel"
+],
+"req": "Intelligence Driven Innovation. Rekor Systems, Inc., (Rekor ai) (NASDAQ: REKR) is a trusted global authority on intelligent infrastructure providing innovative solutions that drive the world to be saf\nDocumented, repeatable accuracy-check process, with results reported to clients each cycle. Ideal Profile: A highly energetic and customer focused individual who is knowledgeable about and/or interest"
+},
+{
+"title": "Network Operations Center - Systems Administrator",
+"company": "Tigunia",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=3e213c4b4bca592a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f1d073a1-96b7-4a17-b1a6-01431b164346&ccId=9201117111811_2&jobId=647855&source=IN&lang=en_US",
+"skills": [
+"SQL Server",
+"Help desk / troubleshooting",
+"Azure certification"
+],
+"req": "Cognizant of “the why”; this means thinking deeply about the impacts of what you are doing. “Its always been that way” is not in our playbook, you’re encouraged to question decisions and provide feedb\nComfortable with unknown; dropping into the deep end, with little guidance, especially when others have not already explored the issue, tool, product, or solution. The thought process for unpacking th\nMaintain and upgrade internal and client systems.\nInternal and client network and systems diagnostics.\nMust work some holidays and have the flexibility to work extra shifts as required by management."
+},
+{
+"title": "Business Systems Analyst",
+"company": "Peraton",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=5e92eeba2f51b67f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.careers.peraton.com/jobs/business-systems-analyst-undefined-undefined-182228-jobs--information-technology--",
+"salary": "$66,000 - $106,000 USD per year",
+"skills": [
+"Agile / Scrum",
+"Jira",
+"SDLC"
+],
+"req": "About The Role The Peraton Health, State and Local Sector is seeking an experienced Business Systems Analyst. The ideal candidate will be a critical link between our business operations and IT departm\nQualifications Basic Qualifications  Requires 5 years of experience with BS/BA, 3 years with a MS/MA or a High School diploma with 9 years of experience.\nExperience: Proven professional experience working as a Business Systems Analyst or in a closely related software development/systems analysis role.\nTesting & QA: Experience assisting with system testing, validating new features, or collaborating with teams to ensure deliverables meet defined functional requirements.\nMethodologies: Solid understanding of software development lifecycles, with experience working in Agile, Scrum, or Waterfall environments.\nMust be a US Citizen and have the ability to obtain a Public Trust. Preferred Qualifications  Tooling: Direct hands-on experience using requirements gathering, tracking, and collaboration tools such a\nExperience with Medicare Part A, Medicare Part B, DME or Medicare Common Working File (CWF) specific processing systems preferred."
+},
+{
+"title": ".NET Full Stack Developer",
+"company": "Kingston Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=866e44aabecc225c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/net-full-stack-developer-866e44aabecc225c",
+"salary": "$55 - $67 USD per hour",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"C++",
+"C",
+"Ruby",
+"SQL",
+"VBA",
+"React",
+".NET",
+"Ruby on Rails",
+"REST APIs",
+"MySQL",
+"AWS",
+"Azure",
+"CI/CD",
+"Git",
+"Linux",
+"Microservices",
+"Agile / Scrum",
+"System design"
+],
+"req": "Create responsive user experiences with JavaScript and JavaScript frameworks, including React; collaborate on Express-based services where appropriate.\nCollaborate through Agile software development, from requirements and system design through implementation and support. Your impact: dependable applications help users complete their work efficiently \nProficiency in C and.NET, plus SQL; MySQL experience is useful. Familiarity with AWS or Azure and cloud-based IT infrastructure is preferred.\nKnowledge of Git or GitHub; SVN experience is also relevant.\nAdditional exposure to Ruby on Rails, Java, Python, C, C++, VBA, Linux, or quantum engineering is welcome, but not required."
+},
+{
+"title": "Full Stack .NET Developer SQL, SSIS, SSRS",
+"company": "Coventek Inc",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=37b7afdc56685300",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://coventek.bamboohr.com/careers/715?source=indeed&src=indeed&postedDate=2026-12-09",
+"skills": [
+"JavaScript",
+"SQL",
+"HTML/CSS",
+"Angular",
+".NET",
+"REST APIs",
+"SQL Server",
+"AWS",
+"Azure",
+"CI/CD",
+"Git",
+"Help desk / troubleshooting"
+],
+"req": "NOTE:  Send your resume to recruiting@coventek.com  This position is fully remote  Location: DesMoines, IA  INTERVIEW DATES: Interviews will be conducted on [December 16, 17]  Code samples or a portfo\nThis is a hands-on role centered on SQL Server databases, data work, and SSRS and SSIS reporting, with supporting .NET development across the rest of the stack. The ideal candidate will be comfortable\nCollaborate with business stakeholders, analysts, QA teams, and technical staff to deliver reliable and secure solutions. Required Qualifications:  Bachelor’s degree in human-Computer Interaction (HCI\nAdvanced SQL Server experience, including database design, complex stored procedures, query optimization, and performance tuning. This is the core skill of the role.\nStrong experience creating and supporting SSRS reports and SSIS packages.\nDemonstrated experience coding to WCAG 2.1 AA, including accessibility testing with screen readers such as JAWS and automated tools such as axe. Formal accessibility training is expected. Accessibilit\n.NET development experience. C experience is preferred.\nExperience developing and consuming REST services.\nFront-end experience with HTML5, CSS, Sass, and JavaScript, and UX and UI knowledge.\nExperience with Azure DevOps, including CI/CD pipelines.\nExperience supporting enterprise production applications.\nExperience handling classified or sensitive data in a regulated environment. Preferred Qualifications:  Experience supporting government or healthcar"
+},
+{
+"title": "Connectivity Support Representative",
+"company": "McKesson",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=e27ca7797a75ca8b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.mckesson.com/en/job/virginia/connectivity-support-representative/733/104396938784",
+"salary": "$25 - $41 USD per hour",
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Collaborate with internal teams, including IT and engineering, to resolve complex issues.\nParticipate in ongoing training to enhance technical skills and service delivery. Qualifications:  High school diploma or equivalent; a degree in IT or a related field is preferred.\nPreviousexperience in a technical support or customer service role, preferably within a connectivity or telecommunications environment."
+},
+{
+"title": "QA Automation Tester",
+"company": "CGI",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=7f3c6964ddba9985",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0687&BRID=1357060&sbdid=936",
+"salary": "$55,000–$105,000",
+"skills": [
+"JavaScript",
+"TypeScript",
+"React",
+"Angular",
+"REST APIs",
+"Azure",
+"Google Cloud",
+"Docker",
+"Kubernetes",
+"CI/CD",
+"Microservices",
+"Agile / Scrum",
+"Jira",
+"Testing (unit, automated)",
+"Selenium / Cypress",
+"System design",
+"Postman"
+],
+"req": "This role is hybrid and requires you to be at our downtown Toronto and/or Client office Scarborough at a minimum 3 days per week subject to change at any time. We’re seeking a Senior Automation Qualit\nTrack defects in Jira or Azure DevOps and report test results and quality metrics. Required qualifications to be successful in this role  At least five years of automation QA experience.\nExperience designing automation frameworks.\nExperience with API testing tools such as Postman.\nExperience integrating automated tests into CI/CD pipelines.\nExperience with parallel execution and cross-browser testing.\nAgile or Scrum delivery experience.\nExperience testing cloud-based applications. Preferred qualifications  Experience with GCP services such as Cloud Run, GKE, or App Engine.\nExperience testing React or Angular applications."
+},
+{
 "title": "Web Designer, Experimentation",
 "company": "Jobber",
 "location": "Toronto; Vancouver; Kitchener-Waterloo; Edmonton; Canada",
@@ -6725,7 +7096,7 @@
 "years": null,
 "apply": "http://ca.indeed.com/job/registered-behaviour-analyst-rba-ffc769784fa97388",
 "salary": "$58.00-$64.00 per hour",
-"req": "How many years of clinical supervision experience do you have?\nDo you have professional liability insurance, or are you willing to obtain it before providing services? Licence/Certification:  BCBA/ RBA license (required) Work Location: On the road"
+"req": "How many years of clinical supervision experience do you have?\nDo you have professional liability insurance, or are you willing to obtain it before providing services? Experience:  working with developmental disabilities: 3 years (required) Licence/Certification:"
 },
 {
 "title": "Plant Industrial Engineering Analyst-Brooks, AB-Maternity cover",
@@ -13986,6 +14357,46 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4499039725",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Diamond Services Engineer, APAC",
+"company": "Check Point Software",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500006744",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Analyst",
+"company": "WeirFoulds LLP",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500056691",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Azure DevOps Specialist",
+"company": "Ateko, backed by Bell Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499051332",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Artificial Intelligence Engineer",
+"company": "Randstad Digital",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499048129",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
