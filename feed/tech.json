@@ -1,6 +1,94 @@
 {
-"updated": "2026-12-09T03:19:54+00:00",
+"updated": "2026-12-09T03:29:43+00:00",
 "jobs": [
+{
+"title": "Systems Engineer (Software Focus) - Mid-Level",
+"company": "Boeing",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=bad4fb3a01e97dd9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.boeing.com/job/huntsville/systems-engineer-software-focus-mid-level/185/104361943536",
+"salary": "$93,000 - $140,000 USD per year",
+"skills": [
+"Hardware setup",
+"Agile / Scrum",
+"System design",
+"SDLC"
+],
+"req": "Supporting test and validation to ensure system designs meet operational and functional requirements. Experience and Qualifications: To be eligible for this demanding position, the ideal candidate sho\nOur talented employees bring software development, systems engineering, and advanced analytics expertise.\nWe have current open positions on awarded programs across diverse customer sets and are anticipating upcoming contract awards with a 5-year life cycle and an additional 5 option years.\nWe offer hands-on access to cutting-edge technologies and a culture of technical excellence. Application Privacy Policy: This notice pertains to the collection and processing of personal information o"
+},
+{
+"title": "Field Technician",
+"company": "Connectra Technologies",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd",
+"salary": "$35.00 per hour",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Data Platform Engineer",
+"company": "Peace Hills Insurance",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c",
+"skills": [
+"Python",
+"SQL",
+"Airflow",
+"dbt",
+"ETL / data pipelines",
+"PostgreSQL",
+"Oracle",
+"Docker",
+"CI/CD",
+"Git",
+"Linux",
+"IAM",
+"Testing (unit, automated)",
+"SAP"
+],
+"req": "We currently have an opening for a permanent, full-time Data Platform Engineer in our Corporate Business Intelligence department. This role will report to the Manager, Business Intelligence and will b"
+},
+{
+"title": "Junior Software Engineer",
+"company": "Logic Tech Corporation",
+"location": "Markham, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd",
+"salary": "$50,000.00 per year",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"SQL",
+"React",
+"Node.js",
+"REST APIs",
+"PostgreSQL",
+"MySQL",
+"Git"
+],
+"req": "About us Logic Tech builds Paradigm, practice management software used by dental clinics across Canada. Front desks run their day on it: the appointment book, patient records, insurance claims, billin\nLegally able to work in Canada Nice to have:  A modern front-end framework (React or similar)  Node.js  A relational database such as PostgreSQL or MySQL  Experience in healthcare software, or any job\nSenior attention. A small team means your plans and code get reviewed by people who have been doing this for years."
+},
 {
 "title": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
 "company": "Zynga",
@@ -36,75 +124,6 @@
 "System design"
 ],
 "req": "Level Up Your Career with Zynga! At Zynga, we bring people together through the power of play. As a global leader in interactive entertainment and a proud label of Take-Two Interactive, our games have\nPosition Overview: Zynga is looking for a Full-Stack Developer in the Austin, San Mateo, or Toronto areas. Specifically, someone whose level of experience should be equivalent to a Senior Software Eng\nResponsible for scoping and estimating personal tasks  Dive into the internals of existing systems to extend them as-needed  Help to develop web-based tools for content creators, product managers, and"
-},
-{
-"title": "Junior Software Engineer",
-"company": "Logic Tech Corporation",
-"location": "Markham, ON, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd",
-"salary": "$50,000.00 per year",
-"skills": [
-"Python",
-"JavaScript",
-"TypeScript",
-"SQL",
-"React",
-"Node.js",
-"REST APIs",
-"PostgreSQL",
-"MySQL",
-"Git"
-],
-"req": "About us Logic Tech builds Paradigm, practice management software used by dental clinics across Canada. Front desks run their day on it: the appointment book, patient records, insurance claims, billin\nLegally able to work in Canada Nice to have:  A modern front-end framework (React or similar)  Node.js  A relational database such as PostgreSQL or MySQL  Experience in healthcare software, or any job\nSenior attention. A small team means your plans and code get reviewed by people who have been doing this for years."
-},
-{
-"title": "Data Platform Engineer",
-"company": "Peace Hills Insurance",
-"location": "Edmonton, AB, CA (remote)",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c",
-"skills": [
-"Python",
-"SQL",
-"Airflow",
-"dbt",
-"ETL / data pipelines",
-"PostgreSQL",
-"Oracle",
-"Docker",
-"CI/CD",
-"Git",
-"Linux",
-"IAM",
-"Testing (unit, automated)",
-"SAP"
-],
-"req": "We currently have an opening for a permanent, full-time Data Platform Engineer in our Corporate Business Intelligence department. This role will report to the Manager, Business Intelligence and will b"
-},
-{
-"title": "Field Technician",
-"company": "Connectra Technologies",
-"location": "Halifax, NS, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd",
-"salary": "$35.00 per hour",
-"skills": [
-"Networking (TCP/IP, DNS)",
-"Help desk / troubleshooting"
-]
 },
 {
 "title": "Commercial Sales Engineer - SMB",
@@ -6916,6 +6935,180 @@
 "req": "Works with the Undergraduate and Graduate teams to coordinate the schedule of weekly course activities (e.g., lecture, labs, and tutorials).\nDrafts communication, including course-wide announcements (e.g., FSC mail, Canvas, Piazza, etc.), and responds to questions/concerns from individual students.\nCollates, calculates and posts grades, and problem sets. Responds to grade queries from students.\nSupports student accommodation requests, such as absences and/or missing work due to disability, illness, or other extenuating circumstances, with the Centre for Accessibility to provide accommodation\nReports potential cases of academic misconduct to course instructor and participates in processing of such cases, including supporting the Associate Head for Undergraduate Affairs, contacting students\nContributes to the planning and scheduling of Undergraduate and Graduate Teaching Assistants by advertising TA vacancies and sending offers to successful applicants through an in-house program. May be\nProvides secondary vacation coverage to the Undergraduate Program Assistant during summer months.\nPerforms other duties related to the position and consistent with the scope and classification level of the position. Consequence of Error/Judgement The duties of this role are carried out autonomousl\nWillingness to respect diverse perspectives, including perspectives in conflict with one’s own  Demonstrates a commitment to enhancing one’s own awareness, knowledge, and skills related to equity, div"
 },
 {
+"title": "Python Automation Developer – Java/J2EE & RPA",
+"company": "Cognizant",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=5609d805f91e5242",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071635971/python-automation-developer-javaj2ee-rpa/",
+"skills": [
+"Python",
+"Java",
+"REST APIs",
+"AWS",
+"CI/CD",
+"Jenkins",
+"Git",
+"IAM",
+"Help desk / troubleshooting",
+"Testing (unit, automated)",
+"Object-oriented programming"
+],
+"req": "Practice - CIS - Cloud, Infrastructure, and Security Services About Cloud Infrastructure & Security Services: Cognizant’s Cloud, Infrastructure, and Security Services Practice (CIS), is all about embr\nWork independently to manage technical deliverables, coordinate with stakeholders, and ensure timely resolution of application and automation issues. What you need to have to be considered  Strong han\nMandatory hands-on experience with Java/J2EE development, including code analysis, debugging, enhancements, and defect resolution.\nExperience developing automation bots using Python and RPA tools such as UiPath, Automation Anywhere, Blue Prism, or equivalent platforms.\nHands-on experience with AWS DevOps, including CI/CD pipelines, deployment automation, and cloud-based application support.\nExperience maintaining existing automation frameworks, troubleshooting production issues, and implementing application enhancements."
+},
+{
+"title": "Privacy Analyst",
+"company": "Health Sciences Centre",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=5f70db5893379d82",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.wrha.mb.ca/job/Winnipeg-Privacy-Analyst-MB/608800817/",
+"req": "Requisition ID: 417905 Position Number: 20037771 Posting End Date: 12/15/2026 City: Winnipeg Employer: Shared Health Site: Health Sciences Centre Department / Unit: Hlth Information Correspondence Job\nHealthcare administration/record management experience required.\nExperience working with information technology required.\nKnowledge of Personal Health Information Act (PHIA), legislation required.\nKnowledge of Child & Family Services Act and Mental Health Act an asset. Education (Degree/Diploma/Certificate) ------------------------------------------  Relevant university degree or healthcare man\nSuccessful completion of a Canadian Health Information Management Association (CHIMA) recognized Health Information Management Program required. Certification/Licensure/Registration ------------------\nAble to create written material that is concise, grammatically correct, and structured to communicate the intended message with high-efficacy. Physical Requirements ------------------------- Not Appli"
+},
+{
+"title": "Analyst, Employee Benefits & Retirement",
+"company": "HUB International",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=3544fc9cb52df3fd",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://careers.hubinternational.com/us/en/job/R0039966",
+"salary": "$59,000-$62,000",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "A path for every ambition. At HUB, we believe the best work happens when people are given real space to grow and then given the autonomy to exercise it. We power progress and protect ambition: for the\nIndustry Support: Benefit from reimbursements for professional licensing and membership fees, reflecting our investment in your expertise."
+},
+{
+"title": "Salesforce Business Analyst",
+"company": "Cognizant",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=914030f446f732ce",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071532081/salesforce-business-analyst/",
+"salary": "$100,000 - $125,000",
+"skills": [
+"REST APIs",
+"Data structures & algorithms",
+"System design",
+"Salesforce"
+],
+"req": "Drive Salesforce adoption through user training, change management support, process improvement initiatives, and cross-functional collaboration. Work model - Hybrid We believe hybrid work is the way f\nExperience gathering, documenting, and analyzing business requirements and translating them into user stories and functional requirements.\nExperience working closely with Salesforce Administrators and Developers to customize and configure Salesforce solutions.\nExperience creating and executing test plans, test cases, and User Acceptance Testing (UAT), including issue identification and resolution support.\nExperience maintaining business requirements documentation, user stories, and technical specifications.\nExperience defining data models and relationships to support business processes.\nExperience partnering with Data Architects to design and implement data structures.\nExperience developing and delivering end-user training to support Salesforce adoption."
+},
+{
+"title": "IT support Analyst",
+"company": "WEIRFOULDS",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=620bddced746cf2c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://weirfouldsllp.bamboohr.com/careers/84?source=indeed&src=indeed&postedDate=2026-12-08",
+"skills": [
+"Excel",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "WeirFoulds LLP is seeking an IT Support Analyst to join our Information Technology team. As one of the first points of contact for our lawyers and staff, you will do more than resolve technical issues\nEscalate issues appropriately when additional technical expertise is required while maintaining responsibility for the user experience.\nIdentify recurring issues and share feedback with the IT team to improve systems, documentation, and the overall user experience.\nWorks collaboratively and contributes positively to the IT team. Technical foundation  Approximately one year of IT support, Help Desk, Service Desk, or related customer-facing technical experience is\nBasic experience supporting mobile devices, particularly iPhones.\nComfortable learning new applications and troubleshooting unfamiliar technology. We do not expect the successful candidate to know every system on day one. A demonstrated ability and willingness to le"
+},
+{
+"title": "I.T. Support Technician",
+"company": "Alt-Tech",
+"location": "Sherwood Park, AB, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=55765fa23738d96b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://alttech.bamboohr.com/careers/76?source=indeed&src=indeed&postedDate=2026-12-08",
+"skills": [
+"Azure",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Azure certification",
+"CompTIA A+",
+"CompTIA Network+"
+],
+"req": "Job Overview: As a I.T. Support Technician at Alt-Tech Inc., you will be the first point of contact for our clients’ technology needs. Working from our Sherwood Park office in a fast-paced, multi-clie\nActively use and contribute to internal documentation (Hudu) for recurring issues.\nTravel to client sites in the greater Edmonton area and surrounding communities when onsite support is required. Qualifications:  College diploma or certificate in Information Technology or a related \nExperience in customer service.\nExperience in technical or desktop support and troubleshooting, preferably in a managed service provider or technology service environment.\nExperience with Microsoft 365 product lines (Exchange Online, Teams, SharePoint/OneDrive, Entra ID).\nBasic networking knowledge, including Internet Protocol addressing, Domain Name System, Dynamic Host Configuration Protocol, and wireless networking."
+},
+{
+"title": "Analyst, Employee Benefits & Retirement",
+"company": "HUB International",
+"location": "Oakville, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=8da4d2a5686fd84c",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://careers.hubinternational.com/us/en/job/R0039969",
+"salary": "$59,000-$62,000",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "A path for every ambition. At HUB, we believe the best work happens when people are given real space to grow and then given the autonomy to exercise it. We power progress and protect ambition: for the\nIndustry Support: Benefit from reimbursements for professional licensing and membership fees, reflecting our investment in your expertise."
+},
+{
+"title": "ServiceNow Developer, Mid-Level",
+"company": "ServBeyond Solutions LLC",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=b41568d023feddce",
+"source": "Indeed",
+"country": "US",
+"years": 12,
+"apply": "https://servbeyond.bamboohr.com/careers/213?source=indeed&src=indeed&postedDate=2026-12-08",
+"salary": "$135,000 - $145,000 USD per year",
+"skills": [
+"JavaScript",
+"HTML/CSS",
+"REST APIs",
+"ETL / data pipelines",
+"GitLab",
+"Networking (TCP/IP, DNS)",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Testing (unit, automated)",
+"CompTIA Security+"
+],
+"req": "Job Overview Seeking a Mid-level ServiceNow Developer with Active Secret Clearence or able to obtain a Secret Clearance to serve as a hands-on technical resource executing development and configuratio\nIntegration Implementation: Configure and develop secure, bi-directional REST integrations and workflows using Integration Hub, Robust Transform Engines (RTE), and Workflow Data Fabric to connect the \nCurrent Workflow Migration to CSM: Support the migration of current application workflows into ServiceNow CSM, including configuration, workflow automation, data migration support, analytics, UAT/trai\nPractical experience configuring platform integrations using ServiceNow Integration Hub, REST APIs, and Robust Transform Engines (RTE).\nHands-on experience executing automated data migrations, schema mapping, and table cleansing from legacy formats such as flat files, custom tables, spreadsheets, and SharePoint lists into ServiceNow e\nHands-on experience building dashboards and reports using ServiceNow Performance Analytics.\nHands-on experience implementing automation using Flow Designer and Process Automation Designer (PAD), including playbooks, task routing, and system notifications.\nExperience configuring Query Business Rules and field-level ACLs to support secure data visibility and multi-tenant boundaries.\nDemonstrated experience configuring ServiceNow Request Management, Change Management, Incident Management, and Service Catalog capabilities.\nExperience designing, configuring, "
+},
+{
+"title": "BUSINESS SYSTEMS ANALYST, INTELLECTUAL PROPERTY MANAGEMENT SYSTEM - REMOTE IN CA",
+"company": "University of California Office of the President",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=0b5a2492be5d77bd",
+"source": "Indeed",
+"country": "US",
+"years": 7,
+"apply": "https://apptrkr.com/10023468",
+"salary": "$135,000 - $165,000 USD per year",
+"skills": [
+"Oracle",
+"Salesforce"
+],
+"req": "Location: Oakland Job ID: 90287 Job Posting For UCOP internal applicants, please login to the internal candidate gateway at: Jobs at UCOP UC OFFICE OF THE PRESIDENT At the University of California (UC\nSkills and Abilities Required Qualifications Advanced knowledge of business and systems analysis, including the ability to assess and document the needs of a complex, systemwide business service.\nDemonstrated experience analyzing business processes, workflows, roles, and system configurations and translating business needs into clear requirements, user stories, use cases, and acceptance criter\nDemonstrated experience planning and coordinating systems integration testing, user acceptance testing, regression testing, and business or location validation; documenting test scenarios, results, an\n\"Misconduct\" means any violation of the policies or laws governing conduct at the applicant's previous place of employment, including, but not limited to, violations of policies or laws prohibiting se"
+},
+{
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -13441,7 +13634,7 @@
 "req": "McKesson is an impact-driven, Fortune 10 company that touches virtually every aspect of healthcare. We are known for delivering insights, products, and services that make quality care more accessible \nAnalyze logs, reproduce issues, troubleshoot application behavior, and collaborate with senior developers to resolve defects.\nParticipate in Agile ceremonies, including sprint planning, refinement, stand-ups, demonstrations, and retrospectives. Basic Requirements  0–2 years of experience in software development, application \nBachelor’s degree in Computer Science, Information Technology, Engineering, or a related discipline, or an equivalent combination of education and relevant experience.\nDemonstrable experience with JavaScript through employment, internships, coursework, certifications, or project work.\nExperience participating in software testing, troubleshooting, technical documentation, or software development lifecycle activities.\nAbility to communicate technical information clearly and collaborate effectively in a cross-functional team. Preferred Skills/Experience  Hands-on exposure to ServiceNow business rules, client scripts\nExperience with Git, CI/CD pipelines, automated testing, Agile/Scrum, or DevOps practices.\nOccasional travel may be required based on team or project needs."
 },
 {
-"title": "Data Solutions Developer",
+"title": "Data & Solutions Developer",
 "company": "RLG International",
 "location": "Vancouver, BC, CA",
 "posted": "2026-12-07",
@@ -13536,7 +13729,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://digitalboundarygroup.bamboohr.com/careers/124?source=indeed&src=indeed&postedDate=2026-12-07",
+"apply": "https://digitalboundarygroup.bamboohr.com/careers/124?source=indeed&src=indeed&postedDate=2026-12-08",
 "salary": "$90,000 - $120,000 CAD",
 "skills": [
 "Python",
@@ -17332,6 +17525,16 @@
 "posted": "2026-12-07",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50879775",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Graphic Designer",
+"company": "Raymond James Ltd.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499457876",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
