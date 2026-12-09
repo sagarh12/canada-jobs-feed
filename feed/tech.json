@@ -1,6 +1,105 @@
 {
-"updated": "2026-12-09T16:49:58+00:00",
+"updated": "2026-12-09T17:09:54+00:00",
 "jobs": [
+{
+"title": "SI/PI Intern",
+"company": "Cerebras",
+"location": "Remote · United States",
+"posted": "2026-12-09T17:05:14.693+00:00",
+"link": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
+"source": "Cerebras careers",
+"country": "US",
+"years": null,
+"quals": [
+"A master's degree in Electrical Engineering, Computer Engineering, or a related technical field is required; a Ph.D. is preferred.",
+"Strong fundamentals in circuit analysis, electromagnetics, and transmission lines.",
+"Basic programming or scripting ability in Python, MATLAB, or a similar language.",
+"Ability to analyze data, document assumptions, and approach technical problems systematically."
+],
+"skills": [
+"Python",
+"MATLAB",
+".NET",
+"Networking (TCP/IP, DNS)",
+"Hardware setup",
+"Testing (unit, automated)"
+],
+"req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nCerebras Systems is seeking a motivated Hardware Engineering Intern (SI/PI) to join our System Hardware team for the summer in Sunnyvale, CA. This internship provides hands-on experience analyzing, me\nYou will work alongside experienced SI/PI engineers on a defined project involving high-speed interconnects or power delivery across silicon, packages, PCBs, flex circuits, and connectors. Depending o\nThe role is designed for graduate students and recent graduates with strong engineering fundamentals and an interest in high-speed hardware. You will receive mentorship while developing the skills to \nOwn a defined summer internship project under mentorship and present findings, recommendations, and lessons learned to the team.\nA master's degree in Electrical Engineering, Computer Engineering, or a related technical field is required; a Ph.D. is preferred.\nExperience in one or more of the following is helpful but not required:\nA successful Hardware Engineering Intern (SI/PI) will:\nInterns are not expected to arrive knowing Cerebras hardware or every tool used by the team. We are looking for strong engineering fundamentals, hands-on curiosity, a willingness to learn, and evidenc"
+},
+{
+"title": "System Engineer Intern",
+"company": "Cerebras",
+"location": "Remote · United States",
+"posted": "2026-12-09T17:02:46.210+00:00",
+"link": "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
+"source": "Cerebras careers",
+"country": "US",
+"years": null,
+"quals": [
+"Currently pursuing or recently completed a BS or preferred MS in Electrical Engineering, Computer Engineering, Industrial Engineering, or a ",
+"Strong understanding of fundamental electrical engineering concepts.",
+"Familiarity with digital and analog electronics, computer architecture, or embedded systems.",
+"Some hands-on experience building, testing, or debugging hardware through coursework, labs, research, personal projects, robotics, Formula S"
+],
+"skills": [
+"Python",
+".NET",
+"Hardware setup",
+"Testing (unit, automated)",
+"Embedded systems"
+],
+"req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nCerebras Systems is seeking a motivated Hardware Engineering Intern to join our System Hardware team. This internship provides hands-on experience developing, integrating, validating, and debugging ad\nYou will work alongside experienced engineers on real engineering problems involving hardware design, system integration, validation, and testing. The role is designed for someone early in their engin\nThe intern will be given meaningful technical responsibilities while receiving mentorship and guidance from the greater Engineering team.\nOwn a defined internship project and present the results and lessons learned to the team at the end of the internship.\nSome hands-on experience building, testing, or debugging hardware through coursework, labs, research, personal projects, robotics, Formula SAE, internships, or similar activities.\nCuriosity and willingness to ask questions, investigate unfamiliar problems, and learn from experienced engineers.\nExperience in one or more of the following is helpful but not required:\nA successful Hardware Systems Engineering Intern will:\nIncorporate feedback and demonstrate measurable technical growth throughout the internship.\nInterns are not expected to arrive knowing Cerebras hardware or every tool used by the team. We are looking for strong engineering fund"
+},
+{
+"title": "Power Validation Engineer New Grad",
+"company": "Cerebras",
+"location": "Remote · United States",
+"posted": "2026-12-09T16:57:21.329+00:00",
+"link": "https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490",
+"source": "Cerebras careers",
+"country": "US",
+"years": null,
+"quals": [
+"BS or preferred MS in Electrical Engineering, Computer Engineering, or a related technical field.",
+"A solid foundation in power electronics and circuit fundamentals, including DC-DC conversion, switching devices, passive components, control",
+"Hands-on experience developing, testing or debugging power delivery circuits through coursework, lab research, internships, personal project",
+"Comfort using oscilloscopes, digital multimeters, power supplies, and electronic loads to troubleshoot hardware safely and systematically."
+],
+"skills": [
+"Python",
+".NET",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Embedded systems"
+],
+"req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nCerebras Systems is seeking motivated New College Graduates to join our System Hardware team.\nYou will work alongside experienced engineers on real engineering problems involving power delivery circuits and system, system integration, validation, and testing. The role is designed for someone e\nHands-on experience developing, testing or debugging power delivery circuits through coursework, lab research, internships, personal projects, robotics, or similar activities.\nCuriosity and willingness to ask questions, investigate unfamiliar problems, and learn from experienced engineers.\nExperience in one or more of the following is helpful but not required:\nExperience with high-current, low-voltage power delivery, multiphase converters, digital power controllers, or GaN power stages.\nExperience with server, datacenter, or high-performance computing power systems."
+},
+{
+"title": "Electrical Engineer New Grad",
+"company": "Cerebras",
+"location": "Remote · United States",
+"posted": "2026-12-09T16:54:41.503+00:00",
+"link": "https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676",
+"source": "Cerebras careers",
+"country": "US",
+"years": null,
+"quals": [
+"BS or preferred MS in Electrical Engineering, Computer Engineering, Industrial Engineering, or a related technical field.",
+"Strong understanding of fundamental electrical engineering concepts.",
+"Familiarity with digital and analog electronics, computer architecture, or embedded systems.",
+"Some hands-on experience building, testing, or debugging hardware through coursework, labs, research, personal projects, robotics, Formula S"
+],
+"skills": [
+"Python",
+".NET",
+"Hardware setup",
+"Testing (unit, automated)",
+"Embedded systems"
+],
+"req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nCerebras Systems is seeking motivated new college graduates to join our System Hardware team.\nYou will work alongside experienced engineers on real engineering problems involving hardware design, system integration, validation, and testing. The role is designed for someone early in their engin\nSome hands-on experience building, testing, or debugging hardware through coursework, labs, research, personal projects, robotics, Formula SAE, internships, or similar activities.\nCuriosity and willingness to ask questions, investigate unfamiliar problems, and learn from experienced engineers.\nExperience in one or more of the following is helpful but not required:"
+},
 {
 "title": "Electro-Mechanical Designer",
 "company": "",
@@ -1289,6 +1388,215 @@
 "req": "Summary ----------- The purpose of the Facility Management Systems Specialist (Temporary) is to serve as the Facility Management Systems Specialist with primary responsibility for the Park's Facility \nClarification from the agency This announcement is open to U.S. Citizens or Nationals; and Career transition eligibles (CTAP, ICTAP, RPL). Duties ---------- Some of the major duties you will perform i\nMaintains, updates, and reviews FMSS data critical for tracking project funding on an annual basis. Requirements ----------------  Conditions of employment  Must be a U.S. Citizen or National.\nMales born after 12-31-59 must be registered for Selective Service.\nDirect Deposit participation required.\nSuccessfully pass the E-Verify employment verification check. To learn more, visit Home | E-Verify  A valid state vehicle operator license is required.\nYou will be required to drive two-wheel and four-wheel drive vehicles.\nYou will be required to wear a uniform and comply with uniform standards. A uniform allowance will be provided.\nYou may be required to complete training, obtain and maintain a government credit card with travel and purchase authority.\nYou must be at least (1)18 years old or (2) at least 16 years old and: (a) Have graduated from high school or been awarded a certificate equivalent to graduating from high school; or (b) Have complete\nYou may be required to work on-call, evenings, weekends, holidays, overtime and shift work.\nQualifications Qualifications: All qualificatio"
 },
 {
+"title": "Data Engineer (Bigdata)",
+"company": "Precision Tech Corp",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=417d2c4b68b8d718",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/data-engineer-bigdata-417d2c4b68b8d718",
+"salary": "$60.00-$65.00 per hour",
+"skills": [
+"Python",
+"SQL",
+"Bash/Shell",
+"Spark",
+"Airflow",
+"Kafka",
+"ETL / data pipelines",
+"Docker",
+"CI/CD",
+"Git",
+"Linux",
+"Monitoring",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"Jest / PyTest",
+"System design"
+],
+"req": "Role : Data Engineer (Bigdata) Location: Toronto ON (Onsite/Hybrid) Job Description : Sr. Data Engineer Role: A Data Engineer with hands-on production experience building and maintaining scalable big \nCollaborate on CI/CD workflows, automated testing, and infrastructure/configuration management for big data applications. Required Qualifications  Proven experience taking big data pipelines into prod\nBig Data & Cloudera: Hands-on experience working with big data ecosystems on Cloudera (such as HDFS, Hive, Impala, YARN, Kafka, Oozie/Airflow, or Cloudera Data Platform / CDP components).\nExperience using Git for version control and working in agile engineering teams. Preferred Qualifications  Experience with workflow orchestrators such as Apache Airflow or Oozie.\nExperience with cloud migrations or hybrid Cloudera-to-cloud architectures."
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Precision Tech Corp",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=5f29e04091a529d0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/machine-learning-engineer-5f29e04091a529d0",
+"salary": "$60.00-$65.00 per hour",
+"skills": [
+"Python",
+"REST APIs",
+"Pandas",
+"NumPy",
+"scikit-learn",
+"TensorFlow",
+"PyTorch",
+"Machine learning",
+"Spark",
+"Airflow",
+"Statistics",
+"Docker",
+"Kubernetes",
+"CI/CD",
+"Help desk / troubleshooting",
+"System design"
+],
+"req": "Role : Machine Learning Engineer Location: Toronto ON (Onsite/Hybrid) Job Description : Machine Learning Engineer We are seeking an experienced Machine Learning Engineer with strong production experti\nPartner with Data Scientists to productionize experimental models in CML and with Data/Platform Engineers to integrate PySpark feature pipelines, security policies, and CI/CD/CT workflows. Required Qu\nPractical experience working on Cloudera platforms (such as Cloudera Machine Learning [CML], Cloudera Data Platform [CDP], HDFS, Hive, Impala, YARN, or Cloudera-hosted Kubernetes/Spark environments).\nHands-on experience implementing production model monitoring, data drift, and model drift detection frameworks.\nStrong experience with model lifecycle management and model versioning using model registries and experiment tracking tools (e.g., CML Model Registry, MLflow, or equivalent artifact stores).\nDeployment & CI/CD: Experience serving models via REST APIs and batch scoring jobs, containerization (Docker), and automating model validation and deployment through CI/CD pipelines. Preferred Qualifi\nExperience with Apache Iceberg on CDP for dataset time-travel and reproducible training snapshots.\nExperience with workflow orchestration tools (e.g., Apache Airflow, Oozie, or CML Jobs) for continuous training (CT) pipelines."
+},
+{
+"title": "Financial Analyst",
+"company": "TRIPLE EIGHT TRANSPORT INC.",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=b43ebcbee9397322",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://ats.rippling.com/triple-eight-transport-inc/jobs/bdd4bf93-f0e3-451e-992b-835579cb455a?jobSite=Indeed",
+"skills": [
+"SQL",
+"Power BI",
+"Excel"
+],
+"req": "About Triple Eight Transport Inc. Since 2006, Triple Eight Transport Inc. has grown into a trusted asset-based transportation provider, delivering Full Truck Load services across Western Canada and th\nTranslate complex data into clear, actionable recommendations for senior leadership. Sales & Customer Insights  Develop and maintain sales performance dashboards to monitor pipeline activity, conversi\nWhat We're Looking For  Bachelor's degree in Business, Finance, Economics, Supply Chain Management or a related field.\n3–5 years of experience in business analysis, commercial analysis, pricing analysis, financial analysis or a related role.\nDemonstrated experience developing business cases, evaluating financial scenarios and presenting recommendations to senior leadership.\nWhat Will Set You Apart  Experience in trucking, transportation, logistics or warehousing.\nExperience working with Transportation Management Systems (TMS) and ERP systems.\nWork closely with senior leadership and gain exposure to cross-functional business decision-making."
+},
+{
+"title": "ADMINISTRATIVE ASSISTANT",
+"company": "YWCA Hamilton",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=33d18cffc7d60596",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://gethired.com/job/administrative-assistant-3248?rcid=inply",
+"salary": "$26.93 - $28.02/Hour",
+"skills": [
+"Excel"
+],
+"req": "Ability to use frequent medium to heavy physical effort: lifting up to 22.7 kg (50 lbs.), bending and stooping. QUALIFICATIONS  Diploma or certificate in Office Administration, Business Administration\nExcellent written and verbal communication skills with strong attention to details;  Proficiency in Microsoft Office Suite (Outlook, Word, Excel, PowerPoint) and experience managing calendars and sche"
+},
+{
+"title": "YPHD Substitute Programmer (Full-Time)",
+"company": "YMCA of Greater Halifax/Dartmouth",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=b0eac0e809e2367d",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://gethired.com/job/yphd-programmer-full-time-1?rcid=inply",
+"salary": "$17.00 per hour",
+"req": "Complete all required administrative duties accurately and within established timelines, including attendance records, child documentation, incident reporting, and communication with families.\nConsistently represent the YMCA's values and purpose while complying with all YMCA policies, procedures, Child Safeguarding standards, Provincial Before and After Program (BAP) requirements, licensing\nSubmit timesheets and other required payroll information through Payworks by established deadlines.\nShow flexibility and reliability amongst all five sites  Communicate program updates, successes, concerns, and operational needs to the Site Coordinator in a timely manner and seek guidance when requi\nOther duties as assigned. Education and Skills Qualifications:  High School Diploma, or equivalent combination of education and experience, with a strong reference.\nMinimum one (1) year of childcare experience with demonstrable evidence of experience linked to the role’s responsibilities.\nExcellent verbal and written skills. To Apply: Please apply online at https://ymcahfx.ca/workwithus/ Please note that all successful candidates are required to provide:  Criminal Record Check, Vulnera"
+},
+{
+"title": "Technical Support Desk Analyst",
+"company": "PrimeSource Building Products",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=3f0d2f42b9963ca9",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001239572900&c=1179915&d=PrimeSourceBP&rb=INDEED&idUnique=5001239572900",
+"skills": [
+"Excel",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Mobile (iOS / Android)"
+],
+"req": "Knowledgeable in many different areas, able to troubleshoot and generate solutions even if outside normal situations. Must have ability to adapt to new situations.\nCandidate must work well within a team where all members contribute to and support one another Please note: This is not a remote support position, candidate is expected to work from our Headquarters i"
+},
+{
+"title": "Junior Python Django Full Stack Developer",
+"company": "GuruSchools",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=c9de86e46dd651a8",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://guruschools.oorwin.ai/#/careers/index.html/job/details/b62ebad5a1508eaeaa8b67875f9a064f641e7e8c?source=indeed&postedby=11",
+"salary": "$80 - $85 USD per hour",
+"skills": [
+"Python",
+"JavaScript",
+"SQL",
+"HTML/CSS",
+"React",
+"Django",
+"REST APIs",
+"PostgreSQL",
+"MySQL",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Object-oriented programming",
+"System design"
+],
+"req": "Job Description - Junior Python Django Full Stack Developer ================================================================ Position: Junior Python Django Full Stack Developer Location: New Johnsonvi\nRole Overview We are seeking motivated recent graduates and entry-level professionals with 0-2 years of experience to join our Full Stack Development team. Candidates should have an interest in Python\nRequired Skills and Qualifications  Bachelor//'s degree in Computer Science, Information Technology, Engineering, or a related field preferred.\nHands-on experience with real-world full stack development projects.\nExperience in developing responsive and dynamic web applications.\nMentorship from experienced Python Django Full Stack Developers and technical professionals."
+},
+{
+"title": "Analyst, Bridge the Gap Program (COM-P)",
+"company": "University of Arizona",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=d133f6f94ef2c288",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://arizona.csod.com/ux/ats/careersite/4/home/requisition/28000?c=arizona",
+"salary": "$53,039 - $66,299 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"ETL / data pipelines",
+"Power BI",
+"Tableau",
+"Statistics"
+],
+"req": "Posting Number req28000 Department COM Phx Family Commun&Prev Med Department Website Link College of Medicine-Phoenix Location Greater Phoenix Area Address 475 N. 5th Street, Phoenix, AZ 85004 USA Pos\nAbility to collaborate with research, clinical and technology stakeholders. This job posting reflects the general nature and level of work expected of the selected candidate(s). It is not intended to \n1 year of relevant work experience required. Preferred Qualifications  Master’s degree in MIS, information systems, computer science, data analytics or related field.\nRelevant work experience preferred."
+},
+{
+"title": "Industrial Engineer (Pathways Recent Graduate)",
+"company": "US DHS Headquarters",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=fc1ed3206edc92fc",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895865500",
+"salary": "$57,736 - $75,059 USD per year",
+"skills": [
+"C"
+],
+"req": "Summary ----------- This position is located in the Department of Homeland Security (DHS), Office of the Chief Procurement Officer (OCPO). This position is in the Acquisition Professional Career Progr\nRecent graduates Individuals who have graduated from an accredited educational institute or certificate program within the last 2 years or 6 years for Veterans.\nClarification from the agency U.S. citizens who are recent graduates of qualifying educational institutions. Duties ---------- In this position as a Industrial Engineer (Pathways Recent Graduate) GS 0\nThe duration of Recent Graduates appointments in the excepted service is counted as a trial period across the Federal Government.\nYou will be required to complete and sign an Individual Development Plan (IDP) within 45 days of your initial appointment date.\nYou will be required to complete at least 40 hours of formal interactive training every year that advances the goals and competencies outlined in your established Individual Development Plan (IDP).\nThe incumbent will be required to sign a Program Participant Agreement.\nIncumbent must meet position requirements for Obtaining the Professional Cost Estimator/Analyst (PCEA®) certification and the certification must be obtained within 36 months of appointment.\nQualifications To be eligible for this position, you must have obtained an associate's, bachelor's, master's, professional, doctorate, vocational, or technical degree, or a certificate from a qualifyi\nMeet the Office of"
+},
+{
+"title": "Registered Behaviour Analyst",
+"company": "Learning Pathways Developmental Services",
+"location": "Kitchener, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=76b9042df65fa6bc",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/registered-behaviour-analyst-76b9042df65fa6bc",
+"salary": "$35.00-$40.00 per hour",
+"req": "Job Summary We are seeking a highly skilled, ethical, and compassionate Registered Behaviour Analyst (RBA) to join our team at Learning Pathways Developmental Services Inc. As a regulated health profe\nSupport case management needs, including coordination of care and referrals to additional services when appropriate. Experience  Extensive experience working with individuals with Autism Spectrum Diso\nDemonstrated experience conducting functional behaviour assessments and developing comprehensive behaviour intervention plans.\nExperience collaborating with families, schools, and multidisciplinary teams.\nExperience working within assent-based, trauma-informed, or client-centred frameworks is highly preferred.\nCommitment to ongoing professional development and staying current with research and best practices in behaviour analysis. Qualifications:  Master’s degree in Applied Behaviour Analysis, Psychology, o\nCurrent registration as a Registered Behaviour Analyst (RBA) with the College of Psychologists and Behaviour Analysts of Ontario is required.\nMinimum of 1 year of clinical experience in behaviour analysis, including supervision of therapists and program oversight."
+},
+{
 "title": "Web Designer, Experimentation",
 "company": "Jobber",
 "location": "Toronto; Vancouver; Kitchener-Waterloo; Edmonton; Canada",
@@ -1942,7 +2250,7 @@
 "System design",
 "Mobile (iOS / Android)"
 ],
-"req": "Administer and maintain cloud and on-premises server infrastructure, including Microsoft Azure, Windows Server, virtualization platforms, Microsoft SQL Server, Internet Information Services (IIS), and\nDemonstrate independent problem-solving, professional accountability, confidentiality, and sound technical judgment. Proactively identify operational and security risks, communicate issues clearly, an\nExperience supporting enterprise or multi-site IT environments, including administering, maintaining, and troubleshooting geographically distributed infrastructure.\nStrong experience administering Microsoft 365 and Microsoft Entra ID, including Exchange Online, SharePoint Online, OneDrive, Microsoft Teams, identity management, Conditional Access, and multi-factor\nPractical experience with endpoint and mobile device management platforms, preferably Microsoft Intune, including device provisioning, application deployment, configuration profiles, security baseline\nExperience administering and maintaining Windows Server environments, Active Directory, virtualization platforms, and associated infrastructure services.\nHands-on experience with endpoint protection, endpoint detection and response (EDR), firewalls, and other enterprise security technologies.\nStrong hardware and software troubleshooting skills, with experience supporting Windows operating systems, business applications, mobile devices, workstations, and associated peripherals.\nPost-secondary education in Information Technolog"
+"req": "As Canada’s second-largest commercial radio broadcaster, Vista Radio Ltd operates over 70 radio stations and digital news portals across three provinces and the Northwest Territories! Each of our stat\nAdminister and maintain cloud and on-premises server infrastructure, including Microsoft Azure, Windows Server, virtualization platforms, Microsoft SQL Server, Internet Information Services (IIS), and\nDemonstrate independent problem-solving, professional accountability, confidentiality, and sound technical judgment. Proactively identify operational and security risks, communicate issues clearly, an\nExperience supporting enterprise or multi-site IT environments, including administering, maintaining, and troubleshooting geographically distributed infrastructure.\nStrong experience administering Microsoft 365 and Microsoft Entra ID, including Exchange Online, SharePoint Online, OneDrive, Microsoft Teams, identity management, Conditional Access, and multi-factor\nPractical experience with endpoint and mobile device management platforms, preferably Microsoft Intune, including device provisioning, application deployment, configuration profiles, security baseline\nExperience administering and maintaining Windows Server environments, Active Directory, virtualization platforms, and associated infrastructure services.\nHands-on experience with endpoint protection, endpoint detection and response (EDR), firewalls, and other enterprise security technologies.\nStrong hardware and software trouble"
 },
 {
 "title": "Genesys Cloud CX Platform Engineer – Migration & IVR",
@@ -3760,20 +4068,26 @@
 ]
 },
 {
-"title": "PeopleSoft HRMS Functional Consultant",
+"title": "Power BI Developer (Hybrid)",
 "company": "SSI",
-"location": "Remote, CA",
+"location": "Mississauga, ON, CA (remote)",
 "posted": "2026-12-08",
 "link": "https://ca.indeed.com/viewjob?jk=93378de74faaea19",
 "source": "Indeed",
 "country": "CA",
-"years": 8,
-"apply": "http://ca.indeed.com/job/peoplesoft-hrms-functional-consultant-93378de74faaea19",
-"salary": "$60.00-$65.00 per hour",
+"years": 10,
+"apply": "http://ca.indeed.com/job/power-bi-developer-hybrid-93378de74faaea19",
+"salary": "$80.00-$85.00 per hour",
 "skills": [
+"Python",
 "SQL",
-"Help desk / troubleshooting",
-"Agile / Scrum"
+"PowerShell",
+"REST APIs",
+"ETL / data pipelines",
+"Snowflake",
+"Power BI",
+"Data visualization",
+"System design"
 ],
 "req": "1. Job Summary We are looking for an experienced PeopleSoft HRMS Functional Consultant with strong expertise in PeopleSoft HCM modules. The candidate will be responsible for requirement gathering, fun\nStrong hands-on PeopleSoft HRMS functional experience.\nExperience in implementation, rollout, upgrade, or production support.\nExperience in requirement gathering, functional documentation, and testing.\nExcellent communication and stakeholder management skills. 6. Preferred Skills  PeopleSoft HCM implementation experience.\nExperience in PeopleSoft 9.2 upgrades.\nExperience with interfaces and third-party HR applications."
 },
@@ -9922,16 +10236,6 @@
 "years": null
 },
 {
-"title": "Software developer",
-"company": "Astra North Infoteck Inc.",
-"location": "Regina, Saskatchewan, Canada",
-"posted": "2026-12-08",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881376",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Entry-Level Accountant",
 "company": "Part Time CFO Services LLP",
 "location": "Belleville, Ontario, Canada",
@@ -10313,6 +10617,136 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4445544021",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engineering Co-op – Fall 2027",
+"company": "Jacobs",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491539801",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Maintenance and Reliability",
+"company": "Saputo Inc.",
+"location": "Brandon, Manitoba, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491534654",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Maintenance and Reliability",
+"company": "Saputo Inc.",
+"location": "Tavistock, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491546308",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Reliability and Maintenance",
+"company": "Saputo Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491528833",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Maintenance and Reliability",
+"company": "Saputo Inc.",
+"location": "Georgetown, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491553053",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Time System Assistant",
+"company": "Maple Lodge Farms",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500009669",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Identity",
+"company": "StackAdapt",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4490917849",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Test Engineer",
+"company": "Infomatics Corp",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500003326",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Billennium",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499869924",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Identity",
+"company": "StackAdapt",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4490929257",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Specialist",
+"company": "123Dentist",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499018414",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Specialist",
+"company": "123Dentist",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499003996",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Retail E-Commerce, Tim Hortons, Canada",
+"company": "Restaurant Brands International",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491508804",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -21003,6 +21437,16 @@
 "Cybersecurity"
 ],
 "req": "Attendance: Hybrid Employment Category: Professional Type of Contract: Permanent The Equipment Analyst utilizes skills in equipment valuation and analysis, and communications to provide exceptional cu\nAsset & Risk Management. Adhere to bank act regulations when setting residual values, including securing unguaranteed residuals with Residual Value Insurance when required. Ensure accurate tracking, e\nFinancial Accountability & Confidentiality. Collect all sales proceeds from liquidated assets, ensuring timely collection from vendors, auction houses, and third-party sales. Handle customer informati\n1-3 years of experience working with a financial institution, valuation firm, liquidator and/or an auctioneer or previous experience working in equipment finance.\nCanadian Personal Property & Appraisers Group (CPPAG) designation an asset  Completion or working towards a professional business valuator designation or professional program is an asset Skills:  Fina\nTechnologically proficient. You are adept at learning new software that you will use on a day-to-day basis. Your benefitsIn addition to competitive compensation, upon hiring you’ll be eligible for a w"
+},
+{
+"title": "Cloud administrator",
+"company": "Deal Music Academy",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50879775",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "AI Incubation & Platform Specialist",
