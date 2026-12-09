@@ -1,93 +1,39 @@
 {
-"updated": "2026-12-09T03:49:53+00:00",
+"updated": "2026-12-09T03:59:48+00:00",
 "jobs": [
 {
-"title": "Systems Engineer (Software Focus) - Mid-Level",
-"company": "Boeing",
+"title": "Solution Engineer",
+"company": "Snowflake",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=bad4fb3a01e97dd9",
+"link": "https://www.indeed.com/viewjob?jk=277a385d228cb193",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://jobs.boeing.com/job/huntsville/systems-engineer-software-focus-mid-level/185/104361943536",
-"salary": "$93,000 - $140,000 USD per year",
-"skills": [
-"Hardware setup",
-"Agile / Scrum",
-"System design",
-"SDLC"
-],
-"req": "Supporting test and validation to ensure system designs meet operational and functional requirements. Experience and Qualifications: To be eligible for this demanding position, the ideal candidate sho\nOur talented employees bring software development, systems engineering, and advanced analytics expertise.\nWe have current open positions on awarded programs across diverse customer sets and are anticipating upcoming contract awards with a 5-year life cycle and an additional 5 option years.\nWe offer hands-on access to cutting-edge technologies and a culture of technical excellence. Application Privacy Policy: This notice pertains to the collection and processing of personal information o"
-},
-{
-"title": "Field Technician",
-"company": "Connectra Technologies",
-"location": "Halifax, NS, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd",
-"salary": "$35.00 per hour",
-"skills": [
-"Networking (TCP/IP, DNS)",
-"Help desk / troubleshooting"
-]
-},
-{
-"title": "Data Platform Engineer",
-"company": "Peace Hills Insurance",
-"location": "Edmonton, AB, CA (remote)",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
-"source": "Indeed",
-"country": "CA",
 "years": 5,
-"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c",
+"apply": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14",
+"salary": "$221,187 - $300,000 USD per year",
 "skills": [
-"Python",
-"SQL",
-"Airflow",
-"dbt",
-"ETL / data pipelines",
-"PostgreSQL",
-"Oracle",
-"Docker",
-"CI/CD",
-"Git",
-"Linux",
-"IAM",
-"Testing (unit, automated)",
-"SAP"
-],
-"req": "We currently have an opening for a permanent, full-time Data Platform Engineer in our Corporate Business Intelligence department. This role will report to the Manager, Business Intelligence and will b"
-},
-{
-"title": "Junior Software Engineer",
-"company": "Logic Tech Corporation",
-"location": "Markham, ON, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd",
-"salary": "$50,000.00 per year",
-"skills": [
-"Python",
+"Java",
 "JavaScript",
 "TypeScript",
-"SQL",
+"C++",
+"Go",
+"Scala",
+"HTML/CSS",
 "React",
+"Vue",
 "Node.js",
-"REST APIs",
-"PostgreSQL",
-"MySQL",
-"Git"
+"Snowflake",
+"AWS",
+"Azure",
+"Google Cloud",
+"Kubernetes",
+"CI/CD",
+"Monitoring",
+"Object-oriented programming",
+"System design"
 ],
-"req": "About us Logic Tech builds Paradigm, practice management software used by dental clinics across Canada. Front desks run their day on it: the appointment book, patient records, insurance claims, billin\nLegally able to work in Canada Nice to have:  A modern front-end framework (React or similar)  Node.js  A relational database such as PostgreSQL or MySQL  Experience in healthcare software, or any job\nSenior attention. A small team means your plans and code get reviewed by people who have been doing this for years."
+"req": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they wo\nProficiency in Java or a similar object-oriented language (e.g., Scala, Go, C++), and experience working in large, shared codebases.\nExperience building cloud-native services on at least one major cloud provider (AWS, Azure, or GCP), using containers, CI/CD, and modern monitoring/logging stacks. Experience building and maintaining \nPractical experience with distributed systems concepts, such as concurrency, replication, partitioning, streaming, and fault tolerance, and how they impact correctness, performance, and operability."
 },
 {
 "title": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
@@ -124,6 +70,94 @@
 "System design"
 ],
 "req": "Level Up Your Career with Zynga! At Zynga, we bring people together through the power of play. As a global leader in interactive entertainment and a proud label of Take-Two Interactive, our games have\nPosition Overview: Zynga is looking for a Full-Stack Developer in the Austin, San Mateo, or Toronto areas. Specifically, someone whose level of experience should be equivalent to a Senior Software Eng\nResponsible for scoping and estimating personal tasks  Dive into the internals of existing systems to extend them as-needed  Help to develop web-based tools for content creators, product managers, and"
+},
+{
+"title": "Junior Software Engineer",
+"company": "Logic Tech Corporation",
+"location": "Markham, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd",
+"salary": "$50,000.00 per year",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"SQL",
+"React",
+"Node.js",
+"REST APIs",
+"PostgreSQL",
+"MySQL",
+"Git"
+],
+"req": "About us Logic Tech builds Paradigm, practice management software used by dental clinics across Canada. Front desks run their day on it: the appointment book, patient records, insurance claims, billin\nLegally able to work in Canada Nice to have:  A modern front-end framework (React or similar)  Node.js  A relational database such as PostgreSQL or MySQL  Experience in healthcare software, or any job\nSenior attention. A small team means your plans and code get reviewed by people who have been doing this for years."
+},
+{
+"title": "Data Platform Engineer",
+"company": "Peace Hills Insurance",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c",
+"skills": [
+"Python",
+"SQL",
+"Airflow",
+"dbt",
+"ETL / data pipelines",
+"PostgreSQL",
+"Oracle",
+"Docker",
+"CI/CD",
+"Git",
+"Linux",
+"IAM",
+"Testing (unit, automated)",
+"SAP"
+],
+"req": "We currently have an opening for a permanent, full-time Data Platform Engineer in our Corporate Business Intelligence department. This role will report to the Manager, Business Intelligence and will b"
+},
+{
+"title": "Field Technician",
+"company": "Connectra Technologies",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd",
+"salary": "$35.00 per hour",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Systems Engineer (Software Focus) - Mid-Level",
+"company": "Boeing",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=bad4fb3a01e97dd9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.boeing.com/job/huntsville/systems-engineer-software-focus-mid-level/185/104361943536",
+"salary": "$93,000 - $140,000 USD per year",
+"skills": [
+"Hardware setup",
+"Agile / Scrum",
+"System design",
+"SDLC"
+],
+"req": "Supporting test and validation to ensure system designs meet operational and functional requirements. Experience and Qualifications: To be eligible for this demanding position, the ideal candidate sho\nOur talented employees bring software development, systems engineering, and advanced analytics expertise.\nWe have current open positions on awarded programs across diverse customer sets and are anticipating upcoming contract awards with a 5-year life cycle and an additional 5 option years.\nWe offer hands-on access to cutting-edge technologies and a culture of technical excellence. Application Privacy Policy: This notice pertains to the collection and processing of personal information o"
 },
 {
 "title": "Commercial Sales Engineer - SMB",
@@ -6907,16 +6941,6 @@
 ]
 },
 {
-"title": "Help desk analyst",
-"company": "Department of Social Development",
-"location": "Fredericton, New Brunswick, Canada",
-"posted": "2026-12-08",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881344",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "CS Jr. Course Coordinator",
 "company": "University of British Columbia",
 "location": "Vancouver, BC, CA",
@@ -7107,6 +7131,124 @@
 "Salesforce"
 ],
 "req": "Location: Oakland Job ID: 90287 Job Posting For UCOP internal applicants, please login to the internal candidate gateway at: Jobs at UCOP UC OFFICE OF THE PRESIDENT At the University of California (UC\nSkills and Abilities Required Qualifications Advanced knowledge of business and systems analysis, including the ability to assess and document the needs of a complex, systemwide business service.\nDemonstrated experience analyzing business processes, workflows, roles, and system configurations and translating business needs into clear requirements, user stories, use cases, and acceptance criter\nDemonstrated experience planning and coordinating systems integration testing, user acceptance testing, regression testing, and business or location validation; documenting test scenarios, results, an\n\"Misconduct\" means any violation of the policies or laws governing conduct at the applicant's previous place of employment, including, but not limited to, violations of policies or laws prohibiting se"
+},
+{
+"title": "General Engineer (Inspector) (Open to both U.S. Citizens and Federal Employees)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=049e505f2c04cf66",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895589300",
+"salary": "$41,400 - $94,563 USD per year",
+"skills": [
+"Embedded systems"
+],
+"req": "Summary ----------- The primary purpose of this position is the performance of Federal pipeline safety compliance inspections; evaluate intrastate and interstate pipeline operators subject to Federal \nPeace Corps & AmeriCorps Vista Individuals who have served at least 2 years with the Peace Corps or 1 year with AmeriCorps VISTA.\nClarification from the agency Open to current and former Federal employees with competitive status, VEOA Applicants, AND All U.S. Citizens. Duties ---------- As a General Engineer, you will:  Conduct \nParticipate in technical conferences, symposia and meetings as a technical expert and authority on safety issues related to the pipeline industry. The ideal candidate: General Engineer who is seeking \nYou must meet specialized experience to qualify.\nRequired documents must be submitted by the closing date.\nSubmit application and resume online by 11:59 PM EST on the closing date. CONDITIONS OF EMPLOYMENT: As a condition of employment for accepting this position, you will be required to serve a 1-year pro\nSELECTIVE SERVICE: Males born after 12/31/1959 must be registered for the Selective Service.\nGOVERNMENT TRAVEL CARD: This position involves travel. A government contractor-issued travel card will be issued and must be retained for official business only.\nBACKGROUND INVESTIGATION: A background security investigation is required for all selected individuals. Appointment will be subject to the applicant’s successful completion of the security investigati\nPRO"
+},
+{
+"title": "Religious Services Assistant",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=d6680e732f486ae6",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895754900",
+"salary": "$50,241 - $66,599 USD per year",
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI Memphis, TN Duties ---------- Supports the Chaplains, volunteers, and religious\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Education: GL-05: Successfully completed 4 years of education a\nExperience in assisting with preparation of educational materials, audio visual displays and libraries.\nExperience with processing financial documentation, purchasing and maintaining office supplies.\nExperience keying and submitting Time and Attendance records. GL-06:  Experience maintaining department records, and assisting with ensuring program requirements and timeframes are met.\nExperience in the preparation of educational materials, to include audio, video, and literacy libraries.\nExperience with financial documentation to include purchase requests, coordinating orders, tracking shipments, and verifying order status.\nExperience with clerical duties to include typing, proofreading, correct punctuation, and ensuring proper grammatical format.\nExperience keying and submitting Time and Attendance records, to include proper use of codes and pay differentials. OR Combination of Educati"
+},
+{
+"title": "Equipment Specialist",
+"company": "United States Forest Service",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=23bbae2df93056a1",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895704600",
+"salary": "$72,945 - $110,388 USD per year",
+"req": "Summary ----------- This position is located withing USDA Forest Service, National Technology and Development Program (NTDP) Center in San Dimas, CA. The equipment specialist position provides experti\nClarification from the agency Applications will be accepted from any U.S. citizen. Direct Hire Authority will be used to fill this position. Veterans Preference and traditional rating and ranking of a\nAssists in field evaluations, testing, and data collection required for determining usability and service-wide acceptance of developed items.\nProvides input to assure safe execution of field and laboratory testing. Makes recommendations on the length and complexity of evaluations required for fire equipment testing.\nAssists in the investigation of product performance deficiencies and recommend corrective solutions under the guidance of a project manager, program manager, or senior technical staff. Requirements --\nMales born after 12-31-59 must be registered for Selective Service or exempt.\nPer Public Law 104-134 all Federal employees are required to have federal payments made by direct deposit to their financial institution.\nMust be 18 years of age.\nSecondary Coverage: Prior wildland firefighting experience is required.\nThe U.S. Government utilizes Trusted Workforce 2.0 to implement Continuous Vetting (CV) as a-whole-of government approach to personnel security. If selected for this position, you will be subject to c\nQualifications In order to qualify, you must meet the eligibility"
+},
+{
+"title": "Medical Records Technician (Health Information Technician)",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=6f09b35be24244e4",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895807000",
+"salary": "$52,977 - $72,328 USD per year",
+"skills": [
+"Statistics"
+],
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI McKean, PA Duties ---------- Analyzes medical records for completeness, consist\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Education: GL-06 AND GL-07: As a general rule, education is not\nExperience in maintaining tracking and suspense systems and experience which requires the coordination and scheduling of appointment to facilitate patient treatment.\nExperience in performing a variety of administrative duties such as preparing reports, purchase orders, receiving reports, pay vouchers, and medical referrals for treatment. GL-07: You must have at le\nExperience in coding records using ICD-9-CM. Knowledgeable concerning the release of information under various methods to include the FOIA and Privacy Act.\nExperience in developing various statistical reports to assist health service operations and be capable of retrieving information, conducting research and analyzing records for completeness and compli\nExperience in coordinating documentation and record information with hospitals, other treatment facilities, or other outside organizations and tracks progress of requested m"
+},
+{
+"title": "Analyst in Environmental Policy (Air Pollution)",
+"company": "Library Of Congress",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=34930d27784b4002",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/895655000",
+"salary": "$121,785 - $158,322 USD per year",
+"skills": [
+"Spark"
+],
+"req": "Summary ----------- The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagin\nClarification from the agency United States Citizens Only Duties ---------- The Resources, Science and Industry Division of the Congressional Research Service seeks an Analyst in Environmental Policy.\nQualifications Applicants must have had progressively responsible experience and training sufficient in scope and quality to furnish them with an acceptable level of the following knowledge, skills, a\nAdditional information Although it is the Library's policy to afford the maximum pay benefit to employees when setting rates of pay, a new appointee who has had no previous Federal service will genera\nIf you are relying on your education to meet qualification requirements: Education must be accredited by an accrediting institution recognized by the U.S. Department of Education in order for it to be"
+},
+{
+"title": "Analyst in U.S. Defense Policy",
+"company": "Library Of Congress",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=a45157255c44a50c",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://www.usajobs.gov:443/job/895615600",
+"salary": "$121,785 - $158,322 USD per year",
+"skills": [
+"Spark",
+"Cybersecurity"
+],
+"req": "Summary ----------- The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagin\nClarification from the agency U.S. Citizens Duties ---------- The Congressional Research Service (CRS) seeks an Analyst in U.S. Defense Policy to join the Defense Policy and Arms Control (DP) Section \nQualifications Applicants must have had progressively responsible experience and training sufficient in scope and quality to furnish them with an acceptable level of the following knowledge, skills, a\nEducation Degree: social science; or related disciplines appropriate to the position. or Combination of education and experience that provided the applicant with knowledge of one or more of the social\nAdditional information Although it is the Library's policy to afford the maximum pay benefit to employees when setting rates of pay, a new appointee who has had no previous Federal service will genera"
+},
+{
+"title": "Marine Surveyor (Open to both U.S. Citizens and Federal Employees)",
+"company": "US Maritime Administration",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=ba84ff8d1d37d5bc",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895787500",
+"salary": "$74,678 - $158,322 USD per year",
+"skills": [
+"Help desk / troubleshooting",
+"Embedded systems"
+],
+"req": "Summary ----------- Located in MARAD’s Office of Ship Operations, Division of Atlantic Operations, this role maintains Ready Reserve Force (RRF) and Training Ships in peak readiness for rapid strategi\nPeace Corps & AmeriCorps Vista Individuals who have served at least 2 years with the Peace Corps or 1 year with AmeriCorps VISTA.\nClarification from the agency Open to current and former Federal employees with competitive status, VEOA Applicants, AND All U.S. Citizens. Duties ---------- As a Marine Surveyor within the Office of \nProject & Fleet Management: Coordinate across shipboard crew, commercial ship managers, and regulatory bodies to resolve emergent casualties and keep assigned vessels in a state of continuous readines\nYou must meet specialized experience to qualify.\nRequired documents must be submitted by the closing date.\nSubmit application and resume online by 11:59 PM EST on the closing date. CONDITIONS OF EMPLOYMENT: As a condition of employment for accepting this position, you may be required to serve a 1-year prob\nSELECTIVE SERVICE: Males born after 12/31/1959 must be registered for the Selective Service.\nGOVERNMENT TRAVEL CARD: This position involves travel. A government contractor-issued travel card will be issued and must be retained for official business only.\nBACKGROUND INVESTIGATION: A background security investigation is required for all selected individuals. Appointment will be subject to the applicant’s successful completion of the security investigati\nDRU"
+},
+{
+"title": "Software Engineer 2 (Full Stack)",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4498683274",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
@@ -11580,7 +11722,7 @@
 {
 "title": "Pricing Analyst",
 "company": "Applied Industrial Technologies",
-"location": "Saskatoon, SK, CA",
+"location": "Surrey, BC, CA",
 "posted": "2026-12-07",
 "link": "https://ca.indeed.com/viewjob?jk=8976d85c44833f76",
 "source": "Indeed",
