@@ -1,6 +1,24 @@
 {
-"updated": "2026-12-09T17:19:57+00:00",
+"updated": "2026-12-09T17:39:48+00:00",
 "jobs": [
+{
+"title": "Solution Engineer",
+"company": "Snowflake",
+"location": "Remote · United States",
+"posted": "2026-12-09T17:36:24.619+00:00",
+"link": "https://jobs.ashbyhq.com/snowflake/fe77a5fd-b18a-4da5-b725-94555fd9d44f",
+"source": "Snowflake careers",
+"country": "US",
+"years": 5,
+"skills": [
+"Python",
+"SQL",
+"Machine learning",
+"ETL / data pipelines",
+"Snowflake"
+],
+"req": "As a Snowflake Solution Engineer you must share our passion about reinventing the database space, thrive in a dynamic environment and have the flexibility and willingness to jump in and get things don\nLOCATION: Must be based on the East Coast, USA. (Florida, Georgia, North Carolina, South Carolina, Virginia, New York,\n5+ years of industry experience, within a pre-sales or solutions architecture role focused on data platforms\nBroad range of experience within large-scale Database and/or Data Warehouse technology, ETL, analytics and cloud technologies. For example, Data Lake, Data Mesh, Data Fabric\nHands-on expertise with SQL,SQL analytics, and Python.\nUniversity degree in computer science, engineering, mathematics or related fields, or equivalent experience preferred. Masters in DataScience or Business Administration is a plus.\nExperience with GSIs (EY, Deloitte, Accenture, etc), would be beneficial, but not required"
+},
 {
 "title": "SI/PI Intern",
 "company": "Cerebras",
@@ -653,40 +671,6 @@
 "System design"
 ],
 "req": "Level Up Your Career with Zynga! At Zynga, we bring people together through the power of play. As a global leader in interactive entertainment and a proud label of Take-Two Interactive, our games have\nPosition Overview: Zynga is looking for a Full-Stack Developer in the Austin, San Mateo, or Toronto areas. Specifically, someone whose level of experience should be equivalent to a Senior Software Eng\nResponsible for scoping and estimating personal tasks  Dive into the internals of existing systems to extend them as-needed  Help to develop web-based tools for content creators, product managers, and"
-},
-{
-"title": "Solution Engineer",
-"company": "Snowflake",
-"location": "Remote · United States",
-"posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=277a385d228cb193",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14",
-"salary": "$221,187 - $300,000 USD per year",
-"skills": [
-"Java",
-"JavaScript",
-"TypeScript",
-"C++",
-"Go",
-"Scala",
-"HTML/CSS",
-"React",
-"Vue",
-"Node.js",
-"Snowflake",
-"AWS",
-"Azure",
-"Google Cloud",
-"Kubernetes",
-"CI/CD",
-"Monitoring",
-"Object-oriented programming",
-"System design"
-],
-"req": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they wo\nProficiency in Java or a similar object-oriented language (e.g., Scala, Go, C++), and experience working in large, shared codebases.\nExperience building cloud-native services on at least one major cloud provider (AWS, Azure, or GCP), using containers, CI/CD, and modern monitoring/logging stacks. Experience building and maintaining \nPractical experience with distributed systems concepts, such as concurrency, replication, partitioning, streaming, and fault tolerance, and how they impact correctness, performance, and operability."
 },
 {
 "title": "Land Development Engineering Graduate",
@@ -1595,6 +1579,262 @@
 "apply": "http://ca.indeed.com/job/registered-behaviour-analyst-76b9042df65fa6bc",
 "salary": "$35.00-$40.00 per hour",
 "req": "Job Summary We are seeking a highly skilled, ethical, and compassionate Registered Behaviour Analyst (RBA) to join our team at Learning Pathways Developmental Services Inc. As a regulated health profe\nSupport case management needs, including coordination of care and referrals to additional services when appropriate. Experience  Extensive experience working with individuals with Autism Spectrum Diso\nDemonstrated experience conducting functional behaviour assessments and developing comprehensive behaviour intervention plans.\nExperience collaborating with families, schools, and multidisciplinary teams.\nExperience working within assent-based, trauma-informed, or client-centred frameworks is highly preferred.\nCommitment to ongoing professional development and staying current with research and best practices in behaviour analysis. Qualifications:  Master’s degree in Applied Behaviour Analysis, Psychology, o\nCurrent registration as a Registered Behaviour Analyst (RBA) with the College of Psychologists and Behaviour Analysts of Ontario is required.\nMinimum of 1 year of clinical experience in behaviour analysis, including supervision of therapists and program oversight."
+},
+{
+"title": "Entry Level IT Support Technician",
+"company": "envy+grace",
+"location": "Halifax, NS, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=592c826d16c45ed4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/entry-level-it-support-technician-592c826d16c45ed4",
+"skills": [
+"Azure",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "About the role We're looking for a motivated IT Support Technician to help keep our stores and head office running smoothly. You'll be the first point of contact for staff with technology issues, supp"
+},
+{
+"title": "Summer Student - Administrative Support",
+"company": "The District Municipality of Muskoka",
+"location": "Bracebridge, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=ee1b5fbaf70408e7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=d361b235-93f3-4184-bb7c-0c8e5a271682&postingId=68f90b77-15e3-4c09-9a4b-f069d5ccd51a",
+"salary": "$19.95",
+"req": "The District Municipality of Muskoka is currently recruiting for Summer Student Opportunities! Summer Student - Administrative Support Closing Date: Wednesday, January 20, 2027 @ 12:00 NOON The Opport"
+},
+{
+"title": "School Based Administrative Assistant",
+"company": "Halifax Regional Centre for Education",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=dab671cc43f96b2f",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://www.myhrce.ca/functions/hr/jobs/resume/jobpostings/job.aspx?id=257C1-Dec0926A",
+"salary": "$27.15"
+},
+{
+"title": "Building Systems Specialist II - Permanent - 1.0 FTE",
+"company": "Upper Canada District School Board",
+"location": "Brockville, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=3bdae6a31e127b7f",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://ucdsb.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=be740762-7e85-4943-86db-38de00133773&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP",
+"skills": [
+"Microsoft 365",
+"Hardware setup"
+],
+"req": "Join The Upper Canada District School Board Creating Futures, Leading and Learning for All We are currently accepting applications for Building Systems Specialist II. Under the direction of the Plant \nThe incumbent must be pursuing the Building Systems course with intent to complete all modules.\nTwo years previous maintenance experience is required and well developed.\nAn equivalent combination of education and experience may be considered.\nA valid driver’s license and access to a vehicle is required. Skills Required:  + Demonstrated ability to develop strong computer skills with programs relating to building operations i.e. energy manag"
+},
+{
+"title": "Educational Assistant - Long Term Occasional - 0.96 FTE",
+"company": "Upper Canada District School Board",
+"location": "Cornwall, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=84434eda783091ba",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ucdsb.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=7ccd9a8e-4136-4d9e-bf15-c5bded14fd53&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP",
+"req": "Join The Upper Canada District School Board Creating Futures, Leading and Learning for All We are currently accepting applications for Educational Assistant. Under the direction and the supervision of\nRelated work experience would be an asset.\nRECE registration in good standing Nursing diplomas must be accompanied by proof of current certification Skills Required:  Possesses individual knowledge and skills applied in the support of student \nAdministers medication and maintains medication records when authorized to do so by the school Administrator or designate, in accordance with Board policy and protocols, student safety and in complian\nAdheres to the student plan of personal/physical care needs (e.g. dressing, feeding, lifting and toileting, supporting catherization care) in support of student safety and well-being.\nSupports and encourages the use of a variety of adaptive and assistive technology in response to unique learning needs and to support the communication needs of students  Supports the communication ne\nDemonstrates good attendance and works in a healthy and safe manner  Performs other related duties as assigned Application: Your completed application on Apply to Education must include the following:"
+},
+{
+"title": ".Net Developer",
+"company": "Infoorigin Inc",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=23aafd5ab0fe85e0",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=579241&source=IN&lang=en_US",
+"salary": "$60 - $65 USD per hour",
+"skills": [
+"JavaScript",
+"SQL",
+"HTML/CSS",
+".NET",
+"REST APIs",
+"SQL Server",
+"Azure",
+"CI/CD"
+],
+"req": "We are seeking a Senior Full Stack .NET Developer with strong hands-on expertise in SQL Server, SSRS, SSIS, and digital accessibility. The ideal candidate should have extensive experience designing an"
+},
+{
+"title": "Educational Assistant - Long Term Occasional - 0.96 FTE",
+"company": "Upper Canada District School Board",
+"location": "Avonmore, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=c77d5e4c223e3e92",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ucdsb.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=b7725d23-af42-4948-9857-60c50b5688ee&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP",
+"req": "Join The Upper Canada District School Board Creating Futures, Leading and Learning for All We are currently accepting applications for Educational Assistant. Under the direction and the supervision of\nRelated work experience would be an asset.\nRECE registration in good standing Nursing diplomas must be accompanied by proof of current certification Skills Required:  Possesses individual knowledge and skills applied in the support of student \nAdministers medication and maintains medication records when authorized to do so by the school Administrator or designate, in accordance with Board policy and protocols, student safety and in complian\nAdheres to the student plan of personal/physical care needs (e.g. dressing, feeding, lifting and toileting, supporting catherization care) in support of student safety and well-being.\nSupports and encourages the use of a variety of adaptive and assistive technology in response to unique learning needs and to support the communication needs of students  Supports the communication ne\nDemonstrates good attendance and works in a healthy and safe manner  Performs other related duties as assigned Application: Your completed application on Apply to Education must include the following:"
+},
+{
+"title": "Business Analyst II, Workday ERP - IS Project Management/Information Solutions",
+"company": "Medical University of South Carolina",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=98eeeb5c3c53ec6a",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://musc.career-pages.com/jobs/business-analyst-ii-workday-erp-is-project-management-information-solutions-south-carolina-united-states",
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"ITIL"
+]
+},
+{
+"title": "SQL Developer",
+"company": "BV Teck",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=937c7415dddd519a",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://brightvisiontechnologies.applytojob.com/apply/CT125gongH/SQL-Developer?source=INDE&~",
+"salary": "$115,000 - $165,000 USD per year",
+"skills": [
+"SQL",
+"REST APIs",
+"CI/CD",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"Data structures & algorithms"
+],
+"req": "Collaborate with product, architecture, QA, and operations teams through release and production support. Required Qualifications  Experience Required: typically 4+ years in a related professional role\nPractical experience with the role-specific technology stack: the primary programming language and framework, APIs, SQL, testing, Git, and CI/CD.\nProfessional experience building or supporting production software using the core technologies relevant to this role.\nExperience with APIs, integrations, data stores, and appropriate testing practices.\nExperience collaborating with cross-functional teams in an Agile or iterative delivery environment. Preferred Qualifications  Additional hands-on depth in the primary programming language and framewor\nExperience with cloud services, automation, and modern delivery practices relevant to the project."
+},
+{
+"title": "Design Engineer - Co-op Student",
+"company": "Loblaw",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=87f7ac633eec4833",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/design-engineer-co-op-student/job/R2000697264",
+"salary": "$35,100.00 - $65,700.00",
+"start": "January 6, 2027",
+"skills": [
+"HTML/CSS",
+"REST APIs",
+"Figma"
+],
+"req": "At Loblaw Digital, we know that our customers expect the best from us. Whether that means building the best, most innovative online shopping experience, or designing an app that will impact the lives \nYou adapt quickly to unfamiliar tools and evolving processes, including AI-assisted workflows, and you're energized by a fast-moving digital environment. Your qualifications should include: ----------\nCuriosity about AI-assisted design and development tools. Hands-on experience with a coding agent is a bonus."
+},
+{
+"title": "Azure Data Engineer",
+"company": "BV Teck",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=e7dd165180596bbc",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://brightvisiontechnologies.applytojob.com/apply/4ykXXIuhGb/Azure-Data-Engineer?source=INDE&~",
+"salary": "$115,000 - $165,000 USD per year",
+"skills": [
+"Python",
+"SQL",
+"ETL / data pipelines",
+"Databricks",
+"Azure"
+],
+"req": "Document data definitions, lineage, operational procedures, and technical decisions. Required Qualifications  Experience Required: typically 4+ years in a related professional role; exact threshold mu\nPractical experience with the role-specific technology stack: Azure Data Factory, ADLS, Synapse, Azure Databricks, SQL, Python, and cloud data governance.\nProfessional experience in data engineering, analytics, data management, or the platform area relevant to this role.\nStrong SQL skills and practical experience with the data technologies identified for the position.\nExperience with data quality, security, access controls, and production support.\nStrong analytical, documentation, and stakeholder communication skills. Preferred Qualifications  Additional hands-on depth in Azure Data Factory, ADLS, Synapse, Azure Databricks, SQL, Python, and clo\nExperience with cloud services, automation, and modern delivery practices relevant to the project."
+},
+{
+"title": "AWS Data Engineer",
+"company": "BV Teck",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=6123f20316b77c27",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://brightvisiontechnologies.applytojob.com/apply/nCkitJ8K8h/AWS-Data-Engineer?source=INDE&~",
+"salary": "$115,000 - $165,000 USD per year",
+"skills": [
+"Python",
+"SQL",
+"ETL / data pipelines",
+"AWS"
+],
+"req": "Document data definitions, lineage, operational procedures, and technical decisions. Required Qualifications  Experience Required: typically 4+ years in a related professional role; exact threshold mu\nPractical experience with the role-specific technology stack: AWS S3, Glue, Redshift, Athena, EMR, Lake Formation, Python, SQL, and data pipeline orchestration.\nProfessional experience in data engineering, analytics, data management, or the platform area relevant to this role.\nStrong SQL skills and practical experience with the data technologies identified for the position.\nExperience with data quality, security, access controls, and production support.\nStrong analytical, documentation, and stakeholder communication skills. Preferred Qualifications  Additional hands-on depth in AWS S3, Glue, Redshift, Athena, EMR, Lake Formation, Python, SQL, and dat\nExperience with cloud services, automation, and modern delivery practices relevant to the project."
+},
+{
+"title": "Technical Support Representative",
+"company": "Hexagon",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=7e141a335b66603d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25872&siteid=5512&PageType=JobDetails&jobid=921469",
+"salary": "$70,000 - $90,000 USD per year"
+},
+{
+"title": "Software Implementation, Customer Service & Sales Support Specialist",
+"company": "Accurate Accreditation",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=32982136ece69b51",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-implementation-customer-service-sales-support-specialist-32982136ece69b51",
+"salary": "$40,000 - $45,000 USD per year",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "Escalate technical issues or product concerns to the appropriate internal team when necessary.\nWork collaboratively with internal team members to improve customer experience and software processes. Qualifications  Previous experience in customer service, software support, implementation, or a s\nAbility to work independently while contributing to a team environment. Preferred Qualifications  Experience working with SaaS (Software as a Service) platforms.\nExperience with healthcare software or healthcare administration.\nExperience using customer support platforms, live chat systems, or CRM software.\nPrevious experience with cold calling, appointment setting, or inside sales."
+},
+{
+"title": "Field Support Representative, Technical Sales, Heavy Construction",
+"company": "Hexagon",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=e8509da287c57526",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25872&siteid=5512&PageType=JobDetails&jobid=926308",
+"salary": "$80,000 - $90,000 USD per year",
+"req": "Strong leadership skills including the ability to effectively partner with cross-functional teams, mobilizing people via excellent communication and clear objectives as well as demonstrating commitmen"
+},
+{
+"title": "Software developer",
+"company": "McCain Foods",
+"location": "Florenceville-Bristol, New Brunswick, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50890422",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Web Designer, Experimentation",
@@ -9039,7 +9279,7 @@
 "req": "Role: To support the Hardware, Microsoft Applications, Telephone and Warehouse Management Systems of the Distribution Centre. Key Support Areas:  Supply chain applications support (WMS/LM/SAP)  Hardwa\nBe the subject matter expert services for questions about the normal operation of the WMS system  Provide support for all printer technologies within the distribution centre.\nProvide Telephone support and assist with VoIP issues  Provide first level IP camera troubleshooting and application support  Coordinate change windows with distribution centre management to implement\nAssist in the process of user acceptance testing (UAT) as required.\nParticipate in the creation of SOP’s and process to improve distribution centre performance  Training of distribution centre staff when new technology or software is introduced  Provide after hours on\nMust be willing and able to travel to customer sites on short notice over extended periods of time Technical Skills:  Must possess strong warehouse management system experience  Must be familiar with "
 },
 {
-"title": "Teacher (Temporary) - Grade 8 Math/Science (1.0 FTE)",
+"title": "Teacher (Temporary) - Math/Science - Inferno Flex (1.0 FTE)",
 "company": "Parkland School Division",
 "location": "Spruce Grove, AB, CA",
 "posted": "2026-12-08",
@@ -10747,6 +10987,166 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4491508804",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499021453",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Help desk analyst",
+"company": "Department of Social Development",
+"location": "Fredericton, New Brunswick, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881344",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Intelligence Analyst, Business Innovation and Operations Management (Hybrid, Toronto)",
+"company": "Law Society of Ontario",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500011511",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Security Analyst",
+"company": "Global Technical Talent, an Inc. 5000 Company",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4496813092",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Okta Technical Consultant",
+"company": "KeyData Cyber",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491167022",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Astra North Infoteck Inc.",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881376",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Frontend Engineer",
+"company": "Quo",
+"location": "Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4498888122",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity and Applied Cryptography",
+"company": "StimuliZ Digital",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4498653245",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Full Stack Developer",
+"company": "Millennium Software and Staffing Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499019507",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Engineer",
+"company": "Zetron",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499008455",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "I.T. / Field Integration & Support Engineer - Contract role (12-16 months)",
+"company": "MDA Space",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4490103477",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Advanced Support Engineer, Diamond",
+"company": "Check Point Software",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500022644",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Systems Infrastructure (Linux), Information Technologies",
+"company": "University of Calgary",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4498831083",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electrical Engineering Co-op Student",
+"company": "KONGSBERG",
+"location": "Port Coquitlam, British Columbia, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497457592",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Support Consultant - Reference Labs",
+"company": "IDEXX",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4496879144",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Process Innovation and Technology Assistant",
+"company": "University of Alberta",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500031028",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -16272,7 +16672,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2641943&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fcustomer-service-support-representative-remote%2Fjob%2F2641943%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D25182e02-f265-11f1-8bd4-87035cc2f98e%26rx_job%3D2641943%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261209T060605Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2641943&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fcustomer-service-support-representative-remote%2Fjob%2F2641943%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D25182e02-f265-11f1-8bd4-87035cc2f98e%26rx_job%3D2641943%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261209T160414Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
 "salary": "$17 - $23 USD per hour",
 "skills": [
 "Networking (TCP/IP, DNS)",
@@ -21445,6 +21845,26 @@
 "posted": "2026-12-07",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50879775",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "District Systems Engineer",
+"company": "Palo Alto Networks",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496821306",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday Student Reporting Specialist - Contract",
+"company": "Focus on WD",
+"location": "",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4494897639",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
