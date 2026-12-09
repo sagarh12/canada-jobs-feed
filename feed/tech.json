@@ -1,39 +1,113 @@
 {
-"updated": "2026-12-09T05:59:45+00:00",
+"updated": "2026-12-09T06:09:49+00:00",
 "jobs": [
 {
-"title": "Solution Engineer",
-"company": "Snowflake",
+"title": "NPI Optical Test Engineer",
+"company": "Ciena",
+"location": "Ottawa",
+"posted": "2026-12-09",
+"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/NPI-Optical-Test-Engineer_R031476",
+"source": "Ciena careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Benefits Analyst - Canada",
+"company": "Thomson Reuters",
+"location": "Canada",
+"posted": "2026-12-09",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Benefits-Analyst---Canada_JREQ205901",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Engineer (Software Focus) - Mid-Level",
+"company": "Boeing",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=277a385d228cb193",
+"link": "https://www.indeed.com/viewjob?jk=bad4fb3a01e97dd9",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14",
-"salary": "$221,187 - $300,000 USD per year",
+"years": null,
+"apply": "https://jobs.boeing.com/job/huntsville/systems-engineer-software-focus-mid-level/185/104361943536",
+"salary": "$93,000 - $140,000 USD per year",
 "skills": [
-"Java",
+"Hardware setup",
+"Agile / Scrum",
+"System design",
+"SDLC"
+],
+"req": "Supporting test and validation to ensure system designs meet operational and functional requirements. Experience and Qualifications: To be eligible for this demanding position, the ideal candidate sho\nOur talented employees bring software development, systems engineering, and advanced analytics expertise.\nWe have current open positions on awarded programs across diverse customer sets and are anticipating upcoming contract awards with a 5-year life cycle and an additional 5 option years.\nWe offer hands-on access to cutting-edge technologies and a culture of technical excellence. Application Privacy Policy: This notice pertains to the collection and processing of personal information o"
+},
+{
+"title": "Field Technician",
+"company": "Connectra Technologies",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd",
+"salary": "$35.00 per hour",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Data Platform Engineer",
+"company": "Peace Hills Insurance",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c",
+"skills": [
+"Python",
+"SQL",
+"Airflow",
+"dbt",
+"ETL / data pipelines",
+"PostgreSQL",
+"Oracle",
+"Docker",
+"CI/CD",
+"Git",
+"Linux",
+"IAM",
+"Testing (unit, automated)",
+"SAP"
+],
+"req": "We currently have an opening for a permanent, full-time Data Platform Engineer in our Corporate Business Intelligence department. This role will report to the Manager, Business Intelligence and will b"
+},
+{
+"title": "Junior Software Engineer",
+"company": "Logic Tech Corporation",
+"location": "Markham, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd",
+"salary": "$50,000.00 per year",
+"skills": [
+"Python",
 "JavaScript",
 "TypeScript",
-"C++",
-"Go",
-"Scala",
-"HTML/CSS",
+"SQL",
 "React",
-"Vue",
 "Node.js",
-"Snowflake",
-"AWS",
-"Azure",
-"Google Cloud",
-"Kubernetes",
-"CI/CD",
-"Monitoring",
-"Object-oriented programming",
-"System design"
+"REST APIs",
+"PostgreSQL",
+"MySQL",
+"Git"
 ],
-"req": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they wo\nProficiency in Java or a similar object-oriented language (e.g., Scala, Go, C++), and experience working in large, shared codebases.\nExperience building cloud-native services on at least one major cloud provider (AWS, Azure, or GCP), using containers, CI/CD, and modern monitoring/logging stacks. Experience building and maintaining \nPractical experience with distributed systems concepts, such as concurrency, replication, partitioning, streaming, and fault tolerance, and how they impact correctness, performance, and operability."
+"req": "About us Logic Tech builds Paradigm, practice management software used by dental clinics across Canada. Front desks run their day on it: the appointment book, patient records, insurance claims, billin\nLegally able to work in Canada Nice to have:  A modern front-end framework (React or similar)  Node.js  A relational database such as PostgreSQL or MySQL  Experience in healthcare software, or any job\nSenior attention. A small team means your plans and code get reviewed by people who have been doing this for years."
 },
 {
 "title": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
@@ -72,102 +146,38 @@
 "req": "Level Up Your Career with Zynga! At Zynga, we bring people together through the power of play. As a global leader in interactive entertainment and a proud label of Take-Two Interactive, our games have\nPosition Overview: Zynga is looking for a Full-Stack Developer in the Austin, San Mateo, or Toronto areas. Specifically, someone whose level of experience should be equivalent to a Senior Software Eng\nResponsible for scoping and estimating personal tasks  Dive into the internals of existing systems to extend them as-needed  Help to develop web-based tools for content creators, product managers, and"
 },
 {
-"title": "Junior Software Engineer",
-"company": "Logic Tech Corporation",
-"location": "Markham, ON, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd",
-"salary": "$50,000.00 per year",
-"skills": [
-"Python",
-"JavaScript",
-"TypeScript",
-"SQL",
-"React",
-"Node.js",
-"REST APIs",
-"PostgreSQL",
-"MySQL",
-"Git"
-],
-"req": "About us Logic Tech builds Paradigm, practice management software used by dental clinics across Canada. Front desks run their day on it: the appointment book, patient records, insurance claims, billin\nLegally able to work in Canada Nice to have:  A modern front-end framework (React or similar)  Node.js  A relational database such as PostgreSQL or MySQL  Experience in healthcare software, or any job\nSenior attention. A small team means your plans and code get reviewed by people who have been doing this for years."
-},
-{
-"title": "Data Platform Engineer",
-"company": "Peace Hills Insurance",
-"location": "Edmonton, AB, CA (remote)",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c",
-"skills": [
-"Python",
-"SQL",
-"Airflow",
-"dbt",
-"ETL / data pipelines",
-"PostgreSQL",
-"Oracle",
-"Docker",
-"CI/CD",
-"Git",
-"Linux",
-"IAM",
-"Testing (unit, automated)",
-"SAP"
-],
-"req": "We currently have an opening for a permanent, full-time Data Platform Engineer in our Corporate Business Intelligence department. This role will report to the Manager, Business Intelligence and will b"
-},
-{
-"title": "Field Technician",
-"company": "Connectra Technologies",
-"location": "Halifax, NS, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd",
-"salary": "$35.00 per hour",
-"skills": [
-"Networking (TCP/IP, DNS)",
-"Help desk / troubleshooting"
-]
-},
-{
-"title": "Systems Engineer (Software Focus) - Mid-Level",
-"company": "Boeing",
+"title": "Solution Engineer",
+"company": "Snowflake",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=bad4fb3a01e97dd9",
+"link": "https://www.indeed.com/viewjob?jk=277a385d228cb193",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://jobs.boeing.com/job/huntsville/systems-engineer-software-focus-mid-level/185/104361943536",
-"salary": "$93,000 - $140,000 USD per year",
+"years": 5,
+"apply": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14",
+"salary": "$221,187 - $300,000 USD per year",
 "skills": [
-"Hardware setup",
-"Agile / Scrum",
-"System design",
-"SDLC"
+"Java",
+"JavaScript",
+"TypeScript",
+"C++",
+"Go",
+"Scala",
+"HTML/CSS",
+"React",
+"Vue",
+"Node.js",
+"Snowflake",
+"AWS",
+"Azure",
+"Google Cloud",
+"Kubernetes",
+"CI/CD",
+"Monitoring",
+"Object-oriented programming",
+"System design"
 ],
-"req": "Supporting test and validation to ensure system designs meet operational and functional requirements. Experience and Qualifications: To be eligible for this demanding position, the ideal candidate sho\nOur talented employees bring software development, systems engineering, and advanced analytics expertise.\nWe have current open positions on awarded programs across diverse customer sets and are anticipating upcoming contract awards with a 5-year life cycle and an additional 5 option years.\nWe offer hands-on access to cutting-edge technologies and a culture of technical excellence. Application Privacy Policy: This notice pertains to the collection and processing of personal information o"
-},
-{
-"title": "Benefits Analyst - Canada",
-"company": "Thomson Reuters",
-"location": "Canada",
-"posted": "2026-12-09",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Benefits-Analyst---Canada_JREQ205901",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
+"req": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they wo\nProficiency in Java or a similar object-oriented language (e.g., Scala, Go, C++), and experience working in large, shared codebases.\nExperience building cloud-native services on at least one major cloud provider (AWS, Azure, or GCP), using containers, CI/CD, and modern monitoring/logging stacks. Experience building and maintaining \nPractical experience with distributed systems concepts, such as concurrency, replication, partitioning, streaming, and fault tolerance, and how they impact correctness, performance, and operability."
 },
 {
 "title": "Commercial Sales Engineer - SMB",
@@ -7667,6 +7677,26 @@
 "years": null
 },
 {
+"title": "SME Product Engineer",
+"company": "Ciena",
+"location": "2 Locations, Canada",
+"posted": "2026-12-08",
+"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SME-Product-Engineer_R031961-1",
+"source": "Ciena careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "QNX Cybersecurity Analyst",
+"company": "BlackBerry QNX",
+"location": "Ottawa, Ontario",
+"posted": "2026-12-08",
+"link": "https://bb.wd3.myworkdayjobs.com/QNX/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-1",
+"source": "BlackBerry QNX careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -11682,16 +11712,6 @@
 "req": "3. Maintains warm, courteous and professional behavior in accordance with the USC/Keck customer service standards while interacting with contacts, both internal and external.\n11. May page physicians as dictated by internal procedures, correctly, professionally and in a timely manner.\n21. Using USC/Keck defined guidelines, and at their discretion, carries out Service Recovery activity, and/or escalate to any Level 3/Lead or Supervisor within the Patient Access Center. Required Qual\nPref Bilingual: Spanish, Chinese and other languages preferred. Preferred Qualifications:  Pref Associate's degree Associates’ or Bachelors’ degree in healthcare, business or operations field strongly"
 },
 {
-"title": "SME Product Engineer",
-"company": "Ciena",
-"location": "2 Locations, Canada",
-"posted": "2026-12-07",
-"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SME-Product-Engineer_R031961-1",
-"source": "Ciena careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Data Scientist",
 "company": "Manulife",
 "location": "2 Locations, Canada",
@@ -15492,16 +15512,6 @@
 "posted": "2026-12-07",
 "link": "https://www.linkedin.com/jobs/view/4498410407",
 "source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "QNX Cybersecurity Analyst",
-"company": "BlackBerry QNX",
-"location": "Ottawa, Ontario",
-"posted": "2026-12-07",
-"link": "https://bb.wd3.myworkdayjobs.com/QNX/job/Ottawa-Ontario/QNX-Cybersecurity-Analyst_20260355-1",
-"source": "BlackBerry QNX careers",
 "country": "CA",
 "years": null
 },
