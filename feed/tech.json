@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T16:00:23+00:00",
+"updated": "2026-12-10T16:09:47+00:00",
 "jobs": [
 {
 "title": "GIS Analyst Intern",
@@ -20573,29 +20573,6 @@
 "source": "Tines careers",
 "country": "US",
 "years": null
-},
-{
-"title": "Software Engineer - Cortex Tools",
-"company": "Snowflake",
-"location": "Remote · United States",
-"posted": "2026-12-07T16:10:10.661+00:00",
-"link": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
-"source": "Snowflake careers",
-"country": "US",
-"years": 3,
-"skills": [
-"Java",
-"TypeScript",
-"Go",
-"REST APIs",
-"Snowflake",
-"PostgreSQL",
-"MongoDB",
-"Kubernetes",
-"Monitoring",
-"System design"
-],
-"req": "We are hiring a Software Engineer for our Cortex Tools team. Cortex Tools builds the systems that let AI agents take action: discovering tools, accessing data, calling APIs, and completing real-world \n3+ years of industry experience building production software, distributed systems, or developer platforms preferred.\nExperience building backend services and APIs on relational or document databases such as PostgreSQL or MongoDB.\nExperience designing service interfaces or platform capabilities used by other developers.\nExperience with authentication and authorization standards such as OAuth, OIDC, or policy languages like Cedar.\nExperience with cloud infrastructure, containers, or Kubernetes.\nExperience with Snowflake or Cortex AI."
 }
 ]
 }
