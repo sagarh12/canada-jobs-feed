@@ -1,6 +1,40 @@
 {
-"updated": "2026-12-10T00:19:45+00:00",
+"updated": "2026-12-10T00:30:08+00:00",
 "jobs": [
+{
+"title": "GRC Engineer II",
+"company": "Brex",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-09T19:29:04-05:00",
+"link": "https://www.brex.com/careers/8980165002?gh_jid=8980165002",
+"source": "Brex careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, International",
+"company": "Ramp",
+"location": "Remote · United States",
+"posted": "2026-12-10T00:28:12.042+00:00",
+"link": "https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df",
+"source": "Ramp careers",
+"country": "US",
+"years": 4,
+"salary": "$275",
+"quals": [
+"4+ years of software engineering experience (backend or full-stack) building and operating production systems at scale",
+"High ownership and independence — comfortable jumping into new problem spaces and figuring out what needs to be done",
+"Strong systems design judgment — able to make pragmatic trade-offs between 0-to-1 speed and long-term extensibility as we add new markets",
+"Strong product intuition — you care deeply about the customer experience, not just the underlying system"
+],
+"skills": [
+"Ruby on Rails",
+"REST APIs",
+"System design",
+"Embedded systems"
+],
+"req": "The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nRamp is going international, starting with the UK, Canada, Europe, and Asia-Pacific. To compete in these markets we need to build the infrastructure to power local and international payments. In some \nTo win, we also need to build new, local product experiences: train integrations are essential for Travel Management in Europe, and as we expand into Asia, QR-code payments are a vital part of how emp\nDesign and ship localized product experiences across Ramp’s suite (travel, cards, bill pay, expense management) tailored to how businesses operate in each market\nWork directly with international customers to uncover what it takes to win in each market and turn those insights into shipped products\n4+ years of software engineering experience (backend or full-stack) building and operating production systems at scale\nStrong product intuition — you care deeply about the customer experience, not just the underlying system\nExperience in fintech, payments, or capital markets (international payment rails, FX, multi-currency ledgers)\nExperience working in a high-performing, high-growth startup\nExperience integrating with third-party financial APIs or international banking partners\nExperience launching products in new international markets or building stablecoin payment flows\nPursuant to the San Francisco Fair"
+},
 {
 "title": "Site Reliability Engineer",
 "company": "Coinbase",
