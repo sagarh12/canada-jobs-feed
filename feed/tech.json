@@ -1,68 +1,18 @@
 {
-"updated": "2026-12-10T03:59:46+00:00",
+"updated": "2026-12-10T04:09:52+00:00",
 "jobs": [
 {
-"title": "Data Analyst",
-"company": "AWS",
-"location": "Remote · United States",
+"title": "Secretary",
+"company": "Gill Logistics Pro",
+"location": "Saint John, NB, CA",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5",
-"salary": "$83,700 - $100,000 USD per year",
-"skills": [
-"Python",
-"R",
-"SQL",
-"Bash/Shell",
-"VBA",
-"ETL / data pipelines",
-"Power BI",
-"Tableau",
-"Looker",
-"Excel",
-"Data visualization",
-"SQL Server",
-"Oracle",
-"Linux",
-"Agile / Scrum",
-"SDLC"
-],
-"req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
-},
-{
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"link": "https://ca.indeed.com/viewjob?jk=4a6af46d7b6fd636",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
-"salary": "$18.00-$20.00 per hour",
-"skills": [
-"AWS",
-"Docker",
-"Git",
-"Linux",
-"Help desk / troubleshooting"
-],
-"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
-},
-{
-"title": "Epic HB Analyst",
-"company": "Skills Hub Recruitment Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
-"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+"apply": "http://ca.indeed.com/job/secretary-4a6af46d7b6fd636",
+"salary": "$16.00-$19.00 per hour",
+"req": "Qualifications  Relevant office or administrative experience and strong organizational skills.\nPreferred: experience with filing, front-desk duties or multi-line phone systems."
 },
 {
 "title": "IAM Engineer",
@@ -95,17 +45,67 @@
 "req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
 },
 {
-"title": "Secretary",
-"company": "Gill Logistics Pro",
-"location": "Saint John, NB, CA",
+"title": "Epic HB Analyst",
+"company": "Skills Hub Recruitment Solutions",
+"location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=4a6af46d7b6fd636",
+"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
+"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/secretary-4a6af46d7b6fd636",
-"salary": "$16.00-$19.00 per hour",
-"req": "Qualifications  Relevant office or administrative experience and strong organizational skills.\nPreferred: experience with filing, front-desk duties or multi-line phone systems."
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
+},
+{
+"title": "Data Analyst",
+"company": "AWS",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5",
+"salary": "$83,700 - $100,000 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Bash/Shell",
+"VBA",
+"ETL / data pipelines",
+"Power BI",
+"Tableau",
+"Looker",
+"Excel",
+"Data visualization",
+"SQL Server",
+"Oracle",
+"Linux",
+"Agile / Scrum",
+"SDLC"
+],
+"req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
 },
 {
 "title": "Student Intern, Analytics Centre of Excellence",
@@ -17475,6 +17475,16 @@
 "req": "Since our founding in 1996, Numerix has been at the vanguard of financial technology, providing quantitative analytics and software that redefine pricing and risk management across the financial marke\nStrong demonstration, communication, and interpersonal skills are a must  Strong understanding of the Software Development Life-Cycle (SDLC) and best practices of the same (preferably Agile) and devel"
 },
 {
+"title": "Field Marketing Analyst",
+"company": "Salesforce",
+"location": "2 Locations, Canada",
+"posted": "2026-12-08",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Vancouver/Field-Marketing-Analyst_JR369995",
+"source": "Salesforce careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -17897,16 +17907,6 @@
 "posted": "2026-12-07",
 "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SME-Product-Engineer_R031961-1",
 "source": "Ciena careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Field Marketing Analyst",
-"company": "Salesforce",
-"location": "2 Locations, Canada",
-"posted": "2026-12-07",
-"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Vancouver/Field-Marketing-Analyst_JR369995",
-"source": "Salesforce careers",
 "country": "CA",
 "years": null
 },
