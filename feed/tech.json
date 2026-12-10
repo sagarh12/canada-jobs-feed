@@ -1,6 +1,57 @@
 {
-"updated": "2026-12-10T01:09:56+00:00",
+"updated": "2026-12-10T01:19:44+00:00",
 "jobs": [
+{
+"title": "Data Analyst",
+"company": "AWS",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5",
+"salary": "$83,700 - $100,000 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Bash/Shell",
+"VBA",
+"ETL / data pipelines",
+"Power BI",
+"Tableau",
+"Looker",
+"Excel",
+"Data visualization",
+"SQL Server",
+"Oracle",
+"Linux",
+"Agile / Scrum",
+"SDLC"
+],
+"req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
+},
 {
 "title": "Epic HB Analyst",
 "company": "Skills Hub Recruitment Solutions",
@@ -2520,7 +2571,7 @@
 "System design",
 "SAP"
 ],
-"req": "Ajax, ON, Canada (On-site) Contract (5 months 4 days) Published 3 hours ago Genesys sftp rest api ETL / Data Pipelines OData SQL batch ELT, ETL We are seeking a Data Engineer to assess, design, and im\nSupport downstream analytics and reporting teams by ensuring reliable data availability. Required Qualifications ---------------------------  Bachelor's degree in Computer Science, Information Systems\n4+ years of experience in Data Engineering, ETL/ELT development, or data integration.\nStrong hands-on experience with SQL Server and data pipeline development.\nExperience integrating data from multiple enterprise source systems into centralized data platforms.\nExperience designing and implementing raw/landing data layers."
+"req": "Ajax, ON, Canada (On-site) Contract (5 months 4 days) Published 9 hours ago Genesys sftp rest api ETL / Data Pipelines OData SQL batch ELT, ETL We are seeking a Data Engineer to assess, design, and im\nSupport downstream analytics and reporting teams by ensuring reliable data availability. Required Qualifications ---------------------------  Bachelor's degree in Computer Science, Information Systems\n4+ years of experience in Data Engineering, ETL/ELT development, or data integration.\nStrong hands-on experience with SQL Server and data pipeline development.\nExperience integrating data from multiple enterprise source systems into centralized data platforms.\nExperience designing and implementing raw/landing data layers."
 },
 {
 "title": "Back-End Software Engineer",
@@ -5245,6 +5296,260 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4498585537",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP & Data Analyst",
+"company": "WELDCO",
+"location": "Langley, BC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=d8da1d55ae9e4d84",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=414053bb-9258-46ea-9a43-aa4297af42ec&ccId=9200068035370_2&jobId=564540&source=IN&lang=en_CA",
+"skills": [
+"Power BI",
+"Excel",
+"Cybersecurity",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Your professional future matters. At Weldco-Beales Manufacturing, we care as much about your future as we do about our own. That’s why we’re always: Searching for top talent; Striving for new heights;\nAssist with Business Central master data, dimensions, workflows, approvals, permissions, job queues, and routine system configuration using established procedures.\nInvestigate Business Central application, reporting, and data issues; resolve routine problems and coordinate complex incidents or enhancements with senior IT staff, vendors, or implementation partner\nPrepare Business Central exports, Excel analyses, reconciliations, and recurring operational or financial reports, coordinating partner support when custom Business Central development is required.\nMaintain data definitions, report logic, business-process documentation, support procedures, and user guidance. Secondary IT Support  Provide general IT support as required, including routine Microsof\nMaintain basic IT support documentation and contribute to technology upgrades and departmental initiatives when required. Sound Familiar?\nA minimum of 3 years of hands-on experience using or supporting Microsoft Dynamics 365 Business Central in a live business environment.\nA minimum of 3 years of hands-on Microsoft Power BI experience, including developing, publishing, maintaining, and enhancing reports and dashboards using Power Query, data modelling, DAX measures, dat\nPractical experience supporting Business Central users and p"
+},
+{
+"title": "Business Analyst - CGO",
+"company": "TC Energy",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=c710b9a73b25550f",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://tcenergy.wd3.myworkdayjobs.com/en-US/CAREER_SITE_TC/job/Calgary-Alberta/Business-Analyst---CGO_JR-11477",
+"skills": [
+"Power BI",
+"Excel",
+"Microsoft 365",
+"SAP"
+],
+"req": "At TC Energy, we are proud to connect the world to the energy it needs. Guided by our values of safety in every step, personal accountability, one team and active learning, we deliver the critical ene"
+},
+{
+"title": "Assistant Controller - External Reporting",
+"company": "Leon's Furniture",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=885a2506c6262ce0",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f61ac33-4f1e-45b1-8ea9-8376227e765a&ccId=19000101_000001&jobId=601718&source=IN&lang=en_CA",
+"skills": [
+"Excel",
+"Oracle",
+"SAP"
+],
+"req": "Manage the quarter-end and year-end reporting calendar to meet board and regulatory deadlines.\nRegulatory compliance and ICFR (about 10%)  Support CEO and CFO certifications under National Instrument 52-109, including disclosure controls and internal control over financial reporting (ICFR) over\nMonthly internal financial statements and consolidation (about 10%)  Prepare the monthly consolidated internal financial statements (income statement, balance sheet and cash flow), with variance analy\nDeliver the monthly reporting package to the Director of Accounting and senior management within the close timetable.\nPlan succession and cross-training so every critical reporting deliverable has a trained back-up, and foster a collaborative, accountable team culture. Qualifications ------------------  Required  CPA\n6 or more years of progressive accounting experience, including at least 3 years in external reporting at a Canadian public company or a Big Four audit firm serving public clients.\nProven experience drafting financial statement notes, MD&A, the AIF and the MIC for a reporting issuer.\nAdvanced Excel skills and experience with an ERP and consolidation system.\nPreferred  Retail, consumer products or multi-segment industry experience.\nWe welcome applicants from all backgrounds and experiences. Accommodation is available on request for candidates taking part in all aspects of the recruitment process. Candidates with accommodation ne"
+},
+{
+"title": "Bilingual Customer Service Representative Remote",
+"company": "TP",
+"location": "Waterloo, ON, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=8057c0236db5d1ed",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://onetp.wd1.myworkdayjobs.com/Teleperformance/job/TPCA-Waterloo/Bilingual-Customer-Service-Representative-Remote_REQ-2026-66416",
+"salary": "$500.00",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "Join Teleperformance – Where Excellence Meets Opportunity! Teleperformance is a leading provider of customer experience management, offering premier omnichannel support to top global companies. Our di\nTroubleshoots and resolves technical issues using established diagnostics tools and procedures. Escalates customer issues as required. Responsible for accurate data input using prescribed applications\nQualifications: FR  Doit être âgé d'au moins 18 ans  Disponibilité à temps plein  Excellent Internet à domicile câblé - le Wifi n'est pas autorisé  Excellente connaissance de l'Internet à domicile en "
+},
+{
+"title": "Databricks Developer",
+"company": "DigiLinks IT Solutions",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=87cb798313772d78",
+"source": "Indeed",
+"country": "CA",
+"years": 8,
+"apply": "http://ca.indeed.com/job/databricks-developer-87cb798313772d78",
+"salary": "$65.00-$70.00 per hour",
+"skills": [
+"Python",
+"SQL",
+"Spark",
+"ETL / data pipelines",
+"Databricks",
+"Snowflake",
+"SQL Server",
+"Azure",
+"CI/CD",
+"Help desk / troubleshooting",
+"System design",
+"SAP"
+],
+"req": "Job description Job Opportunity: Databricks Developer DigiLinks IT Solutions Inc. is looking for an experienced Databricks Developer to lead the design, development, and implementation of scalable ent\nSupport production deployments, troubleshooting, root-cause analysis, and operational stability. Required Skills & Qualifications  Strong hands-on experience with Azure Databricks, Apache Spark, PySpa\nStrong understanding and implementation experience with Medallion Architecture.\nExperience building enterprise-scale ETL/ELT and data engineering pipelines.\nExperience integrating Databricks with SAP, including exposure to SAP data extraction and connectivity patterns.\nHands-on Python programming experience.\nDegree in Computer Science or a related field, with at least 8 years of relevant professional experience.\nExperience in Financial Services / Finance data is preferred. Preferred Candidate Profile  Strong analytical and problem-solving skills."
+},
+{
+"title": "Software Engineer, Reliability",
+"company": "Crate and Barrel",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=66b89403e602ec57",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jobs.crateandbarrel.com/job/northbrook/software-engineer-reliability/351/104401853696",
+"salary": "$90,000 - $115,000 USD per year",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"Go",
+"SQL",
+"NoSQL",
+"AWS",
+"Azure",
+"Google Cloud",
+"Terraform",
+"CI/CD",
+"Git",
+"Infrastructure as code",
+"Monitoring",
+"Incident response",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Data structures & algorithms"
+],
+"req": "Location: Remote We inspire purpose-filled living that brings beauty and quality to the modern home. Together, we achieve. Associates across our business drive results, innovate, and inspire. Drawn to\nSolid understanding of software development principles, data structures, and algorithms, with an appreciation for agile principles  Proficiency in one or more programming languages (e.g., Go, Python, "
+},
+{
+"title": "Telecommunications Engineer 1 - New College Grad 2026 - 2027 (Memphis, TN)",
+"company": "M.C. Dean, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=367c4c65d08b17e2",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://careers.mcdean.com/jobs/35225/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Cybersecurity",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Overview: About M.C. Dean M.C. Dean is Building Intelligence®. We design, build, operate, and maintain cyber-physical solutions for the nation’s most recognizable mission critical facilities, secure e\nSupport the Project Leader and Superintendent in the commissioning and documentation process. Qualifications: Qualifications 0+ years of experience with Bachelor of Science degree in Engineering (pref"
+},
+{
+"title": "IT Business Analyst",
+"company": "Hollstadt Consulting",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=b89f05c91550e9b0",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://hollstadt.my.salesforce-sites.com/jobboard/Jobsearch?JobId=a0Wjm000000ZbRJ",
+"salary": "$45 - $51 USD per hour",
+"skills": [
+"Excel",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Jira",
+"Salesforce"
+],
+"req": "Proactively identify recurring issues and opportunities to improve system functionality, support processes and the overall end-user experience. Required Skills and Qualifications  Salesforce Administr\nStrong, hands-on Salesforce administration and configuration experience.\nExperience supporting Salesforce Sales Cloud and Service Cloud.\nExperience supporting production Salesforce applications and independently troubleshooting escalated technical issues.\nHands-on experience with Salesforce configurations, user permissions, security settings and workflows.\nExperience supporting customized Salesforce environments.\nExperience managing and resolving application support tickets using IT service management tools.\nExperience creating knowledge base articles, technical documentation or troubleshooting guides.\nAbility to work 8 AM to 5 PM Central Time. Desired Skills and Qualifications  Experience supporting contact center, call center or inside sales technologies.\nPrevious experience in Level 2 or Level 3 Salesforce application support.\nExperience using ServiceNow for incident and service request management.\nExperience using Jira to document system defects, enhancements or user stories.\nExperience working within an Agile or product-based delivery environment.\nExperience partnering with Product Owners and Salesforce development teams.\nExperience training or enabling lower-level technical support teams.\nInterest in expanding Salesforce expertise and pursuing future growth opportunities w"
+},
+{
+"title": "Client Data Operations Analyst",
+"company": "Datavant",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=14e41552f40d2a0a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/7obhzunp8us",
+"salary": "$80,000 - $100,000 USD per year",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"ETL / data pipelines",
+"Power BI",
+"System design"
+],
+"req": "Datavant is the data collaboration platform trusted for healthcare. Guided by our mission to make the world's health data secure, accessible and actionable, we provide critical data solutions for orga\nSupport scalable reporting and customer insights capabilities for the business. Bonus Points if you have:  Experience working in the healthcare insurance/risk adjustment industry, or healthcare/health"
+},
+{
+"title": "Support Engineer",
+"company": "RapidSOS",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=4a443bc9f9a1d9fb",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/68lf2hbs7us",
+"salary": "$70,000 - $85,000 USD per year",
+"skills": [
+"Python",
+"Bash/Shell",
+"REST APIs",
+"Excel",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Jira",
+"Postman"
+]
+},
+{
+"title": "Software QA Engineer II",
+"company": "CareDx",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=84a65a4f8df2bd2c",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/gzwd7rkf9us",
+"salary": "$75,000 - $93,500 USD per year",
+"skills": [
+"Azure",
+"Agile / Scrum",
+"Jira",
+"Testing (unit, automated)",
+"SDLC"
+],
+"req": "Work independently within assigned product areas, seeking clarification when necessary while demonstrating the judgment expected of a senior quality engineer. Required Skills and Experience  Education\nExperience: 3–5 years of experience in software QA, with demonstrated experience independently owning testing efforts for complex applications or workflows.\nExtensive experience creating and executing manual test plans, test cases, and exploratory test charters.\nExperience working with test management and defect tracking tools (e.g., Azure DevOps, Jira).\nDeep knowledge of Agile methodologies and experience participating in Agile ceremonies.\nDemonstrated ability to influence teams, advocate for high standards of quality, make risk-based decisions, drive continuous improvement, and continuously evolve technical and testing skills. Preferre"
+},
+{
+"title": "Industrial Engineering Co-op",
+"company": "TEP",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500484622",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Consultant - SAP Business One",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499066887",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -16352,6 +16657,16 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4499063683",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Actuarial Analyst II, Claims Insights",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4491524955",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
