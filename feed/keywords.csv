@@ -1,22 +1,22 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,43%,3299,724,5695,2026-12-10
+1,Help desk / troubleshooting,IT support,43%,3300,725,5696,2026-12-10
 2,SQL,Language,24%,1843,445,3139,2026-12-10
 3,REST APIs,Framework,23%,1752,434,3031,2026-12-10
 4,Python,Language,22%,1722,419,2933,2026-12-10
 5,Excel,Data & AI,21%,1645,422,2788,2026-12-10
-6,Hardware setup,IT support,17%,1324,332,2364,2026-12-10
+6,Hardware setup,IT support,17%,1325,333,2365,2026-12-10
 7,System design,Practice,17%,1301,290,2299,2026-12-10
-8,Microsoft 365,IT support,16%,1228,288,2082,2026-12-10
-9,Azure,Cloud & DevOps,15%,1195,298,2046,2026-12-10
+8,Microsoft 365,IT support,16%,1229,289,2083,2026-12-10
+9,Azure,Cloud & DevOps,15%,1196,299,2047,2026-12-10
 10,Agile / Scrum,Practice,15%,1193,299,2016,2026-12-10
 11,Git,Cloud & DevOps,14%,1066,260,1784,2026-12-10
 12,CI/CD,Cloud & DevOps,13%,1037,269,1738,2026-12-10
-13,Windows,IT support,13%,975,219,1659,2026-12-10
+13,Windows,IT support,13%,976,220,1660,2026-12-10
 14,AWS,Cloud & DevOps,13%,974,245,1652,2026-12-10
-15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,943,206,1536,2026-12-10
+15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,944,207,1537,2026-12-10
 16,Cybersecurity,Security,12%,923,238,1522,2026-12-10
-17,IAM,Security,11%,874,213,1460,2026-12-10
-18,"Ticketing (ServiceNow, Jira)",IT support,11%,819,196,1406,2026-12-10
+17,IAM,Security,11%,876,215,1462,2026-12-10
+18,"Ticketing (ServiceNow, Jira)",IT support,11%,820,197,1407,2026-12-10
 19,"Testing (unit, automated)",Practice,10%,747,189,1249,2026-12-10
 20,Linux,Cloud & DevOps,10%,739,171,1189,2026-12-10
 21,Statistics,Data & AI,9%,719,174,1210,2026-12-10
@@ -50,18 +50,18 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 49,SOC,Security,4%,321,89,537,2026-12-10
 50,Tableau,Data & AI,4%,318,65,535,2026-12-10
 51,Terraform,Cloud & DevOps,4%,309,82,513,2026-12-10
-52,Data visualization,Data & AI,4%,305,68,504,2026-12-10
-53,ITIL,Certification,4%,304,69,531,2026-12-10
+52,ITIL,Certification,4%,305,70,532,2026-12-10
+53,Data visualization,Data & AI,4%,305,68,504,2026-12-10
 54,NIST / ISO 27001,Security,4%,303,81,495,2026-12-10
 55,Google Workspace,IT support,4%,297,63,481,2026-12-10
-56,Infrastructure as code,Cloud & DevOps,4%,294,70,481,2026-12-10
+56,Infrastructure as code,Cloud & DevOps,4%,295,71,482,2026-12-10
 57,SAP,Practice,4%,282,64,476,2026-12-10
 58,Node.js,Framework,4%,275,68,448,2026-12-10
 59,C++,Language,3%,270,66,492,2026-12-10
 60,PostgreSQL,Database,3%,261,65,472,2026-12-10
 61,macOS,IT support,3%,260,69,436,2026-12-10
-62,Mobile (iOS / Android),Practice,3%,249,70,449,2026-12-10
-63,VMware / virtualization,IT support,3%,242,60,410,2026-12-10
+62,Mobile (iOS / Android),Practice,3%,250,71,450,2026-12-10
+63,VMware / virtualization,IT support,3%,243,61,411,2026-12-10
 64,Encryption / PKI,Security,3%,230,69,395,2026-12-10
 65,Databricks,Data & AI,3%,223,66,378,2026-12-10
 66,EDR,Security,3%,223,54,354,2026-12-10
@@ -71,9 +71,9 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 70,Microservices,Cloud & DevOps,3%,199,46,382,2026-12-10
 71,Snowflake,Data & AI,3%,196,56,317,2026-12-10
 72,Jenkins,Cloud & DevOps,3%,195,46,354,2026-12-10
-73,SIEM,Security,2%,189,50,304,2026-12-10
+73,SIEM,Security,2%,190,51,305,2026-12-10
 74,R,Language,2%,186,40,287,2026-12-10
-75,CompTIA A+,Certification,2%,183,49,332,2026-12-10
+75,CompTIA A+,Certification,2%,184,50,333,2026-12-10
 76,Object-oriented programming,Practice,2%,175,43,338,2026-12-10
 77,Angular,Framework,2%,170,33,306,2026-12-10
 78,GitHub Actions,Cloud & DevOps,2%,163,45,275,2026-12-10
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,1,0,5,2026-12-10
 155,C#,Language,0%,1,0,4,2026-12-10
 
-,Based on 7741 postings in the last 30 days (13125 all time)
+,Based on 7743 postings in the last 30 days (13127 all time)
