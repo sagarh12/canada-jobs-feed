@@ -1,18 +1,95 @@
 {
-"updated": "2026-12-10T04:39:55+00:00",
+"updated": "2026-12-10T04:49:53+00:00",
 "jobs": [
 {
-"title": "Academic Tutor",
-"company": "",
-"location": "Remote, CA",
+"title": "Administrative Assistant",
+"company": "Icon Projects Ltd.",
+"location": "Abbotsford, BC, CA (remote)",
 "posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=77be44d323ee7786",
+"link": "https://ca.indeed.com/viewjob?jk=d12fa8bae3479f7a",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/academic-tutor-77be44d323ee7786",
-"salary": "$19.00-$28.00 per hour",
-"req": "Online Academic Tutor – K-12 Northline Tutoring | Remote | Contract | Flexible Schedule About Us Northline Tutoring is a growing Manitoba-based educational services company committed to delivering hig\nPrepare relevant lesson materials, practice exercises and learning resources when required.\nAssist students with curriculum content, assignments, exam preparation and academic development.\nIdentify gaps in students' understanding and implement appropriate strategies to address them.\nMonitor student progress and provide constructive feedback.\nMaintain accurate records of completed sessions, attendance and academic progress through our internal platform.\nCommunicate professionally with students, parents and management as required.\nUphold student confidentiality and professional standards of conduct. Required Qualifications and Skills  Excellent verbal and written communication skills in English.\nPatience, adaptability and a student-centered approach to instruction.\nCurrently pursuing or having completed post-secondary education, or possessing equivalent demonstrated subject expertise. Preferred Qualifications  Previous tutoring, teaching, mentoring or instructio\nExperience using digital whiteboards, video conferencing platforms and educational software.\nExperience developing lesson plans and instructional resources.\nAvailability during weekday evenings and/or weekends. Technology and Equipment Requirements As this is a fully remote position, applicants must have access to:  A reli"
+"apply": "http://ca.indeed.com/job/administrative-assistant-d12fa8bae3479f7a",
+"salary": "$25.00-$30.00 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Secretary",
+"company": "Gill Logistics Pro",
+"location": "Saint John, NB, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=4a6af46d7b6fd636",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/secretary-4a6af46d7b6fd636",
+"salary": "$16.00-$19.00 per hour",
+"req": "Qualifications  Relevant office or administrative experience and strong organizational skills.\nPreferred: experience with filing, front-desk duties or multi-line phone systems."
+},
+{
+"title": "IAM Engineer",
+"company": "YipitData",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/95i6yskv1us",
+"salary": "$475",
+"skills": [
+"Python",
+"TypeScript",
+"GraphQL",
+"REST APIs",
+"Databricks",
+"AWS",
+"Terraform",
+"CI/CD",
+"Git",
+"SOC",
+"IAM",
+"NIST / ISO 27001",
+"Google Workspace",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
+},
+{
+"title": "Epic HB Analyst",
+"company": "Skills Hub Recruitment Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
+"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
 },
 {
 "title": "Data Analyst",
@@ -46,79 +123,17 @@
 "req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
 },
 {
-"title": "Tech Intern",
+"title": "Academic Tutor",
 "company": "",
-"location": "North York, ON, CA (remote)",
+"location": "Remote, CA",
 "posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"link": "https://ca.indeed.com/viewjob?jk=77be44d323ee7786",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
-"salary": "$18.00-$20.00 per hour",
-"skills": [
-"AWS",
-"Docker",
-"Git",
-"Linux",
-"Help desk / troubleshooting"
-],
-"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
-},
-{
-"title": "Epic HB Analyst",
-"company": "Skills Hub Recruitment Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
-"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
-},
-{
-"title": "IAM Engineer",
-"company": "YipitData",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/95i6yskv1us",
-"salary": "$475",
-"skills": [
-"Python",
-"TypeScript",
-"GraphQL",
-"REST APIs",
-"Databricks",
-"AWS",
-"Terraform",
-"CI/CD",
-"Git",
-"SOC",
-"IAM",
-"NIST / ISO 27001",
-"Google Workspace",
-"Testing (unit, automated)",
-"Selenium / Cypress"
-],
-"req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
-},
-{
-"title": "Secretary",
-"company": "Gill Logistics Pro",
-"location": "Saint John, NB, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=4a6af46d7b6fd636",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/secretary-4a6af46d7b6fd636",
-"salary": "$16.00-$19.00 per hour",
-"req": "Qualifications  Relevant office or administrative experience and strong organizational skills.\nPreferred: experience with filing, front-desk duties or multi-line phone systems."
+"apply": "http://ca.indeed.com/job/academic-tutor-77be44d323ee7786",
+"salary": "$19.00-$28.00 per hour",
+"req": "Online Academic Tutor – K-12 Northline Tutoring | Remote | Contract | Flexible Schedule About Us Northline Tutoring is a growing Manitoba-based educational services company committed to delivering hig\nPrepare relevant lesson materials, practice exercises and learning resources when required.\nAssist students with curriculum content, assignments, exam preparation and academic development.\nIdentify gaps in students' understanding and implement appropriate strategies to address them.\nMonitor student progress and provide constructive feedback.\nMaintain accurate records of completed sessions, attendance and academic progress through our internal platform.\nCommunicate professionally with students, parents and management as required.\nUphold student confidentiality and professional standards of conduct. Required Qualifications and Skills  Excellent verbal and written communication skills in English.\nPatience, adaptability and a student-centered approach to instruction.\nCurrently pursuing or having completed post-secondary education, or possessing equivalent demonstrated subject expertise. Preferred Qualifications  Previous tutoring, teaching, mentoring or instructio\nExperience using digital whiteboards, video conferencing platforms and educational software.\nExperience developing lesson plans and instructional resources.\nAvailability during weekday evenings and/or weekends. Technology and Equipment Requirements As this is a fully remote position, applicants must have access to:  A reli"
 },
 {
 "title": "Student Intern, Analytics Centre of Excellence",
@@ -4791,7 +4806,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 10,
-"apply": "https://candidateportal.ceipal.com/job-details/bURGMr-1UWjzYHqKANxnPahBA0gCwQh7iMQqEk0c5qo#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/rKlNeHK4dkGk0gJgMEQbaMLyC5exeT29Yh_2FCL1CRU#.job_boards.Indeed",
 "skills": [
 "Power BI",
 "Tableau",
@@ -6408,6 +6423,64 @@
 "apply": "https://www.usajobs.gov:443/job/895954100",
 "salary": "$63,940 - $83,119 USD per year",
 "req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: Mid Atlantic Regional Office, Annapolis Junction, MD Duties ---------- Serves as a \nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Education: GL-08: As a general rule, education is not creditabl\nExperience distinguishing between a variety of legal instruments including petitions and complaints, Habeas, Bivens, Tort, Mandamus and various injunctive relief requests, requests for production, int\nExperience reviewing and/or drafting responses to Freedom of Information and Privacy Act requests, Administrative Remedies, and Tort Claims, proofreading for content, accuracy, policy compliance, typo\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcripts as verification of educational requirement. Transcripts MUST be uploaded\nAdditional information GEOGRAPHIC LOCATION INFORMATION: This announcement is for a specific duty location. While your selection of a preferred duty assignment indicates your interest, final duty assig\nDD-214: Veterans MUST provide a DD-214 demonstrating that they have been discharged or releas"
+},
+{
+"title": "Intermediate Backend Engineer",
+"company": "GitLab",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500089745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Agricultural Program Specialist",
+"company": "US Farm Service Agency",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=dc4fc934b08308f7",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895905800",
+"salary": "$74,678 - $116,362 USD per year",
+"req": "Summary ----------- This position is located in the Farm Service Agency, Montana State Office. The duty location will be determined upon selection within the State of Montana. Responsible for administ\nMay assist with some outreach/communications duties. Requirements ----------------  Conditions of employment  You must be a US Citizen or US National.\nMales born after 12/31/1959 must be Selective Service registered or exempt.\nAs a condition of employment for accepting this position, you will be required to serve a 1-year probationary period unless previous federal service is creditable. During this time your employment wil\nDirect Deposit: Per Public Law 104-134 all Federal employees are required to have federal payments made by direct deposit to their financial institution.\nQualifications In order to qualify, you must meet the eligibility and qualifications requirements as defined below by the closing date of the announcement. For more information on the qualifications f\nExperience at the county, district, or State government levels in the operational phases of farm programs of the type carried out through such agencies as the Soil Conservation Service, Farmers Home A\nEducation College Transcript: If qualifying based on education, you must submit a copy of your college transcript with course number and department (i.e., Bio 101, Math 210, etc.), course title, numbe\nAdditional information Career Transition Assistance Plan (CTAP), Reemployment Priority List (RPL), or Interagency "
+},
+{
+"title": "Junior IT Support Technician",
+"company": "Houston Metro Urology",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=c8cc4d733b709933",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722409/Houston-Metro-Urology-PA/Junior-IT-Support-Technician?source=Indeed_Feed",
+"salary": "$21 - $24 USD per hour",
+"skills": [
+"Excel",
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA A+"
+],
+"req": "Description: Position Summary Houston Metro Urology (HMU) is seeking a motivated, dependable, and customer-focused Junior IT Support Technician to join our growing Information Technology department. T\nPerform other IT-related duties as assigned. Requirements: Required Qualifications  Minimum of one year of professional IT employment in help desk, desktop support, or a similar technical support role\nMinimum of two years of customer service experience.\nExperience troubleshooting desktops, laptops, printers, monitors, and other peripherals.\nEligibility to work in the United States. Preferred Qualifications  Experience with IT ticketing systems and remote support tools.\nExperience configuring workstations, installing software, or deploying equipment.\nAdditional experience through internships, externships, technical coursework, or hands-on IT projects.\nCompTIA A+ or other entry-level IT certifications; healthcare or multi-location support experience. Formal IT education and industry certifications are valued but not required. What we Value Dependabi"
+},
+{
+"title": "QA Analyst",
+"company": "East Side Games",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500220529",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Web Designer, Experimentation",
@@ -11807,7 +11880,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 10,
-"apply": "https://candidateportal.ceipal.com/job-details/XCU4QoDy_Ym99WcJ0-9RI_qbLSQv2MLX0ireasmDdWQ#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/F632hwBr6o3EPYh2KI3Ir9-vsDJKSNzfDP-YK0pNmZY#.job_boards.Indeed",
 "skills": [
 "REST APIs",
 "CI/CD",
@@ -13709,7 +13782,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/sryW4-GKoWOqZdh6C5W2ywJf8UOgiFVdGyDyJpGIDrY#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/qSOPXL9s4GzH6wxEmdHIfcLt7ymfdI-RqXgdAcM6V64#.job_boards.Indeed",
 "skills": [
 "SQL",
 "LLMs / GenAI",
@@ -13791,7 +13864,7 @@
 "Help desk / troubleshooting",
 "Agile / Scrum"
 ],
-"req": "Work with internal and external partners to rewrite, fact check, edit, and publish accurate and accessible content for the web and other channels.\nPerform all other duties and projects that may be assigned. Additional responsibilities may include focus on one or more departments or locations. See applicable addendum for department or location sp\nTwo (2) years of relevant professional experience in content strategy, including practices, processes,  and team operations.\nExperience collaborating with stakeholders who deliver services and programs in complex, bureaucratic  organizations.\nExperience developing strategies to deliver complex content to multiple audiences.\nAs part of the selection process, candidates will be asked to complete and pass job-related technical  assessments, which may include a case study exercise, a timed whiteboarding exercise, or both. Pr\nExperience working with user research and UX design to understand and solve for user needs.\nExperience creating omnichannel or multichannel communications plans or content strategies.\nExperience working in agile delivery environments on cross-functional teams.\nExperience designing content in complex, regulated, or public-facing systems.\nExperience creating accessible content for the web and applying web accessibility standards,  specifically Section 508 and WCAG 2.1 AA compliance.\nExperience using online collaboration tools (e.g. Slack, Asana, Teams, etc.) Substitutions  A High School Diploma or GED with an additional"
+"req": "Work with internal and external partners to rewrite, fact check, edit, and publish accurate and accessible content for the web and other channels.\nPerform all other duties and projects that may be assigned. Additional responsibilities may include focus on one or more departments or locations. See applicable addendum for department or location sp\nTwo (2) years of relevant professional experience in content strategy, including practices, processes,  and team operations.\nExperience collaborating with stakeholders who deliver services and programs in complex, bureaucratic organizations.\nExperience developing strategies to deliver complex content to multiple audiences.\nAs part of the selection process, candidates will be asked to complete and pass job-related technical assessments, which may include a case study exercise, a timed whiteboarding exercise, or both. Pre\nExperience working with user research and UX design to understand and solve for user needs.\nExperience creating omnichannel or multichannel communications plans or content strategies.\nExperience working in agile delivery environments on cross-functional teams.\nExperience designing content in complex, regulated, or public-facing systems.\nExperience creating accessible content for the web and applying web accessibility standards, specifically Section 508 and WCAG 2.1 AA compliance.\nExperience using online collaboration tools (e.g. Slack, Asana, Teams, etc.) Substitutions  A High School Diploma or GED with an additional s"
 },
 {
 "title": "Cloud Security Engineer",
@@ -17677,6 +17750,24 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "OPSSUP91-2026-12-08 Clerical/Support 1",
+"company": "DEEP RIVER AND DISTRICT HOSPITAL",
+"location": "Deep River, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=7018b9b36c815050",
+"source": "Indeed",
+"country": "CA",
+"years": 7,
+"apply": "https://www.drdh.org/join-our-team/career-opportunities/#",
+"salary": "$23.00",
+"skills": [
+"Excel",
+"Statistics",
+"Hardware setup"
+],
+"req": "Work in conjunction with the Accounts Receivable department to support patient billing, invoicing, accepting payment and updating the EMR as required.\nOther duties may be assigned and may not be limited to the scope of an individual department. Qualifications:  Completion of a Medical Office Administration Diploma or equivalent.\nTraining and/or experience with EMR and electronic scheduling.\nComputer literacy and current computer experience and familiarity with basic computer applications (i.e. MS Word, MS Excel) required.\nExperience in electronic medical records systems preferred.\nAn excellent, compassionate care experience, every time.\nRelevant healthcare and/or registration experience preferred.\nExceptional interpersonal, communication, and customer service skills in dealings with the public required.\nAbility to work well with others in a team approach, and adapt to changing situations required.\nAbility to maintain staff, patient and resident confidentiality.\nExceptional Attendance required.\nMust agree to adhere to DRDH standards of behaviour. This posting is for an existing vacancy. Deep River and District Health (DRDH), including the Four Seasons Lodge, the Deep River and District Hospi\nSupports resident-centred dining and meaningful mealtime experiences in long-term care, and appropriate nutrition service delivery for hospital, community and hospice settings.\nMonitors food safety, sanitation, infection prevention and control, temperature controls, food handling and relat"
 },
 {
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
