@@ -1,6 +1,38 @@
 {
-"updated": "2026-12-10T01:39:50+00:00",
+"updated": "2026-12-10T01:49:43+00:00",
 "jobs": [
+{
+"title": "Epic HB Analyst",
+"company": "Skills Hub Recruitment Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
+"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
+},
 {
 "title": "Data Analyst",
 "company": "AWS",
@@ -31,38 +63,6 @@
 "SDLC"
 ],
 "req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
-},
-{
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
-"salary": "$18.00-$20.00 per hour",
-"skills": [
-"AWS",
-"Docker",
-"Git",
-"Linux",
-"Help desk / troubleshooting"
-],
-"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
-},
-{
-"title": "Epic HB Analyst",
-"company": "Skills Hub Recruitment Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
-"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
 },
 {
 "title": "GRC Engineer II",
@@ -993,21 +993,23 @@
 {
 "title": "Programmer/Analyst",
 "company": "Provincial Health Services Authority (PHSA)",
-"location": "Vancouver, BC, CA",
+"location": "Vancouver, BC, CA (remote)",
 "posted": "2026-12-09",
 "link": "https://ca.indeed.com/viewjob?jk=090a9a292e7b97f8",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
 "apply": "https://jobs.phsa.ca/job/programmeranalyst",
+"salary": "$49.03 / Hour",
 "skills": [
 ".NET",
 "Oracle",
+"Help desk / troubleshooting",
 "Hardware setup",
 "Testing (unit, automated)",
 "System design"
 ],
-"req": "Job Summary: The Programmer/Analyst develops and maintains complex new and existing clinical and business application systems within IM/IT which impact several functional areas throughout the PHSA. Th"
+"req": "Programmer/Analyst PHSA Corporate - Surgical Patient Registry Vancouver, BC The Programmer/Analyst develops and maintains complex new and existing clinical and business application systems within IM/I\nAssist the Senior Developer/Architect to maintain and enhance the application development infrastructure by performing tasks such as completing feasibility studies, current state analysis, and busines\nAssist the Senior Developer/Architect in the production of system design specification, particularly relating to areas where the capabilities of the development tools restrict design and to offer alte\nMaintain contact with the Senior Developer/Architect and/or Senior Business Analysts with regard to items such as progress, issues, and suggestions for improvement by performing tasks such as preparin\nEstimate, monitor and review time spent on projects such as new software development projects, system enhancements and major bug fixes using tools such as MS Project and provides information to the Se\nPerform other related duties as required. What you bring Qualifications  Graduation from a recognized degree or diploma program in Computer Science, three years of recent related experience or an equi\nDemonstrates a commitment to beginning and/or continuing their personal learning journey related to Indigenous-specific racism and dismantling systems of oppression, as well as addressing racism more "
 },
 {
 "title": "Pilote de systèmes d’informations",
@@ -2057,7 +2059,7 @@
 "skills": [
 "Microsoft 365"
 ],
-"req": "Spirit of Math Schools is an innovative leader in Mathematics, English, and Technology education, offering a system of after-school classes for high-performing and gifted students. The mission of our \nResearch, review, and identify potential improvements to existing programs and courses through pilot programs, collaboration with internal and/or external stakeholders, and controlled experiments.\nInternal mobility and clear pathways for advancement - we support your career journey.\nOn-site yoga at headquarters and wellness initiatives throughout the year.\nCommuter-friendly headquarters with free parking and easy access to public transit. At Spirit of Math, we're committed to fostering a positive and supportive environment where you can thrive - persona"
+"req": "Adult Education Specialist (Contract - February 2027) Spirit of Math Schools is an innovative leader in Mathematics, English, and Technology education, offering a system of after-school classes for hi\nResearch, review, and identify potential improvements to existing programs and courses through pilot programs, collaboration with internal and/or external stakeholders, and controlled experiments.\nInternal mobility and clear pathways for advancement - we support your career journey.\nOn-site yoga at headquarters and wellness initiatives throughout the year.\nCommuter-friendly headquarters with free parking and easy access to public transit. At Spirit of Math, we're committed to fostering a positive and supportive environment where you can thrive - persona"
 },
 {
 "title": "ServiceNow Business Analyst - TS",
@@ -5550,6 +5552,111 @@
 "location": "",
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4499066887",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Help Desk Support Specialist",
+"company": "Council for Logistics Research Inc",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=c68ae80bd0619747",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05464496-2caa-4294-8f9d-7876f9788e6a&ccId=19000101_000001&jobId=461163&source=IN&lang=en_US",
+"salary": "$24 - $28 USD per hour",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "Location: Fully Remote Council for Logistics Research, Inc. McLean, VA www.clr-web.com Benefits Offered: Medical, Life Insurance, 401k, Dental Employment Type Full-Time Hourly with overtime pay for wo\nOther duties as assigned. Required Education, Skills, and Experience:  High School Diploma or G.E.D required.\n3+ years of experience in related field (technical support, help desk support, etc.).\nExperience with trouble shooting production issues.\nExperience with coaching users through multiple screens to complete a task.\nMust be able to read, write, and communicate in English fluently.\nMust be willing to work nights, weekends, and holidays. CLR and its subcontractors shall abide by the requirements of 41CFR 60-1.4(a), 60-300.5(a) and 60-741.5(a). These regulations prohibit discrimin"
+},
+{
+"title": "Security Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=6b7b71c4bc2b8d7e",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://careers-quanta.icims.com/jobs/20043/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Python",
+"PowerShell",
+"AWS",
+"Azure",
+"Google Cloud",
+"Linux",
+"Monitoring",
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"SIEM",
+"SOC",
+"Incident response",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"EDR",
+"Threat intelligence",
+"Cloud security",
+"Windows",
+"CompTIA Security+"
+],
+"req": "About Us: Every moment of every day, people around the world rely on the energy they access through infrastructure built by Quanta. Comprising the largest skilled-labor force in North America, our emp\nDevelop new detection queries, indicators of compromise (IoCs), and custom hunting playbooks based on recent industry campaigns and internal vulnerabilities. Threat Management and Collaboration  Track\nAdheres to internal standards, policies and procedures.\nPerforms other duties as assigned. What You'll Bring: Required Education and Experience  Bachelor's degree in Computer Science, Cybersecurity, Information Technology, or a related field; or an equival\n1 to 4 years of hands-on experience in an information security role, Security Operations Center (SOC), or IT infrastructure security role.\nHands-on experience querying and navigating modern SIEM platforms (e.g., Splunk, Microsoft Sentinel, NGSIEM) and Endpoint Detection and Response (EDR) tools (e.g., CrowdStrike Falcon, Defender for End\nStrong analytical and critical thinking skills, a natural curiosity for breaking down complex problems, and high ethical standards when handling sensitive data. Preferred Education and Experience  Exp\nFamiliarity with identity and access management (IAM) security. LICENSES / CERTIFICATIONS: Required Licenses/Certifications  None required Preferred Licenses/Certifications  One or more of the followi"
+},
+{
+"title": "Salesforce Administrator",
+"company": "Purdue University",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=14243b77253c12cb",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://careers.purdue.edu/default/job/Salesforce-Administrator/45432-en_US",
+"salary": "$85,520 - $87,720 USD per year",
+"skills": [
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"System design",
+"Salesforce"
+]
+},
+{
+"title": "Data Engineering Internship – Summer 2027",
+"company": "Aireon",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=983dda4daf34e1a0",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers-aireon.icims.com/jobs/5353/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"dbt",
+"ETL / data pipelines",
+"Snowflake",
+"Statistics",
+"AWS",
+"CI/CD",
+"GitLab",
+"Git",
+"Help desk / troubleshooting",
+"Jira"
+],
+"req": "Company Overview: Iridium is an award-winning satellite communications company operating the world's only truly global voice and data network, delivering reliable connectivity anywhere on Earth. For m\nBuilding simple data applications or dashboards (such as Streamlit in Snowflake) for internal users.\nParticipating in code reviews and version control workflows using GitLab. Skills You'll Gain:  Hands-on experience with a modern cloud data stack, including Snowflake, dbt, and GitLab CI/CD.\nExperience working with real-world data from satellite communications and business systems.\nExperience collaborating with team members to build, test, and troubleshoot data solutions.\nExposure to modern development tools and workflows, including Jira, GitLab, and Confluence. Experience & Education Requirements / EEO: What You’ll Need to Succeed: --------------------------------  In\nWorking knowledge of SQL and Python through coursework, projects, or prior experience.\nAttention to detail and commitment to high-quality results. Things You Must Bring to the Table: -----------------------------------------------  Must be at least 18 years of age.\nCurrently enrolled in a bachelor's or graduate degree program at an accredited academic institution.\nU.S. citizenship required. Things That Would be Great if You Brought to the Table: -----------------------------------------------------------  Exposure to Snowflake, dbt, or another cloud data wareho\nExperience with Git or other version control tools."
+},
+{
+"title": "Transportation Planning & Traffic Engineering Intern",
+"company": "Parsons Corporation",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4496550658",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13548,7 +13655,7 @@
 "years": null
 },
 {
-"title": "Client Account Specialist",
+"title": "Client Account Specialist (Billing and Collections)",
 "company": "McCarthy Tétrault",
 "location": "Toronto, ON, CA",
 "posted": "2026-12-08",
@@ -16667,6 +16774,58 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4491524955",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Appian Platform Engineer – L2 Support",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497461574",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client Services Analyst",
+"company": "Southern New Hampshire University",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=1f88ab01f6d5ee85",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.snhu.edu/en/jobs/r0014971/client-services-analyst/",
+"salary": "$23 - $38 USD per hour",
+"skills": [
+"Excel",
+"Cybersecurity",
+"SOC",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"ITIL"
+],
+"req": "Description --------------- Southern New Hampshire University is a team of innovators. World changers. Individuals who believe in progress with purpose. Since 1932, our people-centered strategy has de\nOwns Account Termination process for SNHU personnel, Adjunct Faculty, and business contractors, including any required communications with HR Business Partners, Business Managers, Security Operations,\nProvide support and information to the internal IT Service Desk, ITS teams, and business partners.\nShare expertise and facilitate knowledge transfer by advising and mentoring others.\nMaintain and enhance expertise on an ongoing basis to keep up with process evolution and operational enhancements.\nDemonstrate ITS brand behaviors and consistently provide excellent customer service to all internal and external customers.\nExplore and embrace opportunities to use artificial intelligence (AI) and latest technologies to enhance efficiency, innovation, and effectiveness in daily responsibilities and business processes. Wha\nBachelor's degree in Computer Science, Information Systems, or related field or experience in lieu of degree is acceptable  Experience with IT Service Desk organization and operational processes."
+},
+{
+"title": "Digital Analytics Specialist - Simplii Financial",
+"company": "Simplii Financial",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500010971",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Security Analyst",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4496840180",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
