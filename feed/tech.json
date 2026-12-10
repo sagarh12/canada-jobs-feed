@@ -1,68 +1,6 @@
 {
-"updated": "2026-12-10T03:09:45+00:00",
+"updated": "2026-12-10T03:19:48+00:00",
 "jobs": [
-{
-"title": "IAM Engineer",
-"company": "YipitData",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/95i6yskv1us",
-"salary": "$475",
-"skills": [
-"Python",
-"TypeScript",
-"GraphQL",
-"REST APIs",
-"Databricks",
-"AWS",
-"Terraform",
-"CI/CD",
-"Git",
-"SOC",
-"IAM",
-"NIST / ISO 27001",
-"Google Workspace",
-"Testing (unit, automated)",
-"Selenium / Cypress"
-],
-"req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
-},
-{
-"title": "Epic HB Analyst",
-"company": "Skills Hub Recruitment Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
-"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
-},
-{
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
-"salary": "$18.00-$20.00 per hour",
-"skills": [
-"AWS",
-"Docker",
-"Git",
-"Linux",
-"Help desk / troubleshooting"
-],
-"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
-},
 {
 "title": "Data Analyst",
 "company": "AWS",
@@ -93,6 +31,68 @@
 "SDLC"
 ],
 "req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
+},
+{
+"title": "Epic HB Analyst",
+"company": "Skills Hub Recruitment Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
+"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+},
+{
+"title": "IAM Engineer",
+"company": "YipitData",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/95i6yskv1us",
+"salary": "$475",
+"skills": [
+"Python",
+"TypeScript",
+"GraphQL",
+"REST APIs",
+"Databricks",
+"AWS",
+"Terraform",
+"CI/CD",
+"Git",
+"SOC",
+"IAM",
+"NIST / ISO 27001",
+"Google Workspace",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
 },
 {
 "title": "Student Intern, Analytics Centre of Excellence",
@@ -3879,7 +3879,7 @@
 "req": "Basic Requirements  4+ years of professional software engineering experience with Full Stack developing enterprise-scale applications.\nExperience with at least one modern programming language such as Java, Python, JavaScript, or TypeScript.\nHands-on experience building APIs, microservices, or distributed application integrations.\nExperience with CI/CD pipelines, version control, automated testing, and Agile software delivery.\nExperience with cloud platforms or containerized environments such as Azure, Kubernetes, Docker, or similar technologies.\nExperience applying secure software development practices in a production environment.\nPreferred Skills/Experience  Experience developing AI applications using LLMs, RAG, embeddings, vector databases, prompt orchestration, or model integration patterns.\nExperience with event-driven systems, messaging, streaming platforms, or asynchronous architecture.\nFull-stack development experience with React, REST/GraphQL APIs, Java/Python back ends, and API-first delivery.\nExperience working in regulated, healthcare, financial, or enterprise technology environments.\nOccasional travel may be required for team meetings, planning sessions, or business priorities."
 },
 {
-"title": "Business Analyst (Product & Discovery)",
+"title": "Business System Analyst (Product & Discovery)",
 "company": "Pakfactory",
 "location": "Markham, ON, CA",
 "posted": "2026-12-09",
@@ -5917,6 +5917,178 @@
 "location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4499067939",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "EDW ETL Developer- Hybrid",
+"company": "Cognizant",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=53ddf86c140cc4b9",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071581821/edw-etl-developer-hybrid/",
+"skills": [
+"SQL",
+"ETL / data pipelines",
+"Power BI",
+"Excel",
+"SQL Server"
+],
+"req": "Help in the deployment, monitoring, maintenance, development, upgrade, and support of EDW/RL, including data architecture, data integration, security, and data privacy. Who You Are:  With 5+ years of "
+},
+{
+"title": "Salesforce Business System Analyst",
+"company": "Cognizant",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=e3e2f0981f2ecfb3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071527991/salesforce-business-system-analyst/",
+"salary": "$74,000.00 – $100,000.00 per year",
+"skills": [
+"REST APIs",
+"Agile / Scrum",
+"System design",
+"SDLC",
+"Salesforce"
+],
+"req": "Work model We believe hybrid work is the way forward as we strive to provide flexibility wherever possible. Based on this role’s business requirements, this is a hybrid position requiring 2–3 days a w\nProven experience gathering and documenting business requirements, developing user stories, acceptance criteria, functional specifications, and process flows using tools such as Lucidchart or Visio.\nThese will help you stand out  Experience supporting cross-cloud Salesforce initiatives involving Sales Cloud, Service Cloud, Experience Cloud, CPQ, or Marketing Cloud.\nHands-on experience with Salesforce configuration capabilities, including Flows, validation rules, and page layouts.\nExperience analyzing Salesforce integrations, data governance requirements, reporting dashboards, and business KPIs."
+},
+{
+"title": "Network Administration Technician",
+"company": "Independent Electricity System Operator",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=b2f7e6d5a057d6fe",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.ieso.ca/job/Network-Administration-Technician/1457367000/",
+"salary": "$110,721.52",
+"skills": [
+"IAM",
+"Windows",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Responsible for the moving of staff and end user computing equipment within and between IESO sites. Role Requirements Our team consists of experts from diverse backgrounds, each bringing their unique \nAble to troubleshoot and search for solutions through available tools, internet, ticketing system, manuals, etc.\nExperience with IT Service Management Software such as Ivanti Enterprise Service Management Neurons.\nExperience installing, configuring, and maintaining all manners of end user hardware and associated equipment.\nExperience in providing Support for Microsoft based and other applications.\nExperience in administering telephone systems.\nExperience in administering printer/scanning hardware.\nExperience in setting up end-user hardware.\nExperience in migrating to Windows 11  A period of up to four years is considered necessary to gain this experience.\nTravel Requirement: This position requires regular travel to multiple IESO locations across the Greater Toronto Area (GTA). Applicants must possess a valid Ontario driver's licence and have reliable a\nCompensation packages that are regularly reviewed to remain competitive and to best accommodate the diverse needs of our employees. Deadline: December 23, 2026 at 11:59PM For future reference, please "
+},
+{
+"title": "IT Specialist",
+"company": "Neighbourly Pharmacy",
+"location": "Regina, SK, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=e28963b239d73809",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://jobs.dayforcehcm.com/en-US/loder/CANDIDATEPORTAL/jobs/16824",
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "POSITION SUMMARY This role focuses on maintaining and monitoring the software systems and networks for our business. You will be tasked with solving technical issues and will also collaborate with tea\nTicket/Incident management: 1st Line intake of all IT Support incoming tickets nationally within the Fresh Service ticketing software  Must prove versatile on networks (server rooms), not afraid of ne\nVOIP technology experience - we have cloud managed PBX's connected to phones in our stores; manage, install, report and troubleshoot.\nCommunicate with internal/external customers and provide updates in a timely manner.\nWrite technical and software process documentation as required.\nLiaise with other departments to support processes such as auditing and other duties as required by business needs.\nTravel to the stores may be required for onsite repair. QUALIFICATIONS  1+ years of experience in a technical support role.\nTechnical Certifications are preferred but not required.\nMust possess class 5 driver's license. SKILLS  Willingness to solve complicated problems and see projects through to completion."
+},
+{
+"title": "Tenaris 2027 Summer Student Program - Camrose",
+"company": "Tenaris",
+"location": "Camrose, AB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=5ae3193c459c961f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=Tenaris&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=131872",
+"skills": [
+"Excel"
+],
+"req": "At Tenaris, you will join a global network of professionals working together toward a common goal: shape the future of energy through advanced tubular products and services. If you want to become part\nLearn from experienced professionals: Receive guidance, training, and mentorship from industry experts invested in your development.\nBuild your future career: Strengthen your technical, analytical, and problem-solving skills while gaining valuable experience to enhance your resume. Eligibility Requirements:  Have completed at least\nBe pursuing a bachelor's or a master's degree, in Engineering. Mechanical preferred  Be enrolled in Mechanical, Mechatronics, or Electrical Engineering. Students from other engineering disciplines are"
+},
+{
+"title": "Python Developer",
+"company": "JPS Tech Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=6c7c9b03031c1be0",
+"source": "Indeed",
+"country": "US",
+"years": 10,
+"apply": "http://www.indeed.com/job/python-developer-6c7c9b03031c1be0",
+"skills": [
+"Python",
+"JavaScript",
+"SQL",
+"HTML/CSS",
+"Django",
+"Flask",
+"REST APIs",
+"NoSQL",
+"AWS",
+"Azure",
+"Docker",
+"Kubernetes",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Job Title: Senior Python Developer Job Summary: We are seeking a highly skilled Senior Python Developer to join our dynamic team at NextEra Energy. The ideal candidate will have extensive experience i\nStrong experience with RESTful API development.\nExperience with version control systems, preferably Git.\nFamiliarity with cloud services (AWS, Azure, etc.) and containerization (Docker, Kubernetes). Preferred Skills: · Experience with web frameworks such as Django or Flask. · Knowledge of front end techn"
+},
+{
+"title": "Intern - Performance Tools & Drilling Operations",
+"company": "Nabors Industries",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=899489e55de7db9d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.nabors.com/en/sites/nabors-careers/job/1002078",
+"skills": [
+"Python",
+"SQL",
+"Power BI",
+"Excel",
+"Data visualization",
+"Help desk / troubleshooting"
+],
+"req": "PURPOSE & IMPACT Nabors' Internship Program provides students with meaningful, role-based experience connecting academic learning to business and operational priorities. The Intern - Performance Tools\nFollow applicable safety, site-access, quality, and operational procedures; participate in field or customer activities only as authorized. Collaboration, Communication & Continuous Improvement Primar"
+},
+{
+"title": "Application and QA Analyst",
+"company": "BCAA",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4497908109",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Analyst",
+"company": "Insight Global",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499075604",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Analyst",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499077757",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -17089,6 +17261,36 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Quality Assurance Technician (12-Month Contract)",
+"company": "CEVA SANTE ANIMALE",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497900040",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quantitative Developer",
+"company": "NumeriX",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=76159e797f02b60a",
+"source": "Indeed",
+"country": "CA",
+"years": 7,
+"apply": "https://grnh.se/zzi5bhv08us",
+"skills": [
+"Python",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Jira",
+"SDLC"
+],
+"req": "Since our founding in 1996, Numerix has been at the vanguard of financial technology, providing quantitative analytics and software that redefine pricing and risk management across the financial marke\nStrong demonstration, communication, and interpersonal skills are a must  Strong understanding of the Software Development Life-Cycle (SDLC) and best practices of the same (preferably Agile) and devel"
 },
 {
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
