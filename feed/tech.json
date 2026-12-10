@@ -1,68 +1,18 @@
 {
-"updated": "2026-12-10T03:39:46+00:00",
+"updated": "2026-12-10T03:49:47+00:00",
 "jobs": [
 {
-"title": "Data Analyst",
-"company": "AWS",
-"location": "Remote · United States",
+"title": "Secretary",
+"company": "Gill Logistics Pro",
+"location": "Saint John, NB, CA",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5",
-"salary": "$83,700 - $100,000 USD per year",
-"skills": [
-"Python",
-"R",
-"SQL",
-"Bash/Shell",
-"VBA",
-"ETL / data pipelines",
-"Power BI",
-"Tableau",
-"Looker",
-"Excel",
-"Data visualization",
-"SQL Server",
-"Oracle",
-"Linux",
-"Agile / Scrum",
-"SDLC"
-],
-"req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
-},
-{
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"link": "https://ca.indeed.com/viewjob?jk=4a6af46d7b6fd636",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
-"salary": "$18.00-$20.00 per hour",
-"skills": [
-"AWS",
-"Docker",
-"Git",
-"Linux",
-"Help desk / troubleshooting"
-],
-"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
-},
-{
-"title": "Epic HB Analyst",
-"company": "Skills Hub Recruitment Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
-"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+"apply": "http://ca.indeed.com/job/secretary-4a6af46d7b6fd636",
+"salary": "$16.00-$19.00 per hour",
+"req": "Qualifications  Relevant office or administrative experience and strong organizational skills.\nPreferred: experience with filing, front-desk duties or multi-line phone systems."
 },
 {
 "title": "IAM Engineer",
@@ -93,6 +43,69 @@
 "Selenium / Cypress"
 ],
 "req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
+},
+{
+"title": "Epic HB Analyst",
+"company": "Skills Hub Recruitment Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
+"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
+},
+{
+"title": "Data Analyst",
+"company": "AWS",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5",
+"salary": "$83,700 - $100,000 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Bash/Shell",
+"VBA",
+"ETL / data pipelines",
+"Power BI",
+"Tableau",
+"Looker",
+"Excel",
+"Data visualization",
+"SQL Server",
+"Oracle",
+"Linux",
+"Agile / Scrum",
+"SDLC"
+],
+"req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
 },
 {
 "title": "Student Intern, Analytics Centre of Excellence",
@@ -6092,6 +6105,175 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Employee Benefits Analyst",
+"company": "JRP Employee Benefit Solutions",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=e16416dd4530609e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jrp.bamboohr.com/careers/22?source=indeed&src=indeed&postedDate=2026-12-09",
+"skills": [
+"Excel"
+],
+"req": "Self-motivated, take pride in your work, and have a drive to succeed. Educational Requirements: Post-secondary education with a focus in Business/Commerce preferred Join JRP today and become part of a"
+},
+{
+"title": "Actuarial Analyst, P&C Actuarial Services",
+"company": "Cognition+",
+"location": "London, ON, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=32cc3889d38642c8",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://gocognition.bamboohr.com/careers/170?source=indeed&src=indeed&postedDate=2026-12-09",
+"salary": "$65,000 – $85,000,",
+"skills": [
+"C",
+"SQL",
+"Excel",
+"Statistics",
+"Cybersecurity"
+],
+"req": "Perform experience analyses, loss-ratio analyses and actuarial rate indications.\nAssist with evaluating assumptions and identifying emerging trends in insurance experience.\nInvestigate data inconsistencies and work with internal teams or clients to resolve them.\nPerform other job-related duties as assigned Qualifications & Skills  Bachelor’s degree in Actuarial Science, Mathematics, Statistics, Data Science, or another quantitative discipline.\nExperience with Excel, SAS and/or SQL.\nApproximately 1–3 years of actuarial, insurance or related analytical experience.\nPrevious experience in property and casualty insurance, particularly in pricing or underwriting.\nExperience working with policy, premium and claims data.\nPrevious experience with actuarial pricing, rate indications or predictive modelling. AI-Usage Disclosure We may use AI-enabled tools to assist with screening, assessing, or selecting applicants for t"
+},
+{
+"title": "Operations Specialist - HydroAI",
+"company": "InnovaSea",
+"location": "Bedford, NS, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=9849b40c67431e30",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://Innovasea.bamboohr.com/careers/326?source=indeed&src=indeed&postedDate=2026-12-09",
+"skills": [
+"Python",
+"Linux",
+"Cybersecurity",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Operations Specialist - HydroAI INNOVASEA | Aquatic Solutions Built For Life Innovasea is hiring an Operations Specialist - HydroAI to help run our AI-powered fish counting and species detection platf\nDocument installations, site conditions, and service work accurately. 3. System monitoring and customer dashboards  Monitor deployed systems daily through customer dashboards and internal tools to cat\nFollow annotation standards and help refine them as the platform grows. Following company information security policies is a required part of this role. Qualifications You bring one of these:  Biology\nTechnical path: a diploma or degree in electronics, networking, or engineering technology (or equivalent experience), plus a genuine connection to fisheries or hydro (for example, recreational or comm\nWillingness to travel frequently, mostly regional, with some trips elsewhere in North America and occasional international travel, possibly including Europe. Trips may be multi-day and to remote sites\nAbility to work outdoors in variable conditions and lift up to 23 kg. Preferred  Strong mechanical aptitude, with hands-on experience using hand and power tools such as drills for mounting, assembling\nFish passage, fishway, or fish counting experience.\nExperience with image or video annotation tools.\nApplied field technology training, such as NSCC's Oceans Technology graduate certificate, with hands-on equipment deployment, troubleshooting, and camera systems experience.\nLinux command line,"
+},
+{
+"title": "AI Marketing & Search Intern",
+"company": "Bits In Glass",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=fe525edaec87eea8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://bitsinglassca.bamboohr.com/careers/553?source=indeed&src=indeed&postedDate=2026-12-09",
+"skills": [
+"HTML/CSS",
+"LLMs / GenAI",
+"Databricks"
+],
+"req": "Join a company that's leading the way in AI and automation consulting. At Bits In Glass (BIG), our portfolio spans 10+ leading technologies across business applications, data, process, cloud and AI. Y"
+},
+{
+"title": "HRMS Specialist - FTT",
+"company": "TransLink",
+"location": "Metro Vancouver Regional District, BC, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=8679053e8208aad7",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careersconnect.translink.bc.ca/psc/EXT/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=2&JobOpeningId=20260938&PostingSeq=1",
+"salary": "$84,480 - $126,720 per annum",
+"skills": [
+"Statistics",
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Technician - Tech 2 (AESES)",
+"company": "University of Manitoba",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=dcaa5b8106377323",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://viprecprod.ad.umanitoba.ca/default.aspx?REQ_ID=52304&Language=1",
+"salary": "$20.56 to $29.44 per hour",
+"start": "January 15, 2027",
+"skills": [
+"Excel"
+],
+"req": "Bachelor’s degree in Food Science or Human Nutritional Sciences. B.S.A. or Food Diploma with 3 years of experience in a dairy laboratory setting is preferred. EXPERIENCE:  Thorough knowledge of the pr\nThrough knowledge of cleaning and sanitation is required.\nExperience operating and maintaining dairy and food processing equipment required.\nExperience conducting standard microbiological tests required.\nAn acceptable equivalent combination of education and experience may be considered. SKILLS AND ABILITIES:  Should have a reasonable degree of mechanical aptitude and electrical equipment knowledge in \nCapable of learning and mastering new techniques is required.\nExcellent interpersonal and verbal/written communication skills is required.\nProficient computer abilities using Microsoft Word, Excel is required.\nA satisfactory work record, including satisfactory attendance and punctuality, is required. OTHER JOB RELATED QUALIFICATIONS:  Must be physically capable of performing the duties as assigned, which in\nAssist with writing SOP’s, create forms and verify records and corrective actions. Work in cooperation with clients and CFIA to ensure regulations are met. Includes implementation of the new Safe Food\nEnsures visitors, students, and clients adhere to food safety policies and rules. Other:  Trains or demonstrates techniques to students using established guidelines and procedure  Responsible for the \nAct as demonstrator for laboratory periods as required.\nMay be required to perfor"
+},
+{
+"title": "IT Support Specialist I",
+"company": "Ace Aeronautics, LLC",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=944438ce31345ce5",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://secure7.saashr.com/ta/6200399.careers?ShowJob=654812679",
+"salary": "$42,000 - $55,000 USD per year",
+"skills": [
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "High school diploma or equivalent required.\nAssociate degree or technical certification in Information Technology or a related field preferred.\nOne to two years of experience in IT support, help desk operations, or a related technical role preferred."
+},
+{
+"title": "Cybersecurity Analyst",
+"company": "Ilisagvik College",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=e0668da0479fdec5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://ilisagvik.bamboohr.com/careers/364?source=indeed&src=indeed&postedDate=2026-12-09",
+"salary": "$78,419.25/year",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"SOC",
+"Incident response",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"NIST / ISO 27001",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA Security+",
+"CISSP"
+],
+"req": "Develop and deliver College-wide cybersecurity awareness training for staff, faculty and students, including phishing, MFA, password security, data protection and reporting suspicious activity. Track \nReview identity and access controls for student, employee, administrator and service accounts. Monitor MFA enrollment, privileged access, account lifecycle processes and access reviews; coordinate rem\nSupport data governance, classification, retention and protection initiatives, including appropriate handling of student records and sensitive institutional and Tribal information in accordance with a\nHands-on experience with threat detection and response, vulnerability management, network security, endpoint protection and security incident documentation.\nExperience working with Tribal sovereignty and an understanding of cultural sensitivity in IT environments.\nExperience working in an educational or non-profit environment.\nDemonstrated experience with switches, firewalls, and domain controllers.\nDemonstrated knowledge in Iñupiat culture, language, values, and traditions. EDUCATION/CERTIFICATES/EXPERIENCE [Required]:  Associates degree in Computer Science, Cyber Security, Information Systems, \nTwo years of hands-on technical experience in cybersecurity, with a proven track record of implementing, managing, and securing critical systems and networks. EDUCATION/CERTIFICATES/EXPERIENCE [Prefer\n3–5 years of IT experience in an educational or enterprise setting."
+},
+{
+"title": "Administrative Assistant to IT",
+"company": "Ilisagvik College",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=0e0adc95b9a97fe6",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://ilisagvik.bamboohr.com/careers/365?source=indeed&src=indeed&postedDate=2026-12-09",
+"salary": "$33.09/hour",
+"skills": [
+"Excel",
+"Microsoft 365"
+],
+"req": "Coordinates departmental travel requests, equipment shipments, and logistical requirements for village learning centers and remote College facilities, ensuring required documentation is submitted to t\nCoordinates the activities of student interns.\nPerforms other related duties as required. KNOWLEDGE/SKILLS/ABILITIES:  Proficiency in Microsoft Outlook, Word, Excel, Teams, and SharePoint.\nDemonstrated knowledge in post-secondary educational systems,  Demonstrated knowledge in North Slope Borough [NSB] institutions and organizations;  Demonstrated knowledge in Iñupiat culture, language,\nMinimum of one (1) year of administrative or clerical experience. EDUCATION/CERTIFICATES/EXPERIENCE [Preferred]:  Certificate in business administration, office administration, information technology,\nExperience with purchasing, procurement, accounting, or financial record-keeping.\nExperience with inventory or asset management systems.\nExperience supporting an Information Technology Department or other technical environment."
 },
 {
 "title": "Web Designer, Experimentation",
