@@ -1,6 +1,45 @@
 {
-"updated": "2026-12-10T22:49:49+00:00",
+"updated": "2026-12-10T23:00:08+00:00",
 "jobs": [
+{
+"title": "Sales Engineer (East)",
+"company": "Dataiku",
+"location": "Remote · United States",
+"posted": "2026-12-10T17:59:26-05:00",
+"link": "https://job-boards.greenhouse.io/dataiku/jobs/6275323004",
+"source": "Dataiku careers",
+"country": "US",
+"years": null
+},
+{
+"title": "Software Engineer II, SDK (Language Runtime)",
+"company": "Temporal",
+"location": "Remote · United States",
+"posted": "2026-12-10T22:59:24.956+00:00",
+"link": "https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519",
+"source": "Temporal careers",
+"country": "US",
+"years": null,
+"quals": [
+"BS or MS in Computer Science (or a closely-related degree), or equivalent work experience writing production-grade software.",
+"Fluency in multiple programming languages, and an affinity for learning new ones. We don’t care which, but you should know at least two.",
+"Familiarity with concurrent programming. You know how to use mutexes and atomics safely.",
+"Familiarity with distributed systems. You know what to do when you can’t rely on mutexes and atomics."
+],
+"skills": [
+"Python",
+"Java",
+"TypeScript",
+"Go",
+"Rust",
+"Ruby",
+".NET",
+"REST APIs",
+"Git",
+"System design"
+],
+"req": "We are hiring a Software Engineer, SDK (Language Runtime). Our SDK team https://temporalio.notion.site/Join-the-SDK-Team-at-Temporal-1c98fc5677388032b507d2ba6c3b7bfd makes the Temporal SDKs, which are\nWork directly with our community to debug issues that need expert attention, and get feedback on Temporal SDK features and APIs.\nBS or MS in Computer Science (or a closely-related degree), or equivalent work experience writing production-grade software.\nExperience writing in Go, Java, Python, .NET, TypeScript, Ruby and/or Rust.\nExperience contributing to open source projects.\nExperience designing APIs and writing documentation for publicly-usable libraries/modules.\nExperience contributing to the architecture and design of large-scale distributed systems.\nTemporal Technologies is an Equal Opportunity Employer. Temporal Technologies does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, non-disqualify"
+},
 {
 "title": "Sales Engineer II (East)",
 "company": "Dataiku",
