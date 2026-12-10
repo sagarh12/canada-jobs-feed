@@ -1,6 +1,68 @@
 {
-"updated": "2026-12-10T02:39:48+00:00",
+"updated": "2026-12-10T02:49:55+00:00",
 "jobs": [
+{
+"title": "IAM Engineer",
+"company": "YipitData",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/95i6yskv1us",
+"salary": "$475",
+"skills": [
+"Python",
+"TypeScript",
+"GraphQL",
+"REST APIs",
+"Databricks",
+"AWS",
+"Terraform",
+"CI/CD",
+"Git",
+"SOC",
+"IAM",
+"NIST / ISO 27001",
+"Google Workspace",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
+},
+{
+"title": "Epic HB Analyst",
+"company": "Skills Hub Recruitment Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
+"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
+},
 {
 "title": "Data Analyst",
 "company": "AWS",
@@ -33,38 +95,6 @@
 "req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
 },
 {
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
-"salary": "$18.00-$20.00 per hour",
-"skills": [
-"AWS",
-"Docker",
-"Git",
-"Linux",
-"Help desk / troubleshooting"
-],
-"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
-},
-{
-"title": "Epic HB Analyst",
-"company": "Skills Hub Recruitment Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
-"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
-},
-{
 "title": "Student Intern, Analytics Centre of Excellence",
 "company": "Celestica",
 "location": "Toronto, ON, CA",
@@ -92,7 +122,7 @@
 "link": "https://www.brex.com/careers/8980165002?gh_jid=8980165002",
 "source": "Brex careers",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Software Engineer, International",
@@ -5805,6 +5835,88 @@
 "location": "Ontario, Canada",
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4499082406",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Software Engineer - Platform",
+"company": "Push Operations",
+"location": "Remote, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=ddd2f891d12ba85d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.pushoperations.com/positions/position-a7_67a?coref=1.11.pFE_1E12",
+"salary": "$90,000 - $130,000 CAD/year",
+"skills": [
+"Python",
+"JavaScript",
+"C++",
+"C",
+"Go",
+"Ruby",
+"PHP",
+"SQL",
+"React",
+"React Native",
+"Angular",
+"Laravel",
+"REST APIs",
+"AWS",
+"Ansible",
+"Data structures & algorithms",
+"System design"
+],
+"req": "The Company Push is an all-in-one platform that helps businesses grow and scale their companies by simplifying HR, payroll, time tracking, and scheduling. Our purpose is to help our customers free up "
+},
+{
+"title": "Financial Analyst",
+"company": "Ausenco",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=8d9fb26249617fc5",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.ausenco.com/jobs/financial-analyst-burnaby-british-columbia-canada",
+"salary": "$75,000 - $85,000",
+"skills": [
+"LLMs / GenAI",
+"Excel",
+"Oracle"
+],
+"req": "Ausenco is a fast-growing company with big ideas. We redefine what’s possible in some of the world’s most complex projects and toughest environments. Delivering innovative, value-add consulting, proje\nWork closely with finance and operational teams to monitor accounts receivable (AR), work in progress (WIP), days sales outstanding (DSO) and revenue recognition, supporting accurate financial reporti\nBroaden your experience by supporting the FP&A Manager and wider finance team with financial analysis, ad-hoc reporting requests and special projects. About you You're naturally curious, detail-orient\nBachelor's degree in Finance, Accounting, Commercial Engineering or a related discipline.\nExperience with Oracle, Anaplan and ChatGPT is an asset.\nDemonstrated experience in financial reporting, including journal entries, charts of accounts, financial models and systems.\nA minimum of 2 years of experience in financial planning and analysis or a related area. Previous experience in an engineering or construction environment is an asset."
+},
+{
+"title": "Cloud Network Engineer (REMOTE)",
+"company": "Koniag Government Services",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=c250aca1a146fa57",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17137",
+"salary": "$135,000 - $168,000 USD per year",
+"skills": [
+"AWS",
+"Terraform",
+"Networking (TCP/IP, DNS)",
+"Firewalls",
+"Cloud security",
+"Help desk / troubleshooting",
+"Agile / Scrum"
+],
+"req": "Applications for this position will be accepted through 12/30/26. Koniag Data Solutions, LLC a Koniag Government Services company, is seeking a Cloud Network Engineer to support KDS and our government\nCoordinate agency-side changes with the authorized network owner and submit significant cross-service designs to the Architect Lead for review. Education and Experience:Required:  Bachelor's degree in\nSix years in network engineering, network operations, or cloud infrastructure, including at least three years supporting production routing and DNS (years may overlap).\nHands-on experience with AWS networking, including virtual private clouds (VPCs), subnets, route tables, connectivity endpoints, and routing between networks.\nExperience administering DNS zones and records, troubleshooting recursive resolution and conditional forwarding, and validating changes from the affected client network, with the ability to distinguis\nFor the planned-change assignment, hands-on experience designing and implementing the AWS side of a production connectivity change between AWS and an enterprise network, including coordination with th\nExperience with network configuration managed through Terraform or OpenTofu.\nExperience coordinating with enterprise network providers.\nFederal civilian IT experience. Required Skills and Competencies:  Exceptional communication skills, both written and oral, with the ability to work effectively with the Network and Cloud Security Eng\nExperience executing controlled"
+},
+{
+"title": "Software Engineer Graduate Scheme - Halifax",
+"company": "targetjobs UK",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499067939",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
