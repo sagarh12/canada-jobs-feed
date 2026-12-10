@@ -1,48 +1,95 @@
 {
-"updated": "2026-12-10T06:19:50+00:00",
+"updated": "2026-12-10T06:29:52+00:00",
 "jobs": [
 {
-"title": "Compliance Component Engineer",
-"company": "Ciena",
-"location": "Remote-Canada",
+"title": "Administrative Assistant",
+"company": "Icon Projects Ltd.",
+"location": "Abbotsford, BC, CA (remote)",
 "posted": "2026-12-10",
-"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Canada/Compliance-Component-Engineer_R032227",
-"source": "Ciena careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Cloud & DevOps Engineer II",
-"company": "Thomson Reuters",
-"location": "Canada",
-"posted": "2026-12-10",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Cloud---DevOps-Engineer-II_JREQ206410",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Cyber Security Specialist - Vulnerability Management",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-10",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Cyber-Security-Specialist---Vulnerability-Management_JR-8539-1",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Academic Tutor",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=77be44d323ee7786",
+"link": "https://ca.indeed.com/viewjob?jk=d12fa8bae3479f7a",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/academic-tutor-77be44d323ee7786",
-"salary": "$19.00-$28.00 per hour",
-"req": "Online Academic Tutor – K-12 Northline Tutoring | Remote | Contract | Flexible Schedule About Us Northline Tutoring is a growing Manitoba-based educational services company committed to delivering hig\nPrepare relevant lesson materials, practice exercises and learning resources when required.\nAssist students with curriculum content, assignments, exam preparation and academic development.\nIdentify gaps in students' understanding and implement appropriate strategies to address them.\nMonitor student progress and provide constructive feedback.\nMaintain accurate records of completed sessions, attendance and academic progress through our internal platform.\nCommunicate professionally with students, parents and management as required.\nUphold student confidentiality and professional standards of conduct. Required Qualifications and Skills  Excellent verbal and written communication skills in English.\nPatience, adaptability and a student-centered approach to instruction.\nCurrently pursuing or having completed post-secondary education, or possessing equivalent demonstrated subject expertise. Preferred Qualifications  Previous tutoring, teaching, mentoring or instructio\nExperience using digital whiteboards, video conferencing platforms and educational software.\nExperience developing lesson plans and instructional resources.\nAvailability during weekday evenings and/or weekends. Technology and Equipment Requirements As this is a fully remote position, applicants must have access to:  A reli"
+"apply": "http://ca.indeed.com/job/administrative-assistant-d12fa8bae3479f7a",
+"salary": "$25.00-$30.00 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Secretary",
+"company": "Gill Logistics Pro",
+"location": "Saint John, NB, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=4a6af46d7b6fd636",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/secretary-4a6af46d7b6fd636",
+"salary": "$16.00-$19.00 per hour",
+"req": "Qualifications  Relevant office or administrative experience and strong organizational skills.\nPreferred: experience with filing, front-desk duties or multi-line phone systems."
+},
+{
+"title": "IAM Engineer",
+"company": "YipitData",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/95i6yskv1us",
+"salary": "$475",
+"skills": [
+"Python",
+"TypeScript",
+"GraphQL",
+"REST APIs",
+"Databricks",
+"AWS",
+"Terraform",
+"CI/CD",
+"Git",
+"SOC",
+"IAM",
+"NIST / ISO 27001",
+"Google Workspace",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
+},
+{
+"title": "Epic HB Analyst",
+"company": "Skills Hub Recruitment Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
+"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
+"salary": "$18.00-$20.00 per hour",
+"skills": [
+"AWS",
+"Docker",
+"Git",
+"Linux",
+"Help desk / troubleshooting"
+],
+"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
 },
 {
 "title": "Data Analyst",
@@ -76,94 +123,47 @@
 "req": "Create and maintain data visualizations, dashboards, and reports with Tableau, Power BI, Looker, and other data analytics tools. Requirements  Strong analysis skills, technical proficiency, and experi\nExperience with one or more of Python, R, VBA, Bash, ETL tools such as Talend, or platforms such as Microsoft SQL Server and Oracle."
 },
 {
-"title": "Tech Intern",
+"title": "Academic Tutor",
 "company": "",
-"location": "North York, ON, CA (remote)",
+"location": "Remote, CA",
 "posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"link": "https://ca.indeed.com/viewjob?jk=77be44d323ee7786",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d",
-"salary": "$18.00-$20.00 per hour",
-"skills": [
-"AWS",
-"Docker",
-"Git",
-"Linux",
-"Help desk / troubleshooting"
-],
-"req": "Job Summary We are looking for a Tech Intern to help with everyday technical tasks while learning the basics of cloud infrastructure and DevOps. You will work under the guidance of experienced enginee\nLearn to use tools such as AWS, Linux, Git, and Docker through assigned tasks. Required Qualifications  Currently studying, or recently graduated from, a program in Computer Science, Information Techn"
+"apply": "http://ca.indeed.com/job/academic-tutor-77be44d323ee7786",
+"salary": "$19.00-$28.00 per hour",
+"req": "Online Academic Tutor – K-12 Northline Tutoring | Remote | Contract | Flexible Schedule About Us Northline Tutoring is a growing Manitoba-based educational services company committed to delivering hig\nPrepare relevant lesson materials, practice exercises and learning resources when required.\nAssist students with curriculum content, assignments, exam preparation and academic development.\nIdentify gaps in students' understanding and implement appropriate strategies to address them.\nMonitor student progress and provide constructive feedback.\nMaintain accurate records of completed sessions, attendance and academic progress through our internal platform.\nCommunicate professionally with students, parents and management as required.\nUphold student confidentiality and professional standards of conduct. Required Qualifications and Skills  Excellent verbal and written communication skills in English.\nPatience, adaptability and a student-centered approach to instruction.\nCurrently pursuing or having completed post-secondary education, or possessing equivalent demonstrated subject expertise. Preferred Qualifications  Previous tutoring, teaching, mentoring or instructio\nExperience using digital whiteboards, video conferencing platforms and educational software.\nExperience developing lesson plans and instructional resources.\nAvailability during weekday evenings and/or weekends. Technology and Equipment Requirements As this is a fully remote position, applicants must have access to:  A reli"
 },
 {
-"title": "Epic HB Analyst",
-"company": "Skills Hub Recruitment Solutions",
-"location": "Remote · United States",
+"title": "Cyber Security Specialist - Vulnerability Management",
+"company": "NAV CANADA",
+"location": "Ottawa",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=652f37b8214076c3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/epic-hb-analyst-652f37b8214076c3",
-"req": "Required State: MA, CT, RI, NH HB Analyst Required Experience HB certificate required Benefits:  Dental insurance  Health insurance  Vision insurance Work Location: Remote"
-},
-{
-"title": "IAM Engineer",
-"company": "YipitData",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/95i6yskv1us",
-"salary": "$475",
-"skills": [
-"Python",
-"TypeScript",
-"GraphQL",
-"REST APIs",
-"Databricks",
-"AWS",
-"Terraform",
-"CI/CD",
-"Git",
-"SOC",
-"IAM",
-"NIST / ISO 27001",
-"Google Workspace",
-"Testing (unit, automated)",
-"Selenium / Cypress"
-],
-"req": "Connect Okta to the systems our teams use every day, such as GitHub, Databricks, Infisical, and internal tools, through SCIM, SAML, OIDC, and vendor APIs.\nFollow new features in Okta and the wider identity market, and propose the ones that are worth the adoption cost for us. You Are Likely To Succeed If:  You have deep, hands-on Okta experience with SSO\nYou have managed identity or infrastructure configuration as code with Terraform, Pulumi, AWS CDK, or similar tools, through Git review and CI/CD. Experience with the Okta Terraform provider is a plus\nYour growth at YipitData is determined by the impact that you are making, not by tenure, unnecessary facetime, or office politics. Everyone at YipitData is empowered to learn, self-improve, and master"
-},
-{
-"title": "Secretary",
-"company": "Gill Logistics Pro",
-"location": "Saint John, NB, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=4a6af46d7b6fd636",
-"source": "Indeed",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Cyber-Security-Specialist---Vulnerability-Management_JR-8539-1",
+"source": "NAV CANADA careers",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/secretary-4a6af46d7b6fd636",
-"salary": "$16.00-$19.00 per hour",
-"req": "Qualifications  Relevant office or administrative experience and strong organizational skills.\nPreferred: experience with filing, front-desk duties or multi-line phone systems."
+"years": null
 },
 {
-"title": "Administrative Assistant",
-"company": "Icon Projects Ltd.",
-"location": "Abbotsford, BC, CA (remote)",
+"title": "Cloud & DevOps Engineer II",
+"company": "Thomson Reuters",
+"location": "Canada",
 "posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=d12fa8bae3479f7a",
-"source": "Indeed",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Cloud---DevOps-Engineer-II_JREQ206410",
+"source": "Thomson Reuters careers",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/administrative-assistant-d12fa8bae3479f7a",
-"salary": "$25.00-$30.00 per hour",
-"skills": [
-"Google Workspace"
-]
+"years": null
+},
+{
+"title": "Compliance Component Engineer",
+"company": "Ciena",
+"location": "Remote-Canada",
+"posted": "2026-12-10",
+"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Remote-Canada/Compliance-Component-Engineer_R032227",
+"source": "Ciena careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Student Intern, Analytics Centre of Excellence",
