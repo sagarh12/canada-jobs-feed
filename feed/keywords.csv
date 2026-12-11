@@ -1,36 +1,36 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,42%,3283,737,5838,2026-12-11
-2,SQL,Language,24%,1839,450,3206,2026-12-11
+1,Help desk / troubleshooting,IT support,42%,3284,738,5839,2026-12-11
+2,SQL,Language,24%,1840,451,3207,2026-12-11
 3,REST APIs,Framework,23%,1753,428,3105,2026-12-11
 4,Python,Language,22%,1725,422,3007,2026-12-11
-5,Excel,Data & AI,21%,1652,414,2864,2026-12-11
-6,Hardware setup,IT support,17%,1323,325,2425,2026-12-11
-7,System design,Practice,17%,1296,297,2356,2026-12-11
-8,Microsoft 365,IT support,16%,1215,285,2126,2026-12-11
+5,Excel,Data & AI,21%,1655,417,2867,2026-12-11
+6,Hardware setup,IT support,17%,1325,327,2427,2026-12-11
+7,System design,Practice,17%,1297,298,2357,2026-12-11
+8,Microsoft 365,IT support,16%,1216,286,2127,2026-12-11
 9,Azure,Cloud & DevOps,15%,1197,295,2094,2026-12-11
 10,Agile / Scrum,Practice,15%,1188,289,2052,2026-12-11
-11,Git,Cloud & DevOps,14%,1069,255,1821,2026-12-11
-12,CI/CD,Cloud & DevOps,13%,1031,264,1776,2026-12-11
+11,Git,Cloud & DevOps,14%,1070,256,1822,2026-12-11
+12,CI/CD,Cloud & DevOps,13%,1032,265,1777,2026-12-11
 13,Windows,IT support,13%,971,213,1696,2026-12-11
 14,AWS,Cloud & DevOps,12%,963,246,1690,2026-12-11
 15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,937,204,1576,2026-12-11
 16,Cybersecurity,Security,12%,915,239,1566,2026-12-11
 17,IAM,Security,11%,882,221,1505,2026-12-11
 18,"Ticketing (ServiceNow, Jira)",IT support,11%,812,193,1438,2026-12-11
-19,"Testing (unit, automated)",Practice,10%,734,180,1272,2026-12-11
+19,"Testing (unit, automated)",Practice,9%,734,180,1272,2026-12-11
 20,Linux,Cloud & DevOps,9%,732,169,1216,2026-12-11
 21,Statistics,Data & AI,9%,724,174,1247,2026-12-11
 22,Power BI,Data & AI,9%,704,175,1276,2026-12-11
 23,JavaScript,Language,9%,685,141,1255,2026-12-11
 24,LLMs / GenAI,Data & AI,9%,669,155,1192,2026-12-11
-25,Java,Language,7%,577,135,1065,2026-12-11
+25,Java,Language,7%,578,136,1066,2026-12-11
 26,ETL / data pipelines,Data & AI,7%,569,155,1005,2026-12-11
 27,Jira,Practice,7%,564,147,972,2026-12-11
-28,Docker,Cloud & DevOps,7%,529,133,887,2026-12-11
+28,Docker,Cloud & DevOps,7%,530,134,888,2026-12-11
 29,Vulnerability management,Security,7%,507,116,821,2026-12-11
-30,Monitoring,Cloud & DevOps,6%,489,125,830,2026-12-11
+30,Monitoring,Cloud & DevOps,6%,490,126,831,2026-12-11
 31,C,Language,6%,484,110,922,2026-12-11
-32,HTML/CSS,Language,6%,481,111,875,2026-12-11
+32,HTML/CSS,Language,6%,482,112,876,2026-12-11
 33,Machine learning,Data & AI,6%,476,128,883,2026-12-11
 34,Kubernetes,Cloud & DevOps,6%,463,121,806,2026-12-11
 35,SDLC,Practice,6%,439,115,732,2026-12-11
@@ -60,7 +60,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 59,Node.js,Framework,3%,267,56,452,2026-12-11
 60,PostgreSQL,Database,3%,259,59,480,2026-12-11
 61,macOS,IT support,3%,258,65,447,2026-12-11
-62,Mobile (iOS / Android),Practice,3%,249,61,458,2026-12-11
+62,Mobile (iOS / Android),Practice,3%,250,62,459,2026-12-11
 63,VMware / virtualization,IT support,3%,241,62,424,2026-12-11
 64,Encryption / PKI,Security,3%,231,62,404,2026-12-11
 65,Databricks,Data & AI,3%,224,60,384,2026-12-11
@@ -98,7 +98,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 97,CCNA,Certification,1%,95,24,153,2026-12-11
 98,Azure certification,Certification,1%,93,22,140,2026-12-11
 99,Postman,Practice,1%,83,21,141,2026-12-11
-100,Looker,Data & AI,1%,81,12,129,2026-12-11
+100,Looker,Data & AI,1%,82,13,130,2026-12-11
 101,Serverless,Cloud & DevOps,1%,79,22,138,2026-12-11
 102,Vue,Framework,1%,79,15,135,2026-12-11
 103,Figma,Practice,1%,76,16,125,2026-12-11
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,1,0,5,2026-12-11
 155,C#,Language,0%,1,0,4,2026-12-11
 
-,Based on 7725 postings in the last 30 days (13472 all time)
+,Based on 7733 postings in the last 30 days (13480 all time)
