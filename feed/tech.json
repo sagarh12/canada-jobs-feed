@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T18:21:24+00:00",
+"updated": "2026-12-11T18:29:49+00:00",
 "jobs": [
 {
 "title": "Commissions Analyst",
@@ -9,6 +9,16 @@
 "link": "https://www.brex.com/careers/8983403002?gh_jid=8983403002",
 "source": "Brex careers",
 "country": "CA",
+"years": null
+},
+{
+"title": "Data Center Mechanical Engineer",
+"company": "Anthropic",
+"location": "Remote · United States",
+"posted": "2026-12-11T12:27:27-05:00",
+"link": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+"source": "Anthropic careers",
+"country": "US",
 "years": null
 },
 {
@@ -1650,7 +1660,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901365",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 0
 },
 {
 "title": "High School Mathematics, Science & Computer Technology Teacher (Full-Time & Part-Time Positions)",
@@ -1881,16 +1891,6 @@
 ]
 },
 {
-"title": "Social rehabilitation technician",
-"company": "Department of Social Development",
-"location": "Various locations, Canada",
-"posted": "2026-12-11",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900587",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "IC2 - Cloud Application Support Engineer",
 "company": "KION Group",
 "location": "Remote · United States",
@@ -1931,6 +1931,108 @@
 "source": "Job Bank",
 "country": "CA",
 "years": null
+},
+{
+"title": "Sessional Lecturer - BUSI 3504U - Databases, Data Warehouses and Business Intelligence - Winter 2027",
+"company": "Ontario Tech University",
+"location": "Oshawa, ON, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=f5bf4733f8179839",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ontariotechu.csod.com/ux/ats/careersite/4/home/requisition/2347?c=ontariotechu&lang=en-US&source=IndeedATSSync&jbid=-19",
+"start": "January 11, 2027",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Snowflake",
+"Power BI",
+"Tableau",
+"Excel",
+"Oracle",
+"SAP"
+]
+},
+{
+"title": "Canadian Plant Virus Collection Curator",
+"company": "Agriculture and Agri-Food Canada - Science and Technology Branch - Summerland Research and Development Centre",
+"location": "Summerland, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902479",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Triage Analyst",
+"company": "Sentar",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=69a2f776e2d713ff",
+"source": "Indeed",
+"country": "US",
+"years": 10,
+"apply": "https://apply.clearcompany.com/sentar?jobId=4bd6f5d3-49e9-107f-67c4-34e1f0ff8854&source=JB-1014",
+"skills": [
+"Linux",
+"Monitoring",
+"Cybersecurity",
+"Vulnerability management",
+"Firewalls",
+"EDR"
+],
+"req": "Sentar is proud to be an employee-owned company, fostering a culture of empowerment, collaboration, and innovation. Sentar is dedicated to developing the critical talent that the connected world deman\nMaintaining traceable records and escalate unclear scope, high-impact exposure and urgent deadlines. Qualifications: Clearance Level: Secret with eligibility for upgrade to Top Secret (TS) Education: \nVoluntary Medical, Dental, Vision, with Flexible Spending Plan options  Voluntary Life, Critical Illness, Accident, and Long Term Care insurance options  Group Term Life, Short-Term and Long-Term Disa"
+},
+{
+"title": "Business Systems Analyst - Remote",
+"company": "Optum",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=9f45172472dba674",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2397812&lang=en",
+"salary": "$72,800 - $130,000 USD per year",
+"skills": [
+"Incident response"
+]
+},
+{
+"title": "Unanet Administrator (Junior Level)",
+"company": "Patriot Enterprises LLC",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=de955893d352cb66",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://patriotenterprisesllc.isolvedhire.com/jobs/1920927-367992.html",
+"skills": [
+"Excel"
+],
+"req": "Position Summary Our company is seeking a detail-oriented Unanet Administrator to support the daily administration, data integrity and user support of our Unanet ERP system (Unanet GovCon). Working un"
+},
+{
+"title": "Revenue Operations Analyst",
+"company": "QAD, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=1e223fe04c3044cd",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/QADInc/744000166714353-revenue-operations-analyst",
+"salary": "$80,000 - $105,000 USD per year",
+"skills": [
+"SQL",
+"Tableau",
+"BigQuery",
+"Salesforce"
+],
+"req": "Company Description QAD is building a world-class SaaS company, and we are growing. We are looking for talented individuals who want to join us on our mission to help solve relevant real-world problem\nRun the annual territory and quota cycle with the Commercial Director and sales leaders, including EMEA, so quotas and assignments are loaded before the fiscal year starts.\nOngoing: forecast snapshots and roadmap commitments are delivered on schedule, every request has a stated outcome, and every territory change follows the standard process. Qualifications What you brin\nSalesforce administration experience: fields, validation rules, permission sets, page layouts and reports.\nHands-on experience managing sales territories and quotas, ideally in Salesforce Enterprise Territory Management.\nExperience supporting vendors on technical rollouts, such as single sign-on, integrations and user provisioning.\nClear requirements and documentation, a current work tracker, and the ability to prioritize competing requests across business units. Preferred  Experience evaluating or implementing a territory manag\nExperience building AI-supported workflows or piloting AI tools for sales teams.\nCompensation packages based on experience and desired skill set  Eligible for Bonus Opportunity About QAD: QAD | Redzone is redefining manufacturing and supply chains through its intelligent, adaptive"
 },
 {
 "title": "Revenue Operations Analyst, Reporting & Insights",
@@ -3850,7 +3952,7 @@
 "req": "Support accountants to balance general ledger accounts with their corresponding subledgers to ensure financial accuracy and consistency. As a member of the Sexton Family of Companies, employees may be\nMinimum of 5 years of experience in Systems Management and Administration.\nExperience and proficiency using varied reporting tools, including SQL, VBA coding, Power BI, Microsoft Dynamics and advanced use of MS Office Suite Competencies The Business Systems Analyst will prov\nDevelop strategic business relationships with key internal stakeholders and serve as a trusted advisor on all system-related functions.\nDemonstrate an ability to provide expert-level technical support and customer service to internal stakeholders.\nHave an aptitude and appetite to leverage technology to simplify internal processes and drive automation."
 },
 {
-"title": "Cost Accounting Analyst",
+"title": "Cost & Operations Accountant",
 "company": "Winpak",
 "location": "Winnipeg, MB, CA",
 "posted": "2026-12-10",
@@ -3863,7 +3965,7 @@
 "Power BI",
 "Statistics"
 ],
-"req": "Experience in accounting or financial analysis is preferred. Experience in cost accounting, particularly within a manufacturing environment, is considered an asset but is not required.\nExperience analyzing large data sets and translating findings into meaningful business insights.\nExperience with IBM Cognos Analytics is preferred, and Power BI knowledge is considered an asset.\nStrong analytical, problem-solving, and organizational skills. Additional Details:  This is a 100% on-site position based at 100 Saulteaux Crescent, Winnipeg, MB R3J 3T3, Canada. Winpak is committed t"
+"req": "Experience in cost accounting, particularly within a manufacturing environment, is considered an asset but is not required.\nExperience analyzing large data sets and translating findings into meaningful business insights.\nExperience with IBM Cognos Analytics or Power BI is considered an asset  Strong analytical, problem-solving, and organizational skills. Additional Details:  This is a 100% on-site position based at 10"
 },
 {
 "title": "IT Technical Advisor II",
@@ -7736,7 +7838,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 10,
-"apply": "https://candidateportal.ceipal.com/job-details/5duOQcAXNJYcXxDjiuB34wjchNgBJm_fc9XxH9_lJ2c#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/MMna5JX7gmxzfOM0GNvsWfZfrRtxEuEr9Ek-OsUGToY#.job_boards.Indeed",
 "skills": [
 "Java",
 "JavaScript",
@@ -9722,6 +9824,115 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-10",
 "link": "https://www.linkedin.com/jobs/view/4498703876",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst - Data Warehouse & Business Intelligence",
+"company": "Fidelity Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4482564832",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Embedded Solutions Analyst - Construction",
+"company": "Kiewit",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4475469568",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer",
+"company": "Hays",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500893052",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer_Microsoft Fabric & Airflow",
+"company": "COGNITO INC",
+"location": "Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500880493",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer",
+"company": "A4SAFE, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=42db2897e6940c99",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/devops-engineer-42db2897e6940c99",
+"salary": "$75 - $95 USD per hour",
+"skills": [
+"REST APIs",
+"Linux",
+"Cybersecurity",
+"Cloud security",
+"Microsoft 365"
+]
+},
+{
+"title": "Image Analyst, Oil and Gas Pipeline Integrity",
+"company": "DarkVision",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4491611265",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst, Reinsurance Operations - Reporting (4 months contract)",
+"company": "Munich Re",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500861581",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Clinical Research Analyst",
+"company": "University Health Network",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4497712566",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst Intern, Investigations & Disputes - Summer 2027 - Multiple Locations",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500854216",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Underwriting Associate - 2027 New Graduate Program",
+"company": "HSB - Hartford Steam Boiler",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500864468",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -16149,7 +16360,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642113&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fcustomer-service-representative-lab%2Fjob%2F2642113%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D7ec64717-f3ee-11f1-a88b-b572a146b1b2%26rx_job%3D2642113%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261211T160449Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642113&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fcustomer-service-representative-lab%2Fjob%2F2642113%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D7ec64717-f3ee-11f1-a88b-b572a146b1b2%26rx_job%3D2642113%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261211T180544Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
 "salary": "$17 - $23 USD per hour",
 "skills": [
 "Networking (TCP/IP, DNS)",
@@ -20236,16 +20447,6 @@
 "years": null
 },
 {
-"title": "Caseworker - social work",
-"company": "Department of Social Development",
-"location": "Fredericton, New Brunswick, Canada",
-"posted": "2026-12-09",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891613",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Financial analyst",
 "company": "Department of Social Development",
 "location": "Fredericton, New Brunswick, Canada",
@@ -20253,7 +20454,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50889760",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Data administrator",
@@ -20263,17 +20464,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50892546",
 "source": "Job Bank",
 "country": "CA",
-"years": null
-},
-{
-"title": "Data entry operator",
-"company": "Motor Transport Management Group Inc.",
-"location": "Calgary, Alberta, Canada",
-"posted": "2026-12-09",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50890330",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Web Designer, Experimentation",
@@ -20694,16 +20885,6 @@
 "location": "Remote · United States",
 "posted": "2026-12-08T13:43:28-05:00",
 "link": "https://job-boards.greenhouse.io/anthropic/jobs/5499889008",
-"source": "Anthropic careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Data Center Mechanical Engineer",
-"company": "Anthropic",
-"location": "Remote · United States",
-"posted": "2026-12-08T13:38:13-05:00",
-"link": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008",
 "source": "Anthropic careers",
 "country": "US",
 "years": null
