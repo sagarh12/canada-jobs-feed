@@ -1,43 +1,674 @@
 {
-"updated": "2026-12-11T13:59:49+00:00",
+"updated": "2026-12-11T14:09:52+00:00",
 "jobs": [
 {
-"title": "Automation Engineering Technologist / PLC Programmer",
-"company": "PANTECHNOLOGY ENGINEERED SERVICES LTD.",
-"location": "Mississauga, ON, CA (remote)",
+"title": "Software Developer",
+"company": "Brock Solutions",
+"location": "Kitchener, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=256b33410df222b4",
+"link": "https://ca.indeed.com/viewjob?jk=d11f62ad59716660",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/automation-engineering-technologist-plc-programmer-256b33410df222b4",
-"salary": "$35.00-$45.00 per hour",
-"quals": [
-"Strong knowledge of Allen-Bradley PLCs, Rockwell Automation software, FactoryTalk, PanelView HMIs, VFDs, remote I/O, and industrial networks",
-"Experience with Studio 5000 Logix Designer, RSLogix 500, FactoryTalk View ME/SE, and related Rockwell Automation software is strongly prefer",
-"Strong understanding of electrical controls, control panels, sensors, instrumentation, motors, VFDs, valves, actuators, and industrial proce",
-"Ability to read, understand, and develop electrical schematics, control drawings, P&IDs, process flow diagrams, I/O lists, and panel layouts"
-],
+"years": 1,
+"apply": "https://careers.brocksolutions.com//Careers.aspx?req=SW-DEV-KIT-26-2&type=JOBDESCR",
+"salary": "$70k-$110k",
 "skills": [
-"Excel",
-"Networking (TCP/IP, DNS)",
+"Python",
+"Java",
+"C++",
+"SQL",
+"PowerShell",
+"Machine learning",
+"Azure",
+"Git",
+"Cybersecurity",
 "Help desk / troubleshooting",
-"Hardware setup",
-"System design"
+"Object-oriented programming"
 ],
-"req": "Job Summary PANTECHNOLOGY ENGINEERED SERVICES LTD. is seeking a highly skilled and detail-oriented Automation Engineering Technologist / PLC Programmer to join our engineering team. The ideal candidat\nMust have hands on experience of designing electrical schematics and cad drawings using auto cad and solid works Required Qualifications  Advanced Diploma or higher in Automation Engineering Technolog\nStrong hands-on experience with PLC programming and troubleshooting.\nMust be proficient in Ladder Logic programming.\nMust have working knowledge of Structured Text programming.\nMust have working knowledge of Function Block Diagram programming.\nMust have hands-on experience with HMI and SCADA programming.\nExperience with Studio 5000 Logix Designer, RSLogix 500, FactoryTalk View ME/SE, and related Rockwell Automation software is strongly preferred.\nExperience with SCADA features such as alarms, trends, recipes, data logging, user permissions, equipment status screens, and process monitoring.\nExperience with industrial communication protocols such as EtherNet/IP, Modbus TCP/IP, DeviceNet, Profibus, Profinet, or similar networks."
+"req": "Competitive compensation package  Profit sharing  Extended Health benefits  Continuous career growth  Flexible working hours  Company events and celebrations  Travel Opportunities Qualifications Requi\nExcellent communication skills, both verbal and written  Strong Troubleshooting skills  Proficiency with SQL & knowledge of databases  Experience with an object-oriented programming language is requir\nKnowledge of Flyway, Powershell, Azure Devops, Python, Ignition is an asset  The ability to travel & perform night/weekend work Desired Skills and Experience  Bachelor’s degree in Systems Engineering,"
 },
 {
-"title": "DCN Mechanical Engineer",
-"company": "SLB",
-"location": "Calgary, AB, CA",
+"title": "People & Culture Systems & Analytics Specialist",
+"company": "Parkdale Queen West Community Health Centre",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=5f3045d98c90b27d",
+"link": "https://ca.indeed.com/viewjob?jk=f4de6bbe267a6165",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.slb.com/jobdescription.aspx?id=EF24422-en_US%201",
-"req": "Canada, Calgary ------------------- Apply Now Come join us at SLB New Energy & Industrial and be part of a global company driving energy innovation for a balanced planet SLB New Energy & Industrial (N\nParticipate in BIM and digital model coordination reviews to identify mechanical installation, access, clearance, and sequencing issues, without undertaking model authoring or design work.\nMaintain a mechanical technical issue and risk register; escalate unresolved issues, proposed design changes, and potential schedule, cost, safety, or constructability impacts to the Project Technical\nHands-on experience on hyperscale or other mission-critical Data Center projects.\nExperience with mechanical cooling, heating, ventilation and air conditioning (HVAC), chilled-water and other cooling distribution systems, and associated controls interfaces.\nExperience with modular construction, prefabricated mechanical assemblies, or standardized building systems.\nExperience supporting mechanical testing, commissioning, and turnover on multi-contractor projects. Work Environment and Physical Demands The role is based at the construction site during project exec"
+"apply": "http://ca.indeed.com/job/people-culture-systems-analytics-specialist-f4de6bbe267a6165",
+"salary": "$81,402 to $98,497 per annum",
+"skills": [
+"C",
+"Power BI",
+"Excel",
+"Data visualization",
+"Help desk / troubleshooting"
+],
+"req": "People & Culture (P&C) Systems & Analytics Specialist Full Time Regular position, 1.0 FTE (35 hours/week), Position Status: New position Parkdale Queen West Community Health Centre (Parkdale Queen Wes"
+},
+{
+"title": "Water Resources Designer/EIT",
+"company": "AECOM",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=97b8c77cab44f974",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.smartrecruiters.com/AECOM2/744000166657168-water-resources-designer-eit",
+"salary": "$16.1",
+"req": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming s\nConduct hydrologic and hydraulic assessments to facilitate engineering design of culverts, bridges, channels, hydraulic structures and stormwater management facilities under the supervision of an expe\nCreate designs, calculations, sketches, diagrams, schematic drawings, and final working drawings under the supervision of an experienced engineer.\nCollect and analyze data under the supervision of an experienced engineer.\nWork collaboratively as part of a multi-disciplinary team of engineers, field scientists, drafting specialists, geospatial analysts and others to deliver large, complex assignments on behalf of a rang"
+},
+{
+"title": "Frontend Developer (React/HTML/CSS)",
+"company": "Binary Computer Int'l Corp",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=a237544af5f6f09d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://binaryci.com/careers#",
+"skills": [
+"HTML/CSS",
+"React"
+],
+"req": "Frontend Developer (React/HTML/CSS) Experience: 2–4 Years Location: Hyderabad / Remote"
+},
+{
+"title": "Backend Developer (PHP/Laravel)",
+"company": "Binary Computer Int'l Corp",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=729cc7002777c26b",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://binaryci.com/careers#",
+"skills": [
+"PHP",
+"Laravel"
+],
+"req": "Backend Developer (PHP/Laravel) Experience: 3–5 Years Location: Hyderabad / Remote"
+},
+{
+"title": "Customer Service Representative – Fast-Paced Industrial Supplier",
+"company": "Josef Gas",
+"location": "Concord, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e3e5102f03895210",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/customer-service-representative-fast-paced-industrial-supplier-e3e5102f03895210",
+"salary": "$55,000.00 per year",
+"skills": [
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Oracle Federal Financials Budget Report Analyst",
+"company": "Index Systems Inc",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=494c31b1e75ef5e6",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/oracle-federal-financials-budget-report-analyst-494c31b1e75ef5e6",
+"salary": "$100 - $120 USD per hour",
+"quals": [
+"Preferably DoD or AF or Army."
+],
+"skills": [
+"SQL",
+"Oracle",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)"
+],
+"req": "Must have a Secret Clearance."
+},
+{
+"title": "Assistant Probation Officer",
+"company": "Olmsted County, MN",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=7e94e4885f27ab6c",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://www.governmentjobs.com/careers/olmsted/jobs/5576920/assistant-probation-officer",
+"salary": "$32 - $53 USD per hour",
+"req": "International relocation or international remote working arrangements (outside of the US) will not be considered.\nApplicants for this position must be currently authorized to work in the United States."
+},
+{
+"title": "Business Operations Intern, Spring–Summer 2027 (Paid)",
+"company": "Type A Events",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=b14c46730bcbe6f7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.gusto.com/postings/type-a-events-business-operations-intern-spring-summer-2027-paid-9c5b8556-829c-426e-8a99-16116f35251d",
+"salary": "$18 - $20 USD per hour",
+"skills": [
+"Google Workspace"
+],
+"req": "Type A Events is a growing meeting and event management company. We are hiring business-minded students to work directly with our VP of Business & People Operations on HR, AI and automation, and finan\nAbout Type A Events Type A Events exists to provide a community and a livelihood for passionate, creative, and positive event professionals to do the work they love for industry-leading brands who des\nHelp improve how our operations run, from systems to reporting. What you will leave with  Real experience running HR, finance and operations for a growing company.\nAn inside look at how large corporate events are planned and run. What we are looking for  A current college student in business, finance, accounting, HR, management information systems, data or a rel"
+},
+{
+"title": "Administrative Assistant",
+"company": "Property Vista Software Inc.",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=88550645d2a3a7e6",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/administrative-assistant-88550645d2a3a7e6",
+"salary": "$56,000 – $62,000/year",
+"skills": [
+"Excel",
+"Google Workspace"
+],
+"req": "About Property Vista Software Inc. Property Vista is a Toronto-based PropTech leader delivering cloud-based and AI-powered leasing, resident management, and accounting software to multifamily property\nScheduling & Coordination: Help coordinate internal meetings, client demos, boardroom bookings, and team events, and assist with calendar scheduling for leadership and operations teams.\nOnboarding & Culture: Assist with new-hire workstation setup, welcome packages, and planning team lunches and company-wide social initiatives. Qualifications  Experience: No prior experience or little\nWork-Life Balance: Flexible hybrid schedule (steps from Lawrence TTC subway station), 3 weeks of paid vacation to start, and paid year-end holiday closure."
+},
+{
+"title": "Administrative Assistant",
+"company": "Altohelix",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=817b81ffa83fc5ca",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/administrative-assistant-817b81ffa83fc5ca",
+"salary": "$54,000 – $58,000/year",
+"skills": [
+"Excel",
+"Hardware setup",
+"Google Workspace"
+],
+"req": "About Altohelix Altohelix is a Toronto-based provider of enterprise drone, mobile laser scanning, and 3D reality capture solutions, delivering hardware, software, Transport Canada training, and operat\nTeam & Onboarding Support: Help prepare onboarding materials for new team members and support internal team events and everyday operations. Qualifications  Experience: No prior experience or little ex\nWork-Life Balance: Hybrid schedule near Yonge & Sheppard with convenient transit access, paid vacation time, and paid statutory/year-end holidays."
+},
+{
+"title": "Contract",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=1ac3bb8c04e37d0a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/contract-1ac3bb8c04e37d0a",
+"salary": "$100 - $2,800 USD per week",
+"skills": [
+"Mobile (iOS / Android)"
+]
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Maarut",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900581",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Maarut",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900574",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Analyst, TripSpark",
+"company": "TripSpark Technologies",
+"location": "AB, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=9c8f715d583a6a1e",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://wd3.myworkdaysite.com/en-US/recruiting/modaxo/TripSpark/job/Remote-Canada-Alberta/Quality-Assurance-Analyst--TripSpark_R60745",
+"skills": [
+"JavaScript",
+"C++",
+"SQL",
+"HTML/CSS",
+".NET",
+"Excel",
+"Windows",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Jira",
+"Testing (unit, automated)",
+"Selenium / Cypress"
+],
+"req": "Your new career adventure starts here! Job Summary: TripSpark Technologies is looking for a QA Analyst to own quality for our back-office paratransit software, which enables our customers to schedule "
+},
+{
+"title": "Helpdesk Administrator",
+"company": "Gore Mutual Insurance Co",
+"location": "Cambridge, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=460068282fcffa1f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/helpdesk-administrator-460068282fcffa1f",
+"salary": "$27.00-$31.00 per hour",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "Coordinating with IT staff to repair or replace malfunctioning equipment REQUIREMENTS AND SKILLS  Proven Helpdesk administrator or relevant role experience."
+},
+{
+"title": "Technical Support Specialist",
+"company": "Evoke HR & Immigration",
+"location": "Chilliwack, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=5217405249e88f72",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://www.evokehr.ca/career-opportunities/technical-support-specialist",
+"salary": "$67,000 to $69,000 per year",
+"skills": [
+"Cybersecurity",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA A+",
+"ITIL"
+],
+"req": "Contact Us -------------- 778-880-0441 hello@evokehr.ca Chilliwack, BC, Canada  Become a Technical Support Specialist at Stó:lō Service Agency! ‍ Evoke HR & Immigration is proud to partner with Stó:lō\nProtect information security, data privacy, and confidentiality in line with organizational IT policies. ‍ ‍  The Requirements: ‍  Minimum of two years of post-secondary education or training in Infor\nMinimum of five years of professional IT experience providing technical support to technical and non-technical users.\nCompTIA A+ certification, or equivalent technical knowledge and industry experience."
+},
+{
+"title": "Software Developer 1, TurboTax Canada",
+"company": "Intuit",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=26a8460fefdfdc6d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://dsp.prng.co/z66g2nb",
+"salary": "$94,000 - $127,000",
+"skills": [
+"Java",
+"React",
+"Spring Boot",
+"REST APIs",
+"Redux",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"Object-oriented programming",
+"SDLC"
+],
+"req": "Overview ------------ Join the TurboTax Canada team as an AI-native Full-Stack Software Developer 1 (SWE1). In this role, you will leverage and grow your engineering skills in both front-end and back-\nMonitor post-launch features using telemetry, logs, data-driven analytics, and AI-driven insights to confirm system reliability and positive customer outcomes. Qualifications  Developing proficiency a\nExperience or foundational knowledge in Object-Oriented Development (OOD) languages such as Java, Spring framework, and Web Services (REST APIs).\nBachelor’s Degree in Computer Science, Software Engineering, or equivalent field, or commensurate practical experience."
+},
+{
+"title": "C++ & VEX Robotics Tutor",
+"company": "Park Tutoring",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=fcd5d0c63d7ab78c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/c-vex-robotics-tutor-fcd5d0c63d7ab78c",
+"salary": "$20 - $30 USD per hour",
+"skills": [
+"C++"
+],
+"req": "Park Tutoring is seeking a remote C++ & VEX Robotics Tutor to teach K–12 students to program VEX robots. In one-on-one online sessions, you will help students turn an idea into a working program, test\nGuide students as they build and test autonomous routines and driver controls. Teach them to distinguish a coding error from a wiring or configuration issue.\nAdapt lessons to each student’s grade level, robotics platform, and goals. Use screen sharing and demonstrations to support hands-on practice.\nProvide progress notes and communicate with Park Tutoring about scheduling and student progress. Required qualifications  Experience writing and debugging C++ programs.\nHands-on experience programming and testing VEX robots.\nExperience using VEXcode to write, build, and run C++ projects.\nAbility to explain technical concepts clearly in an online lesson. Preferred qualifications  VEX competition experience as a programmer, competitor, mentor, or coach.\nExperience teaching or tutoring K–12 students, particularly in programming or robotics.\nIf you have VEX competition experience, tell us your team role, the competition, and what you contributed. You may enter N/A if you have not competed. Education:  Bachelor's (Required) Experience:  K–"
+},
+{
+"title": "Capacity Management Engineer",
+"company": "Mewar Info Tech Limited",
+"location": "Remote, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e296aac8da256f4a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/capacity-management-engineer-e296aac8da256f4a",
+"salary": "$40.00-$50.00 per hour",
+"skills": [
+"Hardware setup",
+"Agile / Scrum",
+"ITIL"
+]
+},
+{
+"title": "Hydrotechnical Engineer- EIT",
+"company": "Stantec",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=c1049b2f75421c52",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://rr.jobsyn.org/A6248017F80B476A9056773A2C288D1A1554",
+"skills": [
+"Excel"
+],
+"req": "Communities everywhere share the need for clean water. And as they work to meet that need, they’re facing new, more complex challenges every day. Our water professionals collaborate to contribute inno\nPrevious experience working on dams or other hydraulic structures will be considered an asset.\nWorking knowledge of various software for planning and design of water infrastructure facilities. Education and Experience  Undergraduate degree in Water Resources, Civil or Environmental Engineering \nRegistered with APEGA as an EIT or P.Eng. (or eligible to register)  Minimum 2 years of related experience. Typical office environment working with computers and working at a desk for long periods of "
+},
+{
+"title": "Administrative Assistant",
+"company": "AMELT CORPORATION",
+"location": "North York, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=753afa46dca36306",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/administrative-assistant-753afa46dca36306",
+"salary": "$24.00-$25.00 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Receptionist Administrative Assistant",
+"company": "Freight Sector Inc.",
+"location": "Kitchener, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=523931f083d16fe1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/receptionist-administrative-assistant-523931f083d16fe1",
+"salary": "$24.00-$25.00 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Administrative Assistant",
+"company": "Canary Capital",
+"location": "Scarborough, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=7e7a0b28e8408232",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/administrative-assistant-7e7a0b28e8408232",
+"salary": "$26.00-$27.00 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Industrial Security Guard",
+"company": "GardaWorld",
+"location": "Fort Saskatchewan, AB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=b694f59e150a70f7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career4.successfactors.com/career?company=garda&career_ns=job_listing&career_job_req_id=251958&lang=en_US&jobPipeline=Indeed",
+"salary": "$21.00/hour",
+"start": "January 1, 2027",
+"skills": [
+"Cybersecurity"
+]
+},
+{
+"title": "Quality Assurance Manual Tester (contract)",
+"company": "Mindgrub",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=5186a6ed25b4f748",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/1c825gf13us",
+"salary": "$50 - $60 USD per hour",
+"skills": [
+"Agile / Scrum",
+"Jira",
+"Mobile (iOS / Android)",
+"SDLC"
+],
+"req": "Requirements  Must be a U.S. Citizen  Remote; 9:00am - 5:00pm EST; 40 hrs / wk  December through February with potential to extend.\nHigh school diploma with a minimum of two (2) years of professional experience in software quality assurance, software development, or a related technical field; or Associate degree in Computer Scienc\nExperience testing web and mobile applications.\nExperience testing on iOS and Android devices.\nExperience using Jira and TestRail or similar defect tracking and test management tools.\nExperience working in Agile/Scrum environments. Familiarity with Waterfall methodologies is a plus."
+},
+{
+"title": "PLC Programmer",
+"company": "Mechatronic Design Solutions",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024",
+"salary": "$75,000-$110,000 per year",
+"skills": [
+"Help desk / troubleshooting",
+"Object-oriented programming"
+],
+"req": "Do you enjoy bringing machines to life, from the first line of PLC code to a running production line? Want to program robots, motion, and vision systems across industries you’ve never worked in before\nParticipate in site visits to local manufacturing facilities  Gain familiarity with MechDS tools and processes, including our controls standards, control narratives, and project workflows. First Year \nGain project experience in a range of industries: food manufacturing, light industrial, health tech, and more. Career Trajectory Long term Growth  Take controls ownership of increasingly large and com\nDevelop into a subject matter expert in your areas of expertise and interest.\nWork-life balance. Our employees work 40h/week and have time for life outside work. Have cool hobbies? We would like to hear about them! Our employees pursue passions outside of work, including: vinta\nDegree or diploma in Electrical, Mechatronics, or Automation Engineering, Engineering Technology, or equivalent.\n3+ years of PLC programming experience in industrial automation equipment or machinery.\n2+ year of Electrical design of control panels to CSA and UL 508A.\nPrograming experience using Allen Bradley, Seimens, and Omron.\nHMI development experience.\nAbility to travel to client sites. Desired Experience  Experience developing Object Oriented PLC software.\nFood or hygienic equipment experience.\nMentoring experience."
+},
+{
+"title": "Dealer Academy Coordinator & eLearning Developer",
+"company": "Yamaha Motor",
+"location": "North York, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410",
+"salary": "$60,000 - $65,000",
+"skills": [
+"Agile / Scrum"
+],
+"req": "Yamaha Motor Corporation (“YMC”) is a publicly listed Japanese Corporation in the business of manufacturing and distributing recreational product to dealers and customers around the world. YMC is a Ka\nDevelop and produce product and lifestyle content to support digital marketing and integrated campaigns, promoting Motorcycle, ATV, Side-by-Side and PTV products, accessories, ownership experiences an\nEducation Requirements and/or Experience Requirements  Degree/Diploma: Post-Secondary Diploma or Degree, University preferred  Program of Study: Marketing, journalism, communications or related field \nUnderstanding of marketing concepts and experience supporting digital media and other marketing communication channels.\nAbility to manage multiple priorities and work independently with a high degree of initiative.\nTravel and Overtime Requirements  Occasional travel in support of conferences, consumer shows, demo tours, events and new product launches. Occasional overtime required to support conferences, launche\nDriving Requirements Must hold valid Ontario G licence in order to occasionally operate company vehicle."
+},
+{
+"title": "Industrial Security Guard",
+"company": "GardaWorld",
+"location": "Gibbons, AB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=bbabd31329f428b1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career4.successfactors.com/career?company=garda&career_ns=job_listing&career_job_req_id=251958&lang=en_US&jobPipeline=Indeed",
+"salary": "$21.00/hour",
+"start": "January 1, 2027",
+"skills": [
+"Cybersecurity"
+]
+},
+{
+"title": "Customer Service Representative",
+"company": "NAACP",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=d3b7244fce329cc7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/customer-service-representative-d3b7244fce329cc7",
+"salary": "$27 - $30 USD per hour",
+"skills": [
+"Google Workspace"
+],
+"req": "Use QuickBooks and other productivity software as needed to support bookkeeping and routine office work. Skills  Required: Entry level or customer support experience, strong phone etiquette, clear cli\nRequired: Computer literacy and technical proficiency with Microsoft Office, Google Workspace, spreadsheets, and common word-processing tools.\nRequired: Accurate data entry, typing, proofreading, and filing skills; ability to manage competing priorities.\nPreferred: Office experience, clerical or administrative experience, front desk experience, and familiarity with multi-line phone systems."
+},
+{
+"title": "Administrative Assistant",
+"company": "Matrix Mechanical Group Ltd",
+"location": "Saint John, NB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=3fe3c29887758928",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/administrative-assistant-3fe3c29887758928",
+"salary": "$18 to $22 per hour"
+},
+{
+"title": "Office Administrator",
+"company": "Apollo Dental",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=3062d71a455bb6d2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/office-administrator-3062d71a455bb6d2",
+"salary": "$18.00-$32.46 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Technical Product Support Specialist",
+"company": "Patsnap",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=7ca2824926062cb5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.patsnap.com/l/en/o/technical-product-support-specialist-1?source=Indeed",
+"salary": "$300",
+"skills": [
+"REST APIs",
+"IAM",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Postman"
+],
+"req": "Technical Support Specialist ➡️ Love getting to the bottom of technical problems and figuring out how things work? ➡️ Are you comfortable exploring APIs, integrations, SSO and code, even if you've dev\nWhat You'll Be Doing: Technical Support & Troubleshooting  Investigate and resolve technical support enquiries from customers and internal teams, taking ownership of issues through to resolution.\nTranslate complex technical concepts into accessible guidance for customers with different levels of technical expertise.\nIdentify opportunities to improve technical support processes, knowledge resources and customer experience.\nWhat We'd Love From You: We value practical ability over formal qualifications. If you've developed your technical skills through personal projects, independent learning or hands-on experimentation, w\nThe initiative to explore unfamiliar problems independently, whilst knowing when to collaborate or escalate. Even better if you have:  Previous experience in a customer-facing role, ideally within Saa\nExperience using ticketing or customer support platforms such as Zendesk.\nExperience creating training materials, knowledge articles or user guides."
+},
+{
+"title": "Software developer",
+"company": "neurohire.ai",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900600",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
+},
+{
+"title": "Engineer Co-Op (Maple Ridge BC)",
+"company": "Orica",
+"location": "Maple Ridge, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=59af76b8cf983276",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.orica.com/job/Maple-Ridge-Engineer-Co-Op-%28Maple-Ridge-BC%29-Brit-V2X-0Z5/1457843100/",
+"salary": "$21.00-$24.00 CAD per hour",
+"skills": [
+"Python",
+"Java",
+"C",
+"CI/CD",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Testing (unit, automated)",
+"System design",
+"Embedded systems"
+],
+"req": "Date: 11 Dec 2026 Location: Maple Ridge, British Columbia, CA, V2X 0Z5 Company: Orica About Orica --------------- At Orica, it’s the power of our people that leads change and shapes our futures. Every\nIntegrate test automation into manufacturing, staging, or CI/CD workflows as required.\nMaintain documentation for test tools, workflows, and results. What you will bring -----------------------  Hands-on experience with Bluetooth or BLE communication.\nExperience testing embedded systems or IoT devices.\nExperience with device provisioning, firmware flashing, or OTA update validation.\nExperience working with multiple devices simultaneously in automated test scenarios. Preferred / Nice-to-Have Skills  Experience with logger devices, sensors, or data acquisition systems.\nExperience with manufacturing or staging test systems.\nExperience creating test dashboards or automated reports."
+},
+{
+"title": "Quality Analyst",
+"company": "Johnson Controls",
+"location": "Nisku, AB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=902c796007e0e21d",
+"source": "Indeed",
+"country": "CA",
+"years": 6,
+"apply": "https://click.appcast.io/t/PqjzAtGMabJ1Wt3wDfBEqJlvntmDw42bG7vK59NL-r8=",
+"skills": [
+"Power BI",
+"Excel",
+"Statistics",
+"Data visualization",
+"Microsoft 365"
+],
+"req": "Position Summary We are seeking a Quality Data Analyst with experience in data analysis, business intelligence, reporting, quality systems administration, and performance management to support quality\nMentor and guide other resources on quality tools and methodologies Technical Competencies Strong working knowledge of: Data analytics, business intelligence tools, Power BI, dashboard development, KP\nAbility to operate effectively in a fast-paced manufacturing or business environment Experience  Minimum 6 years of experience in data analysis, reporting, business intelligence, quality systems, oper\nExperience developing dashboards, KPIs, scorecards, and management reports.\nExperience utilizing Power BI, Excel, and reporting tools to analyze business performance.\nExperience presenting analytical findings and recommendations to leadership teams.\nExperience supporting continuous improvement or operational excellence initiatives.\nExperience managing system data, reporting structures, and data quality controls.\nManufacturing, operations, or quality-related experience preferred but not required. Preferred  Experience supporting Quality Management Systems (QMS) or electronic Quality Management Systems (eQMS).\nExperience administering document control, CAPA, audit management, or compliance tracking systems.\nExperience analyzing COPQ, DPU, NCR, warranty, audit, supplier quality, customer quality, or manufacturing performance data.\nExperience creating executive-level dashboards and perfor"
+},
+{
+"title": "Information Security Analyst",
+"company": "PKF Antares",
+"location": "CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=d1f90d404f88ebcc",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://www.pkfantares.com/careers/information-security-analyst/",
+"salary": "$52.00 / hour",
+"skills": [
+"Python",
+"Java",
+"C++",
+"C",
+"Bash/Shell",
+"Cybersecurity",
+"NIST / ISO 27001",
+"Hardware setup",
+"SDLC",
+"CISSP"
+],
+"req": "Bachelor’s degree or equivalent experience.\n3-5 years experience in similar role.\nConduct technical audit reviews to ensure compliance with security policies and other industry standards (e.g., ISO 27001, NIST, SOC1/SOC2, PCI DSS). Overview Work with clients to solve their informat"
+},
+{
+"title": "Remote Certified Primary Care Nurse",
+"company": "Island Health",
+"location": "Port Hardy, BC, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=9df046bb230c4c28",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://islandhealth.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=239668&site_id=148",
+"skills": [
+"C"
+],
+"req": "Job Description: In accordance with the Vision, Purpose, and Values, and strategic direction of the Vancouver Island Health Authority (Island Health) patient and staff safety is a priority and a respo\nQUALIFICATIONS:  Education, Training And Experience  Remote nursing certification or eligible for Remote Nursing Certification to be obtained within one (1) year of hire.\nThree (3) years' recent related experience; knowledge of available programs and services, their interrelationships, and their function in delivering care in the community; or an equivalent combination\nDemonstrates effective written, electronic and verbal communication to facilitate inter-professional collaborative practice, health environments and a respectful workplace for client, staff, students "
+},
+{
+"title": "Digital User Experience Strategist",
+"company": "City of Vancouver, BC",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=c57ba594b85da1f3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.vancouver.ca/job/Vancouver-Digital-User-Experience-Strategist-Brit-V6A-4K6/1457778500/",
+"salary": "$50.77 to $59.99 per hour",
+"start": "February, 2027",
+"skills": [
+"HTML/CSS",
+"Azure",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Agile / Scrum",
+"Figma"
+],
+"req": "Requisition ID: 47869 Organization Vancouver is consistently ranked as one of the world’s most liveable and environmentally sustainable cities. Recognized among BC’s Top Employers and Canada’s Greenes\nProvides subject matter expertise on UX and digital accessibility by monitoring industry best practices  Coaches, mentors, and trains team members and other staff on UX and digital accessibility best \nAbility to Visualize, articulate, and solve complex problems and make evidence-based decisions; Apply technical knowledge and experience to create or design workable prototypes."
 },
 {
 "title": "Software Engineer, Product Security - Security Automation (Remote)",
@@ -77,673 +708,42 @@
 "req": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, \nExperience in a Product Security role (product platforms, customer facing applications). SaaS company background is a strong bonus."
 },
 {
-"title": "Digital User Experience Strategist",
-"company": "City of Vancouver, BC",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=c57ba594b85da1f3",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.vancouver.ca/job/Vancouver-Digital-User-Experience-Strategist-Brit-V6A-4K6/1457778500/",
-"salary": "$50.77 to $59.99 per hour",
-"start": "February, 2027",
-"skills": [
-"HTML/CSS",
-"Azure",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)",
-"Agile / Scrum",
-"Figma"
-],
-"req": "Requisition ID: 47869 Organization Vancouver is consistently ranked as one of the world’s most liveable and environmentally sustainable cities. Recognized among BC’s Top Employers and Canada’s Greenes\nProvides subject matter expertise on UX and digital accessibility by monitoring industry best practices  Coaches, mentors, and trains team members and other staff on UX and digital accessibility best \nAbility to Visualize, articulate, and solve complex problems and make evidence-based decisions; Apply technical knowledge and experience to create or design workable prototypes."
-},
-{
-"title": "Remote Certified Primary Care Nurse",
-"company": "Island Health",
-"location": "Port Hardy, BC, CA (remote)",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=9df046bb230c4c28",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://islandhealth.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=239668&site_id=148",
-"skills": [
-"C"
-],
-"req": "Job Description: In accordance with the Vision, Purpose, and Values, and strategic direction of the Vancouver Island Health Authority (Island Health) patient and staff safety is a priority and a respo\nQUALIFICATIONS:  Education, Training And Experience  Remote nursing certification or eligible for Remote Nursing Certification to be obtained within one (1) year of hire.\nThree (3) years' recent related experience; knowledge of available programs and services, their interrelationships, and their function in delivering care in the community; or an equivalent combination\nDemonstrates effective written, electronic and verbal communication to facilitate inter-professional collaborative practice, health environments and a respectful workplace for client, staff, students "
-},
-{
-"title": "Information Security Analyst",
-"company": "PKF Antares",
-"location": "CA (remote)",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=d1f90d404f88ebcc",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://www.pkfantares.com/careers/information-security-analyst/",
-"salary": "$52.00 / hour",
-"skills": [
-"Python",
-"Java",
-"C++",
-"C",
-"Bash/Shell",
-"Cybersecurity",
-"NIST / ISO 27001",
-"Hardware setup",
-"SDLC",
-"CISSP"
-],
-"req": "Bachelor’s degree or equivalent experience.\n3-5 years experience in similar role.\nConduct technical audit reviews to ensure compliance with security policies and other industry standards (e.g., ISO 27001, NIST, SOC1/SOC2, PCI DSS). Overview Work with clients to solve their informat"
-},
-{
-"title": "Quality Analyst",
-"company": "Johnson Controls",
-"location": "Nisku, AB, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=902c796007e0e21d",
-"source": "Indeed",
-"country": "CA",
-"years": 6,
-"apply": "https://click.appcast.io/t/PqjzAtGMabJ1Wt3wDfBEqJlvntmDw42bG7vK59NL-r8=",
-"skills": [
-"Power BI",
-"Excel",
-"Statistics",
-"Data visualization",
-"Microsoft 365"
-],
-"req": "Position Summary We are seeking a Quality Data Analyst with experience in data analysis, business intelligence, reporting, quality systems administration, and performance management to support quality\nMentor and guide other resources on quality tools and methodologies Technical Competencies Strong working knowledge of: Data analytics, business intelligence tools, Power BI, dashboard development, KP\nAbility to operate effectively in a fast-paced manufacturing or business environment Experience  Minimum 6 years of experience in data analysis, reporting, business intelligence, quality systems, oper\nExperience developing dashboards, KPIs, scorecards, and management reports.\nExperience utilizing Power BI, Excel, and reporting tools to analyze business performance.\nExperience presenting analytical findings and recommendations to leadership teams.\nExperience supporting continuous improvement or operational excellence initiatives.\nExperience managing system data, reporting structures, and data quality controls.\nManufacturing, operations, or quality-related experience preferred but not required. Preferred  Experience supporting Quality Management Systems (QMS) or electronic Quality Management Systems (eQMS).\nExperience administering document control, CAPA, audit management, or compliance tracking systems.\nExperience analyzing COPQ, DPU, NCR, warranty, audit, supplier quality, customer quality, or manufacturing performance data.\nExperience creating executive-level dashboards and perfor"
-},
-{
-"title": "Engineer Co-Op (Maple Ridge BC)",
-"company": "Orica",
-"location": "Maple Ridge, BC, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=59af76b8cf983276",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.orica.com/job/Maple-Ridge-Engineer-Co-Op-%28Maple-Ridge-BC%29-Brit-V2X-0Z5/1457843100/",
-"salary": "$21.00-$24.00 CAD per hour",
-"skills": [
-"Python",
-"Java",
-"C",
-"CI/CD",
-"Help desk / troubleshooting",
-"Hardware setup",
-"Testing (unit, automated)",
-"System design",
-"Embedded systems"
-],
-"req": "Date: 11 Dec 2026 Location: Maple Ridge, British Columbia, CA, V2X 0Z5 Company: Orica About Orica --------------- At Orica, it’s the power of our people that leads change and shapes our futures. Every\nIntegrate test automation into manufacturing, staging, or CI/CD workflows as required.\nMaintain documentation for test tools, workflows, and results. What you will bring -----------------------  Hands-on experience with Bluetooth or BLE communication.\nExperience testing embedded systems or IoT devices.\nExperience with device provisioning, firmware flashing, or OTA update validation.\nExperience working with multiple devices simultaneously in automated test scenarios. Preferred / Nice-to-Have Skills  Experience with logger devices, sensors, or data acquisition systems.\nExperience with manufacturing or staging test systems.\nExperience creating test dashboards or automated reports."
-},
-{
-"title": "Software developer",
-"company": "neurohire.ai",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-12-11",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900600",
-"source": "Job Bank",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Technical Product Support Specialist",
-"company": "Patsnap",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=7ca2824926062cb5",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.patsnap.com/l/en/o/technical-product-support-specialist-1?source=Indeed",
-"salary": "$300",
-"skills": [
-"REST APIs",
-"IAM",
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting",
-"Postman"
-],
-"req": "Technical Support Specialist ➡️ Love getting to the bottom of technical problems and figuring out how things work? ➡️ Are you comfortable exploring APIs, integrations, SSO and code, even if you've dev\nWhat You'll Be Doing: Technical Support & Troubleshooting  Investigate and resolve technical support enquiries from customers and internal teams, taking ownership of issues through to resolution.\nTranslate complex technical concepts into accessible guidance for customers with different levels of technical expertise.\nIdentify opportunities to improve technical support processes, knowledge resources and customer experience.\nWhat We'd Love From You: We value practical ability over formal qualifications. If you've developed your technical skills through personal projects, independent learning or hands-on experimentation, w\nThe initiative to explore unfamiliar problems independently, whilst knowing when to collaborate or escalate. Even better if you have:  Previous experience in a customer-facing role, ideally within Saa\nExperience using ticketing or customer support platforms such as Zendesk.\nExperience creating training materials, knowledge articles or user guides."
-},
-{
-"title": "Office Administrator",
-"company": "Apollo Dental",
+"title": "DCN Mechanical Engineer",
+"company": "SLB",
 "location": "Calgary, AB, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=3062d71a455bb6d2",
+"link": "https://ca.indeed.com/viewjob?jk=5f3045d98c90b27d",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/office-administrator-3062d71a455bb6d2",
-"salary": "$18.00-$32.46 per hour",
-"skills": [
-"Google Workspace"
-]
+"apply": "https://careers.slb.com/jobdescription.aspx?id=EF24422-en_US%201",
+"req": "Canada, Calgary ------------------- Apply Now Come join us at SLB New Energy & Industrial and be part of a global company driving energy innovation for a balanced planet SLB New Energy & Industrial (N\nParticipate in BIM and digital model coordination reviews to identify mechanical installation, access, clearance, and sequencing issues, without undertaking model authoring or design work.\nMaintain a mechanical technical issue and risk register; escalate unresolved issues, proposed design changes, and potential schedule, cost, safety, or constructability impacts to the Project Technical\nHands-on experience on hyperscale or other mission-critical Data Center projects.\nExperience with mechanical cooling, heating, ventilation and air conditioning (HVAC), chilled-water and other cooling distribution systems, and associated controls interfaces.\nExperience with modular construction, prefabricated mechanical assemblies, or standardized building systems.\nExperience supporting mechanical testing, commissioning, and turnover on multi-contractor projects. Work Environment and Physical Demands The role is based at the construction site during project exec"
 },
 {
-"title": "Administrative Assistant",
-"company": "Matrix Mechanical Group Ltd",
-"location": "Saint John, NB, CA",
+"title": "Automation Engineering Technologist / PLC Programmer",
+"company": "PANTECHNOLOGY ENGINEERED SERVICES LTD.",
+"location": "Mississauga, ON, CA (remote)",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=3fe3c29887758928",
+"link": "https://ca.indeed.com/viewjob?jk=256b33410df222b4",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/administrative-assistant-3fe3c29887758928",
-"salary": "$18 to $22 per hour"
-},
-{
-"title": "Customer Service Representative",
-"company": "NAACP",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=d3b7244fce329cc7",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/customer-service-representative-d3b7244fce329cc7",
-"salary": "$27 - $30 USD per hour",
-"skills": [
-"Google Workspace"
-],
-"req": "Use QuickBooks and other productivity software as needed to support bookkeeping and routine office work. Skills  Required: Entry level or customer support experience, strong phone etiquette, clear cli\nRequired: Computer literacy and technical proficiency with Microsoft Office, Google Workspace, spreadsheets, and common word-processing tools.\nRequired: Accurate data entry, typing, proofreading, and filing skills; ability to manage competing priorities.\nPreferred: Office experience, clerical or administrative experience, front desk experience, and familiarity with multi-line phone systems."
-},
-{
-"title": "Industrial Security Guard",
-"company": "GardaWorld",
-"location": "Gibbons, AB, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=bbabd31329f428b1",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://career4.successfactors.com/career?company=garda&career_ns=job_listing&career_job_req_id=251958&lang=en_US&jobPipeline=Indeed",
-"salary": "$21.00/hour",
-"start": "January 1, 2027",
-"skills": [
-"Cybersecurity"
-]
-},
-{
-"title": "Dealer Academy Coordinator & eLearning Developer",
-"company": "Yamaha Motor",
-"location": "North York, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410",
-"salary": "$60,000 - $65,000",
-"skills": [
-"Agile / Scrum"
-],
-"req": "Yamaha Motor Corporation (“YMC”) is a publicly listed Japanese Corporation in the business of manufacturing and distributing recreational product to dealers and customers around the world. YMC is a Ka\nDevelop and produce product and lifestyle content to support digital marketing and integrated campaigns, promoting Motorcycle, ATV, Side-by-Side and PTV products, accessories, ownership experiences an\nEducation Requirements and/or Experience Requirements  Degree/Diploma: Post-Secondary Diploma or Degree, University preferred  Program of Study: Marketing, journalism, communications or related field \nUnderstanding of marketing concepts and experience supporting digital media and other marketing communication channels.\nAbility to manage multiple priorities and work independently with a high degree of initiative.\nTravel and Overtime Requirements  Occasional travel in support of conferences, consumer shows, demo tours, events and new product launches. Occasional overtime required to support conferences, launche\nDriving Requirements Must hold valid Ontario G licence in order to occasionally operate company vehicle."
-},
-{
-"title": "PLC Programmer",
-"company": "Mechatronic Design Solutions",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024",
-"salary": "$75,000-$110,000 per year",
-"skills": [
-"Help desk / troubleshooting",
-"Object-oriented programming"
-],
-"req": "Do you enjoy bringing machines to life, from the first line of PLC code to a running production line? Want to program robots, motion, and vision systems across industries you’ve never worked in before\nParticipate in site visits to local manufacturing facilities  Gain familiarity with MechDS tools and processes, including our controls standards, control narratives, and project workflows. First Year \nGain project experience in a range of industries: food manufacturing, light industrial, health tech, and more. Career Trajectory Long term Growth  Take controls ownership of increasingly large and com\nDevelop into a subject matter expert in your areas of expertise and interest.\nWork-life balance. Our employees work 40h/week and have time for life outside work. Have cool hobbies? We would like to hear about them! Our employees pursue passions outside of work, including: vinta\nDegree or diploma in Electrical, Mechatronics, or Automation Engineering, Engineering Technology, or equivalent.\n3+ years of PLC programming experience in industrial automation equipment or machinery.\n2+ year of Electrical design of control panels to CSA and UL 508A.\nPrograming experience using Allen Bradley, Seimens, and Omron.\nHMI development experience.\nAbility to travel to client sites. Desired Experience  Experience developing Object Oriented PLC software.\nFood or hygienic equipment experience.\nMentoring experience."
-},
-{
-"title": "Quality Assurance Manual Tester (contract)",
-"company": "Mindgrub",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=5186a6ed25b4f748",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://grnh.se/1c825gf13us",
-"salary": "$50 - $60 USD per hour",
-"skills": [
-"Agile / Scrum",
-"Jira",
-"Mobile (iOS / Android)",
-"SDLC"
-],
-"req": "Requirements  Must be a U.S. Citizen  Remote; 9:00am - 5:00pm EST; 40 hrs / wk  December through February with potential to extend.\nHigh school diploma with a minimum of two (2) years of professional experience in software quality assurance, software development, or a related technical field; or Associate degree in Computer Scienc\nExperience testing web and mobile applications.\nExperience testing on iOS and Android devices.\nExperience using Jira and TestRail or similar defect tracking and test management tools.\nExperience working in Agile/Scrum environments. Familiarity with Waterfall methodologies is a plus."
-},
-{
-"title": "Industrial Security Guard",
-"company": "GardaWorld",
-"location": "Fort Saskatchewan, AB, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=b694f59e150a70f7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://career4.successfactors.com/career?company=garda&career_ns=job_listing&career_job_req_id=251958&lang=en_US&jobPipeline=Indeed",
-"salary": "$21.00/hour",
-"start": "January 1, 2027",
-"skills": [
-"Cybersecurity"
-]
-},
-{
-"title": "Administrative Assistant",
-"company": "Canary Capital",
-"location": "Scarborough, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=7e7a0b28e8408232",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/administrative-assistant-7e7a0b28e8408232",
-"salary": "$26.00-$27.00 per hour",
-"skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Receptionist Administrative Assistant",
-"company": "Freight Sector Inc.",
-"location": "Kitchener, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=523931f083d16fe1",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/receptionist-administrative-assistant-523931f083d16fe1",
-"salary": "$24.00-$25.00 per hour",
-"skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Administrative Assistant",
-"company": "AMELT CORPORATION",
-"location": "North York, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=753afa46dca36306",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/administrative-assistant-753afa46dca36306",
-"salary": "$24.00-$25.00 per hour",
-"skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Hydrotechnical Engineer- EIT",
-"company": "Stantec",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=c1049b2f75421c52",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://rr.jobsyn.org/A6248017F80B476A9056773A2C288D1A1554",
-"skills": [
-"Excel"
-],
-"req": "Communities everywhere share the need for clean water. And as they work to meet that need, they’re facing new, more complex challenges every day. Our water professionals collaborate to contribute inno\nPrevious experience working on dams or other hydraulic structures will be considered an asset.\nWorking knowledge of various software for planning and design of water infrastructure facilities. Education and Experience  Undergraduate degree in Water Resources, Civil or Environmental Engineering \nRegistered with APEGA as an EIT or P.Eng. (or eligible to register)  Minimum 2 years of related experience. Typical office environment working with computers and working at a desk for long periods of "
-},
-{
-"title": "Capacity Management Engineer",
-"company": "Mewar Info Tech Limited",
-"location": "Remote, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=e296aac8da256f4a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/capacity-management-engineer-e296aac8da256f4a",
-"salary": "$40.00-$50.00 per hour",
-"skills": [
-"Hardware setup",
-"Agile / Scrum",
-"ITIL"
-]
-},
-{
-"title": "C++ & VEX Robotics Tutor",
-"company": "Park Tutoring",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=fcd5d0c63d7ab78c",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/c-vex-robotics-tutor-fcd5d0c63d7ab78c",
-"salary": "$20 - $30 USD per hour",
-"skills": [
-"C++"
-],
-"req": "Park Tutoring is seeking a remote C++ & VEX Robotics Tutor to teach K–12 students to program VEX robots. In one-on-one online sessions, you will help students turn an idea into a working program, test\nGuide students as they build and test autonomous routines and driver controls. Teach them to distinguish a coding error from a wiring or configuration issue.\nAdapt lessons to each student’s grade level, robotics platform, and goals. Use screen sharing and demonstrations to support hands-on practice.\nProvide progress notes and communicate with Park Tutoring about scheduling and student progress. Required qualifications  Experience writing and debugging C++ programs.\nHands-on experience programming and testing VEX robots.\nExperience using VEXcode to write, build, and run C++ projects.\nAbility to explain technical concepts clearly in an online lesson. Preferred qualifications  VEX competition experience as a programmer, competitor, mentor, or coach.\nExperience teaching or tutoring K–12 students, particularly in programming or robotics.\nIf you have VEX competition experience, tell us your team role, the competition, and what you contributed. You may enter N/A if you have not competed. Education:  Bachelor's (Required) Experience:  K–"
-},
-{
-"title": "Software Developer 1, TurboTax Canada",
-"company": "Intuit",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=26a8460fefdfdc6d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://dsp.prng.co/z66g2nb",
-"salary": "$94,000 - $127,000",
-"skills": [
-"Java",
-"React",
-"Spring Boot",
-"REST APIs",
-"Redux",
-"Agile / Scrum",
-"Testing (unit, automated)",
-"Object-oriented programming",
-"SDLC"
-],
-"req": "Overview ------------ Join the TurboTax Canada team as an AI-native Full-Stack Software Developer 1 (SWE1). In this role, you will leverage and grow your engineering skills in both front-end and back-\nMonitor post-launch features using telemetry, logs, data-driven analytics, and AI-driven insights to confirm system reliability and positive customer outcomes. Qualifications  Developing proficiency a\nExperience or foundational knowledge in Object-Oriented Development (OOD) languages such as Java, Spring framework, and Web Services (REST APIs).\nBachelor’s Degree in Computer Science, Software Engineering, or equivalent field, or commensurate practical experience."
-},
-{
-"title": "Technical Support Specialist",
-"company": "Evoke HR & Immigration",
-"location": "Chilliwack, BC, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=5217405249e88f72",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://www.evokehr.ca/career-opportunities/technical-support-specialist",
-"salary": "$67,000 to $69,000 per year",
-"skills": [
-"Cybersecurity",
-"Help desk / troubleshooting",
-"Hardware setup",
-"CompTIA A+",
-"ITIL"
-],
-"req": "Contact Us -------------- 778-880-0441 hello@evokehr.ca Chilliwack, BC, Canada  Become a Technical Support Specialist at Stó:lō Service Agency! ‍ Evoke HR & Immigration is proud to partner with Stó:lō\nProtect information security, data privacy, and confidentiality in line with organizational IT policies. ‍ ‍  The Requirements: ‍  Minimum of two years of post-secondary education or training in Infor\nMinimum of five years of professional IT experience providing technical support to technical and non-technical users.\nCompTIA A+ certification, or equivalent technical knowledge and industry experience."
-},
-{
-"title": "Helpdesk Administrator",
-"company": "Gore Mutual Insurance Co",
-"location": "Cambridge, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=460068282fcffa1f",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/helpdesk-administrator-460068282fcffa1f",
-"salary": "$27.00-$31.00 per hour",
-"skills": [
-"Help desk / troubleshooting"
-],
-"req": "Coordinating with IT staff to repair or replace malfunctioning equipment REQUIREMENTS AND SKILLS  Proven Helpdesk administrator or relevant role experience."
-},
-{
-"title": "Quality Assurance Analyst, TripSpark",
-"company": "TripSpark Technologies",
-"location": "AB, CA (remote)",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=9c8f715d583a6a1e",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://wd3.myworkdaysite.com/en-US/recruiting/modaxo/TripSpark/job/Remote-Canada-Alberta/Quality-Assurance-Analyst--TripSpark_R60745",
-"skills": [
-"JavaScript",
-"C++",
-"SQL",
-"HTML/CSS",
-".NET",
-"Excel",
-"Windows",
-"Help desk / troubleshooting",
-"Hardware setup",
-"Jira",
-"Testing (unit, automated)",
-"Selenium / Cypress"
-],
-"req": "Your new career adventure starts here! Job Summary: TripSpark Technologies is looking for a QA Analyst to own quality for our back-office paratransit software, which enables our customers to schedule "
-},
-{
-"title": "Information technology (IT) analyst",
-"company": "Maarut",
-"location": "Winnipeg, Manitoba, Canada",
-"posted": "2026-12-11",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900574",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Information technology (IT) analyst",
-"company": "Maarut",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-11",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900581",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Contract",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=1ac3bb8c04e37d0a",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/contract-1ac3bb8c04e37d0a",
-"salary": "$100 - $2,800 USD per week",
-"skills": [
-"Mobile (iOS / Android)"
-]
-},
-{
-"title": "Administrative Assistant",
-"company": "Altohelix",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=817b81ffa83fc5ca",
-"source": "Indeed",
-"country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/administrative-assistant-817b81ffa83fc5ca",
-"salary": "$54,000 – $58,000/year",
-"skills": [
-"Excel",
-"Hardware setup",
-"Google Workspace"
-],
-"req": "About Altohelix Altohelix is a Toronto-based provider of enterprise drone, mobile laser scanning, and 3D reality capture solutions, delivering hardware, software, Transport Canada training, and operat\nTeam & Onboarding Support: Help prepare onboarding materials for new team members and support internal team events and everyday operations. Qualifications  Experience: No prior experience or little ex\nWork-Life Balance: Hybrid schedule near Yonge & Sheppard with convenient transit access, paid vacation time, and paid statutory/year-end holidays."
-},
-{
-"title": "Administrative Assistant",
-"company": "Property Vista Software Inc.",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=88550645d2a3a7e6",
-"source": "Indeed",
-"country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/administrative-assistant-88550645d2a3a7e6",
-"salary": "$56,000 – $62,000/year",
-"skills": [
-"Excel",
-"Google Workspace"
-],
-"req": "About Property Vista Software Inc. Property Vista is a Toronto-based PropTech leader delivering cloud-based and AI-powered leasing, resident management, and accounting software to multifamily property\nScheduling & Coordination: Help coordinate internal meetings, client demos, boardroom bookings, and team events, and assist with calendar scheduling for leadership and operations teams.\nOnboarding & Culture: Assist with new-hire workstation setup, welcome packages, and planning team lunches and company-wide social initiatives. Qualifications  Experience: No prior experience or little\nWork-Life Balance: Flexible hybrid schedule (steps from Lawrence TTC subway station), 3 weeks of paid vacation to start, and paid year-end holiday closure."
-},
-{
-"title": "Business Operations Intern, Spring–Summer 2027 (Paid)",
-"company": "Type A Events",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=b14c46730bcbe6f7",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://jobs.gusto.com/postings/type-a-events-business-operations-intern-spring-summer-2027-paid-9c5b8556-829c-426e-8a99-16116f35251d",
-"salary": "$18 - $20 USD per hour",
-"skills": [
-"Google Workspace"
-],
-"req": "Type A Events is a growing meeting and event management company. We are hiring business-minded students to work directly with our VP of Business & People Operations on HR, AI and automation, and finan\nAbout Type A Events Type A Events exists to provide a community and a livelihood for passionate, creative, and positive event professionals to do the work they love for industry-leading brands who des\nHelp improve how our operations run, from systems to reporting. What you will leave with  Real experience running HR, finance and operations for a growing company.\nAn inside look at how large corporate events are planned and run. What we are looking for  A current college student in business, finance, accounting, HR, management information systems, data or a rel"
-},
-{
-"title": "Assistant Probation Officer",
-"company": "Olmsted County, MN",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=7e94e4885f27ab6c",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://www.governmentjobs.com/careers/olmsted/jobs/5576920/assistant-probation-officer",
-"salary": "$32 - $53 USD per hour",
-"req": "International relocation or international remote working arrangements (outside of the US) will not be considered.\nApplicants for this position must be currently authorized to work in the United States."
-},
-{
-"title": "Oracle Federal Financials Budget Report Analyst",
-"company": "Index Systems Inc",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=494c31b1e75ef5e6",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/oracle-federal-financials-budget-report-analyst-494c31b1e75ef5e6",
-"salary": "$100 - $120 USD per hour",
+"apply": "http://ca.indeed.com/job/automation-engineering-technologist-plc-programmer-256b33410df222b4",
+"salary": "$35.00-$45.00 per hour",
 "quals": [
-"Preferably DoD or AF or Army."
+"Strong knowledge of Allen-Bradley PLCs, Rockwell Automation software, FactoryTalk, PanelView HMIs, VFDs, remote I/O, and industrial networks",
+"Experience with Studio 5000 Logix Designer, RSLogix 500, FactoryTalk View ME/SE, and related Rockwell Automation software is strongly prefer",
+"Strong understanding of electrical controls, control panels, sensors, instrumentation, motors, VFDs, valves, actuators, and industrial proce",
+"Ability to read, understand, and develop electrical schematics, control drawings, P&IDs, process flow diagrams, I/O lists, and panel layouts"
 ],
 "skills": [
-"SQL",
-"Oracle",
-"Help desk / troubleshooting",
-"Agile / Scrum",
-"Testing (unit, automated)"
-],
-"req": "Must have a Secret Clearance."
-},
-{
-"title": "Customer Service Representative – Fast-Paced Industrial Supplier",
-"company": "Josef Gas",
-"location": "Concord, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=e3e5102f03895210",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/customer-service-representative-fast-paced-industrial-supplier-e3e5102f03895210",
-"salary": "$55,000.00 per year",
-"skills": [
-"Help desk / troubleshooting"
-]
-},
-{
-"title": "Backend Developer (PHP/Laravel)",
-"company": "Binary Computer Int'l Corp",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=729cc7002777c26b",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://binaryci.com/careers#",
-"skills": [
-"PHP",
-"Laravel"
-],
-"req": "Backend Developer (PHP/Laravel) Experience: 3–5 Years Location: Hyderabad / Remote"
-},
-{
-"title": "Frontend Developer (React/HTML/CSS)",
-"company": "Binary Computer Int'l Corp",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=a237544af5f6f09d",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://binaryci.com/careers#",
-"skills": [
-"HTML/CSS",
-"React"
-],
-"req": "Frontend Developer (React/HTML/CSS) Experience: 2–4 Years Location: Hyderabad / Remote"
-},
-{
-"title": "Water Resources Designer/EIT",
-"company": "AECOM",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=97b8c77cab44f974",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://jobs.smartrecruiters.com/AECOM2/744000166657168-water-resources-designer-eit",
-"salary": "$16.1",
-"req": "Company Description Work with Us. Change the World. At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming s\nConduct hydrologic and hydraulic assessments to facilitate engineering design of culverts, bridges, channels, hydraulic structures and stormwater management facilities under the supervision of an expe\nCreate designs, calculations, sketches, diagrams, schematic drawings, and final working drawings under the supervision of an experienced engineer.\nCollect and analyze data under the supervision of an experienced engineer.\nWork collaboratively as part of a multi-disciplinary team of engineers, field scientists, drafting specialists, geospatial analysts and others to deliver large, complex assignments on behalf of a rang"
-},
-{
-"title": "People & Culture Systems & Analytics Specialist",
-"company": "Parkdale Queen West Community Health Centre",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=f4de6bbe267a6165",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/people-culture-systems-analytics-specialist-f4de6bbe267a6165",
-"salary": "$81,402 to $98,497 per annum",
-"skills": [
-"C",
-"Power BI",
 "Excel",
-"Data visualization",
-"Help desk / troubleshooting"
-],
-"req": "People & Culture (P&C) Systems & Analytics Specialist Full Time Regular position, 1.0 FTE (35 hours/week), Position Status: New position Parkdale Queen West Community Health Centre (Parkdale Queen Wes"
-},
-{
-"title": "Software Developer",
-"company": "Brock Solutions",
-"location": "Kitchener, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=d11f62ad59716660",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://careers.brocksolutions.com//Careers.aspx?req=SW-DEV-KIT-26-2&type=JOBDESCR",
-"salary": "$70k-$110k",
-"skills": [
-"Python",
-"Java",
-"C++",
-"SQL",
-"PowerShell",
-"Machine learning",
-"Azure",
-"Git",
-"Cybersecurity",
+"Networking (TCP/IP, DNS)",
 "Help desk / troubleshooting",
-"Object-oriented programming"
+"Hardware setup",
+"System design"
 ],
-"req": "Competitive compensation package  Profit sharing  Extended Health benefits  Continuous career growth  Flexible working hours  Company events and celebrations  Travel Opportunities Qualifications Requi\nExcellent communication skills, both verbal and written  Strong Troubleshooting skills  Proficiency with SQL & knowledge of databases  Experience with an object-oriented programming language is requir\nKnowledge of Flyway, Powershell, Azure Devops, Python, Ignition is an asset  The ability to travel & perform night/weekend work Desired Skills and Experience  Bachelor’s degree in Systems Engineering,"
+"req": "Job Summary PANTECHNOLOGY ENGINEERED SERVICES LTD. is seeking a highly skilled and detail-oriented Automation Engineering Technologist / PLC Programmer to join our engineering team. The ideal candidat\nMust have hands on experience of designing electrical schematics and cad drawings using auto cad and solid works Required Qualifications  Advanced Diploma or higher in Automation Engineering Technolog\nStrong hands-on experience with PLC programming and troubleshooting.\nMust be proficient in Ladder Logic programming.\nMust have working knowledge of Structured Text programming.\nMust have working knowledge of Function Block Diagram programming.\nMust have hands-on experience with HMI and SCADA programming.\nExperience with Studio 5000 Logix Designer, RSLogix 500, FactoryTalk View ME/SE, and related Rockwell Automation software is strongly preferred.\nExperience with SCADA features such as alarms, trends, recipes, data logging, user permissions, equipment status screens, and process monitoring.\nExperience with industrial communication protocols such as EtherNet/IP, Modbus TCP/IP, DeviceNet, Profibus, Profinet, or similar networks."
 },
 {
 "title": "Marketing Technology Systems",
