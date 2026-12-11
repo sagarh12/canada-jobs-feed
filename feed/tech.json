@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T17:50:02+00:00",
+"updated": "2026-12-11T17:59:51+00:00",
 "jobs": [
 {
 "title": "Commissions Analyst",
@@ -1776,6 +1776,159 @@
 "posted": "2026-12-11",
 "link": "https://careers.ibm.com/careers/JobDetail?jobId=148577",
 "source": "IBM careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Brandt Corporate Services Ltd",
+"location": "Regina, SK, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=aef689893d052387",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://recruiting.ultipro.ca/BRA5100BRCS/JobBoard/c4b12519-25d7-498d-beef-f1ffb71c4d54/OpportunityDetail?opportunityId=72f24a71-897a-406b-ac46-e8860f891b5e&postingId=046f2500-8cd1-4b73-9b18-a7654e676c08",
+"skills": [
+"SQL",
+"Power BI",
+"Tableau",
+"Excel"
+],
+"req": "What You Will Be Responsible For  Analyzing sales, market share, and inventory data to identify trends, risks, and opportunities, and presenting clear, actionable insights to senior management  Develo\nWhat We Offer  Competitive compensation: we offer competitive wages that recognize your skills, experience, and contributions."
+},
+{
+"title": "Data Analyst - Analytical Laboratory",
+"company": "Activation Laboratories Ltd.",
+"location": "Ancaster, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=cfefa78688d5d2e0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/data-analyst-analytical-laboratory-cfefa78688d5d2e0",
+"salary": "$22.00-$24.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "About Us A global company with a local presence. Headquartered in Ancaster, Actlabs is a Canadian owned company founded in 1987. We are recognized throughout the world as a leader in analytical testin\nDo you have a BSc or Diploma in Chemistry? Education:  Secondary School (required) Experience:  Data analytics: 1 year (preferred) Work Location: In person"
+},
+{
+"title": "Junior IT Support Analyst",
+"company": "iQmetrix",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=51cb3de46605dbea",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://iqmetrix.applytojob.com/apply/oK9WQzCoCG/Junior-IT-Support-Analyst?source=INDE&~",
+"salary": "$17",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Firewalls",
+"Windows",
+"macOS",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CCNA"
+],
+"req": "We believe in the value of taking time to refresh, re-energize, and reflect on your career journey. Employees are granted a seven-week sabbatical after every seven years of employment! What is an iQer"
+},
+{
+"title": "Solutions Design IT Specialist",
+"company": "TD",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=582f286d84eefe73",
+"source": "Indeed",
+"country": "CA",
+"years": 7,
+"apply": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Solutions-Design-IT-Specialist_R_1526721",
+"salary": "$125,000 - $156,000 CAD",
+"skills": [
+"Java",
+"SQL",
+"Spring Boot",
+"REST APIs",
+"Azure",
+"CI/CD",
+"Microservices",
+"IAM",
+"Encryption / PKI",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup",
+"System design"
+],
+"req": "Practical experience with modern design techniques such as Domain-Driven Design, Event Sourcing, and CQRS.\nExpertise in security best practices, including OAuth2, JWT, and SSL/TLS for securing APIs."
+},
+{
+"title": "Physiotherapy Assistant - Heritage Valley",
+"company": "Leading Edge Physiotherapy",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=c22e2ab0b901d240",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/physiotherapy-assistant-heritage-valley-c22e2ab0b901d240",
+"salary": "$15.50-16.50/hr",
+"skills": [
+"Excel"
+]
+},
+{
+"title": "Social rehabilitation technician",
+"company": "Department of Social Development",
+"location": "Various locations, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900587",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "IC2 - Cloud Application Support Engineer",
+"company": "KION Group",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=1e6d225153a41f21",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ats.rippling.com/kion/jobs/2a96c28f-0c9a-4f71-8c5c-e8a3d61d16f7?jobSite=Indeed",
+"salary": "$120,000 - $135,000 USD per year",
+"skills": [
+"Python",
+"SQL",
+"Bash/Shell",
+"PowerShell",
+"REST APIs",
+"AWS",
+"Azure",
+"Google Cloud",
+"Terraform",
+"Linux",
+"Infrastructure as code",
+"IAM",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Jira",
+"AWS certification",
+"Azure certification"
+],
+"req": "ABOUT KION Kion offers FinOps+, an approach that unifies automated guardrails, AI-driven FinOps, and beyond public cloud cost management in a policy-driven platform. With FinOps+, teams can proactivel\nWrite and maintain knowledge base articles, troubleshooting guides, and internal runbooks, point customers to self-service resources, and share what you learn with the rest of the team.\nLook for ways to improve how we support customers, from automating repetitive steps to suggesting better processes and tooling. WHAT WE ARE EXPECTING FROM YOU (I.E., THE QUALIFICATIONS YOU MUST HAVE):\nHands-on experience with at least one major cloud provider (AWS, Azure, or GCP), including core services such as IAM, compute, networking, and storage.\nExperience working a ticket queue against SLAs in a tool like Pylon, Zendesk, ServiceNow, or Jira Service Management.\nUS citizenship, required to support our federal customers. WISH LIST (NICE-TO-HAVE): -------------------------------  A cloud certification such as AWS Certified Cloud Practitioner, AWS Solutions Arch\nScripting experience in Python, Bash, or PowerShell to automate repetitive tasks.\nExperience using AWS CloudWatch Logs to search, filter, and analyze application logs when troubleshooting issues.\nExperience supporting federal or regulated customers, or familiarity with FedRAMP and GovCloud environments.\nExposure to FinOps or cloud governance concepts. WHAT WE WILL PROVIDE IN RETURN: Compensation is set based on experience and location."
+},
+{
+"title": "Systems security analyst",
+"company": "BC Pension Corporation",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50901387",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
@@ -9509,6 +9662,66 @@
 "location": "Markham, Ontario, Canada",
 "posted": "2026-12-10",
 "link": "https://www.linkedin.com/jobs/view/4457950472",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer",
+"company": "PlugandPlay Talent",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498772216",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Azure Software Engineer",
+"company": "ED Tech Solutions Inc.",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500637790",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer",
+"company": "Equinix",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498760216",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist, System Design, Information Technologies",
+"company": "University of Calgary",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499060612",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Citrix Engineer",
+"company": "Apptoza Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498766185",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - Co-op/Intern 2027 - Multiple Locations",
+"company": "Deloitte",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498703876",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -20019,6 +20232,46 @@
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4499612869",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Caseworker - social work",
+"company": "Department of Social Development",
+"location": "Fredericton, New Brunswick, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891613",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Financial analyst",
+"company": "Department of Social Development",
+"location": "Fredericton, New Brunswick, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50889760",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data administrator",
+"company": "Griffith Foods",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50892546",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data entry operator",
+"company": "Motor Transport Management Group Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50890330",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
