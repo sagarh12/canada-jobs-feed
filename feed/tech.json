@@ -1,21 +1,60 @@
 {
-"updated": "2026-12-13T03:09:50+00:00",
+"updated": "2026-12-13T03:19:46+00:00",
 "jobs": [
 {
-"title": "Financial Analyst",
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
+"salary": "$100",
+"skills": [
+"Rust",
+"Kotlin",
+"Swift",
+"REST APIs",
+"PostgreSQL",
+"Redis",
+"AWS",
+"Docker",
+"Terraform",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Infrastructure as code",
+"Monitoring",
+"Testing (unit, automated)",
+"Jest / PyTest",
+"Mobile (iOS / Android)"
+],
+"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
+},
+{
+"title": "Remote Ticket Support Agent",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
-"salary": "$20 - $29 USD per hour",
-"skills": [
-"Excel"
+"apply": "https://b-good-group.careerplug.com/j/038cfbn",
+"salary": "$27 - $34 USD per hour",
+"quals": [
+"Basic computer and troubleshooting abilities.",
+"Strong organizational skills.",
+"Ability to manage multiple support requests.",
+"Familiarity with ticketing platforms is an advantage."
 ],
-"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
 },
 {
 "title": "Software and Systems Developer",
@@ -54,59 +93,20 @@
 "req": "Your impact: By building maintainable, scalable systems, you help users and teams complete their work more reliably. Requirements  Experience with software development, software engineering, web devel\nKnowledge of programming languages and technologies such as Ruby on Rails, JavaScript, JavaScript frameworks, React Express, Java, C,.NET, Python, C, C++, and VBA; proficiency in every language is not"
 },
 {
-"title": "Remote Ticket Support Agent",
+"title": "Financial Analyst",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
+"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn",
-"salary": "$27 - $34 USD per hour",
-"quals": [
-"Basic computer and troubleshooting abilities.",
-"Strong organizational skills.",
-"Ability to manage multiple support requests.",
-"Familiarity with ticketing platforms is an advantage."
-],
+"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
+"salary": "$20 - $29 USD per hour",
 "skills": [
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting"
+"Excel"
 ],
-"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
-},
-{
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
-"salary": "$100",
-"skills": [
-"Rust",
-"Kotlin",
-"Swift",
-"REST APIs",
-"PostgreSQL",
-"Redis",
-"AWS",
-"Docker",
-"Terraform",
-"CI/CD",
-"GitHub Actions",
-"Git",
-"Infrastructure as code",
-"Monitoring",
-"Testing (unit, automated)",
-"Jest / PyTest",
-"Mobile (iOS / Android)"
-],
-"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
+"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
 },
 {
 "title": "Intern, Organizational Learning & Development (Winter 2027)",
@@ -790,26 +790,6 @@
 "req": "Improve logs, metrics and alerts. Diagnose incidents, write recovery runbooks, test performance, and apply least-privilege access, encryption and secure secrets handling. We offer health benefits in a\nBachelor’s degree in computer science, engineering, information technology, cloud computing or a closely related field.\nHands-on experience with Docker, ECS, EC2, ECR, SQS, Lambda, IAM, S3, CloudWatch and CDK or CloudFormation.\nExperience with GitHub Actions, Git, automated tests, deployment rollback and Linux troubleshooting.\nUnderstanding of distributed processing, retries, networking, TLS, secrets and least-privilege access. Assets  Relevant master’s degree or AWS certification.\nExperience with GPU-enabled inference, document processing, Terraform, Step Functions, load testing, capacity planning or cloud security."
 },
 {
-"title": "Journalist",
-"company": "Bell Canada",
-"location": "Ottawa, Ontario, Canada",
-"posted": "2026-12-12",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914254",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Administrator, child welfare services",
-"company": "Department of Social Development",
-"location": "Various locations, Canada",
-"posted": "2026-12-12",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914922",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "GCP Cloud Data Engineer",
 "company": "Experis",
 "location": "",
@@ -984,16 +964,6 @@
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "Heart & Stroke",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-12",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914949",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Software Developer",
 "company": "Ulto Property Group",
 "location": "Toronto, ON, CA",
@@ -1045,6 +1015,52 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4500540039",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Software Developer",
+"company": "Cognizant",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=5174ee4a63b6cc5d",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071567951/full-stack-software-developer/",
+"salary": "$65,000 per year",
+"start": "August 2026",
+"skills": [
+"Python",
+"Java",
+"SQL",
+"REST APIs",
+"Machine learning",
+"LLMs / GenAI",
+"AWS",
+"Azure",
+"Google Cloud",
+"Docker",
+"CI/CD",
+"GitHub Actions",
+"Jenkins",
+"GitLab",
+"Git",
+"Agile / Scrum",
+"Jira",
+"Testing (unit, automated)",
+"System design",
+"Postman"
+],
+"req": "Have proficiency with test and defect management tools, particularly JIRA or any similar tools. Required Skills & Qualifications  Bachelor’s or Master’s degree in Computer Science, Engineering, or a r\n0 – 1 years of professional experience in a Quality Assurance or Quality Engineering role.\nSome hands-on experience developing and maintaining test automation scripts and frameworks using Java and Python.\nBasic understanding of the Software Testing Life Cycle (STLC) and practical experience working in an Agile/Scrum environment.\nA keen interest in or prior experience testing AI-powered applications, such as chatbots or other AI/ML-based systems.\nHands-on experience with the Hybrid Automation frameworks."
+},
+{
+"title": "Software Engineer, Cluster Scalability",
+"company": "MongoDB",
+"location": "British Columbia, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501567316",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7060,13 +7076,13 @@
 {
 "title": "IT Program Coordinator",
 "company": "Charter Telecom",
-"location": "Victoria, BC, CA (remote)",
+"location": "Victoria, BC, CA",
 "posted": "2026-12-11",
 "link": "https://ca.indeed.com/viewjob?jk=18435f16ebfa5c94",
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://charter.bamboohr.com/careers/235?source=indeed&src=indeed&postedDate=2026-12-11",
+"apply": "https://charter.bamboohr.com/careers/235?source=indeed&src=indeed&postedDate=2026-12-12",
 "skills": [
 "Microsoft 365",
 "Embedded systems"
@@ -11334,16 +11350,6 @@
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "Sherwood Park Primary Care Network",
-"location": "Sherwood Park, Alberta, Canada",
-"posted": "2026-12-11",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914978",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Forward Deployed Engineer, Applied ML and Data",
 "company": "Hopper",
 "location": "Alberta, Canada",
@@ -11682,16 +11688,6 @@
 "years": null
 },
 {
-"title": "Social rehabilitation technician",
-"company": "Department of Social Development",
-"location": "Various locations, Canada",
-"posted": "2026-12-11",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900587",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Tier 2 Support Technician",
 "company": "Alquemy Search & Consulting",
 "location": "Saskatoon, Saskatchewan, Canada",
@@ -11707,6 +11703,120 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4499196169",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "PKF Antares",
+"location": "CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=745888cef223f2c0",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://www.pkfantares.com/careers/software-developer/",
+"salary": "$42.00 / hour",
+"skills": [
+"Python",
+"Java",
+"C++",
+"Go",
+"SQL",
+"Django",
+"FastAPI",
+"SDLC",
+"Embedded systems"
+],
+"req": "Department Information Technology  Location Canada  Position Type Permanent  About the position PKF Antares is looking for a dynamic experienced Software Developer to join our Calgary Office team. You\nA master's degree, usually in computer science, or equivalent experience.\n3-5 years of experience in a similar role.\nMust be able to pass a criminal record check, credit check, and be eligible for professional liability insurance.\nProvide leadership and coordinate interdisciplinary teams of information systems professionals for the development of software, integrated information systems, process control software, and other embe\nExperience designing interactive applications.\nExcellent knowledge of relational databases, SQL and ORM technologies (Django ORM, SQL Alchemy)  Experience developing web applications using at least one popular web framework (Django, FastAPI)  Expe\nBSc or MSc degree in Computer Science, Engineering or relevant field If you are a skilled Software Developer with a strong background in fintech and are looking to make a significant impact in the fie"
+},
+{
+"title": "Software Engineer",
+"company": "SoTalent",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499172556",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Advisor, PLM Business Operations",
+"company": "Ciena",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499791943",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "September 2028 - Deals - Co-op",
+"company": "PwC Canada",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499506497",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Internship: Customer Success Specialist (4-month) - Burlington, ON",
+"company": "Eaton",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499147268",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Water Resources Engineering Intern",
+"company": "AECOM",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500529016",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "January 2028 - Deals - Co-op",
+"company": "PwC Canada",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499517002",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "EDC Student / New Grad Positions - Multiple Streams (Ongoing Winter 2027)",
+"company": "Export Development Canada | Exportation et développement Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501377088",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Agentic AI & DevOps Automation Engineer - Robotics Data Platform, Kitchener, ON",
+"company": "Siemens",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4449361375",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Project Coordinator, Co-op",
+"company": "Clio",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4488656087",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
