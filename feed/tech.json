@@ -1,21 +1,60 @@
 {
-"updated": "2026-12-13T04:09:54+00:00",
+"updated": "2026-12-13T04:29:52+00:00",
 "jobs": [
 {
-"title": "Financial Analyst",
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
+"salary": "$100",
+"skills": [
+"Rust",
+"Kotlin",
+"Swift",
+"REST APIs",
+"PostgreSQL",
+"Redis",
+"AWS",
+"Docker",
+"Terraform",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Infrastructure as code",
+"Monitoring",
+"Testing (unit, automated)",
+"Jest / PyTest",
+"Mobile (iOS / Android)"
+],
+"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
+},
+{
+"title": "Remote Ticket Support Agent",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
-"salary": "$20 - $29 USD per hour",
-"skills": [
-"Excel"
+"apply": "https://b-good-group.careerplug.com/j/038cfbn",
+"salary": "$27 - $34 USD per hour",
+"quals": [
+"Basic computer and troubleshooting abilities.",
+"Strong organizational skills.",
+"Ability to manage multiple support requests.",
+"Familiarity with ticketing platforms is an advantage."
 ],
-"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
 },
 {
 "title": "Software and Systems Developer",
@@ -54,59 +93,20 @@
 "req": "Your impact: By building maintainable, scalable systems, you help users and teams complete their work more reliably. Requirements  Experience with software development, software engineering, web devel\nKnowledge of programming languages and technologies such as Ruby on Rails, JavaScript, JavaScript frameworks, React Express, Java, C,.NET, Python, C, C++, and VBA; proficiency in every language is not"
 },
 {
-"title": "Remote Ticket Support Agent",
+"title": "Financial Analyst",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
+"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn",
-"salary": "$27 - $34 USD per hour",
-"quals": [
-"Basic computer and troubleshooting abilities.",
-"Strong organizational skills.",
-"Ability to manage multiple support requests.",
-"Familiarity with ticketing platforms is an advantage."
-],
+"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
+"salary": "$20 - $29 USD per hour",
 "skills": [
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting"
+"Excel"
 ],
-"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
-},
-{
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
-"salary": "$100",
-"skills": [
-"Rust",
-"Kotlin",
-"Swift",
-"REST APIs",
-"PostgreSQL",
-"Redis",
-"AWS",
-"Docker",
-"Terraform",
-"CI/CD",
-"GitHub Actions",
-"Git",
-"Infrastructure as code",
-"Monitoring",
-"Testing (unit, automated)",
-"Jest / PyTest",
-"Mobile (iOS / Android)"
-],
-"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
+"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
 },
 {
 "title": "Intern, Organizational Learning & Development (Winter 2027)",
@@ -1072,6 +1072,26 @@
 "posted": "2026-12-12",
 "link": "https://oakvalleyhealth.wd10.myworkdayjobs.com/OakValleyHealth/job/Markham-Ontario/Systems-Analyst--Information-Technology--3-----Full-Time---Markham-Stouffville-Hospital_JR104567",
 "source": "Oak Valley Health careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Intern 2027 - Business Architecture or Architecture Governance",
+"company": "IG Wealth Management",
+"location": "Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501565188",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Intern 2027 - Marketing IG",
+"company": "IG Wealth Management",
+"location": "Manitoba, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501548869",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -6709,7 +6729,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619791&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18570622-aerospace-engineering-intern%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af956c3-f580-11f1-a6a9-f3cec66c0cea%26rx_job%3D2619791%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T020405Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619791",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619791&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18570622-aerospace-engineering-intern%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af956c3-f580-11f1-a6a9-f3cec66c0cea%26rx_job%3D2619791%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040406Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619791",
 "salary": "$40,001 - $80,000 USD per year",
 "skills": [
 "Python",
@@ -7119,7 +7139,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T020459Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040415Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "JavaScript",
@@ -7157,7 +7177,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T020459Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040415Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "Java",
@@ -7427,7 +7447,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 8,
-"apply": "https://edgewater-technical-associates.app.loxo.co/job/Mjg2ODEteGZqeGpzbGI4bWZpNG5ueQ==?source_type=indeed&t=1797102791",
+"apply": "https://edgewater-technical-associates.app.loxo.co/job/Mjg2ODEteGZqeGpzbGI4bWZpNG5ueQ==?source_type=indeed&t=1797124417",
 "skills": [
 ".NET",
 "Docker",
@@ -11850,6 +11870,56 @@
 "Embedded systems"
 ],
 "req": "Summary ----------- This position is part of the National Nuclear Security Administration (NNSA), Pantex Field Office. A successful candidate in this position will serve as a Safety System Oversight E\nClarification from the agency Open to United States Citizens Duties ---------- As a Safety System Oversight Engineer/Physical Scientist you will:  Provide federal oversight of assigned safety systems \nPrepare and present technical analyses, safety evaluations, assessment reports, briefings, and recommendations on safety-system condition and performance. Coordinate with contractor personnel, PFO org\nFavorable suitability determination required.\nFinancial Disclosure is required.\nMust be able to obtain/maintain a Q level Security Clearance.\nYou must be a United States Citizen.\nMales must abide by Selective Service registration requirements.\nCompliance with Homeland Security Presidential Directive (HSPD-12) governing personal identity which will require that you provide two forms of identification.\nA two (2) year trial period may be required. Employees serving on a trial period may be terminated at any time during the probationary or trial period for performance, conduct, or business-related rea\nMust be able to obtain certification in the DOE's Technical Qualification Program (TQP) within 18 months of start date. This position is covered by the Technical Qualification Program (TQP), which req\nQualifications In addition to the positive education requirement, a qualified candidate's o"
+},
+{
+"title": "Summer Intern 2027 - Distribution, Strategic Partnerships",
+"company": "Mackenzie Investments",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501540465",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "EDC Student / New Grad Positions - Multiple Streams (Ongoing Winter 2027)",
+"company": "Export Development Canada | Exportation et développement Canada",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501360583",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Postes pour étudiants et nouveaux diplômés - Volet multiples (hiver 2027)",
+"company": "Export Development Canada | Exportation et développement Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501371398",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "EDC Student / New Grad Positions - Multiple Streams (Ongoing Winter 2027)",
+"company": "Export Development Canada | Exportation et développement Canada",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501359661",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer",
+"company": "StackAdapt",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492709607",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Revenue Operations Analyst, Reporting & Insights",
