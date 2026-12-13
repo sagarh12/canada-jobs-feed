@@ -1,6 +1,22 @@
 {
-"updated": "2026-12-13T01:09:49+00:00",
+"updated": "2026-12-13T01:19:50+00:00",
 "jobs": [
+{
+"title": "Financial Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
+"salary": "$20 - $29 USD per hour",
+"skills": [
+"Excel"
+],
+"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
+},
 {
 "title": "Software and Systems Developer",
 "company": "Ink & Iron",
@@ -36,22 +52,6 @@
 "System design"
 ],
 "req": "Your impact: By building maintainable, scalable systems, you help users and teams complete their work more reliably. Requirements  Experience with software development, software engineering, web devel\nKnowledge of programming languages and technologies such as Ruby on Rails, JavaScript, JavaScript frameworks, React Express, Java, C,.NET, Python, C, C++, and VBA; proficiency in every language is not"
-},
-{
-"title": "Financial Analyst",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
-"salary": "$20 - $29 USD per hour",
-"skills": [
-"Excel"
-],
-"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
 },
 {
 "title": "I T Support - Entry Level",
@@ -858,6 +858,63 @@
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4501553984",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician (London)",
+"company": "BFG Enterprise Services",
+"location": "London, ON, CA (remote)",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=1ea50b6f642c3775",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.bfg.ca/jobs/758587-field-service-technician-london",
+"skills": [
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA A+"
+],
+"req": "Role: Responsible for providing field technical service and support at BFG Enterprise Services customer sites across Canada, by performing connectivity and hardware troubleshooting and repair in a pos"
+},
+{
+"title": "Consultant | Data Analytics",
+"company": "Interior Health Authority",
+"location": "Kelowna, British Columbia, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501561781",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Intern 2027 - Corporate Platform, Corporate Compensation Pod",
+"company": "IG Wealth Management",
+"location": "Manitoba, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501552826",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Specialist",
+"company": "Haystack",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500541163",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Heart & Stroke",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914949",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
@@ -11358,6 +11415,128 @@
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4491657268",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health",
+"company": "Deloitte",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4468280638",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "STF: BAU / IAM Support Specialist",
+"company": "MSP Corp",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500194581",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Kubernetes Platform Engineer - Mid-Level",
+"company": "Peraton",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=120f7569e08784ad",
+"source": "Indeed",
+"country": "US",
+"years": 12,
+"apply": "https://www.careers.peraton.com/jobs/kubernetes-platform-engineer-mid-level-undefined-undefined-183352-jobs--information-technology--",
+"salary": "$112,000 - $179,000 USD per year",
+"skills": [
+"Python",
+"Bash/Shell",
+"Node.js",
+"AWS",
+"Kubernetes",
+"Terraform",
+"CI/CD",
+"Git",
+"Monitoring",
+"Networking (TCP/IP, DNS)",
+"Vulnerability management",
+"IAM",
+"Windows",
+"Help desk / troubleshooting"
+],
+"req": "About The Role Peraton is seeking skilled and qualified candidates for a Kubernetes Platform Engineer. The Kubernetes Platform Engineer supports a secure, reliable multi-tenant AWS EKS platform. The r\nQualifications Basic Qualifications: =========================  Bachelor’s degree and 12 years of relevant experience, including 3-5 years administering Kubernetes.\nAbility to obtain a public trust clearance  Must be a US Citizen.\nHands-on experience with AWS EKS, Helm, Terraform, GitOps tooling such as Argo CD, CI/CD, and Git-based peer review.\nStrong understanding of Amazon RDS and hands-on experience using and maintaining RDS database instances.\nAbility to support scheduled nights or weekends. Preferred Qualifications ============================  Multi-tenant Kubernetes experience in a federal or regulated environment."
+},
+{
+"title": "Appeals Specialist",
+"company": "The Standard Insurance",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=bd95f8fa00e1884c",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://standard.wd1.myworkdayjobs.com/en-US/Search/job/Portland-OR/Appeals-Specialist_REQ007274",
+"salary": "$76,250 - $111,500 USD per year",
+"req": "The next part of your journey is right around the corner — with The Standard. A genuine desire to make a difference in the lives of others is the foundation for everything we do. With a customer-first\nSkills and Background You’ll Need: Education: Degree in Business, Communications, or a related field preferred. Professional Certification: FLMI or CEBS coursework and/or certification preferred. Expe"
+},
+{
+"title": "Engineering Co-op",
+"company": "Ingredion Incorporated",
+"location": "Cardinal, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500525172",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Specialist - Bilingual ( Mandarin/English)",
+"company": "SANY Canada",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499398835",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Product Specialist",
+"company": "Ravic",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500526407",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Human Resources Information System Analyst",
+"company": "PrecisionERP / PrecisionIT",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4470981679",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Application Support Specialist (French and English)",
+"company": "RAPS Consulting Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501378528",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "ADECCO",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900606",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
@@ -22011,6 +22190,21 @@
 "Help desk / troubleshooting",
 "SAP"
 ]
+},
+{
+"title": "Civil Engineering Intern - Water/Wastewater",
+"company": "Kimley-Horn",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=32abb90149055100",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.kimley-horn.com/jobs/32506/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"skills": [
+"Excel"
+],
+"req": "Overview: Kimley-Horn is looking for Engineering students to join our Oklahoma City, Oklahoma (OK) office! This is not a remote position. Responsibilities:  Utilize technical software programs on a re\nInterns will learn one or more software programs specific to their disciplines: AutoCAD, Revit, Civil 3D, Excel, Microstation, VISSIM, Open Roads, Synchro and/or GIS Qualifications:  In the process of"
 },
 {
 "title": "Internal Audit Data Analyst",
