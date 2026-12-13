@@ -1,89 +1,44 @@
 {
-"updated": "2026-12-13T07:29:43+00:00",
+"updated": "2026-12-13T07:39:49+00:00",
 "jobs": [
 {
-"title": "Security Engineer (Remote) 2032162",
-"company": "Cisco",
-"location": "Remote · United States",
+"title": "Benefits Analyst - Canada",
+"company": "Thomson Reuters",
+"location": "Canada",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2032162",
-"salary": "$139,300 - $250,900 USD per year",
-"skills": [
-"Python",
-"Bash/Shell",
-"PowerShell",
-"AWS",
-"Azure",
-"Docker",
-"Kubernetes",
-"CI/CD",
-"GitHub Actions",
-"Git",
-"Vulnerability management",
-"System design",
-"SDLC",
-"CISSP"
-],
-"req": "The application window is expected to close on: 12/20/2026This role can be performed from anywhere within the United States. Meet the Team Join a collaborative team focused on securing Cisco’s softwar\nImprove pipeline reliability, scalability, performance, and developer experience through automation and optimization.\nEnsure actions and workflows align with Cisco security policies, audit requirements, and regulatory standards. Minimum Qualifications  5+ years of experience in software engineering, DevSecOps, platfo\nStrong experience with software development orchestration tools (e.g. GitHub Actions) reusable workflows, development environments, and secrets management.\nExperience with container technologies such as Docker and Kubernetes.\nExperience with security scanners such malware, vulnerability, and secrets scanners. Preferred Qualifications  Bachelor’s, Master’s, or PhD in Computer Science or a related technical field, or equival\nExperience supporting enterprise-scale CI/CD platforms and developer tooling ecosystems.\nExperience supporting automated build and release workflows for virtual machine images and appliances, including OVA packaging and validation.\nExperience with AI-driven security automation or DevSecOps initiatives."
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Benefits-Analyst---Canada_JREQ205901",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
 },
 {
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
+"title": "ECE /IT Teacher",
+"company": "Busy Bee Montessori children's house",
+"location": "Burnaby, BC, CA",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
-"salary": "$100",
-"skills": [
-"Rust",
-"Kotlin",
-"Swift",
-"REST APIs",
-"PostgreSQL",
-"Redis",
-"AWS",
-"Docker",
-"Terraform",
-"CI/CD",
-"GitHub Actions",
-"Git",
-"Infrastructure as code",
-"Monitoring",
-"Testing (unit, automated)",
-"Jest / PyTest",
-"Mobile (iOS / Android)"
-],
-"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
+"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d",
+"salary": "$20.00-$23.00 per hour",
+"req": "Strong background in childcare, early childhood education, or related fields; experience working with children is essential.\nClassroom experience demonstrating effective teaching techniques and classroom management skills."
 },
 {
-"title": "Remote Ticket Support Agent",
+"title": "Financial Analyst",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
+"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn",
-"salary": "$27 - $34 USD per hour",
-"quals": [
-"Basic computer and troubleshooting abilities.",
-"Strong organizational skills.",
-"Ability to manage multiple support requests.",
-"Familiarity with ticketing platforms is an advantage."
-],
+"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
+"salary": "$20 - $29 USD per hour",
 "skills": [
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting"
+"Excel"
 ],
-"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
+"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
 },
 {
 "title": "Software and Systems Developer",
@@ -122,43 +77,88 @@
 "req": "Your impact: By building maintainable, scalable systems, you help users and teams complete their work more reliably. Requirements  Experience with software development, software engineering, web devel\nKnowledge of programming languages and technologies such as Ruby on Rails, JavaScript, JavaScript frameworks, React Express, Java, C,.NET, Python, C, C++, and VBA; proficiency in every language is not"
 },
 {
-"title": "Financial Analyst",
+"title": "Remote Ticket Support Agent",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
-"salary": "$20 - $29 USD per hour",
-"skills": [
-"Excel"
+"apply": "https://b-good-group.careerplug.com/j/038cfbn",
+"salary": "$27 - $34 USD per hour",
+"quals": [
+"Basic computer and troubleshooting abilities.",
+"Strong organizational skills.",
+"Ability to manage multiple support requests.",
+"Familiarity with ticketing platforms is an advantage."
 ],
-"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
 },
 {
-"title": "ECE /IT Teacher",
-"company": "Busy Bee Montessori children's house",
-"location": "Burnaby, BC, CA",
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d",
-"salary": "$20.00-$23.00 per hour",
-"req": "Strong background in childcare, early childhood education, or related fields; experience working with children is essential.\nClassroom experience demonstrating effective teaching techniques and classroom management skills."
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
+"salary": "$100",
+"skills": [
+"Rust",
+"Kotlin",
+"Swift",
+"REST APIs",
+"PostgreSQL",
+"Redis",
+"AWS",
+"Docker",
+"Terraform",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Infrastructure as code",
+"Monitoring",
+"Testing (unit, automated)",
+"Jest / PyTest",
+"Mobile (iOS / Android)"
+],
+"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
 },
 {
-"title": "Benefits Analyst - Canada",
-"company": "Thomson Reuters",
-"location": "Canada",
+"title": "Security Engineer (Remote) 2032162",
+"company": "Cisco",
+"location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Benefits-Analyst---Canada_JREQ205901",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
+"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2032162",
+"salary": "$139,300 - $250,900 USD per year",
+"skills": [
+"Python",
+"Bash/Shell",
+"PowerShell",
+"AWS",
+"Azure",
+"Docker",
+"Kubernetes",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Vulnerability management",
+"System design",
+"SDLC",
+"CISSP"
+],
+"req": "The application window is expected to close on: 12/20/2026This role can be performed from anywhere within the United States. Meet the Team Join a collaborative team focused on securing Cisco’s softwar\nImprove pipeline reliability, scalability, performance, and developer experience through automation and optimization.\nEnsure actions and workflows align with Cisco security policies, audit requirements, and regulatory standards. Minimum Qualifications  5+ years of experience in software engineering, DevSecOps, platfo\nStrong experience with software development orchestration tools (e.g. GitHub Actions) reusable workflows, development environments, and secrets management.\nExperience with container technologies such as Docker and Kubernetes.\nExperience with security scanners such malware, vulnerability, and secrets scanners. Preferred Qualifications  Bachelor’s, Master’s, or PhD in Computer Science or a related technical field, or equival\nExperience supporting enterprise-scale CI/CD platforms and developer tooling ecosystems.\nExperience supporting automated build and release workflows for virtual machine images and appliances, including OVA packaging and validation.\nExperience with AI-driven security automation or DevSecOps initiatives."
 },
 {
 "title": "Intern, Organizational Learning & Development (Winter 2027)",
