@@ -1,60 +1,44 @@
 {
-"updated": "2026-12-13T05:49:56+00:00",
+"updated": "2026-12-13T05:59:52+00:00",
 "jobs": [
 {
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
+"title": "Benefits Analyst - Canada",
+"company": "Thomson Reuters",
+"location": "Canada",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Benefits-Analyst---Canada_JREQ205901",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "ECE /IT Teacher",
+"company": "Busy Bee Montessori children's house",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
-"salary": "$100",
-"skills": [
-"Rust",
-"Kotlin",
-"Swift",
-"REST APIs",
-"PostgreSQL",
-"Redis",
-"AWS",
-"Docker",
-"Terraform",
-"CI/CD",
-"GitHub Actions",
-"Git",
-"Infrastructure as code",
-"Monitoring",
-"Testing (unit, automated)",
-"Jest / PyTest",
-"Mobile (iOS / Android)"
-],
-"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
+"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d",
+"salary": "$20.00-$23.00 per hour",
+"req": "Strong background in childcare, early childhood education, or related fields; experience working with children is essential.\nClassroom experience demonstrating effective teaching techniques and classroom management skills."
 },
 {
-"title": "Remote Ticket Support Agent",
+"title": "Financial Analyst",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
+"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn",
-"salary": "$27 - $34 USD per hour",
-"quals": [
-"Basic computer and troubleshooting abilities.",
-"Strong organizational skills.",
-"Ability to manage multiple support requests.",
-"Familiarity with ticketing platforms is an advantage."
-],
+"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
+"salary": "$20 - $29 USD per hour",
 "skills": [
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting"
+"Excel"
 ],
-"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
+"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
 },
 {
 "title": "Software and Systems Developer",
@@ -93,43 +77,59 @@
 "req": "Your impact: By building maintainable, scalable systems, you help users and teams complete their work more reliably. Requirements  Experience with software development, software engineering, web devel\nKnowledge of programming languages and technologies such as Ruby on Rails, JavaScript, JavaScript frameworks, React Express, Java, C,.NET, Python, C, C++, and VBA; proficiency in every language is not"
 },
 {
-"title": "Financial Analyst",
+"title": "Remote Ticket Support Agent",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=23bdc25fa31f06b6",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/financial-analyst-23bdc25fa31f06b6",
-"salary": "$20 - $29 USD per hour",
-"skills": [
-"Excel"
+"apply": "https://b-good-group.careerplug.com/j/038cfbn",
+"salary": "$27 - $34 USD per hour",
+"quals": [
+"Basic computer and troubleshooting abilities.",
+"Strong organizational skills.",
+"Ability to manage multiple support requests.",
+"Familiarity with ticketing platforms is an advantage."
 ],
-"req": "Overview As a Financial Analyst, you’ll turn financial and operational data into clear insights that support sound decisions. You’ll contribute to budgeting, forecasting, financial planning, and strat\nYour impact: Clear analysis helps business teams understand performance and make informed planning decisions. Experience  Experience in finance, financial analysis, accounting, corporate accounting, f"
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Benefits:  401(k)  Dental insurance  Flexible schedule  Paid time off  Vision insurance Work Arrangement: Remote Employment Type: Full Time / Part Time Experience Level: Entry Level Job Description Th"
 },
 {
-"title": "ECE /IT Teacher",
-"company": "Busy Bee Montessori children's house",
-"location": "Burnaby, BC, CA",
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d",
-"salary": "$20.00-$23.00 per hour",
-"req": "Strong background in childcare, early childhood education, or related fields; experience working with children is essential.\nClassroom experience demonstrating effective teaching techniques and classroom management skills."
-},
-{
-"title": "Benefits Analyst - Canada",
-"company": "Thomson Reuters",
-"location": "Canada",
-"posted": "2026-12-13",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Benefits-Analyst---Canada_JREQ205901",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e",
+"salary": "$100",
+"skills": [
+"Rust",
+"Kotlin",
+"Swift",
+"REST APIs",
+"PostgreSQL",
+"Redis",
+"AWS",
+"Docker",
+"Terraform",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Infrastructure as code",
+"Monitoring",
+"Testing (unit, automated)",
+"Jest / PyTest",
+"Mobile (iOS / Android)"
+],
+"req": "Fiat and cryptocurrency on-ramps and off-ramps. WHAT WE'RE LOOKING FOR  Solid experience building and shipping native mobile applications.\nDeep experience in at least one of Swift/SwiftUI or Kotlin/Jetpack Compose, with the ability and willingness to contribute across both platforms.\nComfortable working across the wider technology stack when required, including backend, web, DevOps and data.\nExperience creating polished, responsive and high-performance mobile interfaces.\nBackend development experience. Rust experience is a strong asset, but we will support the right engineer in ramping up.\nA product mindset - you care deeply about the user experience, not only the underlying code. NICE TO HAVE  Experience working on live consumer applications at scale.\nExperience integrating payment APIs, including fiat or cryptocurrency on-ramps and off-ramps.\nExperience building real-time systems using WebSockets.\nExperience managing App Store and Google Play releases, including their respective review processes.\nExperience with animation-heavy interfaces using Core Animation, Jetpack Compose animations or Lottie.\nExperience with mobile analytics, crash reporting and product instrumentation.\nProfessional growth opportunities as the company and engineering team expand. WHY VAZA  Take real ownership of the entire mobile experience for a live and rapidly scaling consumer platform.\nBuild native products that combine consumer social experiences, real-time functionality, payments and interactive "
 },
 {
 "title": "Intern, Organizational Learning & Development (Winter 2027)",
@@ -12065,6 +12065,34 @@
 "years": null
 },
 {
+"title": "Specialist – IT Apps Dev",
+"company": "Parkland Corporation",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4491659407",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "VCS - Accounting Technician II",
+"company": "US Department of Veterans Affairs",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=7111048f6c1480f8",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/896349400",
+"salary": "$57,302 - $57,302 per year",
+"skills": [
+"Excel",
+"Microsoft 365",
+"Hardware setup"
+],
+"req": "Summary ----------- Seeking a better work-life balance? The VCS Central Office, located at the Jefferson Barracks VA Medical Center in St. Louis, MO, is recruiting an Accounting Technician II for our \nVeterans Veterans of the U.S. Armed Forces or a spouse, widow, widower or parent of a veteran, who may be eligible for derived preference  Recent graduates Individuals who have graduated from an accre\nAdditional Responsibilities & Flexibility: Perform and adapt to additional responsibilities as needed. Requirements ----------------  Conditions of employment As a Condition of Employment for acceptin\nQualifications  Proficient in Financial Software & Systems: Skilled in using automated accounting systems, including General Ledger, Accounts Receivable, Accounts Payable, and Enterprise Resource Plan\nAdvanced Microsoft Office Expertise: Experienced in Microsoft Excel, Word, Teams, and Outlook, with the ability to navigate and utilize SharePoint modules essential to the Finance Center. Minimum Spec\nEducation High School Diploma or GED required. Associate Degree preferred, but not required, in Business, Accounting, or Finance.\nMost recent SF-50  Performance Appraisal  Separation Notice (RIF) Veterans' Preference: Since the Veterans Canteen Service falls under 38 U.S.C. 7802, traditional Veterans' Preference rules do not app\nIf you are relying on your education to meet qualification requirements: Education must be accredited by an accrediting institution recognized by the U.S. Departmen"
+},
+{
 "title": "Revenue Operations Analyst, Reporting & Insights",
 "company": "Cohere",
 "location": "Toronto; Canada",
@@ -22772,6 +22800,30 @@
 "source": "Medtronic careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Test Automation Engineer",
+"company": "Millennium Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=897d33bb5bf668b7",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://careers-millgroupinc.icims.com/jobs/3642/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$130,000 - $140,000 USD per year",
+"skills": [
+"Python",
+"REST APIs",
+"Excel",
+"AWS",
+"Cybersecurity",
+"Threat intelligence",
+"Testing (unit, automated)",
+"Selenium / Cypress",
+"CompTIA Security+"
+],
+"req": "Overview: Millennium is proud to be part of the Markon enterprise, a network of specialized organizations united in support of critical national security missions. This partnership strengthens our abi\nDevelops and Implements Test Automations using Playwright and/or Selenium  Provides executive level briefings on Automation COAs and Automation Implementation status  Supports user acceptance testing,\nMust have Security+ and AWS Cloud Practitioner or Architect Certifications  Experience with API Testing  Experience with Load Testing (Jmeter, LoadRunner, Locust)  6 years of Test Analysis/Test Engine"
 },
 {
 "title": "Internal Audit Data Analyst",
