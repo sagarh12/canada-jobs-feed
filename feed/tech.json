@@ -1,6 +1,41 @@
 {
-"updated": "2026-12-14T03:09:55+00:00",
+"updated": "2026-12-14T03:19:45+00:00",
 "jobs": [
+{
+"title": "Databricks Data Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=f2eb886cdd0e0e6d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/databricks-data-engineer-f2eb886cdd0e0e6d",
+"salary": "$100,000 - $160,000 USD per year",
+"skills": [
+"Python",
+"SQL",
+"Unity",
+"Spark",
+"Hadoop",
+"Kafka",
+"ETL / data pipelines",
+"Databricks",
+"AWS",
+"Azure",
+"Terraform",
+"CI/CD",
+"GitHub Actions",
+"Jenkins",
+"GitLab",
+"Git",
+"Infrastructure as code",
+"IAM",
+"Help desk / troubleshooting",
+"System design"
+],
+"req": "Company: Alephys Location: Remote (United States) Job Type: Full-Time (Contract / C2C also considered for qualified candidates) About Alephys Founded in 2014, Alephys is a specialized cloud and data e\nTechnical Collaboration & Advisory: Partner closely with client architects, data scientists, and business stakeholders to translate business requirements into clean technical specifications, conduct c\nCore Languages & Distributed Compute: Expert-level proficiency in Python (PySpark) and advanced Spark SQL, with strong fundamentals in distributed Apache Spark execution internals and performance tuni\nModern Databricks Ecosystem: Deep hands-on production experience with Unity Catalog, Spark Declarative Pipelines / Delta Live Tables (DLT), Auto Loader, and Delta Lake.\nProblem Solving & Communication: Strong analytical and debugging skills paired with clear written and verbal communication to collaborate effectively across client and internal engineering teams. Pref\nProduction Infrastructure-as-Code (IaC) experience using Terraform to provision and manage Databricks workspaces, clusters, and Unity Catalog objects.\nExperience with event-driven ingestion architectures, Apache Kafka / Confluent, or Change Data Feed (CDF) incremental processing."
+},
 {
 "title": "Network & Security Administrator",
 "company": "Procase Consulting Inc",
@@ -758,6 +793,16 @@
 "posted": "2026-12-13",
 "link": "https://www.linkedin.com/jobs/view/4499578528",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, informatics security",
+"company": "EllisDon",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919980",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
@@ -16562,31 +16607,6 @@
 "source": "Stripe careers",
 "country": "US",
 "years": null
-},
-{
-"title": "Marketing Systems",
-"company": "Hex",
-"location": "Remote · United States",
-"posted": "2026-12-11T03:25:14.919+00:00",
-"link": "https://jobs.ashbyhq.com/hex/874e9a93-d84f-41ed-8cc6-87ce0e3bb612",
-"source": "Hex careers",
-"country": "US",
-"years": 4,
-"salary": "$100",
-"quals": [
-"4+ years in marketing technology, marketing ops, or revenue operations with a marketing focus at a B2B SaaS company",
-"Hands-on HubSpot administration experience",
-"Working fluency in Salesforce and experience owning or managing the HubSpot-Salesforce sync.",
-"Experience with lead routing, scheduling, and enrichment tooling (e.g. LeanData, Clay, Calendly, ZoomInfo), including handling incomplete da"
-],
-"skills": [
-"REST APIs",
-"Snowflake",
-"Networking (TCP/IP, DNS)",
-"Figma",
-"Salesforce"
-],
-"req": "You’ll sit in GTM Ops and partner closely with Marketing (your most important internal customer), SDRs and AEs, RevOps, and Systems.\nOwn the lead lifecycle end to end: stage definitions, MQL and qualification criteria, scoring inputs, routing logic, and the handoff to sales. Get Marketing and Sales to agree on the definitions, then\n4+ years in marketing technology, marketing ops, or revenue operations with a marketing focus at a B2B SaaS company\nHands-on HubSpot administration experience\nWorking fluency in Salesforce and experience owning or managing the HubSpot-Salesforce sync.\nExperience with lead routing, scheduling, and enrichment tooling (e.g. LeanData, Clay, Calendly, ZoomInfo), including handling incomplete data and a clear point of view on good routing and speed-to-le\nExperience with campaign and event lead operations at volume."
 }
 ]
 }
