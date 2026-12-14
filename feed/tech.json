@@ -1,6 +1,54 @@
 {
-"updated": "2026-12-14T05:39:50+00:00",
+"updated": "2026-12-14T05:49:50+00:00",
 "jobs": [
+{
+"title": "Technical Support Representative",
+"company": "DCS Technologies Inc.",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=a271351f58ab2e3c",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/technical-support-representative-a271351f58ab2e3c",
+"salary": "$36,499.75 per year",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup"
+]
+},
+{
+"title": "Network & Security Administrator",
+"company": "Procase Consulting Inc",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148",
+"salary": "$75,000–$85,000 per year",
+"skills": [
+"Bash/Shell",
+"PowerShell",
+"Oracle",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"CompTIA Security+",
+"CCNA"
+],
+"req": "About Procase Consulting Procase Consulting Inc. is an established IT consulting and enterprise solutions provider with over 30 years of experience delivering and supporting business-critical systems \nWork directly with clients and technical teams to resolve issues and recommend infrastructure and security improvements. Required Qualifications  Minimum 5 years of professional experience in network \nHands-on experience administering firewalls and network security solutions.\nExperience with Windows Server, Active Directory, Microsoft Entra ID and Microsoft 365.\nExperience with endpoint protection, vulnerability management, patch management and security best practices.\nAbility to work on-site at client offices within the Greater Toronto Area three days per week. Preferred Qualifications  Experience supporting Oracle-based application or infrastructure environments.\nExperience with Linux, cloud infrastructure or PowerShell scripting.\nPrevious experience in IT consulting or supporting multiple organizations."
+},
 {
 "title": "Databricks Data Engineer",
 "company": "",
@@ -35,34 +83,6 @@
 "System design"
 ],
 "req": "Company: Alephys Location: Remote (United States) Job Type: Full-Time (Contract / C2C also considered for qualified candidates) About Alephys Founded in 2014, Alephys is a specialized cloud and data e\nTechnical Collaboration & Advisory: Partner closely with client architects, data scientists, and business stakeholders to translate business requirements into clean technical specifications, conduct c\nCore Languages & Distributed Compute: Expert-level proficiency in Python (PySpark) and advanced Spark SQL, with strong fundamentals in distributed Apache Spark execution internals and performance tuni\nModern Databricks Ecosystem: Deep hands-on production experience with Unity Catalog, Spark Declarative Pipelines / Delta Live Tables (DLT), Auto Loader, and Delta Lake.\nProblem Solving & Communication: Strong analytical and debugging skills paired with clear written and verbal communication to collaborate effectively across client and internal engineering teams. Pref\nProduction Infrastructure-as-Code (IaC) experience using Terraform to provision and manage Databricks workspaces, clusters, and Unity Catalog objects.\nExperience with event-driven ingestion architectures, Apache Kafka / Confluent, or Change Data Feed (CDF) incremental processing."
-},
-{
-"title": "Network & Security Administrator",
-"company": "Procase Consulting Inc",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148",
-"salary": "$75,000–$85,000 per year",
-"skills": [
-"Bash/Shell",
-"PowerShell",
-"Oracle",
-"Linux",
-"Networking (TCP/IP, DNS)",
-"Vulnerability management",
-"IAM",
-"Firewalls",
-"Windows",
-"Microsoft 365",
-"Help desk / troubleshooting",
-"CompTIA Security+",
-"CCNA"
-],
-"req": "About Procase Consulting Procase Consulting Inc. is an established IT consulting and enterprise solutions provider with over 30 years of experience delivering and supporting business-critical systems \nWork directly with clients and technical teams to resolve issues and recommend infrastructure and security improvements. Required Qualifications  Minimum 5 years of professional experience in network \nHands-on experience administering firewalls and network security solutions.\nExperience with Windows Server, Active Directory, Microsoft Entra ID and Microsoft 365.\nExperience with endpoint protection, vulnerability management, patch management and security best practices.\nAbility to work on-site at client offices within the Greater Toronto Area three days per week. Preferred Qualifications  Experience supporting Oracle-based application or infrastructure environments.\nExperience with Linux, cloud infrastructure or PowerShell scripting.\nPrevious experience in IT consulting or supporting multiple organizations."
 },
 {
 "title": "Administrative Assistant",
@@ -870,6 +890,41 @@
 "System design"
 ],
 "req": "Who are we? Equinix is the world’s digital infrastructure company®, shortening the path to connectivity to enable the innovations that enrich our work, life and planet. A place where tech thinkers and"
+},
+{
+"title": "Mobile Application Developer - Consumer Social Platform",
+"company": "VAZA",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-13",
+"link": "https://www.linkedin.com/jobs/view/4500595501",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP HXM and Workforce Management Systems Analyst",
+"company": "Region of Waterloo",
+"location": "Kitchener, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=34cfb37c47daf46f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.regionofwaterloo.ca/RoW/job/Kitchener-SAP-HXM-and-Workforce-Management-Systems-Analyst-ON/608906617/",
+"salary": "$93,347.80 - $116,680.20",
+"skills": [
+"Python",
+"JavaScript",
+"C",
+"SQL",
+"REST APIs",
+"Power BI",
+"Oracle",
+"Help desk / troubleshooting",
+"System design",
+"SAP"
+],
+"req": "Serves as the senior subject matter expert for HR technology platforms and workforce management solutions.\nSupports collective agreement implementation, policy changes, organizational restructuring, and workforce planning initiatives through system design and configuration. Systems Integration and Data Man\nPrepares and presents analytical findings and recommendations to senior leadership. Additional Duties/Responsibilities -------------------------------------- Workforce Management and Time & Attendance\nCoordinates project activities with internal stakeholders, consultants, vendors, and technical teams.\nSupports internal and external reporting obligations and benchmarking initiatives. Other Duties:  Performs related duties as assigned. Knowledge, Skills, and Abilities --------------------------------\nProgressively responsible experience supporting enterprise workforce management, HR technology, payroll, and reporting systems for public sector organizations with varied lines of business, including \nExperience leading system implementations, upgrades, integrations, and optimization initiatives.\nExperience with system integrations, APIs, middleware, and enterprise applications.\nExperience managing multiple projects and competing priorities.\nAbility to support and demonstrate the Region’s values. Region of Waterloo is committed to building a workforce through fair, equitable, and accessible hiring practices that allow us to hire qualified"
 },
 {
 "title": "Intern, Organizational Learning & Development (Winter 2027)",
@@ -4496,6 +4551,26 @@
 "location": "Brampton, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4449931580",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SharePoint Administrator",
+"company": "Apex Systems",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4493254749",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician I - Brandon, MB",
+"company": "NCR Voyix",
+"location": "Manitoba, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4466219180",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
