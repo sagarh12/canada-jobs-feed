@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T20:39:45+00:00",
+"updated": "2026-12-14T20:49:48+00:00",
 "jobs": [
 {
 "title": "Zoning & Special Projects - Summer Student",
@@ -12,6 +12,26 @@
 "years": null,
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=04bf51f8-d2dd-4641-ba92-183522f6e8b3&ccId=19000101_000001&jobId=600723&source=IN&lang=en_CA",
 "req": "Department and Commission: Planning and Urban Design, Development Services Vacancy Type: Temporary Summer Student Posting Date: December 14, 2026 Application Deadline: January 10, 2027 About the City \nInnovation: Investing in each other and the way we deliver our programs and services. We are looking for candidates who bring these values to life through their actions, decisions, and leadership appr"
+},
+{
+"title": "Software Engineer, Model Serving Platform (Performance)",
+"company": "OpenAI",
+"location": "Remote · United States",
+"posted": "2026-12-14T20:44:20.042+00:00",
+"link": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
+"source": "OpenAI careers",
+"country": "US",
+"years": null,
+"skills": [
+"Rust",
+"REST APIs",
+"LLMs / GenAI",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Hardware setup",
+"System design"
+],
+"req": "Our mission is to make model serving exceptionally reliable, fast, and cost-efficient at scale. We own critical infrastructure spanning API services, model serving, request routing, capacity managemen\nOur work sits at the intersection of large-scale distributed systems, performance engineering, and AI infrastructure. Every improvement we make has the potential to meaningfully improve the experience\nHave significant experience building, operating, and optimizing high-throughput, low-latency distributed systems in production.\nAre experienced with performance profiling, distributed tracing, benchmarking, and diagnosing complex latency issues in production.\nExperience building or optimizing high-performance HTTP servers, API gateways, proxies, or RPC frameworks.\nExperience with Tokio, async Rust, Linux performance tooling, eBPF, or flame graphs.\nExperience optimizing infrastructure serving millions of users or latency-sensitive enterprise workloads.\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems an\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with th"
 },
 {
 "title": "Customer Engineer",
@@ -4346,6 +4366,342 @@
 "years": null
 },
 {
+"title": "Data Analyst",
+"company": "Vantix Systems Inc",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=fddd8f87e301f1f5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.vantixsystems.com/2774/bh-286811-data-analyst/",
+"skills": [
+"Machine learning",
+"Power BI",
+"Excel",
+"Statistics",
+"Data visualization"
+],
+"req": "Description Our Client is seeking a Data Analyst to provide expertise in instrumentation and data collection, data-driven storytelling, statistical analysis, modelling and data visualizations, develop\nReporting and Stakeholder Engagement: Develop executive-ready reports, presentations, and briefing materials, translating complex data into actionable recommendations for management and stakeholders. "
+},
+{
+"title": "Software Delivery & AI Solutions Analyst",
+"company": "Sunlife",
+"location": "Waterloo, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=316763251b86ab1b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://sunlife.wd3.myworkdayjobs.com/fr-CA/Experienced-Jobs/job/Waterloo-Ontario/Software-Delivery---AI-Solutions-Analyst_JR00130835-1",
+"skills": [
+"Vue",
+"Machine learning",
+"Power BI",
+"Excel",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"System design"
+],
+"req": "Vous êtes aussi unique que votre parcours, votre expérience et votre point de vue. Ici, vous serez encouragé, habilité et défié à être à votre meilleur. Vous travaillerez avec des collègues dynamiques\nSupport effective change management and stakeholder communication by maintaining project documentation, coordinating issue resolution, preparing support teams, and providing timely updates throughout \nAI and automation capabilities: Demonstrated hands-on experience using AI-assisted tools, copilots, intelligent automation platforms, or process automation technologies to improve workflows, along wit\nData analysis and technical problem-solving: Experience analyzing operational data using Microsoft Excel, Power BI, or comparable analytics tools, with an understanding of machine learning concepts, p\nProject coordination and delivery: Experience coordinating technology initiatives, managing competing priorities, identifying dependencies and risks, and supporting implementation activities involving\nCollaboration and continuous improvement: Ability to work collaboratively across distributed teams, troubleshoot complex challenges, adapt to evolving technologies, and identify practical opportunitie\nOpportunities to work with emerging technologies and contribute to innovative solutions that improve employee experiences.\nL'étendue du salaire de base s'applique au lieu principal pour lequel l'emploi est affiché. Elle peut varier en fonction du lieu de travail du candidat retenu ou d'autres "
+},
+{
+"title": "IT Support Specialist - Information Technology",
+"company": "Orillia Soldiers' Memorial Hospital",
+"location": "Orillia, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=52f77a3561807160",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://indeed.njoyn.com/cl4/xweb/XWeb.asp?page=jobdetails&clid=73967&JobID=J1226-0366&BRID=466370&sbdid=936",
+"skills": [
+"Azure",
+"Linux",
+"IAM",
+"Windows",
+"macOS",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA A+",
+"CompTIA Network+",
+"CompTIA Security+",
+"ITIL"
+],
+"req": "Promotes a work environment that fosters positive team work and responsibility  Performs other duties as may be assigned by the Manager or Director of Information Technology. Qualifications Education:"
+},
+{
+"title": "Salesforce Developer",
+"company": "CGI",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b490400c6161db6e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1065&BRID=1358106&sbdid=936",
+"salary": "$60,000–$110,000",
+"skills": [
+"JavaScript",
+"HTML/CSS",
+"REST APIs",
+"CI/CD",
+"Git",
+"Help desk / troubleshooting",
+"Salesforce"
+],
+"req": "Troubleshoot technical issues and provide production support. Required qualifications to be successful in this role  Experience developing and customizing Salesforce solutions.\nExperience with Salesforce Flow for process automation.\nExperience with JavaScript, HTML and CSS for user interface development.\nExperience with Salesforce DX, Git and CI/CD tools for development and deployment.\nExperience with Salesforce APIs for integrations.\nExperience with Visualforce for legacy interfaces."
+},
+{
+"title": "Nanofabrication Process Engineer",
+"company": "University of British Columbia",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=1892cf3b3663f741",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Nanofabrication-Process-Engineer_JR26810",
+"salary": "$7,727.33 - $11,112.00 CAD",
+"req": "Willingness to respect diverse perspectives, including perspectives in conflict with one’s own  Demonstrates a commitment to enhancing one’s own awareness, knowledge, and skills related to equity, div"
+},
+{
+"title": "Network Engineer",
+"company": "Metrolinx",
+"location": "CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=8b6186a388cfcce6",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://ehtc.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/117891",
+"skills": [
+"Python",
+"Excel",
+"Azure",
+"Terraform",
+"Ansible",
+"Networking (TCP/IP, DNS)",
+"Firewalls",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup",
+"VMware / virtualization",
+"ITIL"
+],
+"req": "Normal office environment. Prolonged periods at a computer terminal. Position is required to lift and carry computer components and peripherals during installations. Position must be available for occ\nEstablishing cross-team relationships and partnering with all business disciplines, outsourced vendors, and external suppliers to define and implement the Cloud, Datacenter and Branch office Network r\nFollows Change Management and ITIL process for production changes and support. KNOWLEDGE GAINED BY FORMAL EDUCATION AND PREVIOUS TRAINING A University Degree/Diploma in Computer Science and Informatio\nExperience with automating network functions through tools such as python, Chef, Puppet, Ansible, or Terraform is an asset.\nJudgement is required during installation, configuration, upgrade and repair of network components; in preparation of backup and disaster recovery procedures; in interpreting research and testing netw\nRequired to perform complex specialized or technical work at an authoritative level, guiding others in one or more technical or professional areas. CONTRIBUTION TO POLICY  This position recommends sta\nContact requires persuasion and negotiation to gain co-operation and acceptance of ideas or proposed actions at a department or unit level.\nImproper, misjudged or careless maintenance, installation or operation of network components can cause serious damage to the corporate computer network resulting in computer service disruptions or unr\nThe position is required to be"
+},
+{
+"title": "Research Engineer",
+"company": "Western University",
+"location": "London, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=75ed8f7196fb2a31",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://recruit.uwo.ca/psc/hrprdwebER/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=45374&SiteId=1&PostingSeq=1",
+"salary": "$76,490 - $109,190 per annum",
+"skills": [
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Offensive Coordinator, UBC Football",
+"company": "University of British Columbia",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=aa518dc771b896f3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/UBC-Vancouver-Campus---Vancouver-BC-Canada/Offensive-Coordinator--UBC-Football_JR26957",
+"salary": "$75,000 to 90,000 per year",
+"skills": [
+"C"
+],
+"req": "In conjunction with the Head Coach, is responsible for orienting student-athletes to the policies and regulations of the University, Department of Athletics & Recreation and U SPORTS.\nUnder the direction of the Head Coach, assists in the recruitment of student- athletes in accordance with U SPORTS regulations.\nPerforms duties in conjunction with the Varsity administration units as it relates to team travel, student-athlete financial awards, housing and eligibility requirements, as directed by Head Coach.\nEncourages student-athletes to maintain and develop good academic standing and monitors and assists student-athletes with academic progress.\nWorks with the Senior Manager, Sports Medicine and Sport Science in delivery of related programs for the Varsity team as directed by the Head Coach.\nCooperates with Senior Manager, Communications and Media Relations in conducting interviews and athlete information for media guides and website.\nWorking with the Senior Director of DAE, Athletics and Recreation, supports fundraising efforts, alumni relations and initiatives such as Big Block and Thunderbird Scholarship Breakfast.\nAssists in the running and organization of UBC Football Camps when required.\nAttends department meetings as required.\nPerforms other duties as required. Consequences of Error This position represents the UBC Thunderbirds Football Program, the students and the University. Incorrect decisions / judgment will directly a\nRecommended Coaching Certification: NCCP Competi"
+},
+{
+"title": "Incident Response Security Consultant (English)",
+"company": "Google",
+"location": "BC, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=7b4f55e460062b89",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.google.com/jobs/results/99278471091364550-incident-response-security-consultant/",
+"salary": "$134000 - $137000",
+"skills": [
+"Google Cloud",
+"Cybersecurity",
+"Incident response",
+"Threat intelligence"
+],
+"req": "This posting is for an existing vacancy. Google utilizes AI tools to assist in assessing candidates in our hiring processes. Note: By applying to this position you will have an opportunity to share yo\n3 years of experienceworking end to end incident response investigations, analysis, or containment actions.\n3 years of investigative experience with network forensics, malware triage analysis, cloud forensics, or disk and memory forensics.\nAbility to communicate in English fluently to work with internal partners and customer teams.\nPreferred qualifications:  Certifications in cloud platforms.\nExperience in security competitions, Capture the Flags (CTFs) or testing platforms such as Hack the Box, TryHackMe, Overthewire, etc.\nAbility to communicate investigative findings and strategies to technical staff, executive leadership, legal counsel, and internal and external clients.\nConduct host forensics, network forensics, log analysis, and malware triage in support of incident response investigations. Google is proud to be an equal opportunity workplace and is an affirmative a"
+},
+{
+"title": "Application Support Analyst",
+"company": "CAAT Pension Plan",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=441b7da29e98663c",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://caatpension.wd10.myworkdayjobs.com/Careers/job/Toronto-ON/Application-Support-Analyst_JR100192",
+"salary": "$73,200 - $86,100",
+"skills": [
+"Python",
+"SQL",
+"PowerShell",
+"REST APIs",
+"Spark",
+"Azure",
+"Linux",
+"Monitoring",
+"Windows",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Salesforce",
+"ITIL"
+],
+"req": "At CAAT, we’re passionate about what we do. And it shows! Here, you’ll find a cultural spark in everything we do – from the way we partner with members and employers, to the way we work, collaborate, \nContribute to team capability through technical guidance and knowledge sharing, drive efficiency and resilience via automation and process improvements, and support application upgrades and platform i\nA minimum of three (3) years of experience in application support within complex enterprise environments, including both cloud and on-premises systems.\nSolid hands-on experience supporting modern enterprise platforms, including Microsoft Fabric, Salesforce, and ServiceNow, is required.\nStrong experience supporting Microsoft Azure environments, including Windows-based systems and services.\nSolid experience supporting Linux-based systems and hybrid infrastructure environments.\nProven experience with monitoring and observability platforms (e.g., Zabbix, New Relic), including alert tuning, dashboard creation, and performance metrics analysis.\nExperience with scripting or programming languages (e.g., Python, PowerShell, SQL) to support automation, diagnostics, and operational efficiency.\nWork that Truly Matters. You’re giving Canadians the opportunity for better retirement security, and organizations the chance to do more. If you believe that Canadians deserve a future where a secure "
+},
+{
+"title": "Mobile App Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=e2dd8164cf74db9f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/mobile-app-developer-e2dd8164cf74db9f",
+"salary": "$30",
+"skills": [
+"Flutter",
+"Mobile (iOS / Android)"
+],
+"req": "Flutter Mobile App Developer – One-Time Project I am looking for a developer to build a mobile clothing resale marketplace app using Flutter for both iOS and Android. The app will initially target Pen"
+},
+{
+"title": "Grad Intern Regulatory Science (Summer 2027)",
+"company": "Amgen",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=39361641b3ba90c3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.amgen.com/en/job/washington-d-c/grad-intern-regulatory-science-summer-2027/87/104603394896",
+"salary": "$35 - $41 USD per hour",
+"skills": [
+"Excel"
+],
+"req": "Collaborate with regulatory, technology, and business partners on assigned work. Program Eligibility Requirements  Must be available to work a full-time schedule.\nExpected continued enrollment in an accredited college or university following the internship program / co-op  Student must be located in the United States for the duration of the internship program W\nBring your authentic self to the table and become the professional you’re inspired to be through accepting a culture that values the diversity of thought and experience and will flex to your strengths\nParticipate in executive and social networking events, as well as community volunteer projects. and make a lasting impact with the Amgen team. -------------------------------------------------- career"
+},
+{
+"title": "Grad Intern - Regulatory Writing (Summer 2027)",
+"company": "Amgen",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=bef61dd3d8dc3b56",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.amgen.com/en/job/washington-d-c/grad-intern-regulatory-writing-summer-2027/87/104603394672",
+"salary": "$35 - $41 USD per hour",
+"skills": [
+"Statistics",
+"Microsoft 365"
+],
+"req": "Bring your authentic self to the table and become the professional you’re inspired to be through accepting a culture that values the diversity of thought and experience and will flex to your strengths\nParticipate in executive and social networking events, as well as community volunteer projects. and make a lasting impact with the Amgen team. -------------------------------------------------- career"
+},
+{
+"title": "SOC Support Specialist- Pacific Time Zone",
+"company": "Huntress Labs",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=b15726586cb90dd0",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/l5t6n4nd3us",
+"salary": "$50,000 - $65,000 USD per year",
+"skills": [
+"Cybersecurity",
+"SIEM",
+"SOC",
+"Incident response",
+"IAM",
+"EDR",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Role overview This is an entry-level partner-facing role on the SOC Support team. You will help partners understand and respond to security incidents while coordinating with Huntress Security Operatio\nInvestigate and troubleshoot partner questions within the scope of SOC Support, using approved resources, macros, knowledge-base content, and internal guidance.\nRecognize when an issue requires deeper investigation or another team's ownership. Gather the required context, use the appropriate escalation workflow, route the issue to the correct team, set expect\nMaintain accurate ticket records, investigation notes, timelines, internal conversations, partner updates, action items, and cross-shift handoffs so work can continue without loss of context.\nIdentify recurring ticket patterns and knowledge gaps, and contribute improvements to knowledge-base articles, macros, troubleshooting pathways, escalation guides, and internal runbooks.\nStrong written and verbal communication skills, including the ability to explain technical information to partners with different levels of security experience.\nA collaborative approach to working in public internal channels and with teammates across regions and functions.\nWould be a plus  MSP, help desk, technical support, or customer support experience serving multiple customers.\nMicrosoft 365 or Entra experience, especially identity, mailbox behavior, inbox rules, and phishing scenarios.\nBasic SIEM and log-analysis experience, including event codes,"
+},
+{
+"title": "Level 1 Helpdesk Technician",
+"company": "LeadingIT",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=fe3038a90b0eb55c",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.goleadingit.com/careers/?coref=1.11.pEB_2E15",
+"salary": "$40,000 - $50,000 USD per year",
+"skills": [
+"Help desk / troubleshooting",
+"CompTIA A+"
+],
+"req": "Level 1 Helpdesk Technician What this role will entail: Are you a perfectionist who enjoys following directions? Do you need variety and change to keep from getting bored? Do you agonize over details \nOpen Door PTO policy  Company provided gear (notebook + softphone) as well as company clothing. Our hiring process:  Submit your application  If we like what we see, we will reach out to schedule a vi"
+},
+{
+"title": "Technical Support Product Advisor",
+"company": "Watts Water Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=6f4c5030ae64218f",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://wattswater.wd5.myworkdayjobs.com/External/job/Remote---United-States/Technical-Support-Product-Advisor_10018108",
+"salary": "$22 - $24 USD per hour",
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Agile / Scrum",
+"SAP"
+],
+"req": "We’re Watts. Together, we’re reimagining the future of water. We feel proud every day about what we do. We're all part of the same crucial mission, no matter what function we support - it's to provide\nMaintain working knowledge and expertise of products and services.\nResponsibility directly tied to Watts Value (Integrity, Accountability, Continuous Improvement, Transparency). Required Qualifications  High School Diploma or equivalent.\n2+ years of applicable experience including Experience with Magento, Tidio Live Chat, Chat Bot, ticketing System or related e-commerce and CRM platforms.\nExperience with order entry and expediting orders.\nExperience with SAP systems regarding stock levels, stock location, order management, price/availability checks or similar.\nMust successfully establish employment eligibility and satisfactorily complete background checks and required pre-employment testing as a condition of employment. Preferred Qualifications  Associates \nAdherence to Watts’ seven cultural beliefs: Growth Mindset, Customer-Focused Innovation, Constant Communication, Clear Goals, Collaborate Globally, Be Inclusive, and Take Action. Working Conditions Wh\nCompetitive compensation based on your skills, qualifications and experience  Comprehensive medical and dental coverage, retirement benefits  Family building benefits, including paid maternity/paterni"
+},
+{
+"title": "Managed Services Analyst II",
+"company": "GHX",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=855fc14d3beb960f",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://grnh.se/ec0gfrqi5us",
+"salary": "$21 - $26 USD per hour",
+"skills": [
+"Excel",
+"Microsoft 365",
+"Salesforce"
+],
+"req": "The Managed Services Analyst II role delivers excellent customer service to both internal and external clients, assisting them with GHX products or services. This role supports administrative processe\nAnalyze dashboards compiling account health, service utilization, and operational metrics to report insights and support customers, aimed at improving their overall account health and experience.\nProvide phone and email support to external customers by answering questions, resolving problems, and proactively educating customers when beneficial — while applying working knowledge of internal and\nHandle daily workflows to meet KPI and QA metrics; accurately document all work and customer interactions; identify and escalate repetitive issues, and resolve escalations as required.\nSupport increased adoption of GHX's recommended practices through daily customer interactions. Required Skills:  Ability to recognize problems, gather information, and escalate to leadership when nece\nInternet savvy and computer literacy with proficiency in Microsoft Office applications.\nMust be able to follow documented process and be detail oriented.\nSalesforce or other CRM experience preferred. Required Qualifications:  High School Diploma or equivalent with 1-2 years' experience  Technical knowledge of software products  Working knowledge of Mic"
+},
+{
 "title": "Systems Documentation Associate",
 "company": "Okta",
 "location": "Toronto, ON, Canada",
@@ -4574,6 +4930,16 @@
 "source": "University of Toronto careers",
 "country": "CA",
 "years": 5
+},
+{
+"title": "Platform Engineer Specialist",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 1H1",
+"posted": "2026-12-14T00:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Platform-Engineer-Specialist-ON-M5H-1H1/608967217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": 3
 },
 {
 "title": "Administrative Assistant",
@@ -6654,6 +7020,26 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917969",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data engineer",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917873",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Informatics security consultant",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917912",
 "source": "Job Bank",
 "country": "CA",
 "years": null
@@ -10621,22 +11007,6 @@
 "source": "Lyft careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Security Engineer, Data Loss Prevention (DLP)",
-"company": "Magnet Forensics",
-"location": "Remote · United States",
-"posted": "2026-12-11T20:52:57.498000+00:00",
-"link": "https://jobs.lever.co/magnetforensics/0c1a207d-0705-4278-bd29-f669c407bcac",
-"source": "Magnet Forensics careers",
-"country": "US",
-"years": null,
-"skills": [
-"Spark",
-"SOC",
-"Embedded systems"
-],
-"req": "We’re looking for someone who checks off most, but not all, of the boxes listed in “skills and experiences”.\nIt’s more important to us to find candidates who can display indicators of success through skills they have developed and experiences they have been a part of, than to find folks who have “been there,\nWe’re looking for candidates that can provide examples of how they have demonstrated Magnet CODE in their previous experiences:\nHere at Magnet Forensics, we are committed to continuous learning and are focused on building a diverse and inclusive workforce. This commitment will be reflected in our hiring processes and embedded "
 }
 ]
 }
