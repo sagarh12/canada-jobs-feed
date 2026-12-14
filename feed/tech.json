@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T19:49:45+00:00",
+"updated": "2026-12-14T19:59:58+00:00",
 "jobs": [
 {
 "title": "Zoning & Special Projects - Summer Student",
@@ -10285,36 +10285,6 @@
 "System design"
 ],
 "req": "You’ll build internal applications for OpenAI employees and for the teams that run workplace operations and make real estate investment decisions. Using OpenAI’s internal technology, you’ll develop wo\nBuild and operate full-stack internal applications, including employee-facing web interfaces, Python backend services, and APIs - used by all OpenAI employees and by stakeholders making real estate in\nBuild APIs and connectors for third-party SaaS and internal systems, with OAuth/token handling, scoped permissions, rate limits, idempotency, retries, and audit logs.\nDesign AI-assisted workflows using OpenAI’s internal technology, with tool routing, human approvals, clear action boundaries, and rollback or replay paths.\nStrong production full-stack development experience, including Python backend services, APIs, front-end applications, testing, debugging, and operational ownership.\nExperience designing, shipping, and operating applications and services used by a broad workforce or other teams, beyond scripts and prototypes.\nPractical AI systems experience or strong interest in evals, monitoring, MCP/tool use, structured outputs, and agentic workflows.\nExperience building applications for a broad, global workforce, including accessible user experiences, localization, and reliable service delivery.\nExperience building MCP or tool interfaces, agent runtimes, AI evaluation, or safe action execution.\nExperience with workflow orchestration, observability, or resilient integration patter"
-},
-{
-"title": "Implementation Engineer, Observe",
-"company": "Snowflake",
-"location": "Remote · United States",
-"posted": "2026-12-11T19:58:20.578+00:00",
-"link": "https://jobs.ashbyhq.com/snowflake/7e7eb6a8-fc30-46dd-b9d7-c881447b04c9",
-"source": "Snowflake careers",
-"country": "US",
-"years": 5,
-"quals": [
-"5+ years of experience in customer-facing technical roles such as implementation engineer, solutions architect, technical consultant, or SRE",
-"Strong hands-on experience with observability platforms and telemetry pipelines",
-"Practical experience with OpenTelemetry (instrumentation, collectors, exporters, pipelines)",
-"Experience working with one or more commercial or open-source observability solutions (e.g., Splunk, ELK/Elastic, Datadog, New Relic, Dynatr"
-],
-"skills": [
-"Snowflake",
-"Elasticsearch",
-"AWS",
-"Azure",
-"Google Cloud",
-"Docker",
-"Kubernetes",
-"Monitoring",
-"Networking (TCP/IP, DNS)",
-"Help desk / troubleshooting",
-"System design"
-],
-"req": "Snowflake's Observe business unit delivers AI-powered observability at enterprise scale, unifying logs, metrics, and traces across petabytes of telemetry data into a single, trusted, Snowflake-native \n5+ years of experience in customer-facing technical roles such as implementation engineer, solutions architect, technical consultant, or SRE\nStrong hands-on experience with observability platforms and telemetry pipelines\nPractical experience with OpenTelemetry (instrumentation, collectors, exporters, pipelines)\nExperience working with one or more commercial or open-source observability solutions (e.g., Splunk, ELK/Elastic, Datadog, New Relic, Dynatrace, Grafana)\nExperience working in cloud environments (AWS, GCP, Azure) and modern application architectures\nExperience migrating customers from Splunk or ELK to modern observability platforms\nExperience creating implementation templates, runbooks, or enablement content"
 }
 ]
 }
