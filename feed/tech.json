@@ -1,53 +1,65 @@
 {
-"updated": "2026-12-14T06:09:48+00:00",
+"updated": "2026-12-14T06:29:53+00:00",
 "jobs": [
 {
-"title": "Technical Support Representative",
-"company": "DCS Technologies Inc.",
-"location": "Surrey, BC, CA (remote)",
+"title": "Data Engineer",
+"company": "Blueprint Technologies",
+"location": "Remote · United States",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=a271351f58ab2e3c",
+"link": "https://www.indeed.com/viewjob?jk=d44844d87caf1082",
 "source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/technical-support-representative-a271351f58ab2e3c",
-"salary": "$36,499.75 per year",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/sxew65k41us",
+"salary": "$38 - $40 USD per hour",
 "skills": [
-"Networking (TCP/IP, DNS)",
-"IAM",
-"Windows",
-"Microsoft 365",
-"Help desk / troubleshooting",
-"Hardware setup"
+"Python",
+"Java",
+"Scala",
+"SQL",
+"Machine learning",
+"Spark",
+"ETL / data pipelines",
+"Databricks",
+"AWS",
+"Agile / Scrum",
+"System design"
 ]
 },
 {
-"title": "Network & Security Administrator",
-"company": "Procase Consulting Inc",
-"location": "Woodbridge, ON, CA (remote)",
+"title": "IT Administrator",
+"company": "",
+"location": "Surrey, BC, CA (remote)",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"link": "https://ca.indeed.com/viewjob?jk=b7caae52ccd44ede",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148",
-"salary": "$75,000–$85,000 per year",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-administrator-b7caae52ccd44ede",
+"salary": "$60,000.00-$88,700.00 per year",
 "skills": [
+"Python",
+"Java",
+"JavaScript",
+"SQL",
 "Bash/Shell",
-"PowerShell",
+"REST APIs",
+"PostgreSQL",
+"MySQL",
+"SQL Server",
 "Oracle",
+"NoSQL",
+"AWS",
+"Azure",
+"Kubernetes",
+"Jenkins",
+"Git",
 "Linux",
 "Networking (TCP/IP, DNS)",
-"Vulnerability management",
-"IAM",
-"Firewalls",
 "Windows",
-"Microsoft 365",
 "Help desk / troubleshooting",
-"CompTIA Security+",
-"CCNA"
-],
-"req": "About Procase Consulting Procase Consulting Inc. is an established IT consulting and enterprise solutions provider with over 30 years of experience delivering and supporting business-critical systems \nWork directly with clients and technical teams to resolve issues and recommend infrastructure and security improvements. Required Qualifications  Minimum 5 years of professional experience in network \nHands-on experience administering firewalls and network security solutions.\nExperience with Windows Server, Active Directory, Microsoft Entra ID and Microsoft 365.\nExperience with endpoint protection, vulnerability management, patch management and security best practices.\nAbility to work on-site at client offices within the Greater Toronto Area three days per week. Preferred Qualifications  Experience supporting Oracle-based application or infrastructure environments.\nExperience with Linux, cloud infrastructure or PowerShell scripting.\nPrevious experience in IT consulting or supporting multiple organizations."
+"VMware / virtualization"
+]
 },
 {
 "title": "Databricks Data Engineer",
@@ -83,6 +95,54 @@
 "System design"
 ],
 "req": "Company: Alephys Location: Remote (United States) Job Type: Full-Time (Contract / C2C also considered for qualified candidates) About Alephys Founded in 2014, Alephys is a specialized cloud and data e\nTechnical Collaboration & Advisory: Partner closely with client architects, data scientists, and business stakeholders to translate business requirements into clean technical specifications, conduct c\nCore Languages & Distributed Compute: Expert-level proficiency in Python (PySpark) and advanced Spark SQL, with strong fundamentals in distributed Apache Spark execution internals and performance tuni\nModern Databricks Ecosystem: Deep hands-on production experience with Unity Catalog, Spark Declarative Pipelines / Delta Live Tables (DLT), Auto Loader, and Delta Lake.\nProblem Solving & Communication: Strong analytical and debugging skills paired with clear written and verbal communication to collaborate effectively across client and internal engineering teams. Pref\nProduction Infrastructure-as-Code (IaC) experience using Terraform to provision and manage Databricks workspaces, clusters, and Unity Catalog objects.\nExperience with event-driven ingestion architectures, Apache Kafka / Confluent, or Change Data Feed (CDF) incremental processing."
+},
+{
+"title": "Network & Security Administrator",
+"company": "Procase Consulting Inc",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148",
+"salary": "$75,000–$85,000 per year",
+"skills": [
+"Bash/Shell",
+"PowerShell",
+"Oracle",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"CompTIA Security+",
+"CCNA"
+],
+"req": "About Procase Consulting Procase Consulting Inc. is an established IT consulting and enterprise solutions provider with over 30 years of experience delivering and supporting business-critical systems \nWork directly with clients and technical teams to resolve issues and recommend infrastructure and security improvements. Required Qualifications  Minimum 5 years of professional experience in network \nHands-on experience administering firewalls and network security solutions.\nExperience with Windows Server, Active Directory, Microsoft Entra ID and Microsoft 365.\nExperience with endpoint protection, vulnerability management, patch management and security best practices.\nAbility to work on-site at client offices within the Greater Toronto Area three days per week. Preferred Qualifications  Experience supporting Oracle-based application or infrastructure environments.\nExperience with Linux, cloud infrastructure or PowerShell scripting.\nPrevious experience in IT consulting or supporting multiple organizations."
+},
+{
+"title": "Technical Support Representative",
+"company": "DCS Technologies Inc.",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=a271351f58ab2e3c",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/technical-support-representative-a271351f58ab2e3c",
+"salary": "$36,499.75 per year",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup"
+]
 },
 {
 "title": "Administrative Assistant",
@@ -925,6 +985,21 @@
 "SAP"
 ],
 "req": "Serves as the senior subject matter expert for HR technology platforms and workforce management solutions.\nSupports collective agreement implementation, policy changes, organizational restructuring, and workforce planning initiatives through system design and configuration. Systems Integration and Data Man\nPrepares and presents analytical findings and recommendations to senior leadership. Additional Duties/Responsibilities -------------------------------------- Workforce Management and Time & Attendance\nCoordinates project activities with internal stakeholders, consultants, vendors, and technical teams.\nSupports internal and external reporting obligations and benchmarking initiatives. Other Duties:  Performs related duties as assigned. Knowledge, Skills, and Abilities --------------------------------\nProgressively responsible experience supporting enterprise workforce management, HR technology, payroll, and reporting systems for public sector organizations with varied lines of business, including \nExperience leading system implementations, upgrades, integrations, and optimization initiatives.\nExperience with system integrations, APIs, middleware, and enterprise applications.\nExperience managing multiple projects and competing priorities.\nAbility to support and demonstrate the Region’s values. Region of Waterloo is committed to building a workforce through fair, equitable, and accessible hiring practices that allow us to hire qualified"
+},
+{
+"title": "Control System Programmer Analyst",
+"company": "CITY OF WINNIPEG",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=b926c19c6103b7dd",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://careers.winnipeg.ca/psc/cgext/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=127661&PostingSeq=1",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "Develop and maintain technical documentation, specifications, records, and reporting tools to support the operation, maintenance, and improvement of control systems  Provide technical support, trainin\nOne (1) year experience supporting, configuring, troubleshooting, programming, or maintaining industrial process control and automation systems, programmable logic controllers, SCADA systems, HMI syst\nExperience troubleshooting electrical, electronic, instrumentation, control, communications, or integration issues.\nExperience developing, configuring, implementing, or maintaining process control, operator interface and computer server systems.\nExperience using computer applications to support system programming and configuration, analysis, reporting, documentation, or maintenance tracking.\nExperience supporting security and access control systems, is an asset.\nExperience in water, wastewater, or heavy industrial environments, is an asset.\nAbility to organize and prioritize maintenance, support, and project-related work with a high degree of independence.\nIMPORTANT: Applicants who have been educated outside of Canada must have education which is comparable to the minimum qualification in Canada. Applicants submitting foreign credentials require an offi\nA Police Information Check satisfactory to the employer will be required from the successful candidate, at their expense.\nMust possess and maintain a valid Manitoba Class 5 driver's license. The successful applicant will be required"
 },
 {
 "title": "Intern, Organizational Learning & Development (Winter 2027)",
@@ -4571,6 +4646,16 @@
 "location": "Manitoba, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4466219180",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Specialist",
+"company": "Fidelity Canada",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4491946675",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
