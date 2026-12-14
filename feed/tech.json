@@ -1,6 +1,34 @@
 {
-"updated": "2026-12-14T04:19:50+00:00",
+"updated": "2026-12-14T04:29:47+00:00",
 "jobs": [
+{
+"title": "Network & Security Administrator",
+"company": "Procase Consulting Inc",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148",
+"salary": "$75,000–$85,000 per year",
+"skills": [
+"Bash/Shell",
+"PowerShell",
+"Oracle",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"CompTIA Security+",
+"CCNA"
+],
+"req": "About Procase Consulting Procase Consulting Inc. is an established IT consulting and enterprise solutions provider with over 30 years of experience delivering and supporting business-critical systems \nWork directly with clients and technical teams to resolve issues and recommend infrastructure and security improvements. Required Qualifications  Minimum 5 years of professional experience in network \nHands-on experience administering firewalls and network security solutions.\nExperience with Windows Server, Active Directory, Microsoft Entra ID and Microsoft 365.\nExperience with endpoint protection, vulnerability management, patch management and security best practices.\nAbility to work on-site at client offices within the Greater Toronto Area three days per week. Preferred Qualifications  Experience supporting Oracle-based application or infrastructure environments.\nExperience with Linux, cloud infrastructure or PowerShell scripting.\nPrevious experience in IT consulting or supporting multiple organizations."
+},
 {
 "title": "Databricks Data Engineer",
 "company": "",
@@ -35,34 +63,6 @@
 "System design"
 ],
 "req": "Company: Alephys Location: Remote (United States) Job Type: Full-Time (Contract / C2C also considered for qualified candidates) About Alephys Founded in 2014, Alephys is a specialized cloud and data e\nTechnical Collaboration & Advisory: Partner closely with client architects, data scientists, and business stakeholders to translate business requirements into clean technical specifications, conduct c\nCore Languages & Distributed Compute: Expert-level proficiency in Python (PySpark) and advanced Spark SQL, with strong fundamentals in distributed Apache Spark execution internals and performance tuni\nModern Databricks Ecosystem: Deep hands-on production experience with Unity Catalog, Spark Declarative Pipelines / Delta Live Tables (DLT), Auto Loader, and Delta Lake.\nProblem Solving & Communication: Strong analytical and debugging skills paired with clear written and verbal communication to collaborate effectively across client and internal engineering teams. Pref\nProduction Infrastructure-as-Code (IaC) experience using Terraform to provision and manage Databricks workspaces, clusters, and Unity Catalog objects.\nExperience with event-driven ingestion architectures, Apache Kafka / Confluent, or Change Data Feed (CDF) incremental processing."
-},
-{
-"title": "Network & Security Administrator",
-"company": "Procase Consulting Inc",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148",
-"salary": "$75,000–$85,000 per year",
-"skills": [
-"Bash/Shell",
-"PowerShell",
-"Oracle",
-"Linux",
-"Networking (TCP/IP, DNS)",
-"Vulnerability management",
-"IAM",
-"Firewalls",
-"Windows",
-"Microsoft 365",
-"Help desk / troubleshooting",
-"CompTIA Security+",
-"CCNA"
-],
-"req": "About Procase Consulting Procase Consulting Inc. is an established IT consulting and enterprise solutions provider with over 30 years of experience delivering and supporting business-critical systems \nWork directly with clients and technical teams to resolve issues and recommend infrastructure and security improvements. Required Qualifications  Minimum 5 years of professional experience in network \nHands-on experience administering firewalls and network security solutions.\nExperience with Windows Server, Active Directory, Microsoft Entra ID and Microsoft 365.\nExperience with endpoint protection, vulnerability management, patch management and security best practices.\nAbility to work on-site at client offices within the Greater Toronto Area three days per week. Preferred Qualifications  Experience supporting Oracle-based application or infrastructure environments.\nExperience with Linux, cloud infrastructure or PowerShell scripting.\nPrevious experience in IT consulting or supporting multiple organizations."
 },
 {
 "title": "Administrative Assistant",
