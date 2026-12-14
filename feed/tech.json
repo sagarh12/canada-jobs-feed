@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T19:29:59+00:00",
+"updated": "2026-12-14T19:39:47+00:00",
 "jobs": [
 {
 "title": "Zoning & Special Projects - Summer Student",
@@ -12,6 +12,47 @@
 "years": null,
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=04bf51f8-d2dd-4641-ba92-183522f6e8b3&ccId=19000101_000001&jobId=600723&source=IN&lang=en_CA",
 "req": "Department and Commission: Planning and Urban Design, Development Services Vacancy Type: Temporary Summer Student Posting Date: December 14, 2026 Application Deadline: January 10, 2027 About the City \nInnovation: Investing in each other and the way we deliver our programs and services. We are looking for candidates who bring these values to life through their actions, decisions, and leadership appr"
+},
+{
+"title": "Customer Engineer",
+"company": "Hex",
+"location": "Remote · United States",
+"posted": "2026-12-14T19:37:53.102+00:00",
+"link": "https://jobs.ashbyhq.com/hex/977eca81-fdff-40f5-93df-8a0a1ffd56a8",
+"source": "Hex careers",
+"country": "US",
+"years": 3,
+"salary": "$100",
+"skills": [
+"Python",
+"SQL",
+"Snowflake",
+"Figma"
+],
+"req": "Customer Engineering at Hex is a post-sale focused role that works closely with our Account Executives, Product Experts and EPD teams to deliver a top-notch technical customer experience. As a Custome\nBecome a Hex product expert capable of guiding customers through initial product setup, asset development, and technical questions\nIdentify patterns from your book of business that can be reused, automated, or incorporated into the product experience\nAggregate and share product feedback internally based on your experiences working hands-on with customers to inform our product roadmap and prioritization\nYou’re customer and data-obsessed. You have 3+ years working in a technical customer-facing role (Sales/Customer Engineering, Solutions Architect, Technical Account Management) in addition to your ove\nYou mirror our core data persona’s technical capabilities. You are fluent in SQL and Python. You have familiarity with the data tooling ecosystem (traditional BI, cloud data warehouses, semantic layer\nYou are an effective communicator & advisor. You work well with technical stakeholders (internal & external) to gather/deliver feedback, share timelines, and drive progress. You are comfortable asking"
+},
+{
+"title": "Software Engineer, Backend, Billing",
+"company": "Ramp",
+"location": "Remote · United States",
+"posted": "2026-12-14T19:33:56.307+00:00",
+"link": "https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+"source": "Ramp careers",
+"country": "US",
+"years": null,
+"salary": "$275",
+"quals": [
+"Experience building and operating production backend systems, with ownership that extends beyond launch to reliability, maintenance, and ong",
+"The ability to own a system or product area, set technical direction within a team, and connect engineering decisions to a product roadmap",
+"Strong judgment about data modeling, APIs, and stateful workflows where correctness and consistency matter",
+"An approach to system design that accounts for retries, partial failures, changing requirements, and safe migrations"
+],
+"skills": [
+"REST APIs",
+"System design",
+"Embedded systems"
+],
+"req": "The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nBilling sits within Money Platform and builds the systems that help customers pay Ramp accurately and reliably. From pricing and plans to invoicing and payments, our work connects the products custome\nPartner with Product, Design, Finance, and other engineering teams to turn complex billing rules into dependable customer experiences\nExperience building and operating production backend systems, with ownership that extends beyond launch to reliability, maintenance, and ongoing improvement\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records."
 },
 {
 "title": "Security Operations Engineer",
