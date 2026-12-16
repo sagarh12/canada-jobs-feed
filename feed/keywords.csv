@@ -1,12 +1,12 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,42%,3327,800,6331,2026-12-16
-2,SQL,Language,23%,1851,463,3492,2026-12-16
+1,Help desk / troubleshooting,IT support,42%,3329,802,6333,2026-12-16
+2,SQL,Language,24%,1854,466,3495,2026-12-16
 3,Excel,Data & AI,22%,1763,502,3190,2026-12-16
-4,Python,Language,22%,1751,467,3288,2026-12-16
-5,REST APIs,Framework,22%,1745,416,3352,2026-12-16
-6,Hardware setup,IT support,17%,1370,372,2654,2026-12-16
-7,System design,Practice,16%,1292,332,2546,2026-12-16
-8,Microsoft 365,IT support,16%,1233,304,2315,2026-12-16
+4,Python,Language,22%,1755,471,3292,2026-12-16
+5,REST APIs,Framework,22%,1747,418,3354,2026-12-16
+6,Hardware setup,IT support,17%,1371,373,2655,2026-12-16
+7,System design,Practice,16%,1293,333,2547,2026-12-16
+8,Microsoft 365,IT support,16%,1234,305,2316,2026-12-16
 9,Azure,Cloud & DevOps,15%,1205,310,2279,2026-12-16
 10,Agile / Scrum,Practice,15%,1189,256,2211,2026-12-16
 11,Git,Cloud & DevOps,13%,1057,237,1966,2026-12-16
@@ -16,20 +16,20 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 15,Cybersecurity,Security,12%,948,259,1720,2026-12-16
 16,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,948,213,1713,2026-12-16
 17,IAM,Security,11%,905,225,1639,2026-12-16
-18,"Ticketing (ServiceNow, Jira)",IT support,11%,830,218,1571,2026-12-16
-19,Statistics,Data & AI,9%,746,195,1365,2026-12-16
-20,"Testing (unit, automated)",Practice,9%,737,158,1368,2026-12-16
+18,"Ticketing (ServiceNow, Jira)",IT support,11%,831,219,1572,2026-12-16
+19,Statistics,Data & AI,9%,747,196,1366,2026-12-16
+20,"Testing (unit, automated)",Practice,9%,738,159,1369,2026-12-16
 21,Power BI,Data & AI,9%,713,189,1391,2026-12-16
-22,Linux,Cloud & DevOps,9%,712,176,1322,2026-12-16
-23,LLMs / GenAI,Data & AI,8%,661,157,1287,2026-12-16
-24,JavaScript,Language,8%,656,140,1340,2026-12-16
+22,Linux,Cloud & DevOps,9%,713,177,1323,2026-12-16
+23,LLMs / GenAI,Data & AI,8%,663,159,1289,2026-12-16
+24,JavaScript,Language,8%,657,141,1341,2026-12-16
 25,Java,Language,7%,579,158,1161,2026-12-16
 26,ETL / data pipelines,Data & AI,7%,573,147,1092,2026-12-16
-27,Jira,Practice,7%,551,123,1038,2026-12-16
+27,Jira,Practice,7%,552,124,1039,2026-12-16
 28,Docker,Cloud & DevOps,7%,520,121,955,2026-12-16
 29,Vulnerability management,Security,7%,515,115,899,2026-12-16
-30,Machine learning,Data & AI,6%,495,144,969,2026-12-16
-31,C,Language,6%,493,130,1011,2026-12-16
+30,Machine learning,Data & AI,6%,496,145,970,2026-12-16
+31,C,Language,6%,494,131,1012,2026-12-16
 32,Monitoring,Cloud & DevOps,6%,489,132,912,2026-12-16
 33,HTML/CSS,Language,6%,473,104,937,2026-12-16
 34,SDLC,Practice,6%,460,124,808,2026-12-16
@@ -37,7 +37,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 36,React,Framework,5%,428,98,841,2026-12-16
 37,Firewalls,Security,5%,407,110,723,2026-12-16
 38,PowerShell,Language,5%,391,96,717,2026-12-16
-39,Salesforce,Practice,5%,388,79,750,2026-12-16
+39,Salesforce,Practice,5%,389,80,751,2026-12-16
 40,TypeScript,Language,5%,383,75,778,2026-12-16
 41,SQL Server,Database,5%,382,90,751,2026-12-16
 42,Embedded systems,Practice,5%,380,116,664,2026-12-16
@@ -53,10 +53,10 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 52,Data structures & algorithms,Practice,4%,316,73,649,2026-12-16
 53,Data visualization,Data & AI,4%,311,81,575,2026-12-16
 54,Terraform,Cloud & DevOps,4%,309,74,567,2026-12-16
-55,Google Workspace,IT support,4%,307,98,562,2026-12-16
+55,Google Workspace,IT support,4%,308,99,563,2026-12-16
 56,Infrastructure as code,Cloud & DevOps,4%,299,73,534,2026-12-16
 57,C++,Language,4%,283,81,556,2026-12-16
-58,SAP,Practice,4%,276,76,532,2026-12-16
+58,SAP,Practice,3%,276,76,532,2026-12-16
 59,PostgreSQL,Database,3%,266,65,523,2026-12-16
 60,macOS,IT support,3%,263,59,483,2026-12-16
 61,Node.js,Framework,3%,258,51,486,2026-12-16
@@ -115,19 +115,19 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 114,Next.js,Framework,1%,63,9,131,2026-12-16
 115,Ruby on Rails,Framework,1%,63,15,106,2026-12-16
 116,dbt,Data & AI,1%,62,22,112,2026-12-16
-117,Redis,Database,1%,53,6,99,2026-12-16
-118,Vector databases,Database,1%,52,9,112,2026-12-16
+117,Vector databases,Database,1%,53,10,113,2026-12-16
+118,Redis,Database,1%,53,6,99,2026-12-16
 119,MATLAB,Language,1%,52,17,99,2026-12-16
 120,FastAPI,Framework,1%,48,8,92,2026-12-16
 121,DynamoDB,Database,1%,48,13,89,2026-12-16
 122,NLP,Data & AI,1%,47,13,102,2026-12-16
 123,Kotlin,Language,1%,47,16,91,2026-12-16
 124,Pandas,Data & AI,1%,46,8,96,2026-12-16
-125,Deep learning,Data & AI,1%,45,10,86,2026-12-16
-126,A/B testing,Data & AI,1%,45,13,84,2026-12-16
-127,jQuery,Framework,1%,45,6,84,2026-12-16
-128,Computer vision,Data & AI,1%,45,9,83,2026-12-16
-129,TensorFlow,Data & AI,1%,45,9,82,2026-12-16
+125,Deep learning,Data & AI,1%,46,11,87,2026-12-16
+126,Computer vision,Data & AI,1%,46,10,84,2026-12-16
+127,TensorFlow,Data & AI,1%,46,10,83,2026-12-16
+128,A/B testing,Data & AI,1%,45,13,84,2026-12-16
+129,jQuery,Framework,1%,45,6,84,2026-12-16
 130,Django,Framework,1%,42,9,80,2026-12-16
 131,React Native,Framework,0%,37,12,73,2026-12-16
 132,scikit-learn,Data & AI,0%,35,7,58,2026-12-16
@@ -145,7 +145,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 144,Dart,Language,0%,15,4,20,2026-12-16
 145,Cassandra,Database,0%,14,0,25,2026-12-16
 146,Blockchain,Practice,0%,13,3,27,2026-12-16
-147,Hugging Face,Data & AI,0%,12,3,25,2026-12-16
+147,Hugging Face,Data & AI,0%,13,4,26,2026-12-16
 148,SQLite,Database,0%,11,3,24,2026-12-16
 149,Embedded C,Language,0%,9,2,18,2026-12-16
 150,Verilog/VHDL,Language,0%,7,3,13,2026-12-16
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,2,1,6,2026-12-16
 155,C#,Language,0%,0,0,4,2026-12-16
 
-,Based on 7882 postings in the last 30 days (14676 all time)
+,Based on 7887 postings in the last 30 days (14681 all time)
