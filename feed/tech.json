@@ -1,41 +1,71 @@
 {
-"updated": "2026-12-16T04:39:58+00:00",
+"updated": "2026-12-16T04:49:48+00:00",
 "jobs": [
 {
-"title": "Data Analyst",
-"company": "AOW Technologies",
+"title": "Insights Analyst",
+"company": "NVA",
 "location": "Remote · United States",
 "posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=667a3b4d06401082",
+"link": "https://www.indeed.com/viewjob?jk=6e4b9d7b94552274",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-667a3b4d06401082",
-"salary": "$89,000 - $113,000 USD per year",
+"years": 3,
+"apply": "https://nva.avature.net/jobs/JobDetail?jobId=36380",
+"salary": "$111,000 - $153,000 USD per year",
 "skills": [
+"Python",
+"R",
 "SQL",
-"Excel",
-"Data visualization"
+"LLMs / GenAI",
+"Statistics",
+"Azure"
 ],
-"req": "Your impact: Clear dashboards and analysis help stakeholders make better-informed decisions. Qualifications  Technical proficiency with data analytics tools."
+"req": "Job Title: Insights Analyst Job Summary: The Insights Analyst is a hands-on individual-contributor role that turns NVA’s enterprise data into answers the business can act on. Working within NVA’s Data\nContinuously evaluate emerging AI tools and analytical techniques, and share learnings and good practices with peers and business partners to raise the analytical capability of the organization. Minim\nHands-on experience using AI tools such as Claude, ChatGPT, or Gemini to analyze data and build analytical artifacts (e.g., interactive reports, dashboards, or automated workflows), with the disciplin"
 },
 {
-"title": "Business Analyst",
-"company": "Held Properties, Inc.",
-"location": "Remote · United States",
+"title": "Sales Support and Administration",
+"company": "Evergreen Exhibitions Ltd",
+"location": "Parksville, BC, CA",
 "posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=3b147fd70efc48d8",
+"link": "https://ca.indeed.com/viewjob?jk=dbf65fa229a10be5",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/business-analyst-3b147fd70efc48d8",
-"salary": "$89,600 - $115,200 USD per year",
+"apply": "http://ca.indeed.com/job/sales-support-and-administration-dbf65fa229a10be5",
+"salary": "$25.00 per hour"
+},
+{
+"title": "Account Executive, Data – Canadian Federal Government",
+"company": "Salesforce",
+"location": "Ontario - Remote",
+"posted": "2026-12-16",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790",
+"source": "Salesforce careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Media Firmware Development Engineer",
+"company": "Solidigm",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=466c78cc43776b23",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.smartrecruiters.com/Solidigm/744000167323358-media-firmware-development-engineer",
+"salary": "$91,152 - $134,500 CAD",
 "skills": [
-"Excel",
-"Data visualization",
-"Agile / Scrum"
+"Python",
+"C++",
+"C",
+"Git",
+"Hardware setup",
+"Agile / Scrum",
+"Data structures & algorithms",
+"Embedded systems"
 ],
-"req": "Your impact: Clear analysis helps teams make informed decisions and address stakeholder needs. Experience  Demonstrated technical proficiency with data analysis tools."
+"req": "Company Description Join a multibillion-dollar global company that brings together amazing technology, people, and operational scale to become a powerhouse in the memory industry. Headquartered in Ran\nExperience using software development and debug tools, such as Git, Python, and C/C++ debuggers.\nDemonstrated ability to analyze technical problems, interpret test or debug data, and communicate findings clearly through coursework, internships, research, or engineering projects. Preferred Qualifi\nCoursework, internship, research, or project exposure to NAND flash memory concepts, including SLC, TLC, and QLC operation and related performance, endurance, retention, and reliability tradeoffs."
 },
 {
 "title": "Systems Analyst",
@@ -69,37 +99,40 @@
 "req": "Systems Analyst =================== The City of Richmond is committed to be the most appealing, livable, well-managed community in Canada, a vision that is only made possible by developing our most va\nCoordinates with application software vendors, internal and external user groups and consultants in collaboration with the IT Department to fulfill project and operational tasks.\nProvides regular updates to Project Manager on project activities. Knowledge, Skills & Abilities: -----------------------------------  Working knowledge and experience in implementing and administerin\nWorking knowledge of the principles and practices of software development life cycle including source code version control and system integration  Working knowledge and experience in Cloud Technologie\nExperience in leading major software release upgrades. Project management experience in ERP systems implementation.\nAbility to establish and maintain effective working relationships with a variety of internal and external contacts and provides technical advice and assistance on matters related to the work.\nAbility to successfully pass a Police Information Check. Qualifications and Experience: ---------------------------------- Graduation from a technical institute with a two (2) year Diploma program in \nConsidered as asset:  Familiarity with GIS, such as ESRI ArcGIS, and spatial data and experience with Safe Software FME or similar platforms."
 },
 {
-"title": "Media Firmware Development Engineer",
-"company": "Solidigm",
-"location": "Vancouver, BC, CA",
+"title": "Business Analyst",
+"company": "Held Properties, Inc.",
+"location": "Remote · United States",
 "posted": "2026-12-16",
-"link": "https://ca.indeed.com/viewjob?jk=466c78cc43776b23",
+"link": "https://www.indeed.com/viewjob?jk=3b147fd70efc48d8",
 "source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://jobs.smartrecruiters.com/Solidigm/744000167323358-media-firmware-development-engineer",
-"salary": "$91,152 - $134,500 CAD",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/business-analyst-3b147fd70efc48d8",
+"salary": "$89,600 - $115,200 USD per year",
 "skills": [
-"Python",
-"C++",
-"C",
-"Git",
-"Hardware setup",
-"Agile / Scrum",
-"Data structures & algorithms",
-"Embedded systems"
+"Excel",
+"Data visualization",
+"Agile / Scrum"
 ],
-"req": "Company Description Join a multibillion-dollar global company that brings together amazing technology, people, and operational scale to become a powerhouse in the memory industry. Headquartered in Ran\nExperience using software development and debug tools, such as Git, Python, and C/C++ debuggers.\nDemonstrated ability to analyze technical problems, interpret test or debug data, and communicate findings clearly through coursework, internships, research, or engineering projects. Preferred Qualifi\nCoursework, internship, research, or project exposure to NAND flash memory concepts, including SLC, TLC, and QLC operation and related performance, endurance, retention, and reliability tradeoffs."
+"req": "Your impact: Clear analysis helps teams make informed decisions and address stakeholder needs. Experience  Demonstrated technical proficiency with data analysis tools."
 },
 {
-"title": "Account Executive, Data – Canadian Federal Government",
-"company": "Salesforce",
-"location": "Ontario - Remote",
+"title": "Data Analyst",
+"company": "AOW Technologies",
+"location": "Remote · United States",
 "posted": "2026-12-16",
-"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790",
-"source": "Salesforce careers",
-"country": "CA",
-"years": null
+"link": "https://www.indeed.com/viewjob?jk=667a3b4d06401082",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-667a3b4d06401082",
+"salary": "$89,000 - $113,000 USD per year",
+"skills": [
+"SQL",
+"Excel",
+"Data visualization"
+],
+"req": "Your impact: Clear dashboards and analysis help stakeholders make better-informed decisions. Qualifications  Technical proficiency with data analytics tools."
 },
 {
 "title": "Packaging Assembly Engineer",
@@ -6031,7 +6064,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/upyOv7ffowBuzald6Od79dkTWjM8EOvPK3vmD4anHGo#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/PwWe4diFsJQVmo8F81NaU43Fz6Q2Esp-sUgtpPjDqrE#.job_boards.Indeed",
 "quals": [
 "Demonstrated experience in providing regular progress updates and reports to various audience levels including Project Managers, project Spo",
 "Proven data analysis skills to collect and synthesize data and make data driven recommendations.",
@@ -6674,7 +6707,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 8,
-"apply": "https://candidateportal.ceipal.com/job-details/Kvcbi0tgnmT84PCKKB_WLhaAPCUHyqcfDyL6JwRsC94#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/yi84uDcULqEG-qBG-SHpjeEEwZoLGpUxXs1XqiLC_aU#.job_boards.Indeed",
 "req": "Business Analyst Facets Location: Remote (anywhere in the continental US; must be able to work West Coast hours) We are looking for a Business Analyst with strong Facets experience to review Facets IT"
 },
 {
@@ -8611,6 +8644,195 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-15",
 "link": "https://www.linkedin.com/jobs/view/4502604374",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "EMONSTER SOLUTIONS LTD.",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50934642",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "[2027] Software Engineer, Rendering - Early Career",
+"company": "Roblox",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=22cbeaaec6912d3e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.roblox.com/jobs/8435829",
+"salary": "$144,950",
+"skills": [
+"C++",
+"REST APIs",
+"Data structures & algorithms",
+"System design"
+],
+"req": "Vancouver, British Columbia, CanadaEarly CareerID: 51862 Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experien\nBe mentored by senior engineers and actively engaged in architectural discussions and system design for our proprietary, in-house engine.\nCollaborate with technical artists and other engineering teams to understand and address the present and future needs of our creators. You Are:  Possessing or pursuing an undergraduate or graduate deg"
+},
+{
+"title": "CLDRSRC10603 - Business Analyst - Intermediate - Toronto, ON (Hybrid - 2 days a week onsite)",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=f29910f18411522e",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://candidateportal.ceipal.com/job-details/5ZBWQGgseulEvjhEjV0obfia1P0WolCKRuUwR0GD86I#.job_boards.Indeed",
+"skills": [
+"Microsoft 365",
+"Help desk / troubleshooting",
+"ITIL"
+],
+"req": "Must Haves:  5+ years experience with ITSM  ITIL version 3 or higher Certification  5+ years experience as a Business Analyst  5+ years experience with development of IT Service Management process Job\nProvide support to the project team and Ministry partners to complete and manage all required aspects of the project including documentation.\nWork with project team to ensure successful business adoptions is achieved for the Public Safety Radio Network (PSRN) project Skills Experience and Skill Set Requirements  Participate in the developme\nMust be able to articulate messages that can be followed and understood.\nOver 3 years working in and around ITIL processes.\nExperience in capturing and analyzing complex and sometimes competing business requirements or issues to develop a set of recommendations.\nExperience in capturing and translating complex business processes and procedures into technology workflows, features and configurations.\nKnowledge and experience both in a strategic and operational public sector governance models, experience managing complex, multi-unit, multi-stakeholder and multiple levels of public sector executive \nDemonstrated experience of working with multiple stakeholders in a broader public sector (BPS) environment.\nExperience of projects involving, network design, civil structures, user equipment distribution and operations.\nExperience with projects involving large number of users (over 30,000), meeting their business requirements, training and communicatio"
+},
+{
+"title": "Research Intern, Applied Clinical Intelligence",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=7d5e8d4d9db14e39",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/aevius/717a22c0-0e2b-4427-8928-0c580ab85968?utm_source=xZAMKQQJy8",
+"salary": "$50 - $100 USD per hour",
+"skills": [
+"Python",
+"Machine learning",
+"Statistics"
+],
+"req": "About Aevius ---------------- Aevius builds models that learn from a patient’s history across visits. Our research and engineering teams study how those models can help healthcare and life sciences or\nShare reproducible code, a clear figure, and a short research note explaining the result, its limits, and what you’d test next. What you’ll bring --------------------- You’ve used Python to work with "
+},
+{
+"title": "Process Improvement Intern",
+"company": "Saint-Gobain",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=c27d423dd8bab6fe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://joinus.saint-gobain.com/description?nPostingTargetId=334223&id=Q2FFK026203F3VBQBLO7V8M1O&LG=EN&languageSelect=EN&source=Indeed&sType=Indeed+Organic",
+"salary": "$24.00 per hour",
+"skills": [
+"Excel",
+"Statistics"
+],
+"req": "WHY DO WE NEED YOU? Job Summary CertainTeed Roofing Fremont, CA is seeking a motivated summer intern who's eager to gain hands on experience and industry exposure related to manufacturing and engineer"
+},
+{
+"title": "Digital Assets Internship",
+"company": "Lactalis USA",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=fa621a2270960d00",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679/Lactalis-USA-Careers/Digital-Assets-Internship?source=Indeed_Feed",
+"salary": "$19 - $21 USD per hour",
+"skills": [
+"Excel",
+"Help desk / troubleshooting"
+],
+"req": "Description: Ready for more than just a job? Build a career with purpose. At Lactalis in the USA, we’re committed to providing meaningful opportunities for our people to learn, grow, and thrive—whethe\nPrioritize incoming workflow, develop training materials, and make sure internal and external users have  streamlined experiences.\nDevelop skills and expertise in digital asset curation and syndication by staying current with digital  technologies and contributing to the evolution of new content formats.\nReasonable accommodations may be made to enable individuals with disabilities to perform the essential functions. Requirements: From your STORY to ours Qualified applicants will contribute the followi\nMinimum of 1-2 years of proven experience in digital asset management or digital asset organization.\nExperience with asset curation, with 1–2 years of experience in digital asset management (DAM)  administration or a related field.\nSome experience in data governance, standards, and process development.\nExperience with Adobe Creative Cloud, Microsoft Office Suite, Google Analytics, or other tools."
+},
+{
+"title": "Junior Budget & Labor Analyst",
+"company": "Massachusetts Bay Transportation Authority",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=03aa33870d8480f6",
+"source": "Indeed",
+"country": "US",
+"years": 7,
+"apply": "https://www.governmentjobs.com/careers/mbtama/jobs/5576251/junior-budget-labor-analyst",
+"salary": "$67,540 - $70,000 USD per year",
+"skills": [
+"Excel",
+"Statistics",
+"Data visualization",
+"Oracle",
+"SAP"
+],
+"req": "At the MBTA, we envision a thriving region enabled by a best-in-class transit system. Our mission is to serve the public by providing safe, reliable, and accessible transportation. MBTA’s core values \nAssist with the development, maintenance, and implementation of methods of analyzing and modeling financial information, responding to requests for both internal and external data.\nRespond to inquiries from various constituencies both internal and external in a courteous and professional manner consistent with the Authority's \"Driven by Customer Service\" quality standard.\nPerform all other duties and projects that may be assigned. Additional responsibilities may include focus on one or more departments or locations. See applicable addendum for department or location sp\n0 to 2 years of experience in data analytics, accounting, budgeting and/or financial analysis.\nExcellent customer service skills. Substitutions  A High School Diploma or GED with an additional seven (7) years of directly related experience substitutes for the bachelor’s degree requirement.\nAn associate degree from an accredited institution an additional three (3) years of directly related experience substitutes for the bachelor’s degree requirement.\nA master’s degree in a related subject substitutes for two (2) years of general experience.\nA nationally recognized certification, or statewide/professional certification in a related field substitutes for one year of experience. Preferred Experience & Skills ---------"
+},
+{
+"title": "Machine Learning Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=d745b4e58b177d99",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/aevius/08d7b18d-b70c-4bfe-8f49-4e7670342f15?utm_source=xZAMKQQJy8",
+"salary": "$140,000 - $225,000 USD per year",
+"start": "January 1, 2027",
+"skills": [
+"Python",
+"SQL",
+"PyTorch",
+"Machine learning",
+"LLMs / GenAI",
+"Windows",
+"Hardware setup"
+],
+"req": "Benchmark and ship models: Build the benchmarks every model version runs through, and bring new models from research into production. What we're looking for --------------------------  Production ML: \nModelling depth: Strong grounding in best practices for building and validating models, and hands-on experience adapting pretrained models to new problems, especially in prediction methods, interpreta\nLLMs and agents: Experience building with LLMs or agents that use tools, and writing clear enough for both people and agents to follow."
+},
+{
+"title": "IT Help Desk Technician",
+"company": "Omni Strategic Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=a81f3ef2c0767df4",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735695/Omni-Strategic-Technologies-Inc/IT-Help-Desk-Technician?source=Indeed_Feed",
+"skills": [
+"IAM",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA Network+"
+],
+"req": "Description: About Us At Omni, we don’t just integrate technology with business — we empower people. Our culture is built on collegiality, teamwork, and service, where professionals thrive by supporti\nContribute to and improve internal knowledge bases and checklists. Requirements: What You Bring  2+ years of experience in IT support, including desktop troubleshooting, networking, and Active Directo"
+},
+{
+"title": "Technical Support Specialist - Weekend Day Shift",
+"company": "University of the Cumberlands",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=06d6481e95154b11",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ucumberlands.wd1.myworkdayjobs.com/en-US/careers/job/Williamsburg-KY/Technical-Support-Specialist---Weekend-Day-Shift_R3662-1",
+"skills": [
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Get Set for Cumberlands! Join our team of student-focused individuals working together in order to encourage intellectual and spiritual growth, leadership and service. CURRENT STUDENT or EMPLOYEE? Ple\nProvide support for the university's learning management system (LMS), including troubleshooting user issues and assisting faculty and students with common course and system functions.\nAssist faculty and students with LMS tools such as course content, tests, quizzes, grade books, rubrics, and related instructional features.\nDevelop and maintain support documentation, user guides, and training resources for students, faculty, and staff.\nPerform other duties as assigned. Required Qualifications  Bachelor's degree in Information Technology, Computer Science, Educational Technology, or a related field, or an equivalent combination of ed\nExperience providing technical support in a helpdesk, service desk, educational technology, or similar customer support environment.\nAbility and commitment to consistently work 8:00 AM-5:00 PM (ET), five days per week, including Friday, Saturday, and Sunday. The remaining two workdays will be assigned based on departmental coverage\nExperience with helpdesk ticketing systems and remote support tools.\nExperience supporting a learning management system, including user troubleshooting and faculty or student support."
+},
+{
+"title": "Software Engineer I, Session Replay - Product Engineering",
+"company": "EngRadar",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502605743",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -11202,7 +11424,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://queensu.njoyn.com/cl4/xweb/xweb.asp?tbtoken=bFFdRhIXCBoHa3YFNiMiCFpBcRZEcFkud0hYVFoJE2FfUTYfXTASdhN3BwkbUxFaS3cqWA%3D%3D&chk=ZVpaShw%3D&clid=74827&Page=JobDetails&Jobid=J1026-0588&BRID=466363&lang=1",
+"apply": "https://queensu.njoyn.com/cl4/xweb/xweb.asp?tbtoken=YFlYRRhaDVByZnB1RVFWE09KdRVZaVUoBCBMIi15DXkqLEQdX0JocWpxd0IYGhJWQXJjF3U%3D&chk=ZVpaShM%3D&clid=74827&Page=JobDetails&Jobid=J1026-0588&BRID=466363&lang=1",
 "salary": "$62,142.00 - $75,772.00/Year",
 "skills": [
 "Help desk / troubleshooting",
@@ -11284,7 +11506,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://queensu.njoyn.com/cl4/xweb/xweb.asp?tbtoken=Z1lRRRlZDVAHF3RwQCNSEU89cmNcaVUuAyRMIVgLDnldWjEbXDVtARBxAjIYGhJWQXJjF3U%3D&chk=ZVpaShM%3D&clid=74827&Page=JobDetails&Jobid=J1126-0063&BRID=466357&lang=1",
+"apply": "https://queensu.njoyn.com/cl4/xweb/xweb.asp?tbtoken=YFlYRRhaDVByZnB1RVFWE09KdRVZaVUoBCBMIi15DXkqLEQdX0JocWpxd0IYGhJWQXJjF3U%3D&chk=ZVpaShM%3D&clid=74827&Page=JobDetails&Jobid=J1126-0063&BRID=466357&lang=1",
 "salary": "$62,142.00 - $75,772.00/Year",
 "skills": [
 "Cybersecurity",
@@ -17491,7 +17713,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://candidateportal.ceipal.com/job-details/dmXfQ1UOt6XYKPjtK7cz3Dx8Stoj4bgwY8kgs3Ouz8U#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/skhdKwAPW7VLdqpTbtDpdRU-1cvNEMlkDmQjemrlrbw#.job_boards.Indeed",
 "skills": [
 "Networking (TCP/IP, DNS)",
 "Cybersecurity",
@@ -21913,6 +22135,26 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-14",
 "link": "https://www.linkedin.com/jobs/view/4500356122",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Designer",
+"company": "PERI",
+"location": "Bolton, Ontario, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4494445836",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Manufacturing Engineer",
+"company": "Johnson Electric",
+"location": "Ancaster, Ontario, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4500421018",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
