@@ -1,34 +1,6 @@
 {
-"updated": "2026-12-17T01:39:52+00:00",
+"updated": "2026-12-17T01:49:48+00:00",
 "jobs": [
-{
-"title": "5-Axis CNC Machinist/Programmer - Aerospace",
-"company": "Tru-Tech Precision Inc",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=c7098816dbc68587",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/5-axis-cnc-machinistprogrammer-aerospace-c7098816dbc68587",
-"salary": "$35–45/hr",
-"skills": [
-"Hardware setup"
-]
-},
-{
-"title": "Office Assistant/Receptionist",
-"company": "Total Restoration Services Inc",
-"location": "Kelowna, BC, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=a419fecfc7eadf06",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/office-assistantreceptionist-a419fecfc7eadf06",
-"salary": "$22–$25/hour",
-"req": "Manage job files, project documentation, and internal system updates.\nCoordinate on-call schedules and internal communications.\nProvide administrative support to management as needed. What We're Looking For  Minimum 1 year of experience in an administrative, receptionist, or client-facing position.\nReliable, proactive, and willing to take ownership of assigned responsibilities. Assets (Not Required):  Previous experience in the restoration, construction, insurance, or property management industr\nExperience with Xactimate, Encircle, or PSA.\nExperience with invoicing, accounts payable, job documentation, or permit coordination. Relevant industry experience or familiarity with Xactimate may qualify candidates for a higher starting wage and\nFull training on restoration industry processes and internal systems."
-},
 {
 "title": "Support Engineer",
 "company": "Validated Cloud",
@@ -47,6 +19,34 @@
 "Windows",
 "Help desk / troubleshooting",
 "VMware / virtualization"
+]
+},
+{
+"title": "Office Assistant/Receptionist",
+"company": "Total Restoration Services Inc",
+"location": "Kelowna, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=a419fecfc7eadf06",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/office-assistantreceptionist-a419fecfc7eadf06",
+"salary": "$22–$25/hour",
+"req": "Manage job files, project documentation, and internal system updates.\nCoordinate on-call schedules and internal communications.\nProvide administrative support to management as needed. What We're Looking For  Minimum 1 year of experience in an administrative, receptionist, or client-facing position.\nReliable, proactive, and willing to take ownership of assigned responsibilities. Assets (Not Required):  Previous experience in the restoration, construction, insurance, or property management industr\nExperience with Xactimate, Encircle, or PSA.\nExperience with invoicing, accounts payable, job documentation, or permit coordination. Relevant industry experience or familiarity with Xactimate may qualify candidates for a higher starting wage and\nFull training on restoration industry processes and internal systems."
+},
+{
+"title": "5-Axis CNC Machinist/Programmer - Aerospace",
+"company": "Tru-Tech Precision Inc",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=c7098816dbc68587",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/5-axis-cnc-machinistprogrammer-aerospace-c7098816dbc68587",
+"salary": "$35–45/hr",
+"skills": [
+"Hardware setup"
 ]
 },
 {
@@ -399,13 +399,14 @@
 {
 "title": "Database Programmer",
 "company": "Provincial Health Services Authority (PHSA)",
-"location": "Vancouver, BC, CA",
+"location": "Vancouver, BC, CA (remote)",
 "posted": "2026-12-16",
 "link": "https://ca.indeed.com/viewjob?jk=635cec0eaa7283fd",
 "source": "Indeed",
 "country": "CA",
 "years": 5,
 "apply": "https://jobs.phsa.ca/job/database-programmer",
+"salary": "$69,218 - $99,501",
 "skills": [
 "SQL",
 "REST APIs",
@@ -415,7 +416,7 @@
 "Hardware setup",
 "Object-oriented programming"
 ],
-"req": "Job Summary: Reporting to the Director, Analytics and Informatics Architecture, the Database Programmer supports and develops new and existing database systems within the BC Provincial Blood Coordinat\nAssists the users to resolve data integrity issues to provide corrective actions as required.\nCommunicates with Managers, project stakeholders and team members to understand and clarify requirements and implementation of technical specifications Leadership  Not responsible for managing a team \nProven hands-on experience with Oracle including queries, PL/SQL, stored procedures, and when to use triggers/views, and SQL, XML, client/server and Web development."
+"req": "Database Programmer Provincial Labs, Analytics Vancouver Reporting to the Director, Analytics and Informatics Architecture, the Database Programmer supports and develops new and existing database syst\nAssist the users to resolve data integrity issues to provide corrective actions as required.\nPerforms other related duties as required. What you bring Qualifications  A level of education, training and experience equivalent to a Bachelor’s degree in Engineering, Information Systems, Computer \nProven hands-on experience with Oracle including queries, PL/SQL, stored procedures, and when to use triggers/views, and SQL, XML, client/server and Web development.\nDemonstrates a commitment to beginning and/or continuing their personal learning journey related to Indigenous-specific racism and dismantling systems of oppression, as well as addressing racism more "
 },
 {
 "title": "National Development Coordinator",
@@ -2865,7 +2866,7 @@
 "AWS",
 "Docker"
 ],
-"req": "Role Overview Precision AI is hiring a Full Stack Software Engineer who gets just as excited to build products as they do to learn about the users they are building them for. Our products put AI in th\nRelevant Experience Required  2+ years building and shipping web applications, frontend and backend, with work you can show us.\nHands-on experience with TypeScript, Node.js, React, and with designing and consuming APIs in real applications.\nExperience with Postgres, NoSQL databases and DuckDB, and comfort with data infrastructure: how data is stored and organized behind a product.\nWorking knowledge of UpCloud (where our deployments run) and AWS. We want breadth across platforms, not experience limited to a single cloud.\nExperience with heavy-scale production deployment.\nHands-on experience with LangChain or similar agent frameworks, and an understanding of AI infrastructure. Bonus  Running services on bare-metal servers or self-managed virtual machines, plus Python a\nExperience with other agent frameworks such as LangGraph or CrewAI.\nStartup or fast-moving business experience, especially in agtech, robotics, autonomous systems or developer platforms. Open-source contributions that show ownership are a plus. Not Sure You Meet Every"
+"req": "Calgary Engineering Hybrid Full-time About Precision AI ---------------------- Precision AI is building the operating system for agriculture. We create AI products, from agentic AI to full platforms, \nCommunicate design decisions, tradeoffs, and progress clearly to engineers and to non-technical partners. Relevant Experience -----------------------  Required  2+ years building and shipping web appl\nHands-on experience with TypeScript, Node.js, React, and with designing and consuming APIs in real applications.\nExperience with Postgres, NoSQL databases and DuckDB, and comfort with data infrastructure: how data is stored and organized behind a product.\nWorking knowledge of UpCloud (where our deployments run) and AWS. We want breadth across platforms, not experience limited to a single cloud.\nExperience with heavy-scale production deployment.\nHands-on experience with LangChain or similar agent frameworks, and an understanding of AI infrastructure.\nExperience with other agent frameworks such as LangGraph or CrewAI.\nStartup or fast-moving business experience, especially in agtech, robotics, autonomous systems or developer platforms. Open-source contributions that show ownership are a plus. Not Sure You Meet Every"
 },
 {
 "title": "Office Administrator",
@@ -6454,6 +6455,155 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Receptionist",
+"company": "Cenovus Energy",
+"location": "St. John's, NL, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=1b712d8fbbf2238f",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://cenovus.wd3.myworkdayjobs.com/en-US/careers/job/CA-NL-St-Johns/Receptionist_R-411428",
+"salary": "$1,000",
+"skills": [
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)"
+],
+"req": "Worker Type: Employee Job Post End Date: 01/04/2027 About this opportunity: This position will serve as the primary point of contact for guests and staff, delivering best-in-class customer service and\nWho you are: Our ideal candidate will have the following minimum qualifications:  Legally authorized to work in Canada.\nHigh school diploma required; post-secondary education in business administration or office management considered an asset.\n1+ years of experience in a receptionist, administrative assistant, or customer-facing role.\nNote: The application deadline for this position is 11:59 PM MT January 3 rd , 2027. Cenovus was ranked one of Canada’s Best Employers in 2025. We’re committed to being an employer of choice in our in\nEqual opportunity employer We believe a workplace where everyone has merit-based opportunities to grow, achieve career aspirations and feel a sense of belonging benefits our people, our company and th"
+},
+{
+"title": "Program Assistant, Program/Department - BC Cancer - Vancouver",
+"company": "Provincial Health Services Authority (PHSA)",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=f076006e8803bd86",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.phsa.ca/job/program-assistant-programdepartment-bc-cancer-vancouver",
+"salary": "$49,445 - $64,897/year",
+"skills": [
+"Statistics",
+"Help desk / troubleshooting"
+],
+"req": "Program Assistant, Administration BC Cancer Vancouver, BC The Program Assistant reports to a director and serves as a vital linkage and communication source to keep the program/department informed and\nMaintain a consistently updated and accurate meeting schedule for the program/department as required. Coordinates meetings ensuring well-defined and timely agendas, identification of and notification \nInitiate follow-up processes with staff and others. Resolves day-to-day problems as required, evaluates operating procedures, and advises management as necessary. Provides assistance on projects by co\nDemonstrated knowledge and understanding of legislative obligations and provincial commitments within BC Cancer's contexts found in the foundational documents including Truth & Reconciliation Commissi\nDemonstrates a commitment to beginning and/or continuing their personal learning journey related to Indigenous-specific racism and dismantling systems of oppression, as well as addressing racism more "
+},
+{
+"title": "Analyst, Corporate Performance and Reporting",
+"company": "Ontario Health | Santé Ontario",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4501852930",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "EPIC Analyst II (Ambulatory)",
+"company": "Emory Healthcare",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=1f4a8b575631f23c",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://non-clinical-emory.icims.com/jobs/223389/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$37 - $46 USD per hour",
+"req": "Overview: Be inspired. Be valued. Belong. At Emory Healthcare we fuel your professional journey with better benefits, valuable resources, ongoing mentorship and leadership programs for all types of jo\nFunctions as business partner with service lines, departments, individuals, and coworkers. Develops advanced knowledge of system capabilities, applications, and processes to function effectively as an\nRemains current on Epic new version training for all applicable Epic certifications (if Epic). PREFERRED QUALIFICATIONS: Epic Ambulatory Certification MINIMUM QUALIFICATIONS: Bachelor's degree from a \nA minimum of 3 years of progressive experience in clinical, business, or other healthcare operational areas or 5 years no degree.\nWorking knowledge and subject matter expertise in the assigned operational department areas.\nKnowledge and Abilities: Intermediate oral and written communication skills with a diverse population Intermediate organizational, problem-solving, analytical, and time management skills. Intermediate"
+},
+{
+"title": "SaS Developer",
+"company": "Gainwell Technologies LLC",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=9f6884d3b2738c39",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://jobs.gainwelltechnologies.com/job/Any-city-SaS-Developer-FL-99999/1459318300/",
+"salary": "$72,800 - $104,000 USD per year",
+"skills": [
+"SQL",
+"AWS",
+"Linux",
+"Help desk / troubleshooting",
+"SDLC"
+],
+"req": "SaS Developer ================= Date: Dec 16, 2026 Location: Any city, FL, US, 99999 Req ID: 40266 Work Mode: Virtual (Exception only) Be part of a team that unleashes the power of leading-edge techno\nCollaborate with technical teams to implement application enhancements, maintain technical documentation, and ensure compliance with established software development policies, procedures, and best pra\nStrong hands-on experience with SAS programming and SQL, including developing, maintaining, optimizing, and troubleshooting complex SAS applications, programs, and database queries.\nExperience with AWS cloud technologies and deploying, supporting, or maintaining applications within cloud environments."
+},
+{
+"title": "Cyber RMF Analyst",
+"company": "DMI",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=32d49b449436e13c",
+"source": "Indeed",
+"country": "US",
+"years": 8,
+"apply": "https://careers-dminc.icims.com/jobs/29565/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"salary": "$77,447 - $96,809 USD per year",
+"skills": [
+"LLMs / GenAI",
+"Cybersecurity",
+"NIST / ISO 27001",
+"SAP",
+"CISSP"
+],
+"req": "About DMI: DMI is an AI-centric IT services provider delivering end-to-end technology solutions for federal agencies, state and local governments, and Fortune 1000 companies. We embed generative AI, a\nDevelopment – Annual performance reviews, tuition assistance, and internal career growth opportunities to help you thrive.\nNo Agencies Please  Applicants selected may be subject to a government security investigation and must meet eligibility requirements for access to classified information. US citizenship may be require"
+},
+{
+"title": "IT Support Intern",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=bf7accb7ec0d0a48",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/2D0071B0780FAED7A50861374C973087/jobs/464361?source=Indeed",
+"quals": [
+"Must have the ability to work well with others, including but not limited to the IT department.",
+"Must have the ability to thoroughly follow through with tasks until satisfactorily completed.",
+"Must have the ability to follow instructions and report back to the supervisor when tasks are completed, working toward the goal of being re",
+"Typing speed of 45 or great wpm is required."
+],
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Windows",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "This individual will monitor Helpdesk to assist end-users with computer problems involving hardware and software issues on the pc or connectivity to the network. This will be in a team environment, co\nPotential for growth in areas of responsibility including but not limited to senior pc support, network administration, email administration, network engineer. Requirements:  Associate or Bachelor’s d\nExperience in related computer science field of 2 years preferred.\nOn call during various peaks seasons of work required.\nWillingness and ability to travel to other locations required, overnight at times.\nMust have excellent communication & customer service skills.\nMust have the ability to work well with others, including but not limited to the IT department.\nMust have the ability to thoroughly follow through with tasks until satisfactorily completed.\nMust have the ability to follow instructions and report back to the supervisor when tasks are completed, working toward the goal of being responsible and working independently in a team environment.\nTyping speed of 45 or great wpm is required."
+},
+{
+"title": "Summer Student, Marina",
+"company": "Town of Whitby",
+"location": "Whitby, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503012050",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Data Analyst - Longwood, FL (Not Remote)",
+"company": "Trustco Bank",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=41ab5ccfe1f63d85",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a63a361-7dad-4122-98c5-c5e948f6d913&ccId=9200116065606_2&jobId=640055&source=IN&lang=en_US",
+"skills": [
+"SQL",
+"Power BI",
+"Excel",
+"Statistics"
+],
+"req": "Business Data Analyst - Entry Level - (Not Remote) Reports to: Vice President of OperationsFLSA Status: Non-Exempt | Supervisory Role: No Why Join Us? At Trustco Bank, we’re committed to fostering a s\nCross-Functional Collaboration: Work with Operations, Marketing, Accounting, IT, and other departments to define reporting requirements and support business initiatives. This job description is not ex\nExperience creating dashboards, charts, reports, and visualizations using Power BI or comparable tools.\nAbility to work independently, manage competing priorities, communicate findings clearly, and handle confidential information. Preferred  Bachelor’s degree in business, finance, analytics, information\nExperience in business analysis, operational reporting, or financial services.\nExperience applying analytics in banking, financial services, or operational business environments.\nKnowledge of banking operations, data governance, or process improvement methodologies. Schedule Full-time position. Monday – Friday, 8:30 AM – 5:00 PM Physical Demands: Primarily sedentary; includes "
 },
 {
 "title": "Data Scientist, Capacity Analysis & Tooling",
@@ -17868,6 +18018,16 @@
 "location": "Sudbury, Ontario, Canada",
 "posted": "2026-12-15",
 "link": "https://www.linkedin.com/jobs/view/4502787152",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electrical Co-Op - Summer 2027",
+"company": "BBA Consultants",
+"location": "Sudbury, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502770705",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
