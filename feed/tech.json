@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-17T19:49:50+00:00",
+"updated": "2026-12-17T19:59:45+00:00",
 "jobs": [
+{
+"title": "Benefits Analyst - AMS",
+"company": "Zscaler",
+"location": "Remote · United States",
+"posted": "2026-12-17T14:58:31-05:00",
+"link": "https://job-boards.greenhouse.io/zscaler/jobs/5326564007",
+"source": "Zscaler careers",
+"country": "US",
+"years": null
+},
 {
 "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
 "company": "OpenAI",
@@ -25925,24 +25935,6 @@
 "System design"
 ],
 "req": "Our mission is to make model serving exceptionally reliable, fast, and cost-efficient at scale. We own critical infrastructure spanning API services, model serving, request routing, capacity managemen\nOur work sits at the intersection of large-scale distributed systems, performance engineering, and AI infrastructure. Every improvement we make has the potential to meaningfully improve the experience\nHave significant experience building, operating, and optimizing high-throughput, low-latency distributed systems in production.\nAre experienced with performance profiling, distributed tracing, benchmarking, and diagnosing complex latency issues in production.\nExperience building or optimizing high-performance HTTP servers, API gateways, proxies, or RPC frameworks.\nExperience with Tokio, async Rust, Linux performance tooling, eBPF, or flame graphs.\nExperience optimizing infrastructure serving millions of users or latency-sensitive enterprise workloads.\nOpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems an\nBackground checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with th"
-},
-{
-"title": "Customer Engineer",
-"company": "Hex",
-"location": "Remote · United States",
-"posted": "2026-12-14T20:00:52.358+00:00",
-"link": "https://jobs.ashbyhq.com/hex/977eca81-fdff-40f5-93df-8a0a1ffd56a8",
-"source": "Hex careers",
-"country": "US",
-"years": 3,
-"salary": "$100",
-"skills": [
-"Python",
-"SQL",
-"Snowflake",
-"Figma"
-],
-"req": "Customer Engineering at Hex is a post-sale focused role that works closely with our Account Executives, Product Experts and EPD teams to deliver a top-notch technical customer experience. As a Custome\nBecome a Hex product expert capable of guiding customers through initial product setup, asset development, and technical questions\nIdentify patterns from your book of business that can be reused, automated, or incorporated into the product experience\nAggregate and share product feedback internally based on your experiences working hands-on with customers to inform our product roadmap and prioritization\nYou’re customer and data-obsessed. You have 3+ years working in a technical customer-facing role (Sales/Customer Engineering, Solutions Architect, Technical Account Management) in addition to your ove\nYou mirror our core data persona’s technical capabilities. You are fluent in SQL and Python. You have familiarity with the data tooling ecosystem (traditional BI, cloud data warehouses, semantic layer\nYou are an effective communicator & advisor. You work well with technical stakeholders (internal & external) to gather/deliver feedback, share timelines, and drive progress. You are comfortable asking"
 }
 ]
 }
