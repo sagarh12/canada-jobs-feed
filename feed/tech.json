@@ -1,80 +1,43 @@
 {
-"updated": "2026-12-17T04:39:51+00:00",
+"updated": "2026-12-17T04:49:45+00:00",
 "jobs": [
 {
-"title": "IT Specialist",
-"company": "Longterm Technology Services Inc.",
-"location": "London, ON, CA (remote)",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=243b5e54f2f67ff9",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/it-specialist-243b5e54f2f67ff9",
-"salary": "$50,000.00-$80,000.00 per year",
-"skills": [
-"Python",
-"SQL",
-"PowerShell",
-"REST APIs",
-"Linux",
-"Networking (TCP/IP, DNS)",
-"IAM",
-"Windows",
-"Microsoft 365",
-"Help desk / troubleshooting",
-"Hardware setup",
-"VMware / virtualization"
-],
-"req": "Build Your Career Where Computer Engineering Meets Real-World IT Systems Longterm Technology Services (LTS) is seeking an IT Specialist to join our team in London, ON. You'll work across hardware and \nWork alongside experienced technical team members to investigate application issues and implement solutions. Automation and Continuous Improvement  Use PowerShell, Python, Power Automate or similar te\nAssist internal users and customers with technical problems.\nHelping users and customers resolve technical challenges. Required Qualifications  Bachelor's degree in Computer Engineering, Computer Science, Information Technology or a closely related technical di\nInterest in learning and supporting a broad range of IT and enterprise technologies. Preferred Qualifications  Practical experience supporting computers, users, applications or IT infrastructure.\nExperience with Microsoft 365, Active Directory, Entra ID, Intune or Windows Autopilot.\nExperience with PowerShell, Python or Power Automate.\nExperience with databases, SQL, APIs or application integrations.\nExperience with engineering, manufacturing or technical application environments."
-},
-{
-"title": "5-Axis CNC Machinist/Programmer - Aerospace",
-"company": "Tru-Tech Precision Inc",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=c7098816dbc68587",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/5-axis-cnc-machinistprogrammer-aerospace-c7098816dbc68587",
-"salary": "$35–45/hr",
-"skills": [
-"Hardware setup"
-]
-},
-{
-"title": "Office Assistant/Receptionist",
-"company": "Total Restoration Services Inc",
-"location": "Kelowna, BC, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=a419fecfc7eadf06",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/office-assistantreceptionist-a419fecfc7eadf06",
-"salary": "$22–$25/hour",
-"req": "Manage job files, project documentation, and internal system updates.\nCoordinate on-call schedules and internal communications.\nProvide administrative support to management as needed. What We're Looking For  Minimum 1 year of experience in an administrative, receptionist, or client-facing position.\nReliable, proactive, and willing to take ownership of assigned responsibilities. Assets (Not Required):  Previous experience in the restoration, construction, insurance, or property management industr\nExperience with Xactimate, Encircle, or PSA.\nExperience with invoicing, accounts payable, job documentation, or permit coordination. Relevant industry experience or familiarity with Xactimate may qualify candidates for a higher starting wage and\nFull training on restoration industry processes and internal systems."
-},
-{
-"title": "Support Engineer",
-"company": "Validated Cloud",
+"title": "Associate Technical Support Engineer",
+"company": "SPS Commerce",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
+"link": "https://www.indeed.com/viewjob?jk=58c14d38b82eb436",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b",
-"salary": "$86,507 - $95,692 USD per year",
+"apply": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/Philippines-Remote/Associate-Technical-Support-Engineer_R-001431",
+"salary": "$693,900 - $1,040,900 USD per year",
 "skills": [
-"Linux",
-"Networking (TCP/IP, DNS)",
-"IAM",
-"Windows",
+"PHP",
 "Help desk / troubleshooting",
-"VMware / virtualization"
+"Salesforce"
 ]
+},
+{
+"title": "Front End Accessibility Engineer",
+"company": "Oddball",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/az3tsj523us",
+"salary": "$100,000 - $125,000 USD per year",
+"skills": [
+"JavaScript",
+"HTML/CSS",
+".NET",
+"Git",
+"Microsoft 365",
+"Agile / Scrum"
+],
+"req": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small compa"
 },
 {
 "title": "Data Support Engineer",
@@ -104,25 +67,79 @@
 "req": "Experience with a BI tool such as Looker, Tableau or Power BI.\nDegree in a STEM field or equivalent practical experience.\nWorking fluently with Claude Code or a similar AI coding tool for SQL, investigation and automation, and the habit of checking its output before sharing any number. Nice to Have  Ad-tech experience: h\nExperience with Airflow, Dataflow or dbt-style data modeling."
 },
 {
-"title": "Front End Accessibility Engineer",
-"company": "Oddball",
+"title": "Support Engineer",
+"company": "Validated Cloud",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
+"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://grnh.se/az3tsj523us",
-"salary": "$100,000 - $125,000 USD per year",
+"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b",
+"salary": "$86,507 - $95,692 USD per year",
 "skills": [
-"JavaScript",
-"HTML/CSS",
-".NET",
-"Git",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Help desk / troubleshooting",
+"VMware / virtualization"
+]
+},
+{
+"title": "Office Assistant/Receptionist",
+"company": "Total Restoration Services Inc",
+"location": "Kelowna, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=a419fecfc7eadf06",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/office-assistantreceptionist-a419fecfc7eadf06",
+"salary": "$22–$25/hour",
+"req": "Manage job files, project documentation, and internal system updates.\nCoordinate on-call schedules and internal communications.\nProvide administrative support to management as needed. What We're Looking For  Minimum 1 year of experience in an administrative, receptionist, or client-facing position.\nReliable, proactive, and willing to take ownership of assigned responsibilities. Assets (Not Required):  Previous experience in the restoration, construction, insurance, or property management industr\nExperience with Xactimate, Encircle, or PSA.\nExperience with invoicing, accounts payable, job documentation, or permit coordination. Relevant industry experience or familiarity with Xactimate may qualify candidates for a higher starting wage and\nFull training on restoration industry processes and internal systems."
+},
+{
+"title": "5-Axis CNC Machinist/Programmer - Aerospace",
+"company": "Tru-Tech Precision Inc",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=c7098816dbc68587",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/5-axis-cnc-machinistprogrammer-aerospace-c7098816dbc68587",
+"salary": "$35–45/hr",
+"skills": [
+"Hardware setup"
+]
+},
+{
+"title": "IT Specialist",
+"company": "Longterm Technology Services Inc.",
+"location": "London, ON, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=243b5e54f2f67ff9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-specialist-243b5e54f2f67ff9",
+"salary": "$50,000.00-$80,000.00 per year",
+"skills": [
+"Python",
+"SQL",
+"PowerShell",
+"REST APIs",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
 "Microsoft 365",
-"Agile / Scrum"
+"Help desk / troubleshooting",
+"Hardware setup",
+"VMware / virtualization"
 ],
-"req": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small compa"
+"req": "Build Your Career Where Computer Engineering Meets Real-World IT Systems Longterm Technology Services (LTS) is seeking an IT Specialist to join our team in London, ON. You'll work across hardware and \nWork alongside experienced technical team members to investigate application issues and implement solutions. Automation and Continuous Improvement  Use PowerShell, Python, Power Automate or similar te\nAssist internal users and customers with technical problems.\nHelping users and customers resolve technical challenges. Required Qualifications  Bachelor's degree in Computer Engineering, Computer Science, Information Technology or a closely related technical di\nInterest in learning and supporting a broad range of IT and enterprise technologies. Preferred Qualifications  Practical experience supporting computers, users, applications or IT infrastructure.\nExperience with Microsoft 365, Active Directory, Entra ID, Intune or Windows Autopilot.\nExperience with PowerShell, Python or Power Automate.\nExperience with databases, SQL, APIs or application integrations.\nExperience with engineering, manufacturing or technical application environments."
 },
 {
 "title": "Road Ops & Maintenance Co-op Student (10 - Halton Regional Centre - , 10 - Halton Regional Centre - 1151 Bronte Road, Oakville (Public Works), Canada)",
@@ -4623,7 +4640,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 10,
-"apply": "https://candidateportal.ceipal.com/job-details/xAV5pL-L_17QLqu5YJL4L7r8M64_F1l51Jrt4CPe6N8#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/WZyfF8TzxVkYC3AD5xp6i66DVExYcNxRmGyTlVumsDM#.job_boards.Indeed",
 "skills": [
 "AWS",
 "Azure",
@@ -7809,7 +7826,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940572",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7819,7 +7836,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940574",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7829,7 +7846,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940576",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Instructional Systems Specialist",
@@ -7927,6 +7944,83 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Associate Data Analyst",
+"company": "Capgemini",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=8df21d8b62455d56",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.capgemini.com/jobs/613810-en_GB_SAPBTP/",
+"skills": [
+"LLMs / GenAI",
+"Data structures & algorithms"
+]
+},
+{
+"title": "Social Worker (Social Worker)",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=d745285f85c10965",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/896913000",
+"salary": "$87,061 - $113,185 USD per year",
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: MDC Los Angeles, CA Duties ---------- Responsible for providing medical and mental \nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following: Basic Requirements: Degree: Social work. Must fulfill all of the requirements for the mast\nExperience in working collaboratively with a variety of agencies and individuals, such as attorneys, Federal Courts, hospitals, Federal Probation Officers, psychologist, psychiatrists, and physicians.\nExperience independently conducting group and/or individual psychotherapy sessions utilizing multiple treatment modalities. OR Combination of Education and Experience: Have a combination of education \nApplicant must possess a license as a Licensed Clinical Social Worker (LCSW), License Independent Clinical Social Worker (LICSW), or equivalent unrestricted, independent, clinical license. NOTE: ALL a\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcripts as verification of educational requirement. Transcripts MUST be uploaded\nAdditional information GEOGRAPHIC LOCATION INFORMATION: This announcement is for a specific d"
+},
+{
+"title": "Support Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=6db509adc8a3d849",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738790/Veil-AI-LLC/Support-Analyst?source=Indeed_Feed",
+"salary": "$45,000 - $47,000 USD per year",
+"skills": [
+"SQL",
+"REST APIs",
+"Excel",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Jira"
+],
+"req": "Description: Job Description =================== Job Title: Support Analyst Department: Information Technology / Customer Support Reports To: Support Lead Employment Status: Full-Time Employee FLSA St\nPerform appropriate troubleshooting, issue replication, and documentation before escalating complex issues to the Support Lead or other appropriate internal teams in accordance with established escala\nProvide customers and internal stakeholders with timely updates in accordance with established incident procedures and direction from the Support Lead.\nMonitor assigned tickets for aging, response expectations, required follow-up, and timely resolution.\nCollaborate with Product, Engineering, QA, Implementation, Customer Operations, and other internal teams when directed or when cross-functional support is required.\nAssist with customer or internal user training when Support expertise is required.\nParticipate in operational, customer, incident, or product meetings when Support representation is required. Compliance & Other Responsibilities ----------------------------------------  Maintain appr\nHandle sensitive customer, patient, and company information with a high degree of accuracy and confidentiality.\nComplete required training and maintain working knowledge of internal Support procedures.\nConfidentiality: Demonstrates sound judgment when working with confidential, proprietary, or protected health information. Benefits:  401(k)  Dental insurance  Health insurance  Retirement plan"
+},
+{
+"title": "Google Cloud Platform Engineer, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503020762",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "COMPENSATION CONSULTANT - COMPENSATION ANALYST 4 - REMOTE WITHIN CALIFORNIA ONLY",
+"company": "University of California Office of the President",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=a26af949e4d4cb46",
+"source": "Indeed",
+"country": "US",
+"years": 8,
+"apply": "https://apptrkr.com/10050016",
+"salary": "$130,000 - $150,100 USD per year",
+"skills": [
+"Power BI",
+"Excel",
+"Oracle"
+],
+"req": "\"Misconduct\" means any violation of the policies or laws governing conduct at the applicant's previous place of employment, including, but not limited to, violations of policies or laws prohibiting se"
 },
 {
 "title": "Data Scientist, Capacity Analysis & Tooling",
@@ -13983,7 +14077,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/NUrmqwbSoN6Y8ezhd59X_4cWweKLE1xc2bSrDYQsKnE#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/hVx-dZMcPx8mG4agxRxB58p6dZ5V6_cWGkFBuyKQw3s#.job_boards.Indeed",
 "quals": [
 "Demonstrated experience in providing regular progress updates and reports to various audience levels including Project Managers, project Spo",
 "Proven data analysis skills to collect and synthesize data and make data driven recommendations.",
@@ -14626,7 +14720,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 8,
-"apply": "https://candidateportal.ceipal.com/job-details/51bH8tn2nkuitrU3GsWAZUhWiY6wT4FmIBw9_Rxxxrc#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/5PjBTGb4qR3Wd_W1AEMWLg63GlnV0dks8KC8z9aEFkg#.job_boards.Indeed",
 "req": "Business Analyst Facets Location: Remote (anywhere in the continental US; must be able to work West Coast hours) We are looking for a Business Analyst with strong Facets experience to review Facets IT"
 },
 {
@@ -16596,7 +16690,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/g-PylgLefthvh32hV-Enksf5UNkiWbUJ2dn3ikA8fd4#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/Z6L4yzhb-V5Zrnf6tqzCKtTMm8CToWxXtJhoFc8XUiU#.job_boards.Indeed",
 "skills": [
 "Microsoft 365",
 "Help desk / troubleshooting",
@@ -17523,7 +17617,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 7,
-"apply": "https://candidateportal.ceipal.com/job-details/FJEKr3pCyT_X1ald20Y6-v1Q_itiQf9U24ZkPH3sgVg#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/AImOKN2NOAFgEBAZcrYqwn0Zs_vIbags3l9bY-3cWXs#.job_boards.Indeed",
 "skills": [
 "AWS",
 "Hardware setup",
@@ -19445,6 +19539,26 @@
 "posted": "2026-12-15",
 "link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/GTM-Strategy-and-Operations-Associate-Analyst_JR368699",
 "source": "Salesforce careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst / Data Mapping & Modelling",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501491463",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Data Analyst",
+"company": "Hays",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502707995",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
