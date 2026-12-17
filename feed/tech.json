@@ -1,6 +1,38 @@
 {
-"updated": "2026-12-17T22:49:44+00:00",
+"updated": "2026-12-17T22:59:59+00:00",
 "jobs": [
+{
+"title": "Customer Success Engineer",
+"company": "Socket",
+"location": "Canada",
+"posted": "2026-12-17T22:49:40.331+00:00",
+"link": "https://jobs.ashbyhq.com/socket/41042cb5-8cea-4b30-ad45-0a0878e31276",
+"source": "Socket careers",
+"country": "CA",
+"years": 6,
+"quals": [
+"6+ years in a technical customer-facing role (Solutions Engineer, Technical Account Manager, Support Engineer, or similar)",
+"2+ years of experience being the dedicated point of contact for customers with an emphasis on quarterly health checks and success",
+"Background in application security, DevSecOps, or open-source ecosystems",
+"Experience with developer tooling and CI/CD platforms (GitHub Actions, Jenkins, CircleCI, etc.)"
+],
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"Swift",
+"REST APIs",
+"CI/CD",
+"GitHub Actions",
+"Jenkins",
+"Git",
+"Monitoring",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Figma"
+],
+"req": "Work with engineering teams to configure Socket across CI/CD systems, build pipelines, IDEs, and internal tooling\nContribute documentation and internal tooling to scale the Technical Success practice\n6+ years in a technical customer-facing role (Solutions Engineer, Technical Account Manager, Support Engineer, or similar)\n2+ years of experience being the dedicated point of contact for customers with an emphasis on quarterly health checks and success\nExperience with developer tooling and CI/CD platforms (GitHub Actions, Jenkins, CircleCI, etc.)\nHands-on experience with Package Managers\nExperience with SCA, dependency management, or security scanning tools"
+},
 {
 "title": "Cloud & AI Solution Area Specialist",
 "company": "Microsoft",
