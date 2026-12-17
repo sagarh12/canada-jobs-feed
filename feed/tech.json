@@ -1,26 +1,80 @@
 {
-"updated": "2026-12-17T04:09:53+00:00",
+"updated": "2026-12-17T04:19:47+00:00",
 "jobs": [
 {
-"title": "Front End Accessibility Engineer",
-"company": "Oddball",
+"title": "IT Specialist",
+"company": "Longterm Technology Services Inc.",
+"location": "London, ON, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=243b5e54f2f67ff9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-specialist-243b5e54f2f67ff9",
+"salary": "$50,000.00-$80,000.00 per year",
+"skills": [
+"Python",
+"SQL",
+"PowerShell",
+"REST APIs",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup",
+"VMware / virtualization"
+],
+"req": "Build Your Career Where Computer Engineering Meets Real-World IT Systems Longterm Technology Services (LTS) is seeking an IT Specialist to join our team in London, ON. You'll work across hardware and \nWork alongside experienced technical team members to investigate application issues and implement solutions. Automation and Continuous Improvement  Use PowerShell, Python, Power Automate or similar te\nAssist internal users and customers with technical problems.\nHelping users and customers resolve technical challenges. Required Qualifications  Bachelor's degree in Computer Engineering, Computer Science, Information Technology or a closely related technical di\nInterest in learning and supporting a broad range of IT and enterprise technologies. Preferred Qualifications  Practical experience supporting computers, users, applications or IT infrastructure.\nExperience with Microsoft 365, Active Directory, Entra ID, Intune or Windows Autopilot.\nExperience with PowerShell, Python or Power Automate.\nExperience with databases, SQL, APIs or application integrations.\nExperience with engineering, manufacturing or technical application environments."
+},
+{
+"title": "5-Axis CNC Machinist/Programmer - Aerospace",
+"company": "Tru-Tech Precision Inc",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=c7098816dbc68587",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/5-axis-cnc-machinistprogrammer-aerospace-c7098816dbc68587",
+"salary": "$35–45/hr",
+"skills": [
+"Hardware setup"
+]
+},
+{
+"title": "Office Assistant/Receptionist",
+"company": "Total Restoration Services Inc",
+"location": "Kelowna, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=a419fecfc7eadf06",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/office-assistantreceptionist-a419fecfc7eadf06",
+"salary": "$22–$25/hour",
+"req": "Manage job files, project documentation, and internal system updates.\nCoordinate on-call schedules and internal communications.\nProvide administrative support to management as needed. What We're Looking For  Minimum 1 year of experience in an administrative, receptionist, or client-facing position.\nReliable, proactive, and willing to take ownership of assigned responsibilities. Assets (Not Required):  Previous experience in the restoration, construction, insurance, or property management industr\nExperience with Xactimate, Encircle, or PSA.\nExperience with invoicing, accounts payable, job documentation, or permit coordination. Relevant industry experience or familiarity with Xactimate may qualify candidates for a higher starting wage and\nFull training on restoration industry processes and internal systems."
+},
+{
+"title": "Support Engineer",
+"company": "Validated Cloud",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
+"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://grnh.se/az3tsj523us",
-"salary": "$100,000 - $125,000 USD per year",
+"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b",
+"salary": "$86,507 - $95,692 USD per year",
 "skills": [
-"JavaScript",
-"HTML/CSS",
-".NET",
-"Git",
-"Microsoft 365",
-"Agile / Scrum"
-],
-"req": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small compa"
+"Linux",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Help desk / troubleshooting",
+"VMware / virtualization"
+]
 },
 {
 "title": "Data Support Engineer",
@@ -50,52 +104,25 @@
 "req": "Experience with a BI tool such as Looker, Tableau or Power BI.\nDegree in a STEM field or equivalent practical experience.\nWorking fluently with Claude Code or a similar AI coding tool for SQL, investigation and automation, and the habit of checking its output before sharing any number. Nice to Have  Ad-tech experience: h\nExperience with Airflow, Dataflow or dbt-style data modeling."
 },
 {
-"title": "Support Engineer",
-"company": "Validated Cloud",
+"title": "Front End Accessibility Engineer",
+"company": "Oddball",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
+"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b",
-"salary": "$86,507 - $95,692 USD per year",
+"apply": "https://grnh.se/az3tsj523us",
+"salary": "$100,000 - $125,000 USD per year",
 "skills": [
-"Linux",
-"Networking (TCP/IP, DNS)",
-"IAM",
-"Windows",
-"Help desk / troubleshooting",
-"VMware / virtualization"
-]
-},
-{
-"title": "Office Assistant/Receptionist",
-"company": "Total Restoration Services Inc",
-"location": "Kelowna, BC, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=a419fecfc7eadf06",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/office-assistantreceptionist-a419fecfc7eadf06",
-"salary": "$22–$25/hour",
-"req": "Manage job files, project documentation, and internal system updates.\nCoordinate on-call schedules and internal communications.\nProvide administrative support to management as needed. What We're Looking For  Minimum 1 year of experience in an administrative, receptionist, or client-facing position.\nReliable, proactive, and willing to take ownership of assigned responsibilities. Assets (Not Required):  Previous experience in the restoration, construction, insurance, or property management industr\nExperience with Xactimate, Encircle, or PSA.\nExperience with invoicing, accounts payable, job documentation, or permit coordination. Relevant industry experience or familiarity with Xactimate may qualify candidates for a higher starting wage and\nFull training on restoration industry processes and internal systems."
-},
-{
-"title": "5-Axis CNC Machinist/Programmer - Aerospace",
-"company": "Tru-Tech Precision Inc",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=c7098816dbc68587",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/5-axis-cnc-machinistprogrammer-aerospace-c7098816dbc68587",
-"salary": "$35–45/hr",
-"skills": [
-"Hardware setup"
-]
+"JavaScript",
+"HTML/CSS",
+".NET",
+"Git",
+"Microsoft 365",
+"Agile / Scrum"
+],
+"req": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small compa"
 },
 {
 "title": "Road Ops & Maintenance Co-op Student (10 - Halton Regional Centre - , 10 - Halton Regional Centre - 1151 Bronte Road, Oakville (Public Works), Canada)",
@@ -698,7 +725,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194711&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194711%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D0cb63d98-f8e9-11f1-ad72-cba0f9986c8d%26rx_job%3DR-0000194711%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194711&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194711%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D0cb63d98-f8e9-11f1-ad72-cba0f9986c8d%26rx_job%3DR-0000194711%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "salary": "$40,000.00 - $60,000.00",
 "skills": [
 "Python",
@@ -7315,6 +7342,593 @@
 "years": null
 },
 {
+"title": "Help desk analyst",
+"company": "City of Edmonton",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940501",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Morden, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940297",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Qualicum Beach, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940323",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Stratford, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940327",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Deer Lake, Newfoundland and Labrador, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940331",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Springfield Heights, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940335",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Rothesay, New Brunswick, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940341",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Sooke, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940348",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Drummond, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940358",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "East St. Paul, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940362",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Queensville, Nova Scotia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940379",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Steinbach, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940390",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Brazeau County, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940398",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Clearwater County, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940408",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Rocky Mountain House, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940421",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Dauphin, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940428",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Arnprior, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940437",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Chilliwack, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940448",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Owen Sound, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940452",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Happy Valley-Goose Bay, Newfoundland and Labrador, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940455",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Kitimat, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940459",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Taber, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940468",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Sturgeon County, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940474",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Shelburne, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940483",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Annapolis Royal, Nova Scotia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940487",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Greenstone, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940488",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Airdrie, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940491",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Squamish, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940503",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940510",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Brooks, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940514",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Red Deer, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940519",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Pembroke, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940520",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Cold Lake, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940521",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Meadow Lake, Saskatchewan, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940528",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Kamloops, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940531",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Temiskaming Shores, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940534",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Vermilion, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940539",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Erin, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940543",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Thunder Bay, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940550",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Grand Bay-Westfield, New Brunswick, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940553",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Martensville, Saskatchewan, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940554",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Elliot Lake, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940555",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Halton Hills, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940560",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Tracadie-Sheila, New Brunswick, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940564",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Nipawin, Saskatchewan, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940566",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Okotoks, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940567",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Plympton-Wyoming, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940572",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Aylmer, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940574",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Chester, Nova Scotia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940576",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Instructional Systems Specialist",
+"company": "U.S. Citizenship and Immigration Services",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=19b45a8fb0b05ed0",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/896998300",
+"salary": "$85,447 - $158,322 USD per year",
+"skills": [
+"C",
+"LLMs / GenAI",
+"Help desk / troubleshooting"
+],
+"req": "Summary ----------- Protect your homeland and defend your culture. Join USCIS, America's frontline defense against illegal foreign infiltration and fraud. As an Instructional Systems Specialist, you w\nClarification from the agency U.S. Citizens Duties ----------  The responsibilities described are for the full performance level. At developmental grade levels, assignments will be of more limited sco\nProvide education/training development expertise and leadership to improve systemic functioning of the USCIS mission and achievement of goals.\nDevelop guidance and training for content subject matter experts (SMEs) and other stakeholders concerning how they are to perform their development/production responsibilities.\nGather, assemble, and analyze data in order to prepare metrics, to develop alternatives, and to make recommendations on program improvements. Requirements ----------------  Conditions of employment Co\nQualifications The qualifications for this position must be met by 11:59 PM (Eastern Time) on 12/21/2026. Time in Grade does not apply to Delegated Examining Announcements, any reference to Time in Gr\nComputers in education and training: Study of the application of computers in education and training, including selecting appropriate computer software. Selective Placement Factor: You must have a min\nResearching, evaluating, and recommending new learning technologies and tools to enhance training programs. OR  You may substitute a doctoral degree (PhD or equivalent degree)"
+},
+{
+"title": "Network Administrator",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=db548d7d5721b94c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739342/CompQsoft-Inc-ACTIVE/Network-Administrator?source=Indeed_Feed",
+"salary": "$80,000 - $100,000 USD per year",
+"skills": [
+"Linux",
+"Cybersecurity",
+"Windows",
+"Hardware setup"
+],
+"req": "Description: Position: Network Administrator Location: Portsmouth, NH Client: US Navy Duration: Full-time with benefits Clearance: Active DOD Secret Clearance Certification: CompTIA Sec+ Note: Willing\nAt minimum the contractor shall be required to perform the following tasks in support of the task: Requirements:  Provide support, monitor, and take corrective action as necessary for the network syst\nProvide support, analysis, and incident resolution; via face-to-face, phone, email, or other electronic means IAW Section 13.2.Due to the 24/7 availability requirements of SUBMEPP Information Systems \nResponse outside of normal working hours is unlikely, but possible. Education:  Bachelor of Science (BS) in Information Technology, Cybersecurity, Computer Science, Information Systems, or Data Scienc"
+},
+{
+"title": "Interdisciplinary Engineer",
+"company": "US Defense Contract Management Agency",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=00ed0ac7b8c546c5",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/896918700",
+"salary": "$89,508 - $137,128 USD per year",
+"skills": [
+"C"
+],
+"req": "Clarification from the agency This announcement is open to All U.S. Citizens, and is being filled under the Direct Hire Authority (DHA) for Certain Personnel of the Department of Defense. Duties -----\nDevelops data-driven lessons learned to prevent recurring contractor issues. Requirements ----------------  Conditions of employment  Must be a U.S. citizen  Security Requirements: Non-Critical Sensit\nSelective Service Requirement: Males born after 12-31-59 must be registered or exempt from Selective Service.\nQualifications To qualify for an Interdisciplinary Engineer, your resume and supporting documentation must support: A. Basic Requirement: A Bachelor's Degree or higher in professional engineering. To \nB) Written Test - Evidence of having successfully passed the Fundamentals of Engineering (FE) examination or any other written test required for professional registration by an engineering licensure b\nC) Specified academic courses - Successful completion of at least 60 semester hours of courses in the physical, mathematical, and engineering sciences and in engineering that included the courses spec\nD) Related curriculum - Successful completion of a curriculum leading to a bachelor's degree in an appropriate scientific field, e.g. engineering technology, physics, chemistry, architecture, computer\nTour of Duty: Flexible  FLSA: Exempt  Bargaining Unit: No  Selectee may be required to serve a trial/probationary period.\nFinancial Disclosure Required  Acquisition, Technology & Logis"
+},
+{
+"title": "FUL - Biological Science Tech (Wildlife)",
+"company": "U.S. Fish & Wildlife Service",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=1e2c9c4ed327f53b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/897013800",
+"salary": "$52,680 - $68,485 USD per year",
+"skills": [
+"Statistics",
+"Mobile (iOS / Android)"
+],
+"req": "Summary ----------- You will serve as a Biological Science Technician (Wildlife) with the U.S. Fish and Wildlife Service supporting wildlife conservation through field surveys, wildlife capture and ta\nClarification from the agency This position is being filled under the Field Unit Local Hiring Authority and is open to U.S. Citizens and Nationals who meet all eligibility requirements, including perm\nProvides guidance to biological technicians, volunteers, and youth crews and collaborates with landowners, stakeholder groups, and local government officials. Requirements ----------------  Conditions\nMales born after 12-31-59 must be registered for Selective Service.\nDirect Deposit participation required.\nMust possess and maintain a valid driver's license throughout employment.\nYou must be at least 18 years of age or older to operate government vehicles. As a condition of employment for accepting this position, you will be required to serve a 1 year probationary period durin\nQualifications All qualifications must be met by the closing date of this announcement-12/22/2026-unless otherwise stated in this vacancy announcement. All candidates must also meet Time-in-Grade requ\nEducation You must submit a copy of your transcript(s) to support claimed education if substituting education for experience. Transcripts must include your name, school name, grades, credit hours earn\nAdditional information This position will be filled under the Field Unit Local Hiring Authority. Eligibility is l"
+},
+{
+"title": "Telecommunications Specialist",
+"company": "US Defense Media Activity",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=782f33fef07e3a01",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/896967400",
+"salary": "$102,415 - $133,142 USD per year",
+"skills": [
+"HTML/CSS",
+"Statistics"
+],
+"req": "Summary ----------- This position is part of the Department of War, War Media Agency (WMA). The incumbent will be responsible for assisting information technology functions, developing Risk Management\nClarification from the agency This announcement is open to All U.S. Citizens and is being filled under the Direct Hire Authority (DHA) for Certain Personnel of the Department of Defense. Appointment o\nDevelops comprehensive long and short-range system plans and support projects, including in-depth cost analysis, installation goals and objectives, and the resources required to support them.\nDesigns maintenance training plans, leads conferences, workshops, and task groups of user activities or assists headquarters trainers in presenting sessions to train users  Performs a full range of te\nMust be able to pass a pre-employment drug screening test, and periodic testing thereafter.\nThe employee must possess a valid US driver's license and be able to obtain and maintain driver's license to operate a U.S. Government vehicle (GOV).\nThe employee must be willing and able to work overtime/compensatory time, evenings, weekends and federal holidays.\nThe employee must be willing and able to travel using commercial or military air, rail and vehicle and remain on temporary duty for extended periods of time.\nRequired to travel up to 20% of the time.\nQualifications You may qualify at the GS-12, if you fulfill the following qualifications: A. One year of specialized experience equivalent to the GS"
+},
+{
+"title": "Incident Response Analyst",
+"company": "Alignerr",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503013966",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Scientist, Capacity Analysis & Tooling",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -8404,7 +9018,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194713&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194713%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddda713e4-f8c6-11f1-aad2-4f1d2b7f39db%26rx_job%3DR-0000194713%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194713&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194713%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddda713e4-f8c6-11f1-aad2-4f1d2b7f39db%26rx_job%3DR-0000194713%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "R",
@@ -8429,7 +9043,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194994&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194994%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df4545592-f81e-11f1-8754-053ee6a6eeab%26rx_job%3DR-0000194994%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194994&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194994%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df4545592-f81e-11f1-8754-053ee6a6eeab%26rx_job%3DR-0000194994%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "SQL",
 "Excel",
@@ -8446,7 +9060,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194926&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194926%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9e4cb-f7fe-11f1-a933-3b1677e44085%26rx_job%3DR-0000194926%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194926&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194926%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9e4cb-f7fe-11f1-a933-3b1677e44085%26rx_job%3DR-0000194926%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -8465,7 +9079,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195011&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195011%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adad284-f7fe-11f1-9bc3-3b1677e44085%26rx_job%3DR-0000195011%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195011&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195011%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adad284-f7fe-11f1-9bc3-3b1677e44085%26rx_job%3DR-0000195011%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "R",
@@ -8489,7 +9103,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195022&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195022%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adaed5b-f7fe-11f1-a709-3b1677e44085%26rx_job%3DR-0000195022%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195022&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195022%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adaed5b-f7fe-11f1-a709-3b1677e44085%26rx_job%3DR-0000195022%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Tableau",
 "Excel",
@@ -8508,7 +9122,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194918&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194918%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9b470-f7fe-11f1-9ea2-3b1677e44085%26rx_job%3DR-0000194918%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194918&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194918%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9b470-f7fe-11f1-9ea2-3b1677e44085%26rx_job%3DR-0000194918%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Power BI",
 "Excel",
@@ -8525,7 +9139,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194089&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194089%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad7686c-f7fe-11f1-bbc9-3b1677e44085%26rx_job%3DR-0000194089%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194089&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194089%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad7686c-f7fe-11f1-bbc9-3b1677e44085%26rx_job%3DR-0000194089%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -8598,7 +9212,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194771&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194771%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8bf7011-f81e-11f1-b682-053ee6a6eeab%26rx_job%3DR-0000194771%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194771&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194771%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8bf7011-f81e-11f1-b682-053ee6a6eeab%26rx_job%3DR-0000194771%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "SQL",
 "VBA",
@@ -8623,7 +9237,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8c07c-f7fe-11f1-a61e-3b1677e44085%26rx_job%3DR-0000194764%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8c07c-f7fe-11f1-a61e-3b1677e44085%26rx_job%3DR-0000194764%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "R",
@@ -8652,7 +9266,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194607&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194607%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad81156-f7fe-11f1-8ef0-3b1677e44085%26rx_job%3DR-0000194607%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194607&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194607%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad81156-f7fe-11f1-8ef0-3b1677e44085%26rx_job%3DR-0000194607%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -8683,7 +9297,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194912&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194912%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad98a15-f7fe-11f1-b185-3b1677e44085%26rx_job%3DR-0000194912%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194912&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194912%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad98a15-f7fe-11f1-b185-3b1677e44085%26rx_job%3DR-0000194912%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Embedded systems"
 ],
@@ -8698,7 +9312,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194914&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194914%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad99ef6-f7fe-11f1-89bf-3b1677e44085%26rx_job%3DR-0000194914%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194914&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194914%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad99ef6-f7fe-11f1-89bf-3b1677e44085%26rx_job%3DR-0000194914%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Microsoft 365",
 "Agile / Scrum"
@@ -8714,7 +9328,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194888&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194888%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad96138-f7fe-11f1-81ae-3b1677e44085%26rx_job%3DR-0000194888%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194888&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194888%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad96138-f7fe-11f1-81ae-3b1677e44085%26rx_job%3DR-0000194888%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -8729,7 +9343,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195087&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195087%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f62398-f7fe-11f1-aad5-3b1677e44085%26rx_job%3DR-0000195087%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195087&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195087%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f62398-f7fe-11f1-aad5-3b1677e44085%26rx_job%3DR-0000195087%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "R",
 "SQL",
@@ -8749,7 +9363,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194573&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194573%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad7f7ab-f7fe-11f1-a77d-3b1677e44085%26rx_job%3DR-0000194573%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194573&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194573%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad7f7ab-f7fe-11f1-a77d-3b1677e44085%26rx_job%3DR-0000194573%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "salary": "$90",
 "skills": [
 "Python",
@@ -8769,7 +9383,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195032_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195032%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f58be7-f7fe-11f1-a64f-3b1677e44085%26rx_job%3DR-0000195032_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195032_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195032%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f58be7-f7fe-11f1-a64f-3b1677e44085%26rx_job%3DR-0000195032_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -8784,7 +9398,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194286&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194286%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8bcdf51-f81e-11f1-a69e-053ee6a6eeab%26rx_job%3DR-0000194286%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194286&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194286%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8bcdf51-f81e-11f1-a69e-053ee6a6eeab%26rx_job%3DR-0000194286%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "req": "Job Description Client Advisor Student Intern Job Description What is the opportunity? Are you currently a 1st, 2nd or 3rd year student enrolled in a Post-Secondary Program, and would like to explore \nProactively serve clients by delivering exceptional customer service through completing transactions, engaging in needs-based conversations, and communicating with clients throughout the branch  Focus\nLeaders who support your development through coaching and managing opportunities  Work in a dynamic, collaborative, progressive and high-performing team  A world-class training program in financial se"
 },
 {
@@ -8813,7 +9427,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194670&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194670%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad825ff-f7fe-11f1-8519-3b1677e44085%26rx_job%3DR-0000194670%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194670&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194670%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad825ff-f7fe-11f1-8519-3b1677e44085%26rx_job%3DR-0000194670%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -8828,7 +9442,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195025&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195025%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adb1890-f7fe-11f1-abcf-3b1677e44085%26rx_job%3DR-0000195025%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195025&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195025%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adb1890-f7fe-11f1-abcf-3b1677e44085%26rx_job%3DR-0000195025%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "req": "Job Description What is the opportunity? Are you a student with a passion for client relationships and commercial banking? We're seeking a Client Relationship Co-op to join our Commercial Banking team"
 },
 {
@@ -8840,7 +9454,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195030&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195030%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adb413e-f7fe-11f1-b0eb-3b1677e44085%26rx_job%3DR-0000195030%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195030&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195030%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adb413e-f7fe-11f1-b0eb-3b1677e44085%26rx_job%3DR-0000195030%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -8855,7 +9469,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195023&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195023%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adb03d5-f7fe-11f1-882b-3b1677e44085%26rx_job%3DR-0000195023%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195023&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195023%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adb03d5-f7fe-11f1-882b-3b1677e44085%26rx_job%3DR-0000195023%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel",
 "Data visualization"
@@ -8871,7 +9485,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194950&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194950%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ada633f-f7fe-11f1-b924-3b1677e44085%26rx_job%3DR-0000194950%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194950&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194950%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ada633f-f7fe-11f1-b924-3b1677e44085%26rx_job%3DR-0000194950%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -8898,7 +9512,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194848&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194848%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad93473-f7fe-11f1-9093-3b1677e44085%26rx_job%3DR-0000194848%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194848&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194848%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad93473-f7fe-11f1-9093-3b1677e44085%26rx_job%3DR-0000194848%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "start": "May 2027",
 "skills": [
 "Python",
@@ -8935,7 +9549,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194743&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194743%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8abf0-f7fe-11f1-bb40-3b1677e44085%26rx_job%3DR-0000194743%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194743&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194743%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8abf0-f7fe-11f1-bb40-3b1677e44085%26rx_job%3DR-0000194743%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "salary": "$680",
 "skills": [
 "SQL",
@@ -8958,7 +9572,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195116&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195116%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f6779b-f7fe-11f1-bcf5-3b1677e44085%26rx_job%3DR-0000195116%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195116&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195116%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f6779b-f7fe-11f1-bcf5-3b1677e44085%26rx_job%3DR-0000195116%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "VBA",
 "Microsoft 365",
@@ -8975,7 +9589,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194988&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194988%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adab14c-f7fe-11f1-b9b1-3b1677e44085%26rx_job%3DR-0000194988%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194988&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194988%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adab14c-f7fe-11f1-b9b1-3b1677e44085%26rx_job%3DR-0000194988%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -8994,7 +9608,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8da61-f7fe-11f1-9633-3b1677e44085%26rx_job%3DR-0000194764_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8da61-f7fe-11f1-9633-3b1677e44085%26rx_job%3DR-0000194764_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "R",
@@ -9035,7 +9649,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194737&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194737%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8beba6e-f81e-11f1-9434-053ee6a6eeab%26rx_job%3DR-0000194737%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194737&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194737%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8beba6e-f81e-11f1-9434-053ee6a6eeab%26rx_job%3DR-0000194737%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "req": "Job Description What is the opportunity? Are you currently a 1st, 2nd or 3rd year student enrolled in a Post-Secondary Program, and would like to explore what a career at RBC could look like? We have \nProactively serve clients by delivering exceptional customer service through completing transactions, engaging in needs-based conversations, and communicating with clients throughout the branch  Focus\nLeaders who support your development through coaching and managing opportunities  Work in a dynamic, collaborative, progressive and high-performing team  A world-class training program in financial se"
 },
 {
@@ -9073,7 +9687,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194942&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194942%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ada1556-f7fe-11f1-9252-3b1677e44085%26rx_job%3DR-0000194942%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194942&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194942%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ada1556-f7fe-11f1-9252-3b1677e44085%26rx_job%3DR-0000194942%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "salary": "$45,000.00 - $65,000.00",
 "skills": [
 "Excel"
@@ -9089,7 +9703,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195050&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195050%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f5bc4e-f7fe-11f1-a960-3b1677e44085%26rx_job%3DR-0000195050%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195050&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195050%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f5bc4e-f7fe-11f1-a960-3b1677e44085%26rx_job%3DR-0000195050%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Power BI",
 "Tableau",
@@ -9699,7 +10313,7 @@
 "country": "US",
 "years": 1,
 "apply": "https://www.usajobs.gov:443/job/896658700",
-"salary": "$40,082 - $52,106 USD per year",
+"salary": "$50,460 - $65,599 USD per year",
 "req": "Summary ----------- Join the Safety, Health, and Environmental Management (SHEM) team at the National Bio and Agro-Defense Facility (NBAF) in Manhattan, Kansas. As a Safety and Occupational Health Spe\nSupport safety, industrial hygiene, and occupational health programs by collecting data and maintaining required records and reports.\nAssist in the development and delivery of safety training, educational materials, and outreach activities that promote a safe and healthy work environment. Requirements ----------------  Conditions of\nIndividuals who were born male after 12/31/1959 must be Selective Service registered or exempt.\nSuccessful completion of one-year probationary period, unless previously served. Refer to the Next Steps section for more information.\nTesting Designated Position: Selectee must submit to a urinalysis to screen for illegal drug use prior to appointment and random testing thereafter. Final appointment and continued employment is condi\nDirect Deposit: Per Public Law 104-134 all Federal employees are required to have federal payments made by direct deposit to their financial institution.\nValid state driver's license is required at the time of application.\nIn accordance with Office of Government Ethics regulations concerning conflict of interest, the incumbent will be required to submit a financial disclosure report within 30 days of their effective dat\nQualifications Applicants must meet all qualifications and eligibility requirements by the closing date of t"
 },
 {
@@ -15325,7 +15939,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194221&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194221%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dddb45053-f8c6-11f1-831c-4f1d2b7f39db%26rx_job%3DR-0000194221%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194221&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194221%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dddb45053-f8c6-11f1-831c-4f1d2b7f39db%26rx_job%3DR-0000194221%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel",
 "Agile / Scrum"
@@ -17156,7 +17770,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020516Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040507Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed",
 "salary": "$29 - $43 USD per hour",
 "skills": [
 "SQL",
@@ -29533,7 +30147,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642402&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fassociate-data-scientist%2Fjob%2F2642402%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D645087c1-f830-11f1-8ab1-112a397d11c4%26rx_job%3D2642402%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020519Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642402&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fassociate-data-scientist%2Fjob%2F2642402%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D645087c1-f830-11f1-8ab1-112a397d11c4%26rx_job%3D2642402%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040509Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
 "salary": "$90,000 - $120,000 USD per year",
 "skills": [
 "Python",
@@ -30494,7 +31108,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620032&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18579334-cybersecurity-ops-analyst%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De51db455-f861-11f1-a90a-a513e992a48a%26rx_job%3D2620032%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020410Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620032",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620032&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18579334-cybersecurity-ops-analyst%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De51db455-f861-11f1-a90a-a513e992a48a%26rx_job%3D2620032%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040409Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620032",
 "salary": "$80,001 - $120,000 USD per year",
 "skills": [
 "Power BI",
