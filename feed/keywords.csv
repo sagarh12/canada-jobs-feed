@@ -1,9 +1,9 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,42%,3294,789,6556,2026-12-18
+1,Help desk / troubleshooting,IT support,42%,3296,791,6558,2026-12-18
 2,SQL,Language,23%,1824,438,3612,2026-12-18
-3,Excel,Data & AI,23%,1756,488,3319,2026-12-18
+3,Excel,Data & AI,23%,1757,489,3320,2026-12-18
 4,Python,Language,22%,1721,436,3403,2026-12-18
-5,REST APIs,Framework,22%,1696,375,3449,2026-12-18
+5,REST APIs,Framework,22%,1697,376,3450,2026-12-18
 6,Hardware setup,IT support,18%,1365,362,2757,2026-12-18
 7,System design,Practice,16%,1268,292,2620,2026-12-18
 8,Microsoft 365,IT support,16%,1228,293,2400,2026-12-18
@@ -16,11 +16,11 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 15,Cybersecurity,Security,12%,942,248,1792,2026-12-18
 16,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,941,219,1777,2026-12-18
 17,IAM,Security,12%,905,223,1711,2026-12-18
-18,"Ticketing (ServiceNow, Jira)",IT support,10%,811,206,1631,2026-12-18
+18,"Ticketing (ServiceNow, Jira)",IT support,10%,812,207,1632,2026-12-18
 19,Statistics,Data & AI,10%,742,187,1421,2026-12-18
 20,"Testing (unit, automated)",Practice,9%,731,154,1411,2026-12-18
-21,Linux,Cloud & DevOps,9%,707,167,1372,2026-12-18
-22,Power BI,Data & AI,9%,698,186,1447,2026-12-18
+21,Linux,Cloud & DevOps,9%,708,168,1373,2026-12-18
+22,Power BI,Data & AI,9%,699,187,1448,2026-12-18
 23,LLMs / GenAI,Data & AI,8%,640,137,1318,2026-12-18
 24,JavaScript,Language,8%,635,133,1376,2026-12-18
 25,ETL / data pipelines,Data & AI,7%,563,128,1128,2026-12-18
@@ -55,8 +55,8 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 54,Terraform,Cloud & DevOps,4%,303,73,592,2026-12-18
 55,Google Workspace,IT support,4%,302,91,583,2026-12-18
 56,Infrastructure as code,Cloud & DevOps,4%,296,66,555,2026-12-18
-57,C++,Language,3%,272,76,570,2026-12-18
-58,SAP,Practice,3%,272,64,546,2026-12-18
+57,SAP,Practice,4%,273,65,547,2026-12-18
+58,C++,Language,3%,272,76,570,2026-12-18
 59,PostgreSQL,Database,3%,262,64,540,2026-12-18
 60,macOS,IT support,3%,251,55,500,2026-12-18
 61,Node.js,Framework,3%,248,48,499,2026-12-18
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,2,1,6,2026-12-18
 155,C#,Language,0%,0,0,4,2026-12-18
 
-,Based on 7772 postings in the last 30 days (15206 all time)
+,Based on 7775 postings in the last 30 days (15209 all time)
