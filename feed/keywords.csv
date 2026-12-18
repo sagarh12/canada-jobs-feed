@@ -1,14 +1,14 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,42%,3338,833,6600,2026-12-18
-2,SQL,Language,23%,1854,468,3642,2026-12-18
+2,SQL,Language,24%,1855,469,3643,2026-12-18
 3,Excel,Data & AI,23%,1795,527,3358,2026-12-18
 4,Python,Language,22%,1750,465,3432,2026-12-18
-5,REST APIs,Framework,22%,1715,394,3468,2026-12-18
+5,REST APIs,Framework,22%,1716,395,3469,2026-12-18
 6,Hardware setup,IT support,18%,1387,384,2779,2026-12-18
 7,System design,Practice,16%,1291,315,2643,2026-12-18
-8,Microsoft 365,IT support,16%,1248,313,2420,2026-12-18
+8,Microsoft 365,IT support,16%,1249,314,2421,2026-12-18
 9,Azure,Cloud & DevOps,15%,1194,300,2376,2026-12-18
-10,Agile / Scrum,Practice,15%,1170,248,2284,2026-12-18
+10,Agile / Scrum,Practice,15%,1171,249,2285,2026-12-18
 11,Git,Cloud & DevOps,13%,1038,229,2029,2026-12-18
 12,CI/CD,Cloud & DevOps,13%,1014,220,1973,2026-12-18
 13,Windows,IT support,13%,1011,257,1937,2026-12-18
@@ -19,10 +19,10 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 18,"Ticketing (ServiceNow, Jira)",IT support,10%,821,216,1641,2026-12-18
 19,Statistics,Data & AI,10%,763,208,1442,2026-12-18
 20,"Testing (unit, automated)",Practice,9%,746,169,1426,2026-12-18
-21,Power BI,Data & AI,9%,715,203,1464,2026-12-18
-22,Linux,Cloud & DevOps,9%,715,175,1380,2026-12-18
+21,Power BI,Data & AI,9%,716,204,1465,2026-12-18
+22,Linux,Cloud & DevOps,9%,716,176,1381,2026-12-18
 23,LLMs / GenAI,Data & AI,8%,652,149,1330,2026-12-18
-24,JavaScript,Language,8%,647,145,1388,2026-12-18
+24,JavaScript,Language,8%,648,146,1389,2026-12-18
 25,ETL / data pipelines,Data & AI,7%,575,140,1140,2026-12-18
 26,Java,Language,7%,567,154,1203,2026-12-18
 27,Jira,Practice,7%,548,118,1083,2026-12-18
@@ -48,7 +48,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 47,SOC,Security,4%,346,96,639,2026-12-18
 48,ITIL,Certification,4%,335,89,637,2026-12-18
 49,Tableau,Data & AI,4%,332,101,644,2026-12-18
-50,Data visualization,Data & AI,4%,320,88,601,2026-12-18
+50,Data visualization,Data & AI,4%,321,89,602,2026-12-18
 51,NIST / ISO 27001,Security,4%,318,85,585,2026-12-18
 52,Data structures & algorithms,Practice,4%,317,70,676,2026-12-18
 53,.NET,Framework,4%,317,77,668,2026-12-18
@@ -67,7 +67,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 66,EDR,Security,3%,230,50,406,2026-12-18
 67,CompTIA Security+,Certification,3%,227,63,392,2026-12-18
 68,Spark,Data & AI,3%,226,64,426,2026-12-18
-69,MySQL,Database,3%,211,51,396,2026-12-18
+69,MySQL,Database,3%,212,52,397,2026-12-18
 70,CompTIA A+,Certification,3%,209,61,398,2026-12-18
 71,Microservices,Cloud & DevOps,3%,206,54,437,2026-12-18
 72,Jenkins,Cloud & DevOps,3%,200,48,407,2026-12-18
@@ -79,9 +79,9 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 78,Object-oriented programming,Practice,2%,168,38,380,2026-12-18
 79,Angular,Framework,2%,157,34,346,2026-12-18
 80,Cloud security,Security,2%,156,39,286,2026-12-18
-81,Go,Language,2%,147,43,312,2026-12-18
+81,Go,Language,2%,148,44,313,2026-12-18
 82,CISSP,Certification,2%,144,43,253,2026-12-18
-83,PHP,Language,2%,131,34,246,2026-12-18
+83,PHP,Language,2%,132,35,247,2026-12-18
 84,NoSQL,Database,2%,126,33,247,2026-12-18
 85,Threat intelligence,Security,2%,126,35,234,2026-12-18
 86,VBA,Language,2%,126,33,224,2026-12-18
@@ -97,7 +97,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 96,MongoDB,Database,1%,91,19,198,2026-12-18
 97,Azure certification,Certification,1%,90,18,158,2026-12-18
 98,Ruby,Language,1%,87,14,163,2026-12-18
-99,Vue,Framework,1%,86,21,155,2026-12-18
+99,Vue,Framework,1%,87,22,156,2026-12-18
 100,Postman,Practice,1%,80,19,159,2026-12-18
 101,Looker,Data & AI,1%,79,22,150,2026-12-18
 102,Penetration testing,Security,1%,77,18,144,2026-12-18
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,2,1,6,2026-12-18
 155,C#,Language,0%,0,0,4,2026-12-18
 
-,Based on 7891 postings in the last 30 days (15325 all time)
+,Based on 7893 postings in the last 30 days (15327 all time)
