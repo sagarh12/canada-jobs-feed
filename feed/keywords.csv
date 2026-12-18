@@ -1,23 +1,23 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,42%,3326,821,6588,2026-12-18
-2,SQL,Language,23%,1846,460,3634,2026-12-18
+1,Help desk / troubleshooting,IT support,42%,3327,822,6589,2026-12-18
+2,SQL,Language,23%,1847,461,3635,2026-12-18
 3,Excel,Data & AI,23%,1789,521,3352,2026-12-18
-4,Python,Language,22%,1739,454,3421,2026-12-18
+4,Python,Language,22%,1740,455,3422,2026-12-18
 5,REST APIs,Framework,22%,1712,391,3465,2026-12-18
 6,Hardware setup,IT support,18%,1380,377,2772,2026-12-18
 7,System design,Practice,16%,1285,309,2637,2026-12-18
-8,Microsoft 365,IT support,16%,1243,308,2415,2026-12-18
-9,Azure,Cloud & DevOps,15%,1187,293,2369,2026-12-18
+8,Microsoft 365,IT support,16%,1244,309,2416,2026-12-18
+9,Azure,Cloud & DevOps,15%,1188,294,2370,2026-12-18
 10,Agile / Scrum,Practice,15%,1167,245,2281,2026-12-18
 11,Git,Cloud & DevOps,13%,1034,225,2025,2026-12-18
 12,CI/CD,Cloud & DevOps,13%,1010,216,1969,2026-12-18
 13,Windows,IT support,13%,1008,254,1934,2026-12-18
-14,AWS,Cloud & DevOps,12%,971,245,1919,2026-12-18
+14,AWS,Cloud & DevOps,12%,972,246,1920,2026-12-18
 15,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,954,232,1790,2026-12-18
 16,Cybersecurity,Security,12%,953,259,1803,2026-12-18
 17,IAM,Security,12%,912,230,1718,2026-12-18
 18,"Ticketing (ServiceNow, Jira)",IT support,10%,820,215,1640,2026-12-18
-19,Statistics,Data & AI,10%,755,200,1434,2026-12-18
+19,Statistics,Data & AI,10%,756,201,1435,2026-12-18
 20,"Testing (unit, automated)",Practice,9%,743,166,1423,2026-12-18
 21,Linux,Cloud & DevOps,9%,713,173,1378,2026-12-18
 22,Power BI,Data & AI,9%,709,197,1458,2026-12-18
@@ -62,7 +62,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 61,Node.js,Framework,3%,252,52,503,2026-12-18
 62,Mobile (iOS / Android),Practice,3%,247,74,525,2026-12-18
 63,Encryption / PKI,Security,3%,245,61,461,2026-12-18
-64,Databricks,Data & AI,3%,236,59,441,2026-12-18
+64,Databricks,Data & AI,3%,237,60,442,2026-12-18
 65,EDR,Security,3%,229,49,405,2026-12-18
 66,VMware / virtualization,IT support,3%,228,48,470,2026-12-18
 67,CompTIA Security+,Certification,3%,227,63,392,2026-12-18
@@ -85,7 +85,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 84,NoSQL,Database,2%,126,33,247,2026-12-18
 85,Threat intelligence,Security,2%,126,35,234,2026-12-18
 86,VBA,Language,2%,126,33,224,2026-12-18
-87,RAG,Data & AI,2%,124,27,270,2026-12-18
+87,RAG,Data & AI,2%,125,28,271,2026-12-18
 88,Selenium / Cypress,Practice,2%,123,33,270,2026-12-18
 89,Kafka,Data & AI,2%,121,32,240,2026-12-18
 90,GitLab,Cloud & DevOps,2%,119,31,273,2026-12-18
@@ -117,9 +117,9 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 116,Ruby on Rails,Framework,1%,57,8,106,2026-12-18
 117,Redis,Database,1%,51,6,101,2026-12-18
 118,A/B testing,Data & AI,1%,51,18,92,2026-12-18
-119,MATLAB,Language,1%,50,10,100,2026-12-18
-120,Kotlin,Language,1%,50,13,95,2026-12-18
-121,Vector databases,Database,1%,49,8,114,2026-12-18
+119,Vector databases,Database,1%,50,9,115,2026-12-18
+120,MATLAB,Language,1%,50,10,100,2026-12-18
+121,Kotlin,Language,1%,50,13,95,2026-12-18
 122,NLP,Data & AI,1%,49,13,106,2026-12-18
 123,Pandas,Data & AI,1%,47,8,99,2026-12-18
 124,Computer vision,Data & AI,1%,47,12,88,2026-12-18
@@ -128,7 +128,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 127,Deep learning,Data & AI,1%,44,11,89,2026-12-18
 128,jQuery,Framework,1%,43,8,88,2026-12-18
 129,DynamoDB,Database,1%,42,12,89,2026-12-18
-130,Django,Framework,1%,41,5,82,2026-12-18
+130,Django,Framework,1%,42,6,83,2026-12-18
 131,React Native,Framework,0%,36,9,76,2026-12-18
 132,Hadoop,Data & AI,0%,34,21,71,2026-12-18
 133,scikit-learn,Data & AI,0%,34,4,59,2026-12-18
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,2,1,6,2026-12-18
 155,C#,Language,0%,0,0,4,2026-12-18
 
-,Based on 7859 postings in the last 30 days (15293 all time)
+,Based on 7862 postings in the last 30 days (15296 all time)
