@@ -1,6 +1,50 @@
 {
-"updated": "2026-12-18T00:49:45+00:00",
+"updated": "2026-12-18T00:59:46+00:00",
 "jobs": [
+{
+"title": "Data Engineer (Google BigQuery)",
+"company": "Northramp",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://apply.workable.com/j/5CB4B52806",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"Machine learning",
+"Spark",
+"Airflow",
+"dbt",
+"ETL / data pipelines",
+"Looker",
+"BigQuery",
+"Google Cloud",
+"Terraform",
+"CI/CD",
+"Git",
+"Infrastructure as code",
+"IAM",
+"Agile / Scrum",
+"System design"
+],
+"req": "DESCRIPTION Northramp is seeking a Data Engineer to support a federal civilian agency's enterprise data modernization effort. You will build and run a cloud data platform on Google Cloud, with BigQuer\nSupport secure data sharing with internal and external partners.\nMake sure solutions meet federal security, privacy and data governance requirements. Education and Experience  Bachelor's degree in Computer Science, Information Technology, Information Systems, Data \nMaster's degree in a related technical field preferred.\nMinimum of five (5) years of professional experience in data engineering, data integration or software development.\nMinimum of two (2) years of hands-on experience with Google BigQuery in production.\nMinimum of three (3) years building ELT/ETL pipelines with SQL and Python. Requirements Required Technical Qualifications  Strong SQL, including BigQuery Standard SQL, window functions and query tunin\nHands-on experience with at least two of: Dataflow/Apache Beam, Cloud Composer/Airflow, Pub/Sub, Dataproc, dbt.\nExperience with data modeling for analytics, such as star schemas and layered architectures.\nExperience integrating data from relational databases, REST APIs, flat files and other enterprise sources.\nExperience supporting production data platforms through development, modernization and operations.\nExperience with Git, CI/CD and Terraform.\nEligible to work in the United States. Preferred Qualifications  Google Cloud Professional Data Engineer certification.\nExp"
+},
+{
+"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
+"company": "",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366",
+"salary": "$25.00-$35.00 per hour"
+},
 {
 "title": "Mid-Level Full Stack TypeScript Developer",
 "company": "",
@@ -36,50 +80,6 @@
 "Testing (unit, automated)",
 "Jest / PyTest"
 ]
-},
-{
-"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
-"company": "",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366",
-"salary": "$25.00-$35.00 per hour"
-},
-{
-"title": "Data Engineer (Google BigQuery)",
-"company": "Northramp",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://apply.workable.com/j/5CB4B52806",
-"skills": [
-"Python",
-"SQL",
-"REST APIs",
-"Machine learning",
-"Spark",
-"Airflow",
-"dbt",
-"ETL / data pipelines",
-"Looker",
-"BigQuery",
-"Google Cloud",
-"Terraform",
-"CI/CD",
-"Git",
-"Infrastructure as code",
-"IAM",
-"Agile / Scrum",
-"System design"
-],
-"req": "DESCRIPTION Northramp is seeking a Data Engineer to support a federal civilian agency's enterprise data modernization effort. You will build and run a cloud data platform on Google Cloud, with BigQuer\nSupport secure data sharing with internal and external partners.\nMake sure solutions meet federal security, privacy and data governance requirements. Education and Experience  Bachelor's degree in Computer Science, Information Technology, Information Systems, Data \nMaster's degree in a related technical field preferred.\nMinimum of five (5) years of professional experience in data engineering, data integration or software development.\nMinimum of two (2) years of hands-on experience with Google BigQuery in production.\nMinimum of three (3) years building ELT/ETL pipelines with SQL and Python. Requirements Required Technical Qualifications  Strong SQL, including BigQuery Standard SQL, window functions and query tunin\nHands-on experience with at least two of: Dataflow/Apache Beam, Cloud Composer/Airflow, Pub/Sub, Dataproc, dbt.\nExperience with data modeling for analytics, such as star schemas and layered architectures.\nExperience integrating data from relational databases, REST APIs, flat files and other enterprise sources.\nExperience supporting production data platforms through development, modernization and operations.\nExperience with Git, CI/CD and Terraform.\nEligible to work in the United States. Preferred Qualifications  Google Cloud Professional Data Engineer certification.\nExp"
 },
 {
 "title": "OT Security Engineer, Physical Security and Building Systems",
@@ -28567,16 +28567,6 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 1
-},
-{
-"title": "Software Engineer II",
-"company": "Microsoft",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-15T00:58:53+00:00",
-"link": "https://apply.careers.microsoft.com/careers/job/1970393557114105",
-"source": "Microsoft careers",
-"country": "CA",
-"years": null
 }
 ]
 }
