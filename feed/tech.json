@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T21:49:52+00:00",
+"updated": "2026-12-19T21:59:51+00:00",
 "jobs": [
 {
 "title": "Full Stack Developer (Remote)",
@@ -414,22 +414,22 @@
 "link": "https://www.indeed.com/viewjob?jk=6a66048dc1f3e304",
 "source": "Indeed",
 "country": "US",
-"years": 8,
+"years": 2,
 "apply": "https://www.gdit.com/careers/job/33c3a0e27/data-analyst-junior/",
 "salary": "$92,307 - $124,886 USD per year",
 "skills": [
 "Python",
-"Java",
 "SQL",
 "REST APIs",
-"PostgreSQL",
-"Azure",
-"CI/CD",
+"Kafka",
+"ETL / data pipelines",
+"Statistics",
+"AWS",
 "Microsoft 365",
-"Jira",
-"Testing (unit, automated)"
+"Agile / Scrum",
+"System design"
 ],
-"req": "Clearance Level None Category Data Science and Data Engineering Location Remote, Working from the USA  REQ:RQ234348  Public Trust:Other  Requisition Type:Regular  Your Impact Own your opportunity to b\nPrioritize competing assignments, adapt to changing requirements, and deliver high-quality testing within established deadlines. REQUIRED QUALIFICATIONS:  Bachelor’s degree or high school diploma with\n8+ years of experience designing, developing, and executing automated test scripts for web applications, APIs, and database-validation processes using industry-standard automation tools and frameworks\n2+ years of experience with PostgreSQL or other database platforms, performing data conversion, source-to-target mapping, and data validation.\n2+ years of experience using test-management tools such as ALM/QC, Jira, Azure DevOps, TestRail, or equivalent to maintain automated test scripts, track execution results, manage defects, and support \nStrong analytical and communication skills, with experience collaborating with SMEs and technical teams to research, analyze, and resolve issues.\nAbility to obtain a CMS Public Trust clearance and meet the requirement of living in the United States for at least three of the last five years.\nWork visa sponsorship will not be provided. PREFERRED QUALIFICATIONS:  Experience with CMS systems, including Medicare Part A, Part B, DME, provider enrollment, claims processing, HIGLAS, or other CMS\nExperience in functional and system testing, including test "
+"req": "Clearance Level None Category Data Science and Data Engineering Location Remote, Working from the USA Key Skills For Success Business Rules Data Analytics Databasing Data Security  REQ:RQ234348  Publi\nParticipate in Agile or SAFe ceremonies and collaborate across data, integration, testing, operations, and business teams. REQUIRED QUALIFICATIONS:  Bachelor’s degree in Data Analytics, Computer Scien\n2+ years of experience in data analysis, integration analysis, interface support, database support, or a related field.\nExperience with data profiling, transformation, validation, source-to-target mapping, interface testing, and reconciliation.\nAbility to obtain a CMS Public Trust clearance and meet the requirement of living in the United States for at least three of the last five years.\nWork visa sponsorship will not be provided.Work visa sponsorship will not be provided. PREFERRED QUALIFICATIONS:  Experience with healthcare, HHS, CMS, Medicare, Medicaid, or claims-processing data.\nExperience working in Scrum, Agile, or SAFe delivery environments. GDIT IS YOUR PLACE At GDIT, the mission is our purpose, and our people are at the center of everything we do. Explore a career in sof\nAbout Our Work We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and "
 },
 {
 "title": "QA Analyst - Mid",
@@ -10603,6 +10603,106 @@
 "location": "Cherry Point, Alberta, Canada",
 "posted": "2026-12-18",
 "link": "https://www.linkedin.com/jobs/view/4502532843",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Systems Technician (Junior / Intermediate)",
+"company": "Nourish Labs",
+"location": "Delta, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502987569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Specialist",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504119967",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Platform Developer",
+"company": "Helcim",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4421222711",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Azure Platform & Integration Specialist",
+"company": "KPMG Canada",
+"location": "Windsor, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4487589935",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Operations Specialist",
+"company": "Meridian Credit Union",
+"location": "St Catharines, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4479586052",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Engineer",
+"company": "Arc'teryx Equipment",
+"location": "New Westminster, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504161649",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Service Administrator",
+"company": "TTM Technologies",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504134961",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Central Office Administrative Assistant",
+"company": "STEM Innovation Academy",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502985502",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Project Manager",
+"company": "Canonical",
+"location": "",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4434721406",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Student Opportunities",
+"company": "SGI",
+"location": "Saskatchewan, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502986715",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -20987,6 +21087,37 @@
 "req": "Description: Overview Client First Technologies is seeking a Business Intelligence (BI)/Data Visualization Developer to provide data analysis, reporting, and BI support for a Federal customer's enterp"
 },
 {
+"title": "IT Specialist",
+"company": "Cabanas Law Firm",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=fd1cac6ea507e612",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.wizehire.com/job/it-specialist-in-orlando-fl-us-12e889af5039af54",
+"salary": "$59,000 - $85,000 USD per year",
+"skills": [
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"ITIL"
+],
+"req": "Train employees on common tools, security practices, and self-service resources. Qualifications: Three or more years of help desk, desktop support, or systems administration experience.\nCommitment to confidentiality and secure handling practices. Preferred Qualifications  CompTIA, Microsoft, or ITIL certification.\nMulti-office or law-firm support experience.\nExperience with ticketing and endpoint-management platforms. Success Measures  First response and resolution time  Ticket backlog and user satisfaction  Device and access accuracy  Patch, inventory, a\nCompetitive compensation aligned with experience and position scope."
+},
+{
+"title": "TetT - Cyberstratégie et transformation-Nouveaux diplômés de 2027",
+"company": "Deloitte",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502477758",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Commercial Operations Analyst",
 "company": "ClickHouse",
 "location": "Remote · United States",
@@ -21316,37 +21447,6 @@
 "posted": "2026-12-16T18:01:23-05:00",
 "link": "https://instacart.careers/job/?gh_jid=8488275",
 "source": "Instacart careers",
-"country": "US",
-"years": null
-},
-{
-"title": "ML Algorithm Mapping and Performance Engineer, Core ML",
-"company": "Cerebras",
-"location": "Remote · United States",
-"posted": "2026-12-16T21:57:41.845+00:00",
-"link": "https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56",
-"source": "Cerebras careers",
-"country": "US",
-"years": null,
-"skills": [
-"Python",
-"C++",
-".NET",
-"PyTorch",
-"Machine learning",
-"LLMs / GenAI",
-"Hardware setup",
-"Data structures & algorithms"
-],
-"req": "This order of magnitude increase in speed is transforming the user experience of AI applications, unlocking real-time iteration and increasing intelligence via additional agentic computation.\nCerebras works with the leading model labs, global enterprises, and cutting-edge AI-native startups. OpenAI recently announced a multi-year partnership with Cerebras, to deploy 750 megawatts of scale,\nEvaluate emerging techniques in areas such as parallel token generation, diffusion and speculative decoding, attention, sparsity, mixture-of-experts, low-precision computation, and distributed trainin\nSkills & Qualifications\nBachelor’s, Master’s, PhD, or equivalent practical experience in Computer Science, Computer Engineering, Electrical Engineering, Mathematics, or a related field.\nExperience with analytical performance modeling, algorithmic complexity analysis, benchmarking, or system simulation.\nExperience profiling and debugging performance in an ML, HPC, CPU, GPU, or accelerator-based system.\nPreferred Skills & Qualifications\nExperience with roofline analysis, CPU or GPU simulators, kernel optimization, or hardware–software co-design.\nUnderstanding of transformer internals, including attention variants, KV-cache strategies, model parallelism, sparsity, quantization, and parallel generation.\nExperience evaluating technology choices for future hardware or software architectures."
-},
-{
-"title": "Sales Engineer - West",
-"company": "Dataiku",
-"location": "Remote · United States",
-"posted": "2026-12-16T16:56:23-05:00",
-"link": "https://job-boards.greenhouse.io/dataiku/jobs/6293377004",
-"source": "Dataiku careers",
 "country": "US",
 "years": null
 }
