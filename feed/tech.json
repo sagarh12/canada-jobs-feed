@@ -1,37 +1,84 @@
 {
-"updated": "2026-12-19T06:29:50+00:00",
+"updated": "2026-12-19T06:39:52+00:00",
 "jobs": [
 {
-"title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
-"company": "GitLab Inc",
+"title": "Java Developer",
+"company": "T-Rex Solutions",
 "location": "Remote · United States",
 "posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=9f47d7024f4f1fa6",
+"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
-"salary": "$115,200 - $194,400 USD per year",
+"years": 5,
+"apply": "https://grnh.se/pnu9a4112us",
+"salary": "$100,000 - $151,000 USD per year",
 "skills": [
-"Python",
-"Ruby",
-"Ruby on Rails",
-"GraphQL",
-"gRPC",
-"LLMs / GenAI",
-"ETL / data pipelines",
-"Statistics",
-"A/B testing",
-"AWS",
-"Google Cloud",
-"Kubernetes",
-"GitLab",
-"Networking (TCP/IP, DNS)",
-"Microsoft 365",
-"Testing (unit, automated)",
-"Jest / PyTest"
+"Java",
+"Spring Boot",
+"REST APIs",
+"Kafka",
+"PostgreSQL",
+"Linux",
+"Microservices",
+"Cybersecurity",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Object-oriented programming",
+"System design",
+"SDLC"
 ],
-"req": "Join the on-call rotation for GitLab Duo Agent Platform and related AI features. Help restore service, investigate root causes, and follow through on fixes. What you’ll bring ---------------------  Ex\nExperience evaluating large language model (LLM) systems, such as benchmarking agents or workflows, using a model as a judge, or measuring the quality of prompt outputs. You can separate the effect of\nHands-on experience with LLM-powered systems, such as model provider interfaces, routing layers, agent frameworks, tool use, or prompt management. You can explain trade-offs between recent models and \nExperience running code in containers or sandboxes, reproducing flaky failures, and using metrics, logs, and traces to investigate run quality, token usage, latency, and cost.\nExperience curating evaluation datasets with attention to labeling, coverage, contamination, and licensing.\nHands-on experience using AI coding agents for software development tasks such as working on GitLab issues and merge requests. You can verify changes the agents generate, even in unfamiliar codebases."
+"req": "T-Rex Solutions is looking to select a Java Developer to support our Internal Revenue Service (IRS) EDOS program. The overall mission of this program is to modernize the IRS legacy Tax processing syst\nParticipates in scrum activities. Requirements:  Bachelor's Degree and 5+ years of experience in Java  US Citizenship required  Must possess an active IRS MBI Clearance and have current GFE  Prior han"
+},
+{
+"title": "Front Desk Receptionist",
+"company": "",
+"location": "Campbell River, BC, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=8c5e4e38c21c226c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-receptionist-8c5e4e38c21c226c",
+"salary": "$18.25-$27.32 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Project Coordinator, IT Applications (up to 18 months)",
+"company": "MUNICIPALITY OF CLARINGTON",
+"location": "Bowmanville, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609",
+"salary": "$85,350 to $98,035",
+"skills": [
+".NET",
+"Power BI",
+"Excel",
+"Microsoft 365",
+"Agile / Scrum"
+],
+"req": "Why Clarington? =================== Clarington is a community full of possibilities. As one of the fastest-growing municipalities in Durham Region, Clarington is home to over 107,000 residents across \nPerform other duties as assigned, including those specific to the department. What you bring ==================  A university degree in the field of business administration, computer science, or infor\nA minimum of two (2) years of experience in leading projects.\nPMP or another Project Management certification is required.\nDemonstrated experience in business analysis techniques including gathering and interpreting requirements, process mapping, customer-journey mapping, and optimization using industry standards and fram\nExperience in writing project-related documentation and a keen attention to detail.\nDemonstrated experience in a computerized environment, including Office365 (Word, Excel, Outlook, Teams, SharePoint), and MS Project or similar software.\nMust have valid driver’s license and access to a vehicle to attend other municipal facilities.\nHours of work: 35 hours per week Additional Information ========================== A satisfactory criminal record check and proof of qualifications will be required for the successful candidate. Pre-e"
+},
+{
+"title": "Systems Support Specialist",
+"company": "Dilawri Group of Companies",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed",
+"salary": "$50,000- $55,000 per annum",
+"skills": [
+"Excel",
+"Help desk / troubleshooting"
+]
 },
 {
 "title": "Mobile Application Developer",
@@ -67,83 +114,36 @@
 ]
 },
 {
-"title": "Systems Support Specialist",
-"company": "Dilawri Group of Companies",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed",
-"salary": "$50,000- $55,000 per annum",
-"skills": [
-"Excel",
-"Help desk / troubleshooting"
-]
-},
-{
-"title": "Project Coordinator, IT Applications (up to 18 months)",
-"company": "MUNICIPALITY OF CLARINGTON",
-"location": "Bowmanville, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609",
-"salary": "$85,350 to $98,035",
-"skills": [
-".NET",
-"Power BI",
-"Excel",
-"Microsoft 365",
-"Agile / Scrum"
-],
-"req": "Why Clarington? =================== Clarington is a community full of possibilities. As one of the fastest-growing municipalities in Durham Region, Clarington is home to over 107,000 residents across \nPerform other duties as assigned, including those specific to the department. What you bring ==================  A university degree in the field of business administration, computer science, or infor\nA minimum of two (2) years of experience in leading projects.\nPMP or another Project Management certification is required.\nDemonstrated experience in business analysis techniques including gathering and interpreting requirements, process mapping, customer-journey mapping, and optimization using industry standards and fram\nExperience in writing project-related documentation and a keen attention to detail.\nDemonstrated experience in a computerized environment, including Office365 (Word, Excel, Outlook, Teams, SharePoint), and MS Project or similar software.\nMust have valid driver’s license and access to a vehicle to attend other municipal facilities.\nHours of work: 35 hours per week Additional Information ========================== A satisfactory criminal record check and proof of qualifications will be required for the successful candidate. Pre-e"
-},
-{
-"title": "Front Desk Receptionist",
-"company": "",
-"location": "Campbell River, BC, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=8c5e4e38c21c226c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-receptionist-8c5e4e38c21c226c",
-"salary": "$18.25-$27.32 per hour",
-"skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Java Developer",
-"company": "T-Rex Solutions",
+"title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+"company": "GitLab Inc",
 "location": "Remote · United States",
 "posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
+"link": "https://www.indeed.com/viewjob?jk=9f47d7024f4f1fa6",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://grnh.se/pnu9a4112us",
-"salary": "$100,000 - $151,000 USD per year",
+"years": null,
+"apply": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+"salary": "$115,200 - $194,400 USD per year",
 "skills": [
-"Java",
-"Spring Boot",
-"REST APIs",
-"Kafka",
-"PostgreSQL",
-"Linux",
-"Microservices",
-"Cybersecurity",
-"Help desk / troubleshooting",
-"Agile / Scrum",
-"Object-oriented programming",
-"System design",
-"SDLC"
+"Python",
+"Ruby",
+"Ruby on Rails",
+"GraphQL",
+"gRPC",
+"LLMs / GenAI",
+"ETL / data pipelines",
+"Statistics",
+"A/B testing",
+"AWS",
+"Google Cloud",
+"Kubernetes",
+"GitLab",
+"Networking (TCP/IP, DNS)",
+"Microsoft 365",
+"Testing (unit, automated)",
+"Jest / PyTest"
 ],
-"req": "T-Rex Solutions is looking to select a Java Developer to support our Internal Revenue Service (IRS) EDOS program. The overall mission of this program is to modernize the IRS legacy Tax processing syst\nParticipates in scrum activities. Requirements:  Bachelor's Degree and 5+ years of experience in Java  US Citizenship required  Must possess an active IRS MBI Clearance and have current GFE  Prior han"
+"req": "Join the on-call rotation for GitLab Duo Agent Platform and related AI features. Help restore service, investigate root causes, and follow through on fixes. What you’ll bring ---------------------  Ex\nExperience evaluating large language model (LLM) systems, such as benchmarking agents or workflows, using a model as a judge, or measuring the quality of prompt outputs. You can separate the effect of\nHands-on experience with LLM-powered systems, such as model provider interfaces, routing layers, agent frameworks, tool use, or prompt management. You can explain trade-offs between recent models and \nExperience running code in containers or sandboxes, reproducing flaky failures, and using metrics, logs, and traces to investigate run quality, token usage, latency, and cost.\nExperience curating evaluation datasets with attention to labeling, coverage, contamination, and licensing.\nHands-on experience using AI coding agents for software development tasks such as working on GitLab issues and merge requests. You can verify changes the agents generate, even in unfamiliar codebases."
 },
 {
 "title": "Assistant Professor - Indigenous Health and Health Systems",
@@ -7545,6 +7545,16 @@
 "req": "Physics Content Prompt Engineer (Physics Education Focus) --------------------------------------------------------- Catalyst Education: Empowering Educators who inspire students to become the next gen\nKnowledge Sharing and Collaboration: + Collaborate to align AI-generated content grounding materials and workflow strategies with other projects. + Provide guidance and training on effective prompt en\nQuality Assurance: + Monitor AI outputs for bias and ethical considerations in subject areas. + Monitor AI outputs for clarity, accuracy, and other educational considerations in subject areas. Require\nDirect experience working with students in undergraduate physics courses (ex: current or former Teaching Assistant, tutor, etc) and/or AP Physics 1 or 2  Proven ability to evaluate educational content\nExperience with educational technology and digital learning tools.\nExperience with Artificial Intelligence tools for drafting and reviewing curriculum-related work.\nAble to understand scientific techniques and concepts and be able to communicate and explain them accurately and succinctly to various audiences Desired Skills/Experience:  At least 3 years prior expe\nExtensive experience working with physics subject matter with a student audience  Master’s or PhD in Physics or Physics Education.\nFamiliarity with Agile methodologies and ceremonies. Competencies:  Subject Matter and Pedagogical Expertise: Deep understanding of science concepts and educational principles, enabling the developme"
 },
 {
+"title": "BlackBerry Radar - Software Developer in Test II",
+"company": "BlackBerry",
+"location": "Ottawa, Ontario",
+"posted": "2026-12-18",
+"link": "https://bb.wd3.myworkdayjobs.com/BlackBerry/job/Ottawa-Ontario/BlackBerry-Radar--Software-Developer-in-Test_20260339-1",
+"source": "BlackBerry careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -12173,16 +12183,6 @@
 "posted": "2026-12-17",
 "link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Calgary-AB-CAN/Advisor-IT-Data-Center-Strategy_73509-1",
 "source": "Enbridge careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "BlackBerry Radar - Software Developer in Test II",
-"company": "BlackBerry",
-"location": "Ottawa, Ontario",
-"posted": "2026-12-17",
-"link": "https://bb.wd3.myworkdayjobs.com/BlackBerry/job/Ottawa-Ontario/BlackBerry-Radar--Software-Developer-in-Test_20260339-1",
-"source": "BlackBerry careers",
 "country": "CA",
 "years": null
 },
