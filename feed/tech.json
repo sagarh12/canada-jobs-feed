@@ -1,85 +1,6 @@
 {
-"updated": "2026-12-19T03:49:52+00:00",
+"updated": "2026-12-19T03:59:56+00:00",
 "jobs": [
-{
-"title": "Java Developer",
-"company": "T-Rex Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://grnh.se/pnu9a4112us",
-"salary": "$100,000 - $151,000 USD per year",
-"skills": [
-"Java",
-"Spring Boot",
-"REST APIs",
-"Kafka",
-"PostgreSQL",
-"Linux",
-"Microservices",
-"Cybersecurity",
-"Help desk / troubleshooting",
-"Agile / Scrum",
-"Object-oriented programming",
-"System design",
-"SDLC"
-],
-"req": "T-Rex Solutions is looking to select a Java Developer to support our Internal Revenue Service (IRS) EDOS program. The overall mission of this program is to modernize the IRS legacy Tax processing syst\nParticipates in scrum activities. Requirements:  Bachelor's Degree and 5+ years of experience in Java  US Citizenship required  Must possess an active IRS MBI Clearance and have current GFE  Prior han"
-},
-{
-"title": "Front Desk Receptionist",
-"company": "",
-"location": "Campbell River, BC, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=8c5e4e38c21c226c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-receptionist-8c5e4e38c21c226c",
-"salary": "$18.25-$27.32 per hour",
-"skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Project Coordinator, IT Applications (up to 18 months)",
-"company": "MUNICIPALITY OF CLARINGTON",
-"location": "Bowmanville, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609",
-"salary": "$85,350 to $98,035",
-"skills": [
-".NET",
-"Power BI",
-"Excel",
-"Microsoft 365",
-"Agile / Scrum"
-],
-"req": "Why Clarington? =================== Clarington is a community full of possibilities. As one of the fastest-growing municipalities in Durham Region, Clarington is home to over 107,000 residents across \nPerform other duties as assigned, including those specific to the department. What you bring ==================  A university degree in the field of business administration, computer science, or infor\nA minimum of two (2) years of experience in leading projects.\nPMP or another Project Management certification is required.\nDemonstrated experience in business analysis techniques including gathering and interpreting requirements, process mapping, customer-journey mapping, and optimization using industry standards and fram\nExperience in writing project-related documentation and a keen attention to detail.\nDemonstrated experience in a computerized environment, including Office365 (Word, Excel, Outlook, Teams, SharePoint), and MS Project or similar software.\nMust have valid driver’s license and access to a vehicle to attend other municipal facilities.\nHours of work: 35 hours per week Additional Information ========================== A satisfactory criminal record check and proof of qualifications will be required for the successful candidate. Pre-e"
-},
-{
-"title": "Systems Support Specialist",
-"company": "Dilawri Group of Companies",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed",
-"salary": "$50,000- $55,000 per annum",
-"skills": [
-"Excel",
-"Help desk / troubleshooting"
-]
-},
 {
 "title": "Mobile Application Developer",
 "company": "Humaura",
@@ -112,6 +33,85 @@
 "Testing (unit, automated)",
 "SDLC"
 ]
+},
+{
+"title": "Systems Support Specialist",
+"company": "Dilawri Group of Companies",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed",
+"salary": "$50,000- $55,000 per annum",
+"skills": [
+"Excel",
+"Help desk / troubleshooting"
+]
+},
+{
+"title": "Project Coordinator, IT Applications (up to 18 months)",
+"company": "MUNICIPALITY OF CLARINGTON",
+"location": "Bowmanville, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609",
+"salary": "$85,350 to $98,035",
+"skills": [
+".NET",
+"Power BI",
+"Excel",
+"Microsoft 365",
+"Agile / Scrum"
+],
+"req": "Why Clarington? =================== Clarington is a community full of possibilities. As one of the fastest-growing municipalities in Durham Region, Clarington is home to over 107,000 residents across \nPerform other duties as assigned, including those specific to the department. What you bring ==================  A university degree in the field of business administration, computer science, or infor\nA minimum of two (2) years of experience in leading projects.\nPMP or another Project Management certification is required.\nDemonstrated experience in business analysis techniques including gathering and interpreting requirements, process mapping, customer-journey mapping, and optimization using industry standards and fram\nExperience in writing project-related documentation and a keen attention to detail.\nDemonstrated experience in a computerized environment, including Office365 (Word, Excel, Outlook, Teams, SharePoint), and MS Project or similar software.\nMust have valid driver’s license and access to a vehicle to attend other municipal facilities.\nHours of work: 35 hours per week Additional Information ========================== A satisfactory criminal record check and proof of qualifications will be required for the successful candidate. Pre-e"
+},
+{
+"title": "Front Desk Receptionist",
+"company": "",
+"location": "Campbell River, BC, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=8c5e4e38c21c226c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-receptionist-8c5e4e38c21c226c",
+"salary": "$18.25-$27.32 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Java Developer",
+"company": "T-Rex Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/pnu9a4112us",
+"salary": "$100,000 - $151,000 USD per year",
+"skills": [
+"Java",
+"Spring Boot",
+"REST APIs",
+"Kafka",
+"PostgreSQL",
+"Linux",
+"Microservices",
+"Cybersecurity",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Object-oriented programming",
+"System design",
+"SDLC"
+],
+"req": "T-Rex Solutions is looking to select a Java Developer to support our Internal Revenue Service (IRS) EDOS program. The overall mission of this program is to modernize the IRS legacy Tax processing syst\nParticipates in scrum activities. Requirements:  Bachelor's Degree and 5+ years of experience in Java  US Citizenship required  Must possess an active IRS MBI Clearance and have current GFE  Prior han"
 },
 {
 "title": "Assistant Professor - Indigenous Health and Health Systems",
@@ -5495,7 +5495,7 @@
 "link": "https://www.linkedin.com/jobs/view/4502996864",
 "source": "LinkedIn",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Administrator, Kubernetes & Unix",
@@ -6956,6 +6956,72 @@
 "Object-oriented programming"
 ],
 "req": "Drupal Developer About MAJUS MAJUS Consulting is a federal technology and professional services company helping government agencies modernize systems, improve operations, and better serve the American\n5+ years of overall professional application-development experience, including strong hands-on Drupal development experience. Five years exclusively in Drupal is not required.\nExperience with PHP and modern web-development technologies; experience with additional programming languages such as Java, .NET/C, Python, or JavaScript is valued.\nExperience developing or consuming RESTful APIs and integrating applications with external systems.\nProfessional development opportunities. Benefits are subject to applicable eligibility requirements and plan provisions. Equal Employment Opportunity MAJUS Consulting is an Equal Opportunity Employer."
+},
+{
+"title": "Educational Technician (Education Technician)",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=2d8ef7280fd51583",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897249000",
+"salary": "$58,376 - $79,699 USD per year",
+"skills": [
+"Statistics"
+],
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI Fairton, NJ Duties ---------- Responsible for providing technical support and a\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Education: GL-06 and GL-07: As a general rule, education is not\nExperience utilizing a variety of automated or computer based systems in extracting and compiling data.\nExperience handling requests for information, providing technical support in budgetary and time and attendance areas, and compiling statistical reports. GL-07:  Experience preparing spreadsheets and r\nExperience conducting educational surveys, evaluating training programs, developing training materials for training courses or training programs. Making recommendations for improvements, assisting tea\nExperience providing technical support and have working knowledge of audio-visual equipment, reproduction machines, and business-related equipment. If applicable, credit will be given for paid and unp\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcripts as verification of educational requirement. Transcripts MUST b"
+},
+{
+"title": "IT Specialist (System Administration)",
+"company": "US Geological Survey",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=d6c6d83f0776536a",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897383500",
+"salary": "$96,443 - $131,422 USD per year",
+"skills": [
+"Vulnerability management",
+"Hardware setup",
+"System design",
+"Mobile (iOS / Android)"
+],
+"req": "Clarification from the agency This announcement is open to U.S. Citizens or Nationals; and Career transition eligibles (CTAP, ICTAP, RPL). Duties ---------- As an IT Specialist (System Administration)\nOperate a government owned or leased vehicle as an incidental driver. Requirements ----------------  Conditions of employment  Must be a U.S. Citizen or National.\nMales born after 12-31-59 must be registered for Selective Service.\nDirect Deposit participation required.\nMust have and maintain a valid driver's license throughout employment.\nYou are required to complete training, obtain and maintain a government credit card with travel and purchase authority. Probationary Period: As a condition of employment for accepting this position, y\nQualifications Qualifications: All qualifications must be met by the closing date of this announcement-12/28/2026-unless otherwise stated in this vacancy announcement. MINIMUM QUALIFICATION REQUIREMEN\nProblem Solving - Identifies problems; determines accuracy and relevance of information; uses sound judgment to generate and evaluate alternatives, and to make recommendations. Volunteer Experience: E\nEducation This position does not allow substituting education for experience.\nAdditional information It is anticipated that four positions will be filled between Hilo, HI and Vancouver, WA. The duty location will be determined upon hire. However, additional vacancies may be fil\nVeterans Preference Documentation, if applicable. Veterans must submit a cop"
+},
+{
+"title": "Technical Information Specialist",
+"company": "US Air Combat Command",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=352c60f61d4ec496",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/897349700",
+"salary": "$30 - $32 USD per hour",
+"skills": [
+"PHP",
+"Linux",
+"Networking (TCP/IP, DNS)"
+],
+"req": "Summary ----------- About the position: This position is Non-appropriated Fund (NAF) and will be assigned to the Bateman Library on Langley AFB, VA. This is a Regular Full Time position guaranteed 35 \nClarification from the agency Please see the \"Who May Apply\" section under the Qualifications section. Duties ----------  Acquires, organizes, accesses, and disseminates information across a wide spec\nQualifications Who May Apply: Open to everyone. Applicants will be categorized by preference(s) and/or priority consideration eligibilities. An applicant's eligibility will be determined based on elig\nAbility to apply library methods and procedures in order to perform technical information systems management. Knowledge of computer operating systems, programming languages, and client/server networki\nInternet experience and knowledge of web page development and Internet tools are desired.\nMust possess skill in working with peers and with the public. You will be evaluated on the basis of your level of competency in the following areas:  Computer Experience  Customer Interaction  Library\nAdditional information  Individual must fully meet qualification/eligibility/background requirements for this position.\nU.S. Citizens and Non-U.S. Nationals who have resided in the U.S. Territory for three (3) or more consecutive years immediately preceding the start of Federal affiliation or a signed memorandum indica\nMale applicants born after December 31, 1959 must be registered for Selective Servic"
+},
+{
+"title": "Archaeology Crew Member (NPS, North Cascades National Park)",
+"company": "The Great Basin Institute",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=2a6ef39006e19c73",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/A1ADEF5691B02D64E998539442696918/jobs/441873?source=Indeed",
+"salary": "$26.50/hour",
+"req": "The Cultural Resources (CRS) Program at the Great Basin Institute (GBI), in cooperation with the National Park Service (NPS) at North Cascades National Park, is recruiting one Archaeology Crew Member "
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -28285,6 +28351,16 @@
 "Azure certification"
 ],
 "req": "Date Posted: 12/16/2026 Req ID: 51414 Faculty/Division: VP - Division of University Advancement Department: Advancement Services Campus: St. George (Downtown Toronto) Position Number: 00050847 Existin\nMinimum five (5) years of programming and software solutions development using Microsoft tools within an advancement department in an institution of higher education or non-profit setting.\nExperience in relational database system concepts, best practices, use case analysis, data integrity, and analysis/interpretation of normalized database schemas.\nExperience in Object Oriented Programming, Design, and Analysis. Extensive knowledge and experience with VB.NET and/or C on the .NET framework.\nExperience with SQL Server Database Engine and Integration Services. Experience with .NET SmartClient technology and applications, including JavaScript, AJAX, and HTML. Experience with Team Foundation\nExperience with version and source control systems such as Visual Source Safe. Agile Scrum software development practices and disciplines and team-based software development  Proficiency in profession"
+},
+{
+"title": "Account Executive, Data – Canadian Federal Government",
+"company": "Salesforce",
+"location": "Ontario - Remote",
+"posted": "2026-12-16",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790",
+"source": "Salesforce careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Scientist, Capacity Analysis & Tooling",
