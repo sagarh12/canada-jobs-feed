@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T20:20:07+00:00",
+"updated": "2026-12-20T20:29:52+00:00",
 "jobs": [
 {
 "title": "Product Support Specialist",
@@ -393,6 +393,95 @@
 "req": "Maintain organized technical work areas, tools, and spare parts. Requirements and Qualifications  Previous experience in technical support, equipment servicing, or mechanical maintenance is preferred.\nExperience using hand tools, power tools, and diagnostic equipment is beneficial.\nAbility to handle equipment and perform physical maintenance tasks when required.\nFlexibility to support different service requirements and customer locations. Work Environment This position involves working in technical support areas, equipment workshops, commercial laundry facili\nPractical experience with commercial laundry systems and equipment."
 },
 {
+"title": "IoT data engineer",
+"company": "",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=a1258ecf91b97b5e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/iot-data-engineer-a1258ecf91b97b5e",
+"salary": "$55,000.00-$98,000.00 per year",
+"skills": [
+"Python",
+"Node.js",
+"ETL / data pipelines",
+"Docker",
+"Ansible",
+"Linux",
+"Monitoring",
+"Networking (TCP/IP, DNS)",
+"Firewalls",
+"Hardware setup",
+"VMware / virtualization"
+],
+"req": "Build the data pipeline from ChirpStack over MQTT into a time-series database (InfluxDB or TimescaleDB), with retention policies suited to years of readings.\nDesign the isolated internal network: VLANs for sensors, servers and displays, firewalls, and no public internet exposure, with a tightly controlled VPN used only for remote administration from Canada\nDocument the whole system and manage configuration as code (Ansible or similar) so another engineer could take over. Required qualifications  Bachelor’s degree in computer engineering, electronics and\n3 or more years building or operating IoT or sensor data systems in production.\nHands-on LoRaWAN experience with commercial multi-channel gateways and a network server, preferably ChirpStack. Familiarity with the AS923 frequency plan.\nExperience building Grafana dashboards and alert rules on live data.\nExperience running self-hosted, on-premises systems, including managing them remotely. Cloud-only IoT experience is not sufficient for this role.\nExperience with RAID, backups and restore procedures.\nWilling to be on call during typhoon season and severe weather events, which often means overnight work in Eastern Time. Preferred qualifications  Experience with environmental, hydrometeorological or\nExperience with Proxmox or VMware clustering and Dell PowerEdge hardware.\nExperience with SMS gateways or GSM modems for alerting.\nExperience working with teams in Southeast Asia. Work arrangement  Based in Canada (Toronto area), worki"
+},
+{
+"title": "Software Engineer",
+"company": "Emprise Bank",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=a14ed4e502151bdb",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.ultipro.com/EMP1009EMPR/JobBoard/66cc7cd1-2035-478e-9190-3061cc7cec2a/OpportunityDetail?opportunityId=4614b2b0-f97e-47cd-a8a5-30983e3596ee&postingId=b1dd84c0-0879-403c-bfd7-7bf92b79d3f8",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"TypeScript",
+"C",
+"SQL",
+"React",
+"Angular",
+"REST APIs",
+"LLMs / GenAI",
+"RAG",
+"Azure",
+"Terraform",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Monitoring",
+"Testing (unit, automated)",
+"Object-oriented programming"
+],
+"req": "Build custom workflow and automation components when configuration or low-code approaches are insufficient. AI-Enabled Solutions  Contribute to AI-enabled applications, retrieval-based experiences, an\nLearn cloud-native patterns, infrastructure-as-code, observability, and AI engineering practices; share lessons and contribute to continuous improvement. REQUIRED QUALIFICATIONS  Bachelor’s degree in \n2+ years of professional software development experience, or equivalent demonstrated delivery of production software.\nExperience with APIs, Git, automated testing, debugging, and collaborative code reviews.\nWorking understanding of secure development, cloud-hosted applications, and production support; ability to communicate with business stakeholders. PREFERRED QUALIFICATIONS  Experience with Azure or an\nExperience with banking platforms, regulated environments, event-driven systems, or frontend frameworks such as React or Angular. Equal Opportunity Employer This employer is required to notify all app"
+},
+{
+"title": "System Admin II",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=f878efbfce29e98f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/system-admin-ii-f878efbfce29e98f",
+"salary": "$42 - $63 USD per hour",
+"skills": [
+"Python",
+"Java",
+"Ruby",
+"PHP",
+"PowerShell",
+"Machine learning",
+"PostgreSQL",
+"AWS",
+"Ansible",
+"CI/CD",
+"Serverless",
+"Infrastructure as code",
+"Networking (TCP/IP, DNS)",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "Acts as a subject matter expert for end-to-end cloud architecture, including current and future providers, networking, provisioning, and management.\nProvides technical expertise in diagnosing and resolving an issue, including determining and providing workaround solutions or escalation to owners.\nDevelop tools and documentation to enable support organizations to resolve customer issues, including complex technical scenarios dealing with cloud architecture. Required Qualifications:  Prior exper\nExperience with Amazon Web Services, code-defined infrastructure, configuration management tools, and CI/CD  Experience with AWS Lambda and “Serverless” systems  Experience in large-scale enterprise I"
+},
+{
 "title": "Cybersecurity Strategic Initiatives Analyst, Deloitte Global Technology",
 "company": "Deloitte",
 "location": "Toronto, ON, CA, M5H 0A9",
@@ -492,7 +581,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194848_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194848%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c268c4-fb22-11f1-9e48-ad97e81d341b%26rx_job%3DR-0000194848_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T180434Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194848_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194848%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c268c4-fb22-11f1-9e48-ad97e81d341b%26rx_job%3DR-0000194848_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T200437Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "start": "May 2027",
 "skills": [
 "Python",
@@ -517,7 +606,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194898&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194898%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c290a6-fb22-11f1-95f1-ad97e81d341b%26rx_job%3DR-0000194898%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T180434Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194898&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194898%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c290a6-fb22-11f1-95f1-ad97e81d341b%26rx_job%3DR-0000194898%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T200437Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -545,7 +634,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195655&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195655%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D78faff53-fb44-11f1-9e68-1f1f66ca7d59%26rx_job%3DR-0000195655%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T180434Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195655&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195655%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D78faff53-fb44-11f1-9e68-1f1f66ca7d59%26rx_job%3DR-0000195655%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T200437Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -3565,6 +3654,126 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4503321858",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern-Stage Mechanical Car",
+"company": "CN",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4495338636",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Inside Sales Representative",
+"company": "Hoskin Scientific Limited",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504304123",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Relationship Management Analyst",
+"company": "MERE HR & Consulting",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504323080",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Customer Service Representative",
+"company": "Sunlife",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503310656",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Intern",
+"company": "Bright Network Consulting",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502809006",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Analyst",
+"company": "Ingredion Incorporated",
+"location": "Cardinal, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488044756",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "NPI Quality Engineer",
+"company": "Johnson Controls",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502592682",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "business systems analyst",
+"company": "LatentBridge",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503335409",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Accountant | Revenue and Commissions",
+"company": "Colliers",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504309049",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Development Program Sales Associate",
+"company": "United Rentals",
+"location": "Balzac, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503288097",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Survey Assistant",
+"company": "McElhanney",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4425985205",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "JUNIOR CONDITION MONITORING/ Millwright? Mechanical EIT Tech",
+"company": "Engineering Search Firm Inc.",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503368838",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -11110,7 +11319,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642647&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fdatabase-administrator%2Fjob%2F2642647%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3Dc4c6e214-fb23-11f1-b393-7d4daad041ae%26rx_job%3D2642647%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T180514Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642647&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fdatabase-administrator%2Fjob%2F2642647%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3Dc4c6e214-fb23-11f1-b393-7d4daad041ae%26rx_job%3D2642647%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T200512Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
 "salary": "$90,000 - $110,000 USD per year",
 "skills": [
 "Python",
@@ -11729,7 +11938,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200701935-2494-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200701935-2494%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dac8d416c-fb66-11f1-9c96-777194603b39%26rx_job%3D200701935-2494-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T180441Z%26rx_vp%3Dcpc",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200701935-2494-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200701935-2494%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dac8d416c-fb66-11f1-9c96-777194603b39%26rx_job%3D200701935-2494-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T200439Z%26rx_vp%3Dcpc",
 "salary": "$119,100",
 "skills": [
 "Swift",
@@ -16333,6 +16542,36 @@
 "posted": "2026-12-18",
 "link": "https://www.linkedin.com/jobs/view/4504175484",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Help desk technician",
+"company": "Pitblado Law",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-18",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50960043",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Experience Associate (3 Month Fixed-Term Contract)",
+"company": "Faire",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4503308391",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "ADECCO",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50956569",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
