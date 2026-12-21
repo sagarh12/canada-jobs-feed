@@ -1,137 +1,17 @@
 {
-"updated": "2026-12-21T06:39:52+00:00",
+"updated": "2026-12-21T06:51:09+00:00",
 "jobs": [
 {
-"title": "Data Engineer",
-"company": "Saitech Solutions",
-"location": "Remote · United States",
+"title": "Process Analyst — SOP Governance & Current-State Process Architecture",
+"company": "Bayshore HealthCare",
+"location": "Mississauga, ON, CA",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965",
-"salary": "$30 - $40 USD per hour",
-"skills": [
-"Python",
-"SQL",
-"ETL / data pipelines",
-"Databricks",
-"Snowflake",
-"AWS",
-"Azure",
-"CI/CD",
-"Git",
-"Help desk / troubleshooting",
-"Agile / Scrum",
-"System design"
-]
-},
-{
-"title": "Snr Backend Engineer",
-"company": "Pacer Health, Inc.",
-"location": "Remote, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76",
-"salary": "CAD 120,000–150,000",
-"skills": [
-"SQL",
-"DynamoDB",
-"AWS",
-"IAM"
-],
-"req": "We’re looking for a hands-on senior backend engineer to own parts of the AWS backend behind Pacer, an app with more than 100 million downloads, and Pacer for Teams, our B2B wellness solution. You’ll w\nCut AWS cost. Break the bill down by service and feature; rightsize compute and databases, use Savings Plans, tier storage, and remove idle resources and costly data transfer; then add tags, budgets a\nProfessional working proficiency in both English and Mandarin Chinese is a must."
-},
-{
-"title": "Receptionist/Social Media Assistant",
-"company": "hjkl",
-"location": "Scarborough, ON, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=3e173b0cc18daae9",
+"link": "https://ca.indeed.com/viewjob?jk=ef0aca01e6a23d32",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/receptionistsocial-media-assistant-3e173b0cc18daae9",
-"salary": "$18.00-$22.00 per hour",
-"req": "welcoming and assisting visitors by providing information and ensuring a positive first impression  keeping the reception area tidy and professional, ensuring it reflects the organization’s standards "
-},
-{
-"title": "Help Desk Technician-Legal or Pro Services industry experience",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED",
-"salary": "$70,000–$75,000",
-"skills": [
-"IAM",
-"Windows",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting",
-"Hardware setup",
-"VMware / virtualization"
-],
-"req": "Required Qualifications  Minimum of two years of Help Desk or Service Desk experience.\nIT-related degree, diploma, or advanced certification.\nActive Directory administration experience.\nExperience with remote access tools and software.\nPreferred Qualifications  VMware vSphere experience."
-},
-{
-"title": "Early Childhood Educator Level 2 and 3",
-"company": "Creative Kids Alberta Daycare Ltd.",
-"location": "Okotoks, AB, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=313ed7a86e2a8fb9",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/early-childhood-educator-level-2-and-3-313ed7a86e2a8fb9",
-"salary": "$23.20-$25.70 per hour",
-"req": "Create a safe, inclusive, and welcoming classroom environment for all students.\nCollaborate with colleagues to enhance the educational experience for students.\nStrong classroom management and communication skills. Experience  Proven experience working with young children in an educational or childcare setting is essential."
-},
-{
-"title": "Junior IT Technician (Part-Time Contract)",
-"company": "Carbon Networks",
-"location": "Lower Mainland, BC, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=0f978eb9f7be0ac0",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-it-technician-part-time-contract-0f978eb9f7be0ac0",
-"salary": "$25 per hour",
-"skills": [
-"Networking (TCP/IP, DNS)",
-"Firewalls",
-"Windows",
-"macOS",
-"Help desk / troubleshooting",
-"Hardware setup",
-"CompTIA A+",
-"CompTIA Network+"
-]
-},
-{
-"title": "Consultant, Salesforce Development",
-"company": "CIBC",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=ad4397e6a648d881",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Consultant--Salesforce-Development_2624771",
-"skills": [
-"Microsoft 365",
-"System design",
-"Salesforce"
-],
-"req": "We’re building a relationship-oriented bank for the modern world. We need talented, passionate professionals who are dedicated to doing what’s right for our clients. At CIBC, we embrace your strengths\nPartner across the squad - Work closely with Product Owners and cross-functional team members to gather requirements, create actionable technical documentation, and support the scoping and planning of\nYou have a degree/diploma in Software Programming, Computer Science, or a related field.\nSubject to plan and program terms and conditions What you need to know  CIBC is committed to creating an inclusive environment where all team members and clients feel like they belong. We seek applica\nYou need to be legally eligible to work at the location(s) specified above and, where applicable, must have a valid work or study permit."
+"apply": "https://bayshore.taleo.net/careersection/bs_ex/jobdetail.ftl?job=26007587&tz=GMT-06%3A00&tzname=America%2FChicago",
+"req": "Supply verified current-state artifacts, risks and dependencies to the implementation-focused analyst and future-state design teams. Hybrid work setting Qualifications ------------------ : Education, \n3–5 years in healthcare operations, process analysis or related implementation/support work preferred.\nStrong working knowledge of Procura and branch/CSC workflows; experience in SOP development, controls and accreditation desirable."
 },
 {
 "title": "Full Stack Developer",
@@ -168,6 +48,138 @@
 "System design"
 ],
 "req": "Build, deploy, and support solutions across cloud infrastructure, including AWS or Azure, and work with IT infrastructure as needed. Qualifications  Demonstrated software development experience and kn\nExperience with one or more of Ruby on Rails, Java, C,.NET, Python, C, C++, or VBA; knowledge of Linux and cloud platforms is beneficial."
+},
+{
+"title": "Consultant, Salesforce Development",
+"company": "CIBC",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=ad4397e6a648d881",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Consultant--Salesforce-Development_2624771",
+"skills": [
+"Microsoft 365",
+"System design",
+"Salesforce"
+],
+"req": "We’re building a relationship-oriented bank for the modern world. We need talented, passionate professionals who are dedicated to doing what’s right for our clients. At CIBC, we embrace your strengths\nPartner across the squad - Work closely with Product Owners and cross-functional team members to gather requirements, create actionable technical documentation, and support the scoping and planning of\nYou have a degree/diploma in Software Programming, Computer Science, or a related field.\nSubject to plan and program terms and conditions What you need to know  CIBC is committed to creating an inclusive environment where all team members and clients feel like they belong. We seek applica\nYou need to be legally eligible to work at the location(s) specified above and, where applicable, must have a valid work or study permit."
+},
+{
+"title": "Junior IT Technician (Part-Time Contract)",
+"company": "Carbon Networks",
+"location": "Lower Mainland, BC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=0f978eb9f7be0ac0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-it-technician-part-time-contract-0f978eb9f7be0ac0",
+"salary": "$25 per hour",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Firewalls",
+"Windows",
+"macOS",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA A+",
+"CompTIA Network+"
+]
+},
+{
+"title": "Early Childhood Educator Level 2 and 3",
+"company": "Creative Kids Alberta Daycare Ltd.",
+"location": "Okotoks, AB, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=313ed7a86e2a8fb9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/early-childhood-educator-level-2-and-3-313ed7a86e2a8fb9",
+"salary": "$23.20-$25.70 per hour",
+"req": "Create a safe, inclusive, and welcoming classroom environment for all students.\nCollaborate with colleagues to enhance the educational experience for students.\nStrong classroom management and communication skills. Experience  Proven experience working with young children in an educational or childcare setting is essential."
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry experience",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED",
+"salary": "$70,000–$75,000",
+"skills": [
+"IAM",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"VMware / virtualization"
+],
+"req": "Required Qualifications  Minimum of two years of Help Desk or Service Desk experience.\nIT-related degree, diploma, or advanced certification.\nActive Directory administration experience.\nExperience with remote access tools and software.\nPreferred Qualifications  VMware vSphere experience."
+},
+{
+"title": "Receptionist/Social Media Assistant",
+"company": "hjkl",
+"location": "Scarborough, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=3e173b0cc18daae9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/receptionistsocial-media-assistant-3e173b0cc18daae9",
+"salary": "$18.00-$22.00 per hour",
+"req": "welcoming and assisting visitors by providing information and ensuring a positive first impression  keeping the reception area tidy and professional, ensuring it reflects the organization’s standards "
+},
+{
+"title": "Snr Backend Engineer",
+"company": "Pacer Health, Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76",
+"salary": "CAD 120,000–150,000",
+"skills": [
+"SQL",
+"DynamoDB",
+"AWS",
+"IAM"
+],
+"req": "We’re looking for a hands-on senior backend engineer to own parts of the AWS backend behind Pacer, an app with more than 100 million downloads, and Pacer for Teams, our B2B wellness solution. You’ll w\nCut AWS cost. Break the bill down by service and feature; rightsize compute and databases, use Savings Plans, tier storage, and remove idle resources and costly data transfer; then add tags, budgets a\nProfessional working proficiency in both English and Mandarin Chinese is a must."
+},
+{
+"title": "Data Engineer",
+"company": "Saitech Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965",
+"salary": "$30 - $40 USD per hour",
+"skills": [
+"Python",
+"SQL",
+"ETL / data pipelines",
+"Databricks",
+"Snowflake",
+"AWS",
+"Azure",
+"CI/CD",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"System design"
+]
 },
 {
 "title": "Professional, Engineering - Ground & Flight Testing Integrator",
@@ -933,6 +945,21 @@
 "country": "CA",
 "years": null,
 "apply": "https://jobs.dayforcehcm.com/en-US/fbcl/CANDIDATEPORTAL/jobs/3296",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "The Federal Bridge Corporation Limited (FBCL) is a Crown corporation responsible for overseeing the Canadian federal interests in four international bridge crossings between Canada and the United Stat"
+},
+{
+"title": "Geographical Information System Student",
+"company": "Federal Bridge Corporation Limited",
+"location": "Point Edward, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=aef30d14dada31c9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/fbcl/CANDIDATEPORTAL/jobs/3306",
 "skills": [
 "Help desk / troubleshooting"
 ],
@@ -3041,7 +3068,7 @@
 "link": "https://www.linkedin.com/jobs/view/4503321241",
 "source": "LinkedIn",
 "country": "CA",
-"years": null
+"years": 3
 },
 {
 "title": "Lodging Operations Project Manager Industrial Services Intern | Summer 2027",
@@ -5488,6 +5515,74 @@
 "apply": "https://jobs.ashbyhq.com/narrative/fe72f27d-4fbe-4ca1-8d93-2f56417e810d?utm_source=bxp0OvBRjr",
 "salary": "$180,000 - $220,000 USD per year",
 "req": "About Narrative ------------------- Narrative is the platform for scaling expert judgment. We learn how an institution’s best people make decisions, then put agents to work that decide and act as thos\nWork cross-functionally. Partner directly with Sales, AI Strategists, Forward Deployed Engineers, Product and Research to drive our go-to-market and improve the product. You are the voice of the prosp\nBe the trusted expert in the sales cycle. As a domain and go-to-market leader in the earliest conversations with future customers, you understand and anticipate how deal, portfolio management and inve\nInfluence product direction. Turn customer feedback, private credit workflows and market trends into specific requirements that sharpen the platform and strengthen our lead. What you’ll bring --------\nBachelor’s degree or above. Even better ---------------  Experience as a credit analyst or in a leveraged finance group at a bank.\nExperience partnering with Product or Engineering, turning workflows into product improvements.\nExperience in B2B software, fintech or AI, in a customer-facing or solutions role. Why join Narrative ----------------------  One of the fastest-growing enterprise AI companies in the world. Our reven"
+},
+{
+"title": "Quality Assurance Coordinator",
+"company": "PepsiCo",
+"location": "Peterborough, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4494219231",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Strategist, Banking",
+"company": "narrative",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=5ea7c584e48191fd",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/narrative/bfae3a74-5d44-4397-adcf-a9d61e0924b6?utm_source=bxp0OvBRjr",
+"salary": "$180,000 - $220,000 USD per year",
+"skills": [
+"REST APIs"
+],
+"req": "About Narrative ------------------- Narrative is the platform for scaling expert judgment. We learn how an institution’s best people make decisions, then put agents to work that decide and act as thos\nBuild domain expertise. Develop an intimate understanding of how banks work: lending, deposits, payments and card programs, disputes and complaints, and the testing and oversight around them.\nPlan a regional bank’s next year on Narrative, from lending and operations to oversight of its own AI.\nGrit, ambition and hustle. You can point to extraordinary evidence of all three: something hard you finished when others would have stopped, a goal you set far above what was asked of you, or an oppor\nExperience working through a bank exam or with bank regulators.\nPost-sale enterprise software experience, including renewals and expansion. Backgrounds we’re looking for include -----------------------------------------  Former fintech founders who want high owner\nPrivate equity investors, bankers or value creation team members who believe AI can transform how banks run and want to do the work themselves. The list is not exhaustive, and we do not want to limit "
+},
+{
+"title": "Forward Deployed, Healthcare",
+"company": "narrative",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=11713f7755ddd0ff",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/narrative/e6b8cd54-fedb-4aa2-9ecb-c51dae569ef9?utm_source=bxp0OvBRjr",
+"salary": "$180,000 - $220,000 USD per year",
+"skills": [
+"LLMs / GenAI"
+],
+"req": "About Narrative ------------------- Narrative is the platform for scaling expert judgment. We learn how an institution’s best people make decisions, then put agents to work that decide and act as thos\nWork cross-functionally. Partner directly with Sales, AI Strategists, Forward Deployed Engineers, Product and Research to drive our go-to-market and improve the product. You are the voice of the prosp\nBe the trusted expert in the sales cycle. As a domain and go-to-market leader in the earliest conversations with future customers, you understand and anticipate how payment integrity and claims teams \nInfluence product direction. Turn customer feedback, healthcare workflows, regulatory change and market trends into specific requirements that sharpen the platform and strengthen our lead. What you’ll\nBachelor’s degree or above. Even better ---------------  A coding certification, such as CPC or CCS, or a clinical background.\nExperience with AI agents, LLM-based products or workflow automation.\nExperience partnering with Product or Engineering, turning workflows into product improvements.\nExperience in a pre-sales, solutions or forward-deployed role. Why join Narrative ----------------------  One of the fastest-growing enterprise AI companies in the world. Our revenue grew more than 10"
+},
+{
+"title": "AI Strategist, Insurance",
+"company": "narrative",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=b8ea58685bbdfa48",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/narrative/0d7d9c8b-f217-4e82-a052-c4c9bc889eb4?utm_source=bxp0OvBRjr",
+"salary": "$180,000 - $220,000 USD per year",
+"skills": [
+"REST APIs"
+],
+"req": "About Narrative ------------------- Narrative is the platform for scaling expert judgment. We learn how an institution’s best people make decisions, then put agents to work that decide and act as thos\nBuild domain expertise. Develop an intimate understanding of how insurers work: producer licensing and appointments, claims handling, complaints, underwriting review and market conduct.\nGrit, ambition and hustle. You can point to extraordinary evidence of all three: something hard you finished when others would have stopped, a goal you set far above what was asked of you, or an oppor\nExperience with market conduct exams or producer licensing.\nPost-sale enterprise software experience, including renewals and expansion. Backgrounds we’re looking for include -----------------------------------------  Former insurtech founders who want high own\nPrivate equity investors or value creation team members who believe AI can transform how insurers run and want to do the work themselves. The list is not exhaustive, and we do not want to limit oursel"
+},
+{
+"title": "Compliance Analyst, Group Audit & Conduct",
+"company": "Wellington-Altus",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4486911461",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Student talent community: future opportunities",
