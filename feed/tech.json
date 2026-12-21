@@ -1,6 +1,138 @@
 {
-"updated": "2026-12-21T06:09:56+00:00",
+"updated": "2026-12-21T06:19:54+00:00",
 "jobs": [
+{
+"title": "Data Engineer",
+"company": "Saitech Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965",
+"salary": "$30 - $40 USD per hour",
+"skills": [
+"Python",
+"SQL",
+"ETL / data pipelines",
+"Databricks",
+"Snowflake",
+"AWS",
+"Azure",
+"CI/CD",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"System design"
+]
+},
+{
+"title": "Snr Backend Engineer",
+"company": "Pacer Health, Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76",
+"salary": "CAD 120,000–150,000",
+"skills": [
+"SQL",
+"DynamoDB",
+"AWS",
+"IAM"
+],
+"req": "We’re looking for a hands-on senior backend engineer to own parts of the AWS backend behind Pacer, an app with more than 100 million downloads, and Pacer for Teams, our B2B wellness solution. You’ll w\nCut AWS cost. Break the bill down by service and feature; rightsize compute and databases, use Savings Plans, tier storage, and remove idle resources and costly data transfer; then add tags, budgets a\nProfessional working proficiency in both English and Mandarin Chinese is a must."
+},
+{
+"title": "Receptionist/Social Media Assistant",
+"company": "hjkl",
+"location": "Scarborough, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=3e173b0cc18daae9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/receptionistsocial-media-assistant-3e173b0cc18daae9",
+"salary": "$18.00-$22.00 per hour",
+"req": "welcoming and assisting visitors by providing information and ensuring a positive first impression  keeping the reception area tidy and professional, ensuring it reflects the organization’s standards "
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry experience",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED",
+"salary": "$70,000–$75,000",
+"skills": [
+"IAM",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"VMware / virtualization"
+],
+"req": "Required Qualifications  Minimum of two years of Help Desk or Service Desk experience.\nIT-related degree, diploma, or advanced certification.\nActive Directory administration experience.\nExperience with remote access tools and software.\nPreferred Qualifications  VMware vSphere experience."
+},
+{
+"title": "Early Childhood Educator Level 2 and 3",
+"company": "Creative Kids Alberta Daycare Ltd.",
+"location": "Okotoks, AB, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=313ed7a86e2a8fb9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/early-childhood-educator-level-2-and-3-313ed7a86e2a8fb9",
+"salary": "$23.20-$25.70 per hour",
+"req": "Create a safe, inclusive, and welcoming classroom environment for all students.\nCollaborate with colleagues to enhance the educational experience for students.\nStrong classroom management and communication skills. Experience  Proven experience working with young children in an educational or childcare setting is essential."
+},
+{
+"title": "Junior IT Technician (Part-Time Contract)",
+"company": "Carbon Networks",
+"location": "Lower Mainland, BC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=0f978eb9f7be0ac0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-it-technician-part-time-contract-0f978eb9f7be0ac0",
+"salary": "$25 per hour",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Firewalls",
+"Windows",
+"macOS",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA A+",
+"CompTIA Network+"
+]
+},
+{
+"title": "Consultant, Salesforce Development",
+"company": "CIBC",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=ad4397e6a648d881",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Consultant--Salesforce-Development_2624771",
+"skills": [
+"Microsoft 365",
+"System design",
+"Salesforce"
+],
+"req": "We’re building a relationship-oriented bank for the modern world. We need talented, passionate professionals who are dedicated to doing what’s right for our clients. At CIBC, we embrace your strengths\nPartner across the squad - Work closely with Product Owners and cross-functional team members to gather requirements, create actionable technical documentation, and support the scoping and planning of\nYou have a degree/diploma in Software Programming, Computer Science, or a related field.\nSubject to plan and program terms and conditions What you need to know  CIBC is committed to creating an inclusive environment where all team members and clients feel like they belong. We seek applica\nYou need to be legally eligible to work at the location(s) specified above and, where applicable, must have a valid work or study permit."
+},
 {
 "title": "Full Stack Developer",
 "company": "Gayathri & Associates",
@@ -36,138 +168,6 @@
 "System design"
 ],
 "req": "Build, deploy, and support solutions across cloud infrastructure, including AWS or Azure, and work with IT infrastructure as needed. Qualifications  Demonstrated software development experience and kn\nExperience with one or more of Ruby on Rails, Java, C,.NET, Python, C, C++, or VBA; knowledge of Linux and cloud platforms is beneficial."
-},
-{
-"title": "Consultant, Salesforce Development",
-"company": "CIBC",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=ad4397e6a648d881",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Consultant--Salesforce-Development_2624771",
-"skills": [
-"Microsoft 365",
-"System design",
-"Salesforce"
-],
-"req": "We’re building a relationship-oriented bank for the modern world. We need talented, passionate professionals who are dedicated to doing what’s right for our clients. At CIBC, we embrace your strengths\nPartner across the squad - Work closely with Product Owners and cross-functional team members to gather requirements, create actionable technical documentation, and support the scoping and planning of\nYou have a degree/diploma in Software Programming, Computer Science, or a related field.\nSubject to plan and program terms and conditions What you need to know  CIBC is committed to creating an inclusive environment where all team members and clients feel like they belong. We seek applica\nYou need to be legally eligible to work at the location(s) specified above and, where applicable, must have a valid work or study permit."
-},
-{
-"title": "Junior IT Technician (Part-Time Contract)",
-"company": "Carbon Networks",
-"location": "Lower Mainland, BC, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=0f978eb9f7be0ac0",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-it-technician-part-time-contract-0f978eb9f7be0ac0",
-"salary": "$25 per hour",
-"skills": [
-"Networking (TCP/IP, DNS)",
-"Firewalls",
-"Windows",
-"macOS",
-"Help desk / troubleshooting",
-"Hardware setup",
-"CompTIA A+",
-"CompTIA Network+"
-]
-},
-{
-"title": "Early Childhood Educator Level 2 and 3",
-"company": "Creative Kids Alberta Daycare Ltd.",
-"location": "Okotoks, AB, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=313ed7a86e2a8fb9",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/early-childhood-educator-level-2-and-3-313ed7a86e2a8fb9",
-"salary": "$23.20-$25.70 per hour",
-"req": "Create a safe, inclusive, and welcoming classroom environment for all students.\nCollaborate with colleagues to enhance the educational experience for students.\nStrong classroom management and communication skills. Experience  Proven experience working with young children in an educational or childcare setting is essential."
-},
-{
-"title": "Help Desk Technician-Legal or Pro Services industry experience",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED",
-"salary": "$70,000–$75,000",
-"skills": [
-"IAM",
-"Windows",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting",
-"Hardware setup",
-"VMware / virtualization"
-],
-"req": "Required Qualifications  Minimum of two years of Help Desk or Service Desk experience.\nIT-related degree, diploma, or advanced certification.\nActive Directory administration experience.\nExperience with remote access tools and software.\nPreferred Qualifications  VMware vSphere experience."
-},
-{
-"title": "Receptionist/Social Media Assistant",
-"company": "hjkl",
-"location": "Scarborough, ON, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=3e173b0cc18daae9",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/receptionistsocial-media-assistant-3e173b0cc18daae9",
-"salary": "$18.00-$22.00 per hour",
-"req": "welcoming and assisting visitors by providing information and ensuring a positive first impression  keeping the reception area tidy and professional, ensuring it reflects the organization’s standards "
-},
-{
-"title": "Snr Backend Engineer",
-"company": "Pacer Health, Inc.",
-"location": "Remote, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76",
-"salary": "CAD 120,000–150,000",
-"skills": [
-"SQL",
-"DynamoDB",
-"AWS",
-"IAM"
-],
-"req": "We’re looking for a hands-on senior backend engineer to own parts of the AWS backend behind Pacer, an app with more than 100 million downloads, and Pacer for Teams, our B2B wellness solution. You’ll w\nCut AWS cost. Break the bill down by service and feature; rightsize compute and databases, use Savings Plans, tier storage, and remove idle resources and costly data transfer; then add tags, budgets a\nProfessional working proficiency in both English and Mandarin Chinese is a must."
-},
-{
-"title": "Data Engineer",
-"company": "Saitech Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965",
-"salary": "$30 - $40 USD per hour",
-"skills": [
-"Python",
-"SQL",
-"ETL / data pipelines",
-"Databricks",
-"Snowflake",
-"AWS",
-"Azure",
-"CI/CD",
-"Git",
-"Help desk / troubleshooting",
-"Agile / Scrum",
-"System design"
-]
 },
 {
 "title": "Professional, Engineering - Ground & Flight Testing Integrator",
@@ -924,6 +924,21 @@
 "salary": "$70.00-$80.00 per hour"
 },
 {
+"title": "Geographical Information System Student",
+"company": "Federal Bridge Corporation Limited",
+"location": "Cornwall, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=9c2581febcd5fff7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/fbcl/CANDIDATEPORTAL/jobs/3296",
+"skills": [
+"Help desk / troubleshooting"
+],
+"req": "The Federal Bridge Corporation Limited (FBCL) is a Crown corporation responsible for overseeing the Canadian federal interests in four international bridge crossings between Canada and the United Stat"
+},
+{
 "title": "Cybersecurity Strategic Initiatives Analyst, Deloitte Global Technology",
 "company": "Deloitte",
 "location": "Toronto, ON, CA, M5H 0A9",
@@ -1023,7 +1038,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194848_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194848%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c268c4-fb22-11f1-9e48-ad97e81d341b%26rx_job%3DR-0000194848_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194848_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194848%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c268c4-fb22-11f1-9e48-ad97e81d341b%26rx_job%3DR-0000194848_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T060408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "start": "May 2027",
 "skills": [
 "Python",
@@ -1048,7 +1063,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194898&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194898%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c290a6-fb22-11f1-95f1-ad97e81d341b%26rx_job%3DR-0000194898%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194898&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194898%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df9c290a6-fb22-11f1-95f1-ad97e81d341b%26rx_job%3DR-0000194898%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T060408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -1076,7 +1091,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195655&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195655%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D78faff53-fb44-11f1-9e68-1f1f66ca7d59%26rx_job%3DR-0000195655%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195655&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195655%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D78faff53-fb44-11f1-9e68-1f1f66ca7d59%26rx_job%3DR-0000195655%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T060408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -13015,7 +13030,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642647&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fdatabase-administrator%2Fjob%2F2642647%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3Dc4c6e214-fb23-11f1-b393-7d4daad041ae%26rx_job%3D2642647%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T040410Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642647&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fdatabase-administrator%2Fjob%2F2642647%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3Dc4c6e214-fb23-11f1-b393-7d4daad041ae%26rx_job%3D2642647%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T060416Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed",
 "salary": "$90,000 - $110,000 USD per year",
 "skills": [
 "Python",
@@ -13634,7 +13649,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200701935-2494-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200701935-2494%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dac8d416c-fb66-11f1-9c96-777194603b39%26rx_job%3D200701935-2494-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T040406Z%26rx_vp%3Dcpc",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200701935-2494-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200701935-2494%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dac8d416c-fb66-11f1-9c96-777194603b39%26rx_job%3D200701935-2494-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261221T060408Z%26rx_vp%3Dcpc",
 "salary": "$119,100",
 "skills": [
 "Swift",
