@@ -1,8 +1,8 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,42%,3126,854,6961,2026-12-22
-2,SQL,Language,24%,1761,522,3872,2026-12-22
+2,SQL,Language,24%,1762,523,3873,2026-12-22
 3,Excel,Data & AI,23%,1719,501,3535,2026-12-22
-4,Python,Language,22%,1662,494,3648,2026-12-22
+4,Python,Language,22%,1663,495,3649,2026-12-22
 5,REST APIs,Framework,22%,1623,449,3685,2026-12-22
 6,Hardware setup,IT support,18%,1328,388,2942,2026-12-22
 7,System design,Practice,16%,1211,322,2790,2026-12-22
@@ -23,11 +23,11 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 22,Linux,Cloud & DevOps,9%,688,186,1459,2026-12-22
 23,JavaScript,Language,8%,617,175,1474,2026-12-22
 24,LLMs / GenAI,Data & AI,8%,608,150,1397,2026-12-22
-25,ETL / data pipelines,Data & AI,7%,556,174,1212,2026-12-22
+25,ETL / data pipelines,Data & AI,7%,557,175,1213,2026-12-22
 26,Java,Language,7%,531,160,1277,2026-12-22
 27,Jira,Practice,7%,494,121,1135,2026-12-22
-28,Monitoring,Cloud & DevOps,6%,475,126,1005,2026-12-22
-29,Machine learning,Data & AI,6%,474,133,1059,2026-12-22
+28,Machine learning,Data & AI,6%,475,134,1060,2026-12-22
+29,Monitoring,Cloud & DevOps,6%,475,126,1005,2026-12-22
 30,Docker,Cloud & DevOps,6%,472,115,1042,2026-12-22
 31,Vulnerability management,Security,6%,467,121,977,2026-12-22
 32,HTML/CSS,Language,6%,451,127,1033,2026-12-22
@@ -70,7 +70,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 69,CompTIA Security+,Certification,3%,199,51,408,2026-12-22
 70,MySQL,Database,3%,196,49,419,2026-12-22
 71,Microservices,Cloud & DevOps,3%,194,58,466,2026-12-22
-72,Snowflake,Data & AI,2%,184,52,398,2026-12-22
+72,Snowflake,Data & AI,2%,185,53,399,2026-12-22
 73,Jenkins,Cloud & DevOps,2%,183,51,430,2026-12-22
 74,SIEM,Security,2%,178,38,370,2026-12-22
 75,R,Language,2%,173,51,359,2026-12-22
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,1,0,6,2026-12-22
 155,C#,Language,0%,0,0,4,2026-12-22
 
-,Based on 7443 postings in the last 30 days (16190 all time)
+,Based on 7444 postings in the last 30 days (16191 all time)
