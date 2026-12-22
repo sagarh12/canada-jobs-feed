@@ -1,6 +1,78 @@
 {
-"updated": "2026-12-22T16:19:58+00:00",
+"updated": "2026-12-22T16:49:54+00:00",
 "jobs": [
+{
+"title": "Research Engineer",
+"company": "Socket",
+"location": "Remote · United States",
+"posted": "2026-12-22T16:46:54.948+00:00",
+"link": "https://jobs.ashbyhq.com/socket/d594d791-b7d3-45f6-9b28-230a5aa71a6c",
+"source": "Socket careers",
+"country": "US",
+"years": null,
+"quals": [
+"PhD in Computer Science, Computer Engineering, or a related field, with a strong research background in computer security.",
+"Demonstrated ability to formulate novel and important research questions, design rigorous experiments, and build systems capable of answerin",
+"Expertise in one or more of: software supply chain security, program analysis, systems security, web and browser security, malware analysis,",
+"Strong programming and systems-building ability. Experience with Python, JavaScript/TypeScript, Go, or Rust is especially useful."
+],
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"Go",
+"Rust",
+"Swift",
+"REST APIs",
+"Machine learning",
+"LLMs / GenAI",
+"Threat intelligence",
+"Figma"
+],
+"req": "Work closely with Socket's Threat Intelligence team, using in-the-wild attacks and expert-labeled malware to ground research questions and evaluate new techniques against real adversaries.\nQUALIFICATIONS\nPhD in Computer Science, Computer Engineering, or a related field, with a strong research background in computer security.\nExpertise in one or more of: software supply chain security, program analysis, systems security, web and browser security, malware analysis, large-scale measurement, ML/LLM security, or agentic system\nStrong programming and systems-building ability. Experience with Python, JavaScript/TypeScript, Go, or Rust is especially useful.\nExperience working with large datasets, program analysis infrastructure, security tooling, or large-scale software ecosystem measurement is a plus.\nSocket analyzes packages as they are published across major software ecosystems. Our Threat Intelligence team investigates malicious packages in the wild and produces expert-labeled ground truth. This"
+},
+{
+"title": "Specialist Account Executive - AI Security",
+"company": "Zscaler",
+"location": "Remote · United States",
+"posted": "2026-12-22T11:43:04-05:00",
+"link": "https://job-boards.greenhouse.io/zscaler/jobs/5320738007",
+"source": "Zscaler careers",
+"country": "US",
+"years": null
+},
+{
+"title": "Associate Security Engineer",
+"company": "Top Hat",
+"location": "Canada",
+"posted": "2026-12-22T16:38:52.700+00:00",
+"link": "https://jobs.ashbyhq.com/top-hat/1b8f1f0f-7361-4183-a30e-282f82b5b599",
+"source": "Top Hat careers",
+"country": "CA",
+"years": 2,
+"quals": [
+"You’re familiar with modern security practices and technologies",
+"You understand security in a cloud provider context (we use primarily AWS with some GCP services as well) and can help move us toward a Zero",
+"Familiar with managing infrastructure as code with automation tools such as Terraform",
+"Able to achieve results as an individual contributor as well as through aligning and guiding others"
+],
+"skills": [
+"Django",
+"REST APIs",
+"LLMs / GenAI",
+"AWS",
+"Google Cloud",
+"Terraform",
+"Infrastructure as code",
+"Monitoring",
+"Cybersecurity",
+"SOC",
+"Incident response",
+"Penetration testing",
+"NIST / ISO 27001"
+],
+"req": "Evolve and expand our existing security activities – threat modeling, risk mitigation, observability, incident response. Manage and execute security projects based on internal and external inputs such\n2+ years of experience in application security or related fields, with a strong ability to collaborate with application development teams.\nSome experience or knowledge of security frameworks and compliance standards, including NIST SP 800-53, ISO 27001, and SOC 2\nBachelor’s degree in Computer Science, Engineering, or a related discipline, or an equivalent combination of education and experience.\nWe want every candidate to have an equitable experience. If you require assistance or a reasonable accommodation due to a disability during the application or recruiting process, please reach out to u"
+},
 {
 "title": "Software Engineer, Privileged Access Management and Proxies",
 "company": "Tailscale",
@@ -1237,6 +1309,159 @@
 "req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI Williamsburg, SC Duties ---------- Serves as a personal administrative assistan\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Education: GL-05: Successfully completed 4 years of education a\nExperience processing transactions and maintaining office records.\nExperience locating and compiling data or information from files and other data sources. GL-06:  Experience receiving telephone calls and visitors, handling requests for information, processing incomi\nExperience editing and composing letters and reports, transcribing notes, and reviewing correspondence.\nExperience performing office automation duties using a personal computer, preparing a calendar, worksheets, typing a variety of documents such as letters, forms, schedules, meeting minutes, and mainta\nExperience scheduling and maintaining appointments, coordinating meetings and conferences, making travel arrangements, and performing time and attendance functions. OR Combination of Education and Exp\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcr"
 },
 {
+"title": "Business Systems Consultant, Business Process Engineering (12 Month Contract)",
+"company": "HOOPP",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Business-Systems-Consultant--Business-Process-Engineering--12-Month-Contract-_JR102682",
+"source": "HOOPP careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Enterprise Sales Engineer - Canada",
+"company": "Datadog",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=8058b3ce495fdce2",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://grnh.se/f1u2eu101us",
+"skills": [
+"AWS",
+"Azure",
+"Google Cloud",
+"Kubernetes",
+"Monitoring"
+],
+"req": "As an Enterprise Sales Engineer, you'll partner with Sales to help customers understand the value of Datadog and how it solves their most important technical and business challenges. You'll lead techn"
+},
+{
+"title": "Front Administrator / Customer Service Representative",
+"company": "Lindsay Buick GMC",
+"location": "Lindsay, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=6a3a852d54428fc4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-administrator-customer-service-representative-6a3a852d54428fc4",
+"salary": "$20.00-$25.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "Location: CARSTAR Lindsay Mt. Hope Reports To: Director of Operations Department: Front Office Type: Full-Time Be the First Impression. Be the Difference. At CARSTAR Lindsay Mt. Hope, we're looking fo"
+},
+{
+"title": "Customer Service Specialist",
+"company": "Future Transfer Co. Inc.",
+"location": "Saskatoon, SK, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=ef13d705f502162f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/customer-service-specialist-ef13d705f502162f",
+"salary": "$23.00-$24.00 per hour",
+"skills": [
+"Excel",
+"Oracle",
+"SAP"
+]
+},
+{
+"title": "Security Researcher",
+"company": "BeyondTrust",
+"location": "Remote, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=3788cd8d19c6f587",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/gy9afc3c1us",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"PyTorch",
+"Machine learning",
+"LLMs / GenAI",
+"Hugging Face",
+"Spark",
+"Databricks",
+"AWS",
+"Azure",
+"Google Cloud",
+"Docker",
+"Kubernetes",
+"CI/CD",
+"Cybersecurity",
+"SIEM",
+"Vulnerability management",
+"IAM",
+"Cloud security",
+"Windows",
+"Testing (unit, automated)",
+"Data structures & algorithms",
+"System design"
+],
+"req": "BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. Our culture of flexibility, trust, and co\nSolid understanding of how AI models and LLMs work, including their architecture, training, and common attack surfaces such as prompt injection, jailbreaking, and data poisoning  Experience in enginee"
+},
+{
+"title": "Angular Engineer",
+"company": "Lean Techniques",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=fbf24f9d01671824",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/leantechniques/4e3dec19-67c6-4f87-8ecf-b5c6f599d77b?utm_source=V9E6o6NBbP",
+"skills": [
+"Angular",
+"System design"
+],
+"req": "Maybe you’re bored and need a new challenge. Or you’re sick of all the bureaucracy and just want to focus on building kick-ass software. Or maybe you are looking for a job where you can do really grea"
+},
+{
+"title": "MTS – Storage",
+"company": "VERDA",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=a8e41c82c17e710c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/verda/e1245eba-8951-4e04-a9f4-5a8435a90198?utm_source=zK4064x3Qx",
+"skills": [
+"Machine learning",
+"AWS",
+"Linux",
+"Hardware setup"
+],
+"req": "Benchmark cold and warm model loads when many workers start together, caches are partially populated, local disks are under pressure, or a storage backend fails. Use those results to deliver faster mo\nExperience shipping and operating storage, filesystem or artifact delivery software, including sizing caches and choosing eviction policies.\nExperience with content-addressed storage, deduplication or data integrity verification.\nA track record of diagnosing I/O bottlenecks across applications, the Linux kernel, disks and remote storage, and taking performance changes from benchmark to production. Nice to have ----------------\nExperience with ML model serving, container image distribution or workload schedulers."
+},
+{
+"title": "MTS – Multi-Cluster Routing",
+"company": "VERDA",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=add587f1786deaea",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/verda/65b9fb3c-837c-4379-ac20-5e9afb03d778?utm_source=zK4064x3Qx",
+"skills": [
+"REST APIs",
+"Kubernetes",
+"Serverless",
+"Networking (TCP/IP, DNS)",
+"Hardware setup"
+],
+"req": "Run controlled rollouts and failure drills covering stale routes, saturated clusters, gateway restarts, network partitions and cluster outages. Your key competencies -------------------------  Experie\nExperience with service discovery, readiness and health checking in Kubernetes or comparable environments.\nAbility to diagnose tail latency and partial failures across services and networks, and to validate routing changes with realistic load and failure tests. Experience with multi-cluster Kubernetes, str"
+},
+{
 "title": "Software Engineer, Backend",
 "company": "Tailscale",
 "location": "Remote · United States",
@@ -1395,6 +1620,16 @@
 "source": "University of Toronto careers",
 "country": "CA",
 "years": 3
+},
+{
+"title": "Data Analyst",
+"company": "PCL Construction",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22T00:00:00+00:00",
+"link": "https://careers.pcl.com/job/Edmonton-Data-Analyst-AB/1460713300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "PCL Construction careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Specialist Seller, Enterprise Select (AI Products)",
@@ -7081,7 +7316,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 8,
-"apply": "https://candidateportal.ceipal.com/job-details/LkPOvJhxM49HXhxRN22notBRuprqhwv8I53RZEhfH84#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/9tY1cxsjHPPkmy6qMab-eV1O5KQOX6MlvN-hNs2ru2w#.job_boards.Indeed",
 "skills": [
 "Java",
 "JavaScript",
@@ -7300,7 +7535,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/b6J8ADbK80hcFo87EJsEB0naJvWn4nrjCVu26wf9HU0#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/VEs0-HNbD1n5fKXOuRiUb-q-urdG1V4m3Xx52OgS7g8#.job_boards.Indeed",
 "skills": [
 "SQL",
 "REST APIs",
@@ -9742,7 +9977,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/Oekh0sLdWq9_zzfCeIkluTfEvta1Wl7ZHRxNmLK2Zic#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/KBzCDsuW5Woe72lbemGAPlPerAlNwipDBZUsJ5XDlRk#.job_boards.Indeed",
 "skills": [
 "REST APIs",
 "Networking (TCP/IP, DNS)",
@@ -10148,7 +10383,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2618001-OTHLOC-100000740513530&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599052-c-plus-plus-software-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d3e409-fdb0-11f1-93bf-0ff99759be27%26rx_job%3D2618001-OTHLOC-100000740513530%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T140402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2618001-OTHLOC-100000740513530",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2618001-OTHLOC-100000740513530&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599052-c-plus-plus-software-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d3e409-fdb0-11f1-93bf-0ff99759be27%26rx_job%3D2618001-OTHLOC-100000740513530%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T160402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2618001-OTHLOC-100000740513530",
 "salary": "$100,001 - $140,000 USD per year",
 "skills": [
 "Java",
@@ -10437,7 +10672,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3417&rx_jobId=R4463641&rx_url=https%3A%2F%2Fbannerhealth.wd108.myworkdayjobs.com%2FCareers%2Fjob%2FRemote-Arizona%2FCybersecurity-Technical-Analyst-II_R4463641-1%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D121432%26rx_id%3D5b098ee0-fdb1-11f1-8422-65e799cbc93d%26rx_job%3DR4463641%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T140410Z%26rx_vp%3Dcpc%26source%3DBannerAT6",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3417&rx_jobId=R4463641&rx_url=https%3A%2F%2Fbannerhealth.wd108.myworkdayjobs.com%2FCareers%2Fjob%2FRemote-Arizona%2FCybersecurity-Technical-Analyst-II_R4463641-1%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D121432%26rx_id%3D5b098ee0-fdb1-11f1-8422-65e799cbc93d%26rx_job%3DR4463641%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T160407Z%26rx_vp%3Dcpc%26source%3DBannerAT6",
 "salary": "$34 - $57 USD per hour",
 "skills": [
 "Cybersecurity",
@@ -10825,6 +11060,216 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4445555741",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Control Engineer",
+"company": "CoolIT Systems",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4497667714",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer, Security & DevOps",
+"company": "SPC Student Price Card",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4500820810",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solution Developer, Power Platform & D365",
+"company": "MNP",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4487684684",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst Intern",
+"company": "Ededge Groups",
+"location": "",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504035719",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern: Customer Analytics & Digital Demand Generation",
+"company": "Medtronic",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4497238379",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Opportunities – 2027",
+"company": "Suncor",
+"location": "Sarnia, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504829391",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Opportunities – 2027",
+"company": "Suncor",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504822666",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, FR&I (Cornwall - Summer 2027)",
+"company": "BDO Canada",
+"location": "Cornwall, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4498817893",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Client Solutions",
+"company": "Connor, Clark & Lunn Investment Management (CC&L)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504817599",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Accounts Payable - Intern",
+"company": "Precision Drilling",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504593514",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Marketing & Communications - Intern",
+"company": "Precision Drilling",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504588688",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Opportunities – 2027",
+"company": "Suncor",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504836014",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Analyst II, Payments",
+"company": "FIS",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4472209435",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Associate",
+"company": "Teva Pharmaceuticals",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504568813",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Siri InfoSolutions, Inc.",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504816418",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Technical Writer",
+"company": "SoTalent",
+"location": "Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4502868467",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SOC Tier 1 Analyst",
+"company": "MNP",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504026803",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Security- IAM",
+"company": "Raas Infotek",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504832120",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Security – IAM Consultant",
+"company": "Raas Infotek",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504835086",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual (EN/FR) Service Desk Analyst",
+"company": "Compugen Inc",
+"location": "",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504041560",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Opportunities – 2027",
+"company": "Suncor",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504817806",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -12053,16 +12498,6 @@
 "CISSP"
 ],
 "req": "Perform other duties and responsibilities as assigned What You'll Bring Required Qualifications  Bachelor’s degree in Engineering, Information Technology, Business, or a related field (or equivalent w\n2-4 years of experience in IT security, with at least 3 years supporting federal government systems.\nExperience with Security Repository Tools, such as Cyber Security Assessment and Management (CSAM)  Experience with NIST SP 800-37, NIST 800-53, FISMA A&A, and federal IT security policies and standar\nExperience developing and maintaining IT security documentation, including authorization packages, policies, SOPs, and templates."
-},
-{
-"title": "Quality Control Engineer",
-"company": "CoolIT Systems",
-"location": "Calgary, Alberta, Canada",
-"posted": "2026-12-20",
-"link": "https://www.linkedin.com/jobs/view/4497667714",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
 },
 {
 "title": "Associate Field Service Representative: Prince George, BC (Northern)",
