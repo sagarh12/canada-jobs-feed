@@ -1,22 +1,22 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,42%,3098,826,6933,2026-12-22
+1,Help desk / troubleshooting,IT support,42%,3100,828,6935,2026-12-22
 2,SQL,Language,24%,1741,502,3852,2026-12-22
 3,Excel,Data & AI,23%,1704,486,3520,2026-12-22
 4,Python,Language,22%,1646,478,3632,2026-12-22
 5,REST APIs,Framework,22%,1601,427,3663,2026-12-22
-6,Hardware setup,IT support,18%,1309,369,2923,2026-12-22
+6,Hardware setup,IT support,18%,1311,371,2925,2026-12-22
 7,System design,Practice,16%,1199,310,2778,2026-12-22
-8,Microsoft 365,IT support,16%,1175,320,2558,2026-12-22
+8,Microsoft 365,IT support,16%,1176,321,2559,2026-12-22
 9,Agile / Scrum,Practice,15%,1098,263,2399,2026-12-22
 10,Azure,Cloud & DevOps,15%,1095,277,2488,2026-12-22
 11,CI/CD,Cloud & DevOps,13%,959,249,2090,2026-12-22
 12,Git,Cloud & DevOps,13%,954,242,2138,2026-12-22
-13,Windows,IT support,12%,918,251,2026,2026-12-22
+13,Windows,IT support,13%,920,253,2028,2026-12-22
 14,AWS,Cloud & DevOps,12%,910,255,2023,2026-12-22
 15,Cybersecurity,Security,12%,898,245,1900,2026-12-22
-16,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,848,240,1888,2026-12-22
-17,IAM,Security,11%,826,220,1800,2026-12-22
-18,"Ticketing (ServiceNow, Jira)",IT support,10%,769,211,1729,2026-12-22
+16,"Networking (TCP/IP, DNS)",Cloud & DevOps,12%,849,241,1889,2026-12-22
+17,IAM,Security,11%,828,222,1802,2026-12-22
+18,"Ticketing (ServiceNow, Jira)",IT support,10%,770,212,1730,2026-12-22
 19,Statistics,Data & AI,9%,695,210,1517,2026-12-22
 20,"Testing (unit, automated)",Practice,9%,686,192,1509,2026-12-22
 21,Power BI,Data & AI,9%,685,202,1537,2026-12-22
@@ -65,7 +65,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 64,Encryption / PKI,Security,3%,225,56,481,2026-12-22
 65,Databricks,Data & AI,3%,225,63,470,2026-12-22
 66,Spark,Data & AI,3%,221,65,451,2026-12-22
-67,CompTIA A+,Certification,3%,207,58,421,2026-12-22
+67,CompTIA A+,Certification,3%,208,59,422,2026-12-22
 68,EDR,Security,3%,202,40,421,2026-12-22
 69,CompTIA Security+,Certification,3%,198,50,407,2026-12-22
 70,MySQL,Database,3%,194,47,417,2026-12-22
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,1,0,6,2026-12-22
 155,C#,Language,0%,0,0,4,2026-12-22
 
-,Based on 7357 postings in the last 30 days (16104 all time)
+,Based on 7359 postings in the last 30 days (16106 all time)
