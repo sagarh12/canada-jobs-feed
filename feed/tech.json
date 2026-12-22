@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-22T21:32:25+00:00",
+"updated": "2026-12-22T21:39:56+00:00",
 "jobs": [
+{
+"title": "Sales Intern",
+"company": "MongoDB",
+"location": "Toronto",
+"posted": "2026-12-22T16:33:46-05:00",
+"link": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+"source": "MongoDB careers",
+"country": "CA",
+"years": null
+},
 {
 "title": "Enterprise Digital Security Specialist",
 "company": "Microsoft",
@@ -2186,7 +2196,7 @@
 "req": "Translate business questions into queries and present clear, actionable findings to non-technical and technical teams. Essential Qualifications The individual must be able to work the hours specified.\nExperience and/or training in quality and/or compliance Expectations and Standards  Commitment to the daily application of Avera’s mission, vision, core values, and social principles to serve patients\nComply with safety principles, laws, regulations, and standards associated with, but not limited to, CMS, The Joint Commission, DHHS, and OSHA if applicable. Benefits You Need & Then Some: Avera is pr\nUp to 5% employer matching contribution for retirement  Career development guided by hands-on training and mentorship Avera is an Equal Opportunity Employer - Qualified applicants will receive conside"
 },
 {
-"title": "Data Science and Analytics Engineering Intern",
+"title": "Data Science and Analytics Engineering Internship",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-22",
@@ -2194,7 +2204,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/data-science-and-analytics-engineering-intern-939559cff75d0823",
+"apply": "http://www.indeed.com/job/data-science-and-analytics-engineering-internship-939559cff75d0823",
 "salary": "$25 - $31 USD per hour",
 "skills": [
 "Python",
@@ -2498,7 +2508,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977779",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Service desk analyst",
@@ -3231,6 +3241,290 @@
 "Hardware setup"
 ],
 "req": "PLEASE READ: SCHEDULE & LOCATION REQUIREMENTS To be considered for this role, you must meet the following two criteria:  Location: You must currently reside and work in the State of New Jersey.\nSchedule: This position is not 9-5. Because we support the performing arts, you must be available for evenings and weekends, and be comfortable working 40 hours split over 6 working days. About the Ro\nHandle other special projects and tasks as needed. What We’re Looking For  People Skills: You are personable, energetic, and have excellent oral and written communication skills. You must be very comf\nWork Ethic: A strong work ethic and excellent time management skills are essential. You must be a true team player.\nExperience: Previous administrative or customer service experience is required. A background in the arts, ticketing, or box office is a huge plus! Technical Skills You must be computer savvy and a qui\nExperience with Zoho or other CRM/Help Desk software is a plus, but not required.\nRequirement: Must have a secure, reliable computer and high speed internet connection. Additional Details  Remote Work: This is a work-from-home position."
+},
+{
+"title": "Mobile Developer (Remote or Hybrid)",
+"company": "Traction Rec",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=622bb6f4114bfbaf",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://tractionrec.bamboohr.com/careers/166?source=indeed&src=indeed&postedDate=2026-12-22",
+"salary": "$90,000-$100,000",
+"skills": [
+"Kotlin",
+"Swift",
+"React Native",
+"Flutter",
+"REST APIs",
+"LLMs / GenAI",
+"CI/CD",
+"Help desk / troubleshooting",
+"System design",
+"Mobile (iOS / Android)",
+"Salesforce"
+]
+},
+{
+"title": "Technical Solutions Programmer",
+"company": "DF/Net Research Inc",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=29d495a5f965d460",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://dfnetresearch.bamboohr.com/careers/82?source=indeed&src=indeed&postedDate=2026-12-22",
+"skills": [
+"Python",
+"JavaScript",
+"R",
+"SQL",
+"Bash/Shell",
+"HTML/CSS",
+"REST APIs",
+"LLMs / GenAI",
+"Power BI",
+"Tableau",
+"Statistics",
+"Google Cloud",
+"Git",
+"Linux",
+"NIST / ISO 27001",
+"Encryption / PKI",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Embedded systems"
+],
+"req": "You want to work on projects that matter: DFnet has supported global clinical research for more than 25 years, working alongside local and global leaders in pharma, biotech and non-profit organization\nYou want real responsibility, early: People here are trusted to lead and own meaningful work quickly, knowing they have an experienced team backing them up.\nYou want to be looked after: Competitive salaries and comprehensive benefits are there to help you stay healthy and maintain work-life balance. What's this role about? Build the integrations, automati\nGather requirements: Meet with internal teams and customers to elicit, clarify and document reporting, data-exchange and integration requirements, then turn them into clear functional and technical sp\nSupport and document: Document processes and troubleshooting steps, provide second-line support to internal users and customers, and collaborate with Data Managers, Biostatisticians and Software Devel\nProgramming experience: At least 3 years of hands-on Python experience, including working in a Linux environment and writing shell scripts.\nIntegration experience: Hands-on experience building data integrations (REST APIs, JSON/XML/CSV, scheduled jobs, SFTP) and working with relational databases and SQL.\nAI-assisted development: Practical experience using AI/LLM tools for software development and automation, including validating AI-generated code before it ships.\nDashboards and version control: Experience with a dashboard or BI tool "
+},
+{
+"title": "DevOps Engineer II",
+"company": "Infoblox",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=47275ea7842dcfed",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/8113",
+"salary": "$99,100 - $146,080",
+"skills": [
+"Python",
+"Go",
+"REST APIs",
+"Elasticsearch",
+"AWS",
+"Azure",
+"Google Cloud",
+"Kubernetes",
+"CI/CD",
+"Git",
+"Infrastructure as code",
+"Monitoring",
+"Vulnerability management",
+"IAM",
+"Help desk / troubleshooting",
+"System design"
+]
+},
+{
+"title": "Financial Analyst",
+"company": "Canadian Mental Health Association",
+"location": "North York, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=c7a8ea8f3974f1a6",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87723da6-70fb-45ce-9c54-e0b7dbd486d1&ccId=19000101_000001&jobId=554265&source=IN&lang=en_CA",
+"salary": "$63,879 – $69,994",
+"skills": [
+"Excel"
+],
+"req": "Ensure financial and performance reports are complete, accurate, and submitted in accordance with internal policies, and reporting deadlines  Organize and maintain financial planning and reporting doc\nVerify coding, approvals, supporting documentation and compliance with internal financial procedures. Experience & Education Required ==================================== CMHA Toronto’s ideal candidat\nDemonstrated experience in identifying and implementing continuous improvement initiatives.\nSound knowledge in fund accounting principles and Ministry of Health reporting requirements considered an asset  Advanced Excel skills with working knowledge of ERP, P2P, payroll and other databases/s"
+},
+{
+"title": "Junior Data Analyst – IT Infrastructure",
+"company": "Charter Telecom",
+"location": "Victoria, BC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=d3781b1972686ce5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://charter.bamboohr.com/careers/241?source=indeed&src=indeed&postedDate=2026-12-22",
+"skills": [
+"Excel",
+"Embedded systems"
+],
+"req": "About Charter: Founded in 1997, Victoria headquartered Charter Telecom Inc. has grown into one of Canada’s foremost fastest growing Information Technology providers in the country, providing a broad a\nRefer technical findings to the appropriate technical teams for review and validation. Required Qualifications:  Experience in data analysis, data management, data quality, IT asset management, invent\nExperience collecting, validating and reconciling data from multiple sources.\nExperience with data cleansing, normalization and identifying data discrepancies.\nExperience maintaining structured documentation, inventories, project trackers and version-controlled records.\nMust be located in Victoria, BC, or the Greater Victoria area and be available to work onsite.\nMust be available to work regular Pacific Time business hours. Assets:  Experience maintaining IT asset or network equipment inventories.\nExperience supporting IT infrastructure, network modernization, technology deployment or building readiness initiatives.\nExperience working within large enterprise or public sector environments."
+},
+{
+"title": "Cryptographic Operations Analyst",
+"company": "FINTECH PROFESSIONALS CORP",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=7aad7a503f54622f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://fintech-professionals-corp.careerplug.com/j/038p15j",
+"skills": [
+"Incident response",
+"Encryption / PKI",
+"Ticketing (ServiceNow, Jira)",
+"Jira"
+],
+"req": "Official Job Title: Analyst, Cryptographic Operations - PKI, CKI Location Address: Hybrid -888 Birchmount Road 6th Floor - 2 Days per week- Wednesday is mandatory. (Subject to policy changes) Contract"
+},
+{
+"title": "IT Technician",
+"company": "Digioptimizet",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=aa6800c910dac399",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-technician-aa6800c910dac399",
+"salary": "$150.00",
+"skills": [
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Firewalls",
+"Windows",
+"macOS",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Jira"
+]
+},
+{
+"title": "Control Systems - Engineer-in-Training",
+"company": "Bantrel",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=9b2b4182b916b85a",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "https://jobs.smartrecruiters.com/BantrelCo1/744000168619779-control-systems-engineer-in-training",
+"skills": [
+"Microsoft 365",
+"Help desk / troubleshooting",
+"System design"
+],
+"req": "Company Description Bantrel is proud to be a leading provider of Engineering, Procurement, Construction and Construction Management (EPC / EPCM) services in Canada. For 40 years we have delivered end-\nParticipate in design reviews, HAZOPs, SIL studies, constructability reviews, and interdisciplinary model reviews as required.\nSupport factory acceptance testing (FAT), site acceptance testing (SAT), commissioning, startup, and troubleshooting activities under the guidance of senior engineers.\nMaintain awareness of applicable industry codes, standards, and best practices related to instrumentation, control systems, functional safety, and automation. Qualifications  Bachelor's degree in Elec\n0-3 years of relevant experience in instrumentation, control systems, automation, industrial facilities, engineering consulting, plant operations, or construction environments.\nNew graduates are encouraged to apply. Previous co-op, internship, summer student, research, or practical engineering experience in instrumentation, automation, control systems, or industrial projects\nDemonstrated willingness to learn, develop technical expertise, and take on increasing levels of responsibility under the guidance of senior engineers. Additional Information Why Join Bantrel? We offe"
+},
+{
+"title": "AI Pioneer Internship Program - Summer 2027 | Programme de stage Pionniers de l’IA - Été 2027",
+"company": "TD SYNNEX",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=95687f6eba06e882",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.tdsynnex.com/us/en/job/R59437",
+"salary": "$32.00/hr",
+"skills": [
+"Python",
+"Vue",
+"Machine learning",
+"LLMs / GenAI",
+"RAG",
+"NLP",
+"Git",
+"System design",
+"SDLC"
+],
+"req": "Make IT Personal at TD SYNNEX through our Early Careers AI Pioneer Internship Program. This specialized technical internship is designed for emerging talent ready to advance their engineering capabili\nIndustry recognition for project and use case solutions developed as part of this intern program. Qualifications, Required Knowledge Skills Abilities and Working Conditions: To apply for an internship\nBénéficier d’une reconnaissance dans l’industrie pour les projets et les solutions développés dans le cadre du programme de stage. Qualifications, connaissances, compétences, aptitudes requises et con\nConnect with Your Community: Participate in internal, peer-led inclusive communities and activities, including business resource groups, local volunteering events, and more environmental and social in"
+},
+{
+"title": "Agentic AI Engineer",
+"company": "Marsh",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=b30cd23604b64237",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.marsh.com/global/en/job/R_376936/agenticaiengineer",
+"salary": "$27",
+"skills": [
+"React",
+"Node.js",
+"Express",
+"REST APIs",
+"MongoDB",
+"Kubernetes"
+],
+"req": "Company: ------------ Marsh Description: ---------------- Join Marsh Technology as an Agentic AI Engineer and help shape the future through transformational, high-impact work. As part of our forward-t\nContribute to technical direction through hands-on problem solving, solution shaping and, where appropriate, leading productionisation. What you will need to have  Strong hands-on full-stack engineeri\nProven experience deploying applications to the cloud, preferably using Kubernetes. You can demonstrate that you can deploy the applications you build, as well as write them.\nExperience delivering software end to end—from discovery and prototyping through to production and ongoing improvement—with clear ownership of results.\nPractical experience building AI-native solutions and using AI-enabled development tools to improve engineering productivity.\nExperience with modern full-stack technologies, ideally the MERN stack—React, Node.js, Express and MongoDB—or an equivalent technology set. What makes you stand out  You simplify complexity and turn a\nYou have experience delivering large-scale, business-critical solutions in global environments. Why join our team:  We help you be your best through professional development opportunities, interesting"
+},
+{
+"title": "Regional Industrial Networks Specialist",
+"company": "Agnico Eagle",
+"location": "Timmins, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=5c14297a62a36b57",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://agnicoeagle.taleo.net/careersection/jobdetail.ftl?lang=en&job=ONT00075",
+"salary": "$95,000CAD",
+"skills": [
+"Cybersecurity",
+"Help desk / troubleshooting",
+"Hardware setup",
+"System design"
+],
+"req": "Regional Industrial Networks SpecialistONT00075 WHAT DOES AGNICO EAGLE VALUE? At Agnico Eagle, our values never waver. We believe in trust, respect, equity, family and responsibility. Why? Because the"
+},
+{
+"title": "AVP, Information Technology Service Management (ITSM)",
+"company": "Sunlife",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=df1d635064947268",
+"source": "Indeed",
+"country": "CA",
+"years": 10,
+"apply": "https://sunlife.wd3.myworkdayjobs.com/en-US/Experienced-Jobs/job/Toronto-Ontario/AVP--Information-Technology-Service-Management--ITSM-_JR00131126",
+"skills": [
+"Monitoring",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)",
+"System design",
+"ITIL"
+],
+"req": "You are as unique as your background, experience and point of view. Here, you’ll be encouraged, empowered and challenged to be your best self. You'll work with dynamic colleagues - experts in their fi\nEnterprise ITSM Vision & Strategy: Define and execute a multi-year ITSM strategy and capability roadmap that shifts the organization from reactive support to proactive, predictive, and value-driven se\nPlatform & Automation Roadmap: Partner with the AVP, Global Observability, Event Management & Workflow to set the strategic direction of the ITSM technology ecosystem, championing self-service, intell\nExecutive Escalation & Major Incident Leadership: Provide senior leadership during high-impact service disruptions, ensuring coordinated resolution, transparent executive communication, and systemic R\nCross-Functional & Ecosystem Alignment: Partner across infrastructure, engineering, cybersecurity, vendor management, and enterprise risk to unify end-to-end service delivery across internal teams and\nExperience: 10+ years of progressive experience in IT Service Management, IT Operations, or Technology Strategy, including 5+ years in a senior leadership role driving enterprise-wide transformation.\nStrategic Execution: Demonstrated ability to craft multi-year technology roadmaps, modernize IT operating models, and translate business goals into scalable service management capabilities."
+},
+{
+"title": "Printer Technical Support Specialist",
+"company": "Catapult",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=0b16560bbd05c2a9",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://letscatapult.applicantpool.com/jobs/1347012-198447.html",
+"salary": "$28 - $32 USD per hour",
+"skills": [
+"Excel",
+"Networking (TCP/IP, DNS)",
+"Windows",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CompTIA A+",
+"CompTIA Network+"
+],
+"req": "Work with customers, distributors, and internal teams to resolve product-related issues.\nPerform other duties as assigned. Required Qualifications ---------------------------  1–3 years of experience in customer service, technical customer support, product support, or a related role.\nAssociate's degree in Electrical Engineering, Computer Science, or a related field, OR equivalent relevant work experience.\nStrong organizational skills, dependability, and a customer-first approach. Preferred Qualifications ----------------------------  Previous experience troubleshooting printers, thermal transfer equipm\nExperience providing technical support for hardware, software, or electronic products.\nExperience using remote desktop or remote technical support applications.\nBasic electronics knowledge or experience using diagnostic tools such as multimeters or oscilloscopes."
 },
 {
 "title": "Software Engineer, Backend",
@@ -13807,6 +14101,46 @@
 "location": "Edmonton, Alberta, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4504056972",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Desktop Support Specialist",
+"company": "HCLTech",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504073325",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Hi5 Recruitment",
+"location": "",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504891303",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Apprentice, Millwright",
+"company": "ATS Industrial Automation",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504041491",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ETL Developer",
+"company": "Extend Information Systems Inc.",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504893311",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
