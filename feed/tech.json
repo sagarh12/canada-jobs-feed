@@ -1,129 +1,51 @@
 {
-"updated": "2026-12-22T08:09:48+00:00",
+"updated": "2026-12-22T08:19:55+00:00",
 "jobs": [
 {
-"title": "Systems Analyst",
-"company": "TransForm Shared Service Organization",
-"location": "Windsor, ON, CA (remote)",
+"title": "Administrative Clerk",
+"company": "",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=93f1dba9db95784b",
+"link": "https://ca.indeed.com/viewjob?jk=c1c50ae87629fb1e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://www.transformsso.ca/wp-content/uploads/2026/12/2026-12_Systems-Analyst-Job-Posting.pdf",
-"salary": "$35 – 41 per hour",
+"apply": "http://ca.indeed.com/job/administrative-clerk-c1c50ae87629fb1e",
+"salary": "$4,200.00-$5,000.00 per month",
 "skills": [
-"JavaScript",
-"C",
-"SQL",
-"SQL Server",
-"Oracle"
+"Google Workspace"
 ]
 },
 {
-"title": "Cybersecurity Operations Analyst",
-"company": "Falcata",
-"location": "Remote · United States",
+"title": "Office Assistant",
+"company": "",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=d542359a3b33e3ca",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/FL-Remote/Cybersecurity-Operations-Analyst_JR3030",
-"skills": [
-"Cybersecurity",
-"SIEM",
-"SOC",
-"Incident response",
-"Vulnerability management",
-"IAM",
-"EDR",
-"NIST / ISO 27001",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)",
-"CompTIA Security+"
-],
-"req": "Falcata is seeking a Cybersecurity Operations Analyst to support daily cybersecurity operations, incident response, security monitoring, compliance, and risk-management activities across the organizat\nRequired Qualifications  Bachelor’s degree in cybersecurity, information technology, computer science, information systems, or a related technical field; equivalent relevant experience may be consider\nTwo to four years of relevant experience in cybersecurity, information security, security operations, IT security, information assurance, or a related discipline. A master’s degree may be considered i\nExperience supporting cybersecurity documentation, compliance activities, audits, assessments, inspections, or evidence collection.\nAbility to work independently in a remote environment and coordinate effectively with the MSSP, internal teams, and vendors.\nAbility and willingness to travel as needed. U.S. citizenship and the ability to obtain and maintain a security clearance if required.\nPreferred Qualifications  Active pursuit of, or completion of, a master’s degree in cybersecurity, information assurance, information systems, or a related field.\nExperience with CMMC, NIST SP 800-171, DFARS, NIST RMF, NIST SP 800-53, or DoD cybersecurity requirements.\nExperience working with an MSSP, Security Operations Center (SOC), managed detection and response provider, or incident-response team.\nExperience with Microsoft Defender XDR, Microsoft Sentinel, Entra ID, Microsoft Purview, or related "
-},
-{
-"title": "Client Development Specialist",
-"company": "Contact Discovery Services",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=8129dbb6f4eb2f1f",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://contactdiscoveryservices.applytojob.com/apply/KsDYoP2sLK/Client-Development-Specialist?source=INDE&~",
-"salary": "$55,000 - $65,000 USD per year",
-"skills": [
-"Excel",
-"Networking (TCP/IP, DNS)",
-"Salesforce"
-],
-"req": "Client Development Specialist Contact Discovery Services – Washington, DC Location: Remote Start Date: Negotiable Job Description: Contact Discovery Services is seeking a Client Development Specialist\nPrepare, route, send, and upload Statements of Work and related sales documents once approved, including coordination with sales representatives to confirm required details.\nProvide client and internal communication support by helping respond to sales-related inquiries, coordinating next steps with project management, accounts receivable, leadership, and other internal te\nSupport updates to sales templates, pricing tables, service descriptions, addenda, process guidelines, and internal documentation as offerings and workflows evolve.\nDemonstrate curiosity, professionalism, and sales acumen with the goal of building toward future client development or direct sales contribution as performance, interest, and business needs align. EXP\nMinimum of 2–4 years of experience in sales support, sales operations, client service, legal services, eDiscovery, professional services, or a related support role.\nExperience supporting high-performing sales, client development, account management, or business development professionals preferred.\nExperience working with CRM, workflow, document routing, or matter-management systems such as Salesforce, Apollo, QuickBase, RightSignature, or similar platforms preferred.\nExcellent written and verbal communication skills, with the ability to communicate cle"
-},
-{
-"title": "Software Developer",
-"company": "Cisco",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
+"link": "https://ca.indeed.com/viewjob?jk=86c19e16edb35222",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2029913",
-"salary": "$116,700.00 to $165,800.00",
-"skills": [
-"Python",
-"Java",
-"TypeScript",
-"Go",
-"Ruby",
-"SQL",
-"React",
-"Node.js",
-"Ruby on Rails",
-"Redux",
-"Networking (TCP/IP, DNS)",
-"System design",
-"Embedded systems"
-],
-"req": "The application window is expected to close on: 01/28/2027 Meet the team At Cisco Meraki, we build intuitive, secure technology that simplifies IT for organizations around the globe. Our Dashboard tea\nExperience developing, debugging, and evolving full-stack production web applications.\nExpertise in backend frameworks (e.g., Ruby on Rails, Python, Node.js, Java, or Go) and frontend frameworks (e.g., React, Redux, or TypeScript).\nExperience using AI-assisted coding tools to validate, verify, and implement secure, maintainable production code. Preferred qualifications  Experience contributing to DevOps, infrastructure, or perfo\nExperience designing relational databases and optimizing complex SQL queries for performance.\nExperience in building or iterating on dashboards, analytics views, or real-time user interfaces."
-},
-{
-"title": "Seasonal Research Coordinator-Marine Ecology",
-"company": "Alaska SeaLife Center",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=393f526b9d7ce324",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0a9a1c4f-3abe-4539-802c-c5aa05a5b97f&ccId=19000101_000003&jobId=36074&jwId=SYS:JW:001&source=IN&lang=en_US",
-"salary": "$27 - $29 USD per hour",
-"start": "March 22, 2027",
-"skills": [
-"Statistics"
-],
-"req": "Summary: This position is responsible for coordinating marine ecology research projects at the Alaska SeaLife Center. These include research in seabird ecology, marine food web dynamics, marine animal\nExperience with laboratory instrument and supply procurement and maintenance, and experience conducting laboratory analyses.\nKnowledge and experience with field operations and experience in coordinating research projects.\nProficiency in computer skills, experience with data management, and basic knowledge about statistical analysis of data. Preferred qualifications:  Experience with biochemical and molecular laboratory\nExperience conducting field studies in Alaska, and knowledge and experience in vessel-based marine surveys and identification skills of Alaskan species. Primary Responsibilities:  Functions as a coord\nCoordinates and participates in marine field research projects as assigned, including seasonal and year-round vessel-based surveys and collection of biophysical data.\nParticipates in and coordinates citizen science projects, including a student science project monitoring seabirds.\nAs assigned, supervises personnel matters for Research Technicians, interns, and volunteers as assigned. Assigns and checks work, establishes schedules, sets deadlines, delegates authority, and sets a\nFosters good relations with visitors, volunteers, community leaders, contractors, and fellow staff members by promoting positive attitudes, good will, cooperation, and providing high standards"
-},
-{
-"title": "Remote Email Support Specialist",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=c65d38cad6d3c7e7",
-"source": "Indeed",
-"country": "US",
 "years": null,
-"apply": "https://workforce.intuit.com/recruiting/pallet-advisors-inc-9acf13ab02f9000f/663194cd-0558-44c4-91b2-8f8ae4a9836a?source=Indeed",
-"salary": "$1,400 - $1,600 USD per week",
+"apply": "http://ca.indeed.com/job/office-assistant-86c19e16edb35222",
+"salary": "$4,000.00-$4,800.00 per month",
 "skills": [
-"Ticketing (ServiceNow, Jira)",
-"Help desk / troubleshooting"
+"Google Workspace"
+]
+},
+{
+"title": "Receptionist",
+"company": "",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=326b852dadd2333e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/receptionist-326b852dadd2333e",
+"salary": "$4,000.00-$4,800.00 per month",
+"skills": [
+"Google Workspace"
 ],
-"req": "Position Summary As a Remote Email Support Specialist, you will manage customer conversations through email, ensuring timely responses, accurate information, and effective issue resolution. You’ll ser"
+"req": "Job Overview The Receptionist welcomes visitors, supports customers, and keeps front-desk and administrative tasks organized. This role helps create a smooth, professional experience by directing inqu"
 },
 {
 "title": "Data Analytics Engineer II",
@@ -154,49 +76,127 @@
 ]
 },
 {
-"title": "Receptionist",
+"title": "Remote Email Support Specialist",
 "company": "",
-"location": "Toronto, ON, CA",
+"location": "Remote · United States",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=326b852dadd2333e",
+"link": "https://www.indeed.com/viewjob?jk=c65d38cad6d3c7e7",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/receptionist-326b852dadd2333e",
-"salary": "$4,000.00-$4,800.00 per month",
+"apply": "https://workforce.intuit.com/recruiting/pallet-advisors-inc-9acf13ab02f9000f/663194cd-0558-44c4-91b2-8f8ae4a9836a?source=Indeed",
+"salary": "$1,400 - $1,600 USD per week",
 "skills": [
-"Google Workspace"
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
 ],
-"req": "Job Overview The Receptionist welcomes visitors, supports customers, and keeps front-desk and administrative tasks organized. This role helps create a smooth, professional experience by directing inqu"
+"req": "Position Summary As a Remote Email Support Specialist, you will manage customer conversations through email, ensuring timely responses, accurate information, and effective issue resolution. You’ll ser"
 },
 {
-"title": "Office Assistant",
-"company": "",
-"location": "Toronto, ON, CA",
+"title": "Seasonal Research Coordinator-Marine Ecology",
+"company": "Alaska SeaLife Center",
+"location": "Remote · United States",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=86c19e16edb35222",
+"link": "https://www.indeed.com/viewjob?jk=393f526b9d7ce324",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0a9a1c4f-3abe-4539-802c-c5aa05a5b97f&ccId=19000101_000003&jobId=36074&jwId=SYS:JW:001&source=IN&lang=en_US",
+"salary": "$27 - $29 USD per hour",
+"start": "March 22, 2027",
+"skills": [
+"Statistics"
+],
+"req": "Summary: This position is responsible for coordinating marine ecology research projects at the Alaska SeaLife Center. These include research in seabird ecology, marine food web dynamics, marine animal\nExperience with laboratory instrument and supply procurement and maintenance, and experience conducting laboratory analyses.\nKnowledge and experience with field operations and experience in coordinating research projects.\nProficiency in computer skills, experience with data management, and basic knowledge about statistical analysis of data. Preferred qualifications:  Experience with biochemical and molecular laboratory\nExperience conducting field studies in Alaska, and knowledge and experience in vessel-based marine surveys and identification skills of Alaskan species. Primary Responsibilities:  Functions as a coord\nCoordinates and participates in marine field research projects as assigned, including seasonal and year-round vessel-based surveys and collection of biophysical data.\nParticipates in and coordinates citizen science projects, including a student science project monitoring seabirds.\nAs assigned, supervises personnel matters for Research Technicians, interns, and volunteers as assigned. Assigns and checks work, establishes schedules, sets deadlines, delegates authority, and sets a\nFosters good relations with visitors, volunteers, community leaders, contractors, and fellow staff members by promoting positive attitudes, good will, cooperation, and providing high standards"
+},
+{
+"title": "Software Developer",
+"company": "Cisco",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2029913",
+"salary": "$116,700.00 to $165,800.00",
+"skills": [
+"Python",
+"Java",
+"TypeScript",
+"Go",
+"Ruby",
+"SQL",
+"React",
+"Node.js",
+"Ruby on Rails",
+"Redux",
+"Networking (TCP/IP, DNS)",
+"System design",
+"Embedded systems"
+],
+"req": "The application window is expected to close on: 01/28/2027 Meet the team At Cisco Meraki, we build intuitive, secure technology that simplifies IT for organizations around the globe. Our Dashboard tea\nExperience developing, debugging, and evolving full-stack production web applications.\nExpertise in backend frameworks (e.g., Ruby on Rails, Python, Node.js, Java, or Go) and frontend frameworks (e.g., React, Redux, or TypeScript).\nExperience using AI-assisted coding tools to validate, verify, and implement secure, maintainable production code. Preferred qualifications  Experience contributing to DevOps, infrastructure, or perfo\nExperience designing relational databases and optimizing complex SQL queries for performance.\nExperience in building or iterating on dashboards, analytics views, or real-time user interfaces."
+},
+{
+"title": "Client Development Specialist",
+"company": "Contact Discovery Services",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=8129dbb6f4eb2f1f",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://contactdiscoveryservices.applytojob.com/apply/KsDYoP2sLK/Client-Development-Specialist?source=INDE&~",
+"salary": "$55,000 - $65,000 USD per year",
+"skills": [
+"Excel",
+"Networking (TCP/IP, DNS)",
+"Salesforce"
+],
+"req": "Client Development Specialist Contact Discovery Services – Washington, DC Location: Remote Start Date: Negotiable Job Description: Contact Discovery Services is seeking a Client Development Specialist\nPrepare, route, send, and upload Statements of Work and related sales documents once approved, including coordination with sales representatives to confirm required details.\nProvide client and internal communication support by helping respond to sales-related inquiries, coordinating next steps with project management, accounts receivable, leadership, and other internal te\nSupport updates to sales templates, pricing tables, service descriptions, addenda, process guidelines, and internal documentation as offerings and workflows evolve.\nDemonstrate curiosity, professionalism, and sales acumen with the goal of building toward future client development or direct sales contribution as performance, interest, and business needs align. EXP\nMinimum of 2–4 years of experience in sales support, sales operations, client service, legal services, eDiscovery, professional services, or a related support role.\nExperience supporting high-performing sales, client development, account management, or business development professionals preferred.\nExperience working with CRM, workflow, document routing, or matter-management systems such as Salesforce, Apollo, QuickBase, RightSignature, or similar platforms preferred.\nExcellent written and verbal communication skills, with the ability to communicate cle"
+},
+{
+"title": "Cybersecurity Operations Analyst",
+"company": "Falcata",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=d542359a3b33e3ca",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/FL-Remote/Cybersecurity-Operations-Analyst_JR3030",
+"skills": [
+"Cybersecurity",
+"SIEM",
+"SOC",
+"Incident response",
+"Vulnerability management",
+"IAM",
+"EDR",
+"NIST / ISO 27001",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"CompTIA Security+"
+],
+"req": "Falcata is seeking a Cybersecurity Operations Analyst to support daily cybersecurity operations, incident response, security monitoring, compliance, and risk-management activities across the organizat\nRequired Qualifications  Bachelor’s degree in cybersecurity, information technology, computer science, information systems, or a related technical field; equivalent relevant experience may be consider\nTwo to four years of relevant experience in cybersecurity, information security, security operations, IT security, information assurance, or a related discipline. A master’s degree may be considered i\nExperience supporting cybersecurity documentation, compliance activities, audits, assessments, inspections, or evidence collection.\nAbility to work independently in a remote environment and coordinate effectively with the MSSP, internal teams, and vendors.\nAbility and willingness to travel as needed. U.S. citizenship and the ability to obtain and maintain a security clearance if required.\nPreferred Qualifications  Active pursuit of, or completion of, a master’s degree in cybersecurity, information assurance, information systems, or a related field.\nExperience with CMMC, NIST SP 800-171, DFARS, NIST RMF, NIST SP 800-53, or DoD cybersecurity requirements.\nExperience working with an MSSP, Security Operations Center (SOC), managed detection and response provider, or incident-response team.\nExperience with Microsoft Defender XDR, Microsoft Sentinel, Entra ID, Microsoft Purview, or related "
+},
+{
+"title": "Systems Analyst",
+"company": "TransForm Shared Service Organization",
+"location": "Windsor, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=93f1dba9db95784b",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/office-assistant-86c19e16edb35222",
-"salary": "$4,000.00-$4,800.00 per month",
+"apply": "https://www.transformsso.ca/wp-content/uploads/2026/12/2026-12_Systems-Analyst-Job-Posting.pdf",
+"salary": "$35 – 41 per hour",
 "skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Administrative Clerk",
-"company": "",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=c1c50ae87629fb1e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/administrative-clerk-c1c50ae87629fb1e",
-"salary": "$4,200.00-$5,000.00 per month",
-"skills": [
-"Google Workspace"
+"JavaScript",
+"C",
+"SQL",
+"SQL Server",
+"Oracle"
 ]
 },
 {
