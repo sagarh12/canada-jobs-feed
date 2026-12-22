@@ -1,6 +1,32 @@
 {
-"updated": "2026-12-22T22:29:53+00:00",
+"updated": "2026-12-22T22:39:56+00:00",
 "jobs": [
+{
+"title": "Database Analyst, Data Operations (SQL Server)",
+"company": "PointClickCare",
+"location": "Remote · United States",
+"posted": "2026-12-22T22:36:54.286000+00:00",
+"link": "https://jobs.lever.co/pointclickcare/e4bde500-bef3-4e53-a52e-f4caf5e1b754",
+"source": "PointClickCare careers",
+"country": "US",
+"years": null,
+"quals": [
+"Advanced SQL in Microsoft SQL Server: writing set-based inserts, updates, and deletes across many related tables; using transactions and err",
+"Experience working in a complex relational database: you can trace how the application's screens map to its tables, and the reverse ",
+"Experience making production data changes carefully: you confirm the scope of every change before you run it, and you understand any script,",
+"Experience explaining technical options and risks to people who aren't technical "
+],
+"skills": [
+"Java",
+"SQL",
+"Bash/Shell",
+"PowerShell",
+"REST APIs",
+"SQL Server",
+"Git"
+],
+"req": "The Data Operations team keeps PointClickCare's Senior Care and Senior Living customers' data accurate and moving. These customers are skilled nursing facilities and senior living communities that rel\nProtect customer data, knowing every change affects customers and their residents: back up what you change, validate results before and after, and ask for a peer review on higher-risk scripts \nRequired Skills & Qualifications: \nExperience working in a complex relational database: you can trace how the application's screens map to its tables, and the reverse \nExperience making production data changes carefully: you confirm the scope of every change before you run it, and you understand any script, whether from a teammate, Git, or an AI tool, well enough to\nExperience explaining technical options and risks to people who aren't technical \nPreferred Experience: \nExperience with healthcare data, such as EHR, clinical, or billing data, especially in long-term or post-acute care \nExperience with data conversions or imports during software implementations \nExperience in production support, including on-call work \nExperience with PointClickCare products \nExperience using AI tools to write or review code \nSoftware development experience, such as Java, Git (branching, merging, pull requests), or scripting in Bash or PowerShell"
+},
 {
 "title": "Database Analyst, Data Operations (SQL Server)",
 "company": "PointClickCare",
@@ -3880,6 +3906,213 @@
 "req": "Administering required clinical outcome measures, including PHQ-9, GAD-7, and PC-PTSD-5, according to applicable VA and practice requirements.\nSecurely faxing required clinical documentation following appointments according to practice procedures.\nIndependently learning and following VA Community Care procedures. Previous experience working with veterans and VA Community Care is strongly preferred. What Our Private Group Practice Offers  100% r\nOpportunity to build a private practice caseload without managing all the administrative responsibilities of a solo practice. Caseload and Availability  Minimum commitment of 15 completed clinical ses\nAvailability for at least one evening or weekend appointment option. Referral volume and collections are not guaranteed. Additional Qualifications  Master's degree or higher in a qualifying mental hea\nExperience treating PTSD, trauma, anxiety, and depression.\nReliable internet connection and a private, secure, HIPAA-compliant telehealth workspace. Preferred Qualifications  Active independent licensure in both Ohio and Florida.\nExperience treating veterans, military personnel, and first responders.\nPrevious VA Community Care experience.\nPrevious private practice or independent contractor experience.\nAdditional independent licensure in Texas or South Carolina. Independent Contractor Expectations This is a private practice opportunity within an established private group practice, not a traditional \nMaintaining required professional liability"
 },
 {
+"title": "Azure Cloud Engineer",
+"company": "First National Financial",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=027a42981afe881e",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-CA/firstnational/CANDIDATEPORTAL/jobs/27644",
+"salary": "$100,",
+"skills": [
+"SQL",
+"PowerShell",
+"Power BI",
+"Excel",
+"Azure",
+"Terraform",
+"Infrastructure as code",
+"Help desk / troubleshooting",
+"VMware / virtualization"
+],
+"req": "Eligibility for benefits is dependent on the terms of employment The Opportunity: We are seeking an experienced Azure Cloud Engineer with FinOps experience to support the engineering, operation, gover\nTranslate complex Azure consumption and technical data into actionable recommendations for management and technical teams. The experience you need:  3+ years of hands-on Microsoft Azure infrastructure\nExperience with Microsoft Cost Management, Azure Advisor, Reservations, and Savings Plans.\nExperience with Infrastructure as Code, preferably Bicep or Terraform.\nExperience with cloud cost analysis, forecasting, budgeting, or capacity planning.\nExperience with Excel and/or Power BI for analysis and reporting.\nAbility to communicate technical and financial cloud concepts to technical and non-technical stakeholders. Preferred Qualifications:  Microsoft Certified: Azure Administrator Associate.\nMicrosoft Certified: Azure Solutions Architect Expert.\nFinOps Certified Practitioner or equivalent practical FinOps experience.\nExperience in enterprise, hybrid-cloud, VMware, regulated, or financial-services environments Working Environment and Physical Demands Analysis:  Office environment  Periods of high volume with tight \nCompetitive Compensation  Comprehensive benefits program (i.e., Health Spending Account, Maternity and Parental Leave Top Up)  Extensive training programs to set our employees up for success  Modern o"
+},
+{
+"title": "Institutional Research & Decision Support Analyst",
+"company": "Mohawk College",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=d6f928ffe8be5623",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://talent-mohawkcollege.csod.com/ux/ats/careersite/2/home/requisition/3506?c=talent-mohawkcollege",
+"salary": "$88,983 - $111,230 per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Power BI",
+"Excel",
+"Statistics",
+"Data visualization"
+],
+"req": "Analyze program applications, conversion, enrolment, retention, progression, graduation, student demographics and other measures of student and program performance.\nAnalyze external student demand, demographic trends, competitive program offerings, labour market demand and other environmental factors relevant to program planning.\nSupport the development of evidence based new program proposals by providing market, enrolment, student demand, labour market and institutional analysis.\nSupport program suspension, renewal, expansion or other program related analysis as required.\nIdentify where available evidence does not support a conclusion or where additional research is required before decisions are made. Institutional Research and Decision Support  Work with academic and \nConduct institutional analysis related to enrolment, student success, academic activity, institutional performance and other strategic and operational priorities.\nProvide research and analysis in support of strategic planning, enrolment planning, student success initiatives and institutional priorities. Data Analysis and Technical Development  Extract, integrat\nConduct survey research, including survey design, administration, analysis and interpretation where required.\nDocument data sources, definitions, methodologies and analytical processes. Other duties as assigned. What You’ll Bring to the Role:  3-year diploma or degree in Statistics, Mathematics, Economics, Bu\nA four-year degree, post graduate credential"
+},
+{
+"title": "2027 Summer GRM, AML/FIU Investigations Analyst Intern (4 Months)",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=6277a6af2522dc00",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195626&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195626%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D30edf45b-fe26-11f1-9d2d-13e03357c3ed%26rx_job%3DR-0000195626%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T220410Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"skills": [
+"Excel",
+"Cybersecurity"
+],
+"req": "Plan, conduct and complete risk-based investigations into matters identified from media scans, transaction monitoring, as well as Unusual Transaction Reporting via internal partners  Maintain accurate\nLeaders who support your development through coaching and managing opportunities  Working in a dynamic, collaborative, progressive, and high-performing team  Opportunities to do challenging work Pleas"
+},
+{
+"title": "Learning Support Specialist (Math/Science) - Casual",
+"company": "NorQuest College",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=7f9367f547cf8d2c",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://career17.sapsf.com/career?company=norquestco&career_ns=job_listing&career_job_req_id=1982&lang=en_US&jobPipeline=Indeed",
+"salary": "$35.73 - $46.39",
+"skills": [
+"Statistics"
+],
+"req": "COMPETITION NUMBER: 1982 CLOSING DATE: JANUARY 6, 2027 @ 10:59PM ABT STUDENT SERVICES NorQuesters are difference makers, and we’re searching for someone who can apply learning theory, universal design\nWork collaboratively with students to co-develop appropriate educational and learning approaches, individualized strengths-based coaching plans, and strategies that support academic success.\nContribute to or lead the development, implementation, and evaluation of projects, initiatives, and learning support programming that support student success, including Conversation Circles and peer-t\nFulfill operational requirements to maintain defined service standards, including managing queuing and scheduling tools, capturing accurate usage metrics, maintaining resources and online tutoring pla\nCollaborate with the broader accommodated service team, including Accommodated Exam Services and Accessibility Services, to support students during final exam periods and provide assistance in the Tes\nContribute to ongoing improvements in service quality through professional development, peer learning, case conferencing, development of best practices and resources, and the application of Indigeniza\nAcademic specialization is required in Math and Sciences with the ability to apply foundational knowledge to post-secondary courses; e.g. basic Business and Health, and University Transfer courses.\nMinimum of 2 years of experience working with diverse learners in an educational setting, especially those"
+},
+{
+"title": "Data Engineer (Data Acquisition)",
+"company": "URBANIZE",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=3c20de7fc911fe50",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-data-acquisition-3c20de7fc911fe50",
+"skills": [
+"Python",
+"REST APIs",
+"Airflow",
+"ETL / data pipelines",
+"PostgreSQL",
+"Selenium / Cypress"
+],
+"req": "Reports To: VP of Engineering Location: Remote (Distributed Team) Employment Type: Full-time About Us Urbanize is a fast-paced, tight-knit startup team that loves data, GIS, and solving complex proble"
+},
+{
+"title": "Data Quality Engineer",
+"company": "URBANIZE",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=ae4effe40d9ff6d7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-quality-engineer-ae4effe40d9ff6d7",
+"skills": [
+"ETL / data pipelines",
+"Excel",
+"PostgreSQL"
+],
+"req": "Reports To: VP of Engineering Location: Remote (Distributed Team) Employment Type: Full-time About Us Urbanize is a fast-paced, tight-knit startup team that loves data, GIS, and solving complex proble"
+},
+{
+"title": "Full-Stack Application Engineer – AI & Modern Application Development",
+"company": "Levi, Ray & Shoup, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=3b41f852e1837b46",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "http://www.indeed.com/job/full-stack-application-engineer-ai-modern-application-development-3b41f852e1837b46",
+"salary": "$60 - $70 USD per hour",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"React",
+"Node.js",
+"Express",
+".NET",
+"REST APIs",
+"LLMs / GenAI",
+"PostgreSQL",
+"Azure",
+"Docker",
+"CI/CD",
+"GitHub Actions",
+"Git",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"System design"
+],
+"req": "Job Overview Nationally recognized public Academic Medical Institution located in the midwest is searching for a full-stack developer to assist with the middle/API layer work on a VR (Virtual Reality)"
+},
+{
+"title": "Summer 2027 Internship - Information Technology",
+"company": "WD",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=9b3012ab37d4d378",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/WesternDigital/744000168625348-summer-2027-internship-information-technology-",
+"salary": "$26 - $35 USD per hour",
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"React",
+"Angular",
+".NET",
+"Machine learning"
+],
+"req": "Company Description WD is building the infrastructure behind the AI-driven data economy. As AI scales, so does data. Every interaction, every model, every system generates data that must be stored, ma\nAs a member of our IT team, you will collaborate with our managed service providers and internal stakeholders to identify automation opportunities  Help design, develop, and test IT solutions  Promote\nThis is a hands-on internship program ideal for someone eager to apply technical and communication skills to real-world challenges, drive innovation, and make a tangible impact within a global organiz"
+},
+{
+"title": "Assistant/Associate Professor: Applied Artificial Intelligence",
+"company": "University of Florida",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=41b580a346794c9f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://explore.jobs.ufl.edu/jobs/assistant-associate-professor-applied-artificial-intelligence-hillsborough-florida-united-states",
+"skills": [
+"Python",
+"TensorFlow",
+"PyTorch",
+"Machine learning",
+"Computer vision",
+"Hardware setup",
+"Testing (unit, automated)"
+]
+},
+{
+"title": "Salesforce QA Admin",
+"company": "Compass Strategy Design",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=95f68a38301c8e77",
+"source": "Indeed",
+"country": "US",
+"years": 8,
+"apply": "http://www.indeed.com/job/salesforce-qa-admin-95f68a38301c8e77",
+"salary": "$75,000 - $95,000 USD per year",
+"skills": [
+"Agile / Scrum",
+"Salesforce"
+],
+"req": "Company Info Compass Strategy Design is preparing for growth in the 1st Quarter of 2027 and is seeking Salesforce QA Admins. We are hiring for military contracts, so are requiring U.S. Citizenship, cl\nAble to create test plans with all required scenarios to fully test applications.\nParticipate in Agile/Scrum ceremonies and contribute to the continuous improvement of testing processes. Required Qualifications:  Minimum of 3+ years of experience in Salesforce administration and te\nExperience with manual testing approaches.\nAt least one Salesforce certification such as Salesforce Certified Administrator or similar. Preferred Qualifications:  Experience working in Agile/Scrum environments."
+},
+{
 "title": "Software Engineer, Backend",
 "company": "Tailscale",
 "location": "Remote · United States",
@@ -7145,7 +7378,7 @@
 "link": "https://www.indeed.com/viewjob?jk=76ec1816c5816185",
 "source": "Indeed",
 "country": "US",
-"years": null,
+"years": 1,
 "apply": "http://www.indeed.com/job/financial-analyst-76ec1816c5816185",
 "salary": "$76,900 - $92,700 USD per year",
 "skills": [
@@ -9774,7 +10007,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 8,
-"apply": "https://candidateportal.ceipal.com/job-details/9tY1cxsjHPPkmy6qMab-eV1O5KQOX6MlvN-hNs2ru2w#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/ItfvM3a5M4Nkc1dRgkSz3y70kz173j1fdcywVIza6Pk#.job_boards.Indeed",
 "skills": [
 "Java",
 "JavaScript",
@@ -9993,7 +10226,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/VEs0-HNbD1n5fKXOuRiUb-q-urdG1V4m3Xx52OgS7g8#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/85NZbt6M4ULVM9k6sIqog0Y4TuF2_W0MfnTGZ5MtD-Y#.job_boards.Indeed",
 "skills": [
 "SQL",
 "REST APIs",
@@ -14634,6 +14867,156 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4504046664",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Engineer",
+"company": "Astreya",
+"location": "Manitoba, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504087024",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Technician",
+"company": "Jonas Club Software",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504899190",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mobile Application Developer",
+"company": "Tech Consulting",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503116978",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Software Engineer",
+"company": "Quarterhill Inc.",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4502894782",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "Farm Boy Inc.",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504871989",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "2027 Summer - GRM, Credit Modeling & Methodology, Intern (4 Months)",
+"company": "RBC",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504895278",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Client Solutions",
+"company": "Connor, Clark & Lunn Investment Management (CC&L)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504825498",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "2027 Summer - GRM, FC/AML Analyst Intern (8 Months)",
+"company": "RBC",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504890414",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "L1 Technical Support Specialist",
+"company": "Insight Global",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504060979",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Big Data Developer",
+"company": "Virtusa",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503127700",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Associate",
+"company": "Canadian Blood Services",
+"location": "Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504182943",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Dealer Care Representative",
+"company": "Becklar",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504090079",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Software Engineer",
+"company": "VySystems",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504890328",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Backend Developer",
+"company": "Petabyte Technologies",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504055340",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 8-12 Months",
+"company": "RBC",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504886553",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
