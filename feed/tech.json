@@ -1,72 +1,73 @@
 {
-"updated": "2026-12-23T03:59:46+00:00",
+"updated": "2026-12-23T04:09:52+00:00",
 "jobs": [
 {
-"title": "Software Developer",
-"company": "NAV CANADA",
-"location": "Ottawa",
+"title": "Frontend Engineer",
+"company": "Alliance Sourcing Network",
+"location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Business Systems Analyst, Transportation Systems",
-"company": "Alberta Milk",
-"location": "Edmonton, AB, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
+"link": "https://www.indeed.com/viewjob?jk=9c1e983c3cc2f15f",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c",
-"req": "Location: Western Canada, preferably Edmonton, Alberta Employment Type: Full-time | Occasional Travel Reports to: Director of IT About the Western Milk Pool The Western Milk Pool is a collaborative da\nExperience in dairy transportation, bulk liquid hauling, food supply chains, or regulated operations.\nExperience working with commercial software vendors and implementation partners.\nExperience working across multiple organizations or jurisdictions.\nCertification in business analysis, product ownership, product management, or change management. Work Environment  Hybrid: Office environment with flexibility for remote work; occasional travel may be"
-},
-{
-"title": "Junior Process Control Engineer",
-"company": "Glencore",
-"location": "Greater Sudbury, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609",
-"salary": "$76,644 - $113,473",
+"apply": "http://www.indeed.com/job/frontend-engineer-9c1e983c3cc2f15f",
+"salary": "$120.00 per hour",
 "skills": [
 "Python",
-"Computer vision",
-"Statistics"
+"Java",
+"JavaScript",
+"TypeScript",
+"C",
+"Ruby",
+"PHP",
+"HTML/CSS",
+"React",
+"React Native",
+"Angular",
+"Node.js",
+"Express",
+"Django",
+"Spring Boot",
+".NET",
+"Ruby on Rails",
+"jQuery",
+"GraphQL",
+"REST APIs",
+"Redux",
+"AWS",
+"Azure",
+"Docker",
+"CI/CD",
+"Git",
+"Linux",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Jira",
+"Testing (unit, automated)",
+"System design",
+"SDLC"
 ],
-"req": "Job highlights  XPS  Sudbury, Ontario, Canada  100% site-based Job IDPC -202609Closing date18/01/2027Last Updated23/12/2026 Junior Process Control Engineer XPS, Glencore Canada Corporation, Special Pr\nBeing a project leader, including periodic external projects which could involve international travel to client sites  Provide support to the Principal Engineer, Manager, and Plant / Project clients. \nGraduate degree in some aspect of Control Engineering and knowledge of metallurgical processes would be considered assets.\nMinimum of 4 years in the plant, hands-on, relevant process control experience working with/on PLC and DCS regulatory and advanced controls and OSIsoft PI systems. Knowledge of grinding/flotation/dewa\nProficiency with MS office suite and knowledge of process control development, loop tuning, asset monitoring and tools/software like: PlantESP, Loop-Pro, SIOTH, Python, OpenCV  Experience with AI, Sta\nWork on complex, technically challenging projects across the global mining and metals industry  Influence strategic investment decisions and operational performance  Collaborate with highly respected "
+"req": "Job Overview As a Frontend Engineer, you’ll build and improve responsive web applications that make digital experiences clear, accessible, and easy to use. You’ll partner with design and engineering t\nTranslate user experience (UX) designs and wireframes into responsive web design; refine usability, accessibility, and search engine optimization (SEO).\nWork with Agile software development teams using tools such as GitHub, Jira, or Trello; troubleshoot issues across browsers and developer tools. Skills  Essential: Front-end development experience; st"
 },
 {
-"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
-"company": "Little Koala Montessori Academy Delta",
-"location": "Delta, BC, CA",
+"title": "Analyst, Securities Operations (12 Months Contract)",
+"company": "HOOPP",
+"location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
-"source": "Indeed",
+"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Analyst--Securities-Operations--12-Months-Contract-_JR102684",
+"source": "HOOPP careers",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
+"years": 5
 },
 {
-"title": "Front Desk Administrator",
-"company": "Service Master of Brantford",
-"location": "Chatham-Kent, ON, CA",
+"title": "Business Systems Consultant, Business Process Engineering (12 Month Contract)",
+"company": "HOOPP",
+"location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8d2c872baf71accb",
-"source": "Indeed",
+"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Business-Systems-Consultant--Business-Process-Engineering--12-Month-Contract-_JR102682",
+"source": "HOOPP careers",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-8d2c872baf71accb",
-"salary": "$22.00-$30.00 per hour",
-"skills": [
-"Excel"
-],
-"req": "About the role ServiceMaster Restore is opening a new office in Chatham, and we are building the team from the ground up. As our Front Desk Administrator, you are the first voice of the Chatham office\nA background check is required before starting."
+"years": null
 },
 {
 "title": "Software Engineer - Full Stack (Python / .NET)",
@@ -112,6 +113,73 @@
 "System design"
 ],
 "req": "Job Summary We are seeking a motivated Full Stack Software Engineer with strong experience in Python, C/.NET, and modern web development to design, develop, and maintain scalable software solutions su\nIntegrate internal systems, third-party APIs, and cloud-based services.\nCollaborate with cross-functional teams to deliver maintainable software solutions that address complex energy industry challenges. Required Qualifications  Bachelor's degree in Computer Science, Soft\n3+ years of professional software development experience.\nStrong programming experience with Python, C, and .NET Core.\nExperience with Python frameworks such as FastAPI, Django, or Flask.\nExperience developing REST APIs and distributed applications.\nExperience with Git, Docker, automated testing, and CI/CD.\nStrong analytical, problem-solving, and communication skills. Preferred Qualifications  Experience with energy analytics, renewable energy, or utility software systems.\nExperience with Pandas, NumPy, or SciPy.\nExperience processing large datasets and developing real-time analytics applications."
+},
+{
+"title": "Front Desk Administrator",
+"company": "Service Master of Brantford",
+"location": "Chatham-Kent, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8d2c872baf71accb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-8d2c872baf71accb",
+"salary": "$22.00-$30.00 per hour",
+"skills": [
+"Excel"
+],
+"req": "About the role ServiceMaster Restore is opening a new office in Chatham, and we are building the team from the ground up. As our Front Desk Administrator, you are the first voice of the Chatham office\nA background check is required before starting."
+},
+{
+"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
+"company": "Little Koala Montessori Academy Delta",
+"location": "Delta, BC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
+},
+{
+"title": "Junior Process Control Engineer",
+"company": "Glencore",
+"location": "Greater Sudbury, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609",
+"salary": "$76,644 - $113,473",
+"skills": [
+"Python",
+"Computer vision",
+"Statistics"
+],
+"req": "Job highlights  XPS  Sudbury, Ontario, Canada  100% site-based Job IDPC -202609Closing date18/01/2027Last Updated23/12/2026 Junior Process Control Engineer XPS, Glencore Canada Corporation, Special Pr\nBeing a project leader, including periodic external projects which could involve international travel to client sites  Provide support to the Principal Engineer, Manager, and Plant / Project clients. \nGraduate degree in some aspect of Control Engineering and knowledge of metallurgical processes would be considered assets.\nMinimum of 4 years in the plant, hands-on, relevant process control experience working with/on PLC and DCS regulatory and advanced controls and OSIsoft PI systems. Knowledge of grinding/flotation/dewa\nProficiency with MS office suite and knowledge of process control development, loop tuning, asset monitoring and tools/software like: PlantESP, Loop-Pro, SIOTH, Python, OpenCV  Experience with AI, Sta\nWork on complex, technically challenging projects across the global mining and metals industry  Influence strategic investment decisions and operational performance  Collaborate with highly respected "
+},
+{
+"title": "Business Systems Analyst, Transportation Systems",
+"company": "Alberta Milk",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c",
+"req": "Location: Western Canada, preferably Edmonton, Alberta Employment Type: Full-time | Occasional Travel Reports to: Director of IT About the Western Milk Pool The Western Milk Pool is a collaborative da\nExperience in dairy transportation, bulk liquid hauling, food supply chains, or regulated operations.\nExperience working with commercial software vendors and implementation partners.\nExperience working across multiple organizations or jurisdictions.\nCertification in business analysis, product ownership, product management, or change management. Work Environment  Hybrid: Office environment with flexibility for remote work; occasional travel may be"
+},
+{
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-23",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Electrical Plant Engineer",
@@ -807,7 +875,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195629&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195629%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbda556-fd9f-11f1-8077-0758656a8bd8%26rx_job%3DR-0000195629%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195629&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195629%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbda556-fd9f-11f1-8077-0758656a8bd8%26rx_job%3DR-0000195629%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "Tableau",
@@ -825,7 +893,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195702&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195702%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbdec81-fd9f-11f1-88c7-0758656a8bd8%26rx_job%3DR-0000195702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195702&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195702%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbdec81-fd9f-11f1-88c7-0758656a8bd8%26rx_job%3DR-0000195702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "Tableau",
@@ -842,7 +910,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195637&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195637%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbdb377-fd9f-11f1-ace2-0758656a8bd8%26rx_job%3DR-0000195637%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195637&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195637%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbdb377-fd9f-11f1-ace2-0758656a8bd8%26rx_job%3DR-0000195637%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "req": "Receive frequent mentoring from colleagues, including senior managers from Internal Audit, who will support your growth and ability to achieve career goals.\nWork effectively with business partners to drive innovation in service delivery through identifying opportunities and creating lasting improvements to performance. Must-have  Undergraduate degree  1-3\nExperience in a financial institution, external audit firm, or technology company, dealing with multiple business platforms, business processes, geographies, and legal entities Please note: In order t"
 },
 {
@@ -854,7 +922,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195668&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195668%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbdd597-fd9f-11f1-8bf5-0758656a8bd8%26rx_job%3DR-0000195668%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195668&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195668%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbdd597-fd9f-11f1-8bf5-0758656a8bd8%26rx_job%3DR-0000195668%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "LLMs / GenAI",
@@ -871,7 +939,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195701&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195701%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbde0f2-fd9f-11f1-bcce-0758656a8bd8%26rx_job%3DR-0000195701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195701&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195701%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbde0f2-fd9f-11f1-bcce-0758656a8bd8%26rx_job%3DR-0000195701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "JavaScript",
@@ -1579,16 +1647,6 @@
 "Statistics"
 ],
 "req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI Williamsburg, SC Duties ---------- Serves as a personal administrative assistan\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Education: GL-05: Successfully completed 4 years of education a\nExperience processing transactions and maintaining office records.\nExperience locating and compiling data or information from files and other data sources. GL-06:  Experience receiving telephone calls and visitors, handling requests for information, processing incomi\nExperience editing and composing letters and reports, transcribing notes, and reviewing correspondence.\nExperience performing office automation duties using a personal computer, preparing a calendar, worksheets, typing a variety of documents such as letters, forms, schedules, meeting minutes, and mainta\nExperience scheduling and maintaining appointments, coordinating meetings and conferences, making travel arrangements, and performing time and attendance functions. OR Combination of Education and Exp\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcr"
-},
-{
-"title": "Business Systems Consultant, Business Process Engineering (12 Month Contract)",
-"company": "HOOPP",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-22",
-"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Business-Systems-Consultant--Business-Process-Engineering--12-Month-Contract-_JR102682",
-"source": "HOOPP careers",
-"country": "CA",
-"years": null
 },
 {
 "title": "Enterprise Sales Engineer - Canada",
@@ -2541,16 +2599,6 @@
 "skills": [
 "Testing (unit, automated)"
 ]
-},
-{
-"title": "Analyst, Securities Operations (12 Months Contract)",
-"company": "HOOPP",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-22",
-"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Analyst--Securities-Operations--12-Months-Contract-_JR102684",
-"source": "HOOPP careers",
-"country": "CA",
-"years": 5
 },
 {
 "title": "Product Engineering Analyst",
@@ -4102,7 +4150,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195626&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195626%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D30edf45b-fe26-11f1-9d2d-13e03357c3ed%26rx_job%3DR-0000195626%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195626&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195626%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D30edf45b-fe26-11f1-9d2d-13e03357c3ed%26rx_job%3DR-0000195626%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel",
 "Cybersecurity"
@@ -5586,7 +5634,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195931&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195931%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a9ced-fe47-11f1-b011-e74c271a2b6a%26rx_job%3DR-0000195931%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195931&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195931%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a9ced-fe47-11f1-b011-e74c271a2b6a%26rx_job%3DR-0000195931%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -5626,7 +5674,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000189320&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000189320%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dacbef997-fe47-11f1-b6b0-e74c271a2b6a%26rx_job%3DR-0000189320%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000189320&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000189320%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dacbef997-fe47-11f1-b6b0-e74c271a2b6a%26rx_job%3DR-0000189320%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -5678,7 +5726,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195800&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195800%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79db55-fe47-11f1-9dfb-e74c271a2b6a%26rx_job%3DR-0000195800%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195800&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195800%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79db55-fe47-11f1-9dfb-e74c271a2b6a%26rx_job%3DR-0000195800%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "R",
@@ -5696,7 +5744,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195925&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195925%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a8f82-fe47-11f1-a763-e74c271a2b6a%26rx_job%3DR-0000195925%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195925&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195925%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a8f82-fe47-11f1-a763-e74c271a2b6a%26rx_job%3DR-0000195925%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "Power BI",
@@ -5715,7 +5763,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195723&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195723%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79b271-fe47-11f1-a3c6-e74c271a2b6a%26rx_job%3DR-0000195723%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195723&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195723%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79b271-fe47-11f1-a3c6-e74c271a2b6a%26rx_job%3DR-0000195723%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Tableau",
 "Excel",
@@ -5786,7 +5834,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620245&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18601143-extended-weekend-service-agent%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D120460%26rx_id%3Da72688b4-fe47-11f1-b881-e74c271a2b6a%26rx_job%3D2620245%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620245",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620245&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18601143-extended-weekend-service-agent%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D120460%26rx_id%3Da72688b4-fe47-11f1-b881-e74c271a2b6a%26rx_job%3D2620245%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620245",
 "salary": "$40,001 - $80,000 USD per year",
 "skills": [
 "Azure",
@@ -6099,6 +6147,229 @@
 "posted": "2026-12-22",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978593",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solution Engineer",
+"company": "Snowflake",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=b8a1043ebec8f9fd",
+"source": "Indeed",
+"country": "CA",
+"years": 7,
+"apply": "https://careers.snowflake.com/us/en/job/SNCOUS77892AB04CC34E16870326548B5B7CD0EXTERNALENUS9C7EBC372613428A91ED2111174414B5",
+"skills": [
+"ETL / data pipelines",
+"Snowflake"
+],
+"req": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they wo\nManage key migration projects by communicating effectively with project team members, management, and project stakeholders on status, issues, risks, and project goals and objectives through clear proj\nDetermine areas for process improvements within both the client's existing environment and Snowflake's migration process. OUR IDEAL SERVICES DELIVERY MANAGER - WILL HAVE: -----------------------------\nDirect experience in the Data Warehousing, Business Intelligence, and/or Cloud field, with specific experience related to migrations.\nStrong presentation skills and an ability to articulate migration strategies and benefits to a business and technical audience (including senior level executives at large enterprises). Bonus Points:  \nExperience with migration assessment tools and methodologies.\nGet unique, hands-on experience with bleeding edge data warehouse technology and its application to migrations."
+},
+{
+"title": "IT (information technology) business analyst",
+"company": "PCL Construction",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50979512",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Clinical Laboratory Scientist (Medical Technologist)",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=8828eaa5424ef433",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.usajobs.gov:443/job/897668900",
+"salary": "$62,347 - $89,726 USD per year",
+"skills": [
+"Statistics"
+],
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FMC Rochester, MN Duties ---------- Responsible for performing all clinical laborat\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Basic Requirements: A. A Bachelor's or graduate/higher level de\nExperience in consulting with physicians and other medical staff on a daily basis regarding patient laboratory result status.\nExperience in performing external proficiency testing programs to maintain accreditation of the laboratory. NOTE: Clinical laboratory intern (student medical technologist) experience in an education p\nExperience in conducting quality control procedures on equipment, reagents and products by implementing instrument, reagent, and product testing systems.\nExperience in writing and establishing procedures in the field of laboratory medicine as required by the College of American Pathologists (C.A.P.) and Join Commission on Accreditation of Healthcare Or\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcripts as verification of educational requirement. Transcripts MUST be uploaded\nClass standing"
+},
+{
+"title": "Computer Scientist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=fe9d071c4e77bc5e",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897679300",
+"salary": "$143,913 - $187,093 USD per year",
+"skills": [
+"C",
+"Statistics",
+"Help desk / troubleshooting",
+"Embedded systems"
+],
+"req": "Summary ----------- This vacancy is for a Computer Scientist in the National Telecommunications and Information Administration within the Department of Commerce. Learn more about this agency This job \nVeterans Veterans of the U.S. Armed Forces or a spouse, widow, widower or parent of a veteran, who may be eligible for derived preference  Clarification from the agency All U.S. Citizens Duties ------\nExecute and enforce standard methods, procedures and tools throughout the system lifecycle to ensure quality products and services. This Job Opportunity Announcement may be used to fill other Computer\nThis position requires a SECRET CLEARANCE: Any required investigations and clearances must be completed before the selectee can be placed in the position.\nYou must successfully pass a background investigation. This may include a credit check, a review of financial issues, as well as certain criminal offenses and illegal use or possession of drugs.\nA probationary period may be required.\nSelective Service: Males born after 12/31/59 must be registered or exempt from Selective Service (see https://www.sss.gov/).\nIf you receive a conditional offer of employment for this position, you will be required to complete an Optional Form 306, Declaration for Federal Employment, and to sign and certify the accuracy of a\nEducation See Qualifications Above. NOTE: Special Instructions for Foreign Education: Qualifying education from colleges and universities in foreign countries must be evaluated in te"
+},
+{
+"title": "Direct Hire Public Notice - Information Technology Specialist (Info Sec/Cybersecurity)",
+"company": "Nuclear Regulatory Commission",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=fb44cfdd5286fe69",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/897700400",
+"salary": "$58,193 - $111,087 USD per year",
+"skills": [
+"Statistics",
+"Cybersecurity",
+"Incident response",
+"Vulnerability management",
+"Threat intelligence",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Summary ----------- These positions are located in various organizations within the Nuclear Regulatory Commission. These positions are being filled in accordance with Accelerating Deployment of Versat\nPrepares, reviews, and maintains system security plans, security assessment reports, risk assessments, contingency and incident response documentation, plans of action and milestones, and other record\nPerforms other duties as assigned. Duties and responsibilities vary and may increase according to the grade level and series of the position. Requirements ----------------  Conditions of employment Yo\nMust be able to meet and maintain security & suitability requirements  As a condition of employment for accepting this position, you will be required to serve a 1 or 2-year trial period during which w\nQualifications In addition to the Basic Requirements, you must also meet the Minimum Qualifications stated below. Minimum Qualifications: For GS-7: Experience in the performance of tasks such as:  Tra\nPreparing documentation on cost/benefit studies where this involved summarizing the material and organizing it in a logical fashion. Such skills are typically gained in the computer field or through p\nEducation Undergraduate and Graduation Education Alternative A (for GS-5 through GS-11): Major study-computer science, information science, information systems management, mathematics, statistics, ope\nResume that includes: 1) personal information such as name, address, contact information; 2) "
+},
+{
+"title": "Direct Hire Public Notice - Nuclear Engineer",
+"company": "Nuclear Regulatory Commission",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=9edcf29de1c8a3b2",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.usajobs.gov:443/job/897698900",
+"salary": "$86,844 - $197,200 USD per year",
+"skills": [
+"Testing (unit, automated)"
+],
+"req": "Summary ----------- This position is located in various organizations within the Nuclear Regulatory Commission. Please read this carefully before applying. These positions are being filled in accordan\nPeace Corps & AmeriCorps Vista Individuals who have served at least 2 years with the Peace Corps or 1 year with AmeriCorps VISTA.\nMay assist or perform as the project leader in the resolutions of highly complex technical problems such as emergency core cooling systems performance and containment systems performance. Duties and r\nMust be able to meet and maintain security & suitability requirements  As a condition of employment for accepting this position, you will be required to serve a 1 or 2-year trial period during which w\nQualifications This position is being filled using the agency's Direct Hire Authority. All positions, dependent upon grade levels being filled, require some level of related experience or education. I\nEducation Basic Requirement for Engineering Series: A. Degree: Engineering. To be acceptable, the program must: (1) lead to a bachelor's degree in a school of engineering with at least one program acc\nResume that includes: 1) personal information such as name, address, contact information; 2) education; 3) detailed work experience including work schedule, hours worked per week, dates of employment;\nTranscripts: You must submit an official or unofficial copy of your college and/or university transcripts with your application, if the position has a positive educ"
+},
+{
+"title": "System Test Engineering Intern",
+"company": "Bloom Energy",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=8aaa2e884ae7031b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/Fremont-California/System-Test-Engineering-Intern_JR-25945",
+"salary": "$36 - $50 USD per hour",
+"skills": [
+"Python",
+"MATLAB",
+"Excel",
+"Statistics",
+"Help desk / troubleshooting",
+"Hardware setup",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Company Overview At Bloom Energy, our vision for a world powered by clean, reliable, and affordable energy is more than just a dream—we’re making it a reality. For over two decades, we’ve been at the \nMinimum Qualifications  Currently a student earning a Bachelor’s or Masters degree in Mechanical Engineering, Chemical Engineering, Energy Engineering, or a related discipline. Must be graduating betw\nExperience designing and conducting experiments through coursework, research, internships, project teams, or laboratory activities.\nExperience using technical computing or data analysis tools such as Python, MATLAB, Excel, LabVIEW, or similar software.\nExperience with fuel cells, carbon capture technologies, batteries, electrolyzers, or other electrochemical systems.\nExperience with process fluid system design: pumps, valves, flow meters, level sensors, and related hardware.\nExperience with gas sampling, gas chromatography, mass spectrometry, or similar tools. Experience applying Design of Experiments (DOE) methodologies, statistical analysis, or other data-driven optimiz"
+},
+{
+"title": "Domain Consultant - Security Operations Transformation",
+"company": "Palo Alto Networks",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4503135144",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IAM Analyst (Hybrid- Toronto, ON)",
+"company": "LifeLabs Medical Laboratory Services",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505128128",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SUPERVISORY YOUTH PROGRAM SPECIALIST",
+"company": "US Air Combat Command",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=8817b57e815f7753",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/897685200",
+"salary": "$36 - $39 USD per hour",
+"skills": [
+"PHP"
+],
+"req": "Summary ----------- This is a RFT (full-time) position located at the Youth Programs on Joint Base Langley-Eustis VA - Ft Eustis location. Position is guaranteed 35 hours per week. This position may b\nClarification from the agency Please see the \"Who May Apply\" section under the Qualifications section. Duties ---------- Works under the general supervision of the Chief, Child and Youth Services Flig\nThis position has been identified as a Test Designated Position (TDP). The incumbent of this position will be subject to and must consent to a pre-employment and random drug testing.\nTo be considered for this position, the applicant must be a U.S. Citizen or a Legal U.S. Resident for a minimum of 3 years and must reside in/around the area as noted in the Job Opportunity Announceme\nQualifications Who May Apply: Open to everyone. Applicants will be categorized by preference(s) and/or priority consideration eligibilities. An applicant's eligibility will be determined based on elig\nBusiness Based Action  Military Spouse Preference  Outside Applicant Veteran  Spouse/Widow/Parent of Veteran  Transition Hiring Preference In order to qualify, you must meet the experience requirement\nAdditional information  Child Development Program will provide 100% child care fee discount for all CYP direct care staff for the first child enrolled in a full-time or regular part-time DAF CDP. A 25\nIndividual must fully meet qualification/eligibility/background requirements for this position. This includes p"
+},
+{
+"title": "Tool Room Officer",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=cd7bb32be2854f21",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897695100",
+"salary": "$59,607 - $76,369 USD per year",
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI Herlong, CA Duties ---------- Supervises issuance of Class B tools to inmates a\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements. Education: As a general rule, education is not creditable above\nExperience with selecting and distributing proper tools, considering the security guidelines maintained at a correctional facility of tools.\nExperience in training staff regarding tool classification and tool control and training inmates in the proper use and care of tools and equipment. If applicable, credit will be given for paid and unp\nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legible transcripts as verification of educational requirement. Transcripts MUST be uploaded\nAdditional information GEOGRAPHIC LOCATION INFORMATION: This announcement is for a specific duty location. While your selection of a preferred duty assignment indicates your interest, final duty assig\nDD-214: Veterans MUST provide a DD-214 demonstrating that they have been discharged or released from active duty under honorable conditions (i.e., the in"
+},
+{
+"title": "Religious Services Assistant",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=71920dd9d4948a38",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897658300",
+"salary": "$52,977 - $72,328 USD per year",
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI Jesup, GA Duties ---------- Supports the Chaplains, volunteers, and religious p\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements: Education: GL-06 and GL-07:As a general rule, education is not \nExperience in the preparation of educational materials, to include audio, video, and literacy libraries.\nExperience with financial documentation to include purchase requests, coordinating orders, tracking shipments, and verifying order status.\nExperience with clerical duties to include typing, proofreading, correct punctuation, and ensuring proper grammatical format.\nExperience keying and submitting Time and Attendance records, to include proper use of codes and pay differentials. GL-07:  Experience in maintaining and controlling department records, documents and \nExperience in assisting with financial documentation, such as, maintaining and purchasing office supplies, tracking and verifying invoices.\nExperience in clerical duties, preparing and typing correspondence, to include ensuring format, grammar, spelling and correct punctuation.\nExperience in keying, submitting, and maintaini"
+},
+{
+"title": "Teacher",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=3e0fafa1cf008cbf",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897652700",
+"salary": "$57,188 - $82,301 USD per year",
+"req": "Summary ----------- Corrections professionals who foster a humane and secure environment and ensure public safety by preparing individuals for successful reentry into our communities. Learn more about\nClarification from the agency THIS IS A DELEGATED EXAMINING ANNOUNCEMENT OPEN TO ALL U.S. CITIZENS. • Duty Location: FCI McKean, PA Duties ---------- Serves as a teacher and provides integrated progra\nSelective Service Requirement  Qualifications To be considered for the position, you must meet the following qualification requirements. Basic Requirements: A. Bachelor's degree from an accredited or \nExperience in the preparation and presentation of lessons and the evaluation of students' progress.\nExperience in maintaining student records.\nExperience in following standardized curricula to meet the needs of the students. GL-09:  Experience in teaching programs such as Literacy, General Educational Development (GED), and English-as-a-seco\nExperience in developing lesson plans and modifying existing academic curricula to meet individual learning needs.\nExperience in developing a record-keeping system to organize and track student progress through the identified course work.\nExperience selecting, administering and interpreting various formal and informal academic measures. OR Combination of Education and Experience: GL-07 and GL-09: Combinations of successfully completed \nEducation ONLY if education is a requirement/substitution for specialized experience, applicant MUST upload legib"
+},
+{
+"title": "Interdisciplinary (General Engineer/Operations Research Analyst)",
+"company": "United States Department Of Defense",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=ef217e1b9205c8a3",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897699800",
+"salary": "$129,096 - $197,200 USD per year",
+"skills": [
+"Statistics"
+],
+"req": "Summary ----------- This position is part of the Department of War (DoW), Missile Defense Agency (MDA). The incumbent will be responsible for: The incumbent will be responsible for managing the daily \nClarification from the agency All U.S. Citizens and Special Hiring authorities to include Military Spouses, and Veterans Duties ---------- This is a Direct Hire Authority (DHA) solicitation utilizing \nAuthoring critical test documentation, developing courses of action, and briefing detailed technical rationale to Senior Executive decision forums for approval .\nDeveloping senior-level responses to Missile Defense System test inquiries for Government Accountability Office, Congress, Flag Officers and Senior Executives.\nAnalyzing and integrating complex data, drawing reasonable and logical conclusions in a system-level context, and developing Courses of Action for senior leadership and test decision forums. Requireme\nFair Labor Standards Act (FLSA): Exempt  Financial Disclosure: Required  Telework Eligibility: Yes – as determined by agency policy.\nThis position is subject to an initial drug screening, and random testing thereafter. You may be required to sign a “Drug Test Statement of Understanding” if you are selected for this position.\nEmployee must obtain/maintain Non-Critical Sensitive/Secret security clearance  This is an acquisition position coded Practitioner in Test and Evaluation. Incumbent must obtain mandatory Back to Basic\nQualifications You may qualify at the NH-04 Bro"
+},
+{
+"title": "Network & Infrastructure Security Analyst",
+"company": "Alignerr",
+"location": "",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505132638",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -14487,7 +14758,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195827&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195827%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e51ae3-fd7e-11f1-9d01-2716395ff32d%26rx_job%3DR-0000195827%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195827&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195827%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e51ae3-fd7e-11f1-9d01-2716395ff32d%26rx_job%3DR-0000195827%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel",
 "Microsoft 365"
@@ -14503,7 +14774,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195717&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195717%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e46d1a-fd7e-11f1-a60d-2716395ff32d%26rx_job%3DR-0000195717%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195717&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195717%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e46d1a-fd7e-11f1-a60d-2716395ff32d%26rx_job%3DR-0000195717%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel",
 "Data visualization"
@@ -14532,7 +14803,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195404&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195404%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e3b168-fd7e-11f1-ba0d-2716395ff32d%26rx_job%3DR-0000195404%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195404&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195404%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e3b168-fd7e-11f1-ba0d-2716395ff32d%26rx_job%3DR-0000195404%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Python",
 "SQL",
@@ -14551,7 +14822,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e50bd8-fd7e-11f1-b97e-2716395ff32d%26rx_job%3DR-0000195811_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e50bd8-fd7e-11f1-b97e-2716395ff32d%26rx_job%3DR-0000195811_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -14628,7 +14899,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4fb54-fd7e-11f1-92ba-2716395ff32d%26rx_job%3DR-0000195811_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4fb54-fd7e-11f1-92ba-2716395ff32d%26rx_job%3DR-0000195811_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -14643,7 +14914,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4eb6b-fd7e-11f1-be90-2716395ff32d%26rx_job%3DR-0000195811%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4eb6b-fd7e-11f1-be90-2716395ff32d%26rx_job%3DR-0000195811%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "skills": [
 "Excel"
 ],
@@ -15353,7 +15624,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3417&rx_jobId=R4463641&rx_url=https%3A%2F%2Fbannerhealth.wd108.myworkdayjobs.com%2FCareers%2Fjob%2FRemote-Arizona%2FCybersecurity-Technical-Analyst-II_R4463641-1%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D121432%26rx_id%3D5b098ee0-fdb1-11f1-8422-65e799cbc93d%26rx_job%3DR4463641%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020419Z%26rx_vp%3Dcpc%26source%3DBannerAT6",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3417&rx_jobId=R4463641&rx_url=https%3A%2F%2Fbannerhealth.wd108.myworkdayjobs.com%2FCareers%2Fjob%2FRemote-Arizona%2FCybersecurity-Technical-Analyst-II_R4463641-1%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D121432%26rx_id%3D5b098ee0-fdb1-11f1-8422-65e799cbc93d%26rx_job%3DR4463641%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T040410Z%26rx_vp%3Dcpc%26source%3DBannerAT6",
 "salary": "$34 - $57 USD per hour",
 "skills": [
 "Cybersecurity",
@@ -17416,6 +17687,16 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4504086159",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Meter Data Services Analyst (MDS)",
+"company": "Hydro Ottawa",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504068324",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
