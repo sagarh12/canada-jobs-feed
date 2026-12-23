@@ -1,55 +1,55 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,42%,3185,762,7042,2026-12-23
-2,SQL,Language,24%,1798,462,3923,2026-12-23
-3,Excel,Data & AI,23%,1768,430,3593,2026-12-23
+2,SQL,Language,24%,1799,463,3924,2026-12-23
+3,Excel,Data & AI,23%,1770,432,3595,2026-12-23
 4,Python,Language,22%,1700,433,3694,2026-12-23
-5,REST APIs,Framework,22%,1648,391,3724,2026-12-23
+5,REST APIs,Framework,22%,1649,392,3725,2026-12-23
 6,Hardware setup,IT support,18%,1358,347,2977,2026-12-23
 7,System design,Practice,16%,1238,297,2825,2026-12-23
-8,Microsoft 365,IT support,16%,1207,297,2597,2026-12-23
-9,Agile / Scrum,Practice,15%,1126,240,2436,2026-12-23
-10,Azure,Cloud & DevOps,15%,1124,261,2524,2026-12-23
+8,Microsoft 365,IT support,16%,1208,298,2598,2026-12-23
+9,Agile / Scrum,Practice,15%,1127,241,2437,2026-12-23
+10,Azure,Cloud & DevOps,15%,1125,262,2525,2026-12-23
 11,CI/CD,Cloud & DevOps,13%,982,223,2120,2026-12-23
 12,Git,Cloud & DevOps,13%,978,221,2172,2026-12-23
-13,AWS,Cloud & DevOps,12%,936,222,2055,2026-12-23
-14,Windows,IT support,12%,936,207,2052,2026-12-23
+13,AWS,Cloud & DevOps,12%,937,223,2056,2026-12-23
+14,Windows,IT support,12%,937,208,2053,2026-12-23
 15,Cybersecurity,Security,12%,926,222,1933,2026-12-23
 16,"Networking (TCP/IP, DNS)",Cloud & DevOps,11%,866,215,1914,2026-12-23
 17,IAM,Security,11%,854,206,1833,2026-12-23
 18,"Ticketing (ServiceNow, Jira)",IT support,11%,799,204,1764,2026-12-23
 19,Statistics,Data & AI,10%,732,211,1558,2026-12-23
 20,"Testing (unit, automated)",Practice,9%,707,178,1537,2026-12-23
-21,Power BI,Data & AI,9%,705,179,1562,2026-12-23
+21,Power BI,Data & AI,9%,706,180,1563,2026-12-23
 22,Linux,Cloud & DevOps,9%,700,156,1472,2026-12-23
 23,JavaScript,Language,8%,626,155,1490,2026-12-23
 24,LLMs / GenAI,Data & AI,8%,623,138,1414,2026-12-23
 25,ETL / data pipelines,Data & AI,8%,571,148,1230,2026-12-23
-26,Java,Language,7%,542,136,1292,2026-12-23
+26,Java,Language,7%,543,137,1293,2026-12-23
 27,Jira,Practice,7%,501,114,1147,2026-12-23
 28,Machine learning,Data & AI,6%,485,114,1073,2026-12-23
 29,Docker,Cloud & DevOps,6%,484,105,1056,2026-12-23
 30,Monitoring,Cloud & DevOps,6%,484,106,1015,2026-12-23
 31,Vulnerability management,Security,6%,481,98,991,2026-12-23
-32,C,Language,6%,461,99,1102,2026-12-23
+32,C,Language,6%,462,100,1103,2026-12-23
 33,HTML/CSS,Language,6%,454,109,1043,2026-12-23
 34,Kubernetes,Cloud & DevOps,6%,438,103,963,2026-12-23
-35,SDLC,Practice,6%,431,94,897,2026-12-23
+35,SDLC,Practice,6%,432,95,898,2026-12-23
 36,React,Framework,5%,411,95,935,2026-12-23
 37,Firewalls,Security,5%,389,91,809,2026-12-23
-38,Google Cloud,Cloud & DevOps,5%,374,85,810,2026-12-23
+38,Google Cloud,Cloud & DevOps,5%,375,86,811,2026-12-23
 39,Embedded systems,Practice,5%,364,77,736,2026-12-23
 40,TypeScript,Language,5%,361,81,858,2026-12-23
 41,Incident response,Security,5%,359,81,731,2026-12-23
-42,Oracle,Database,5%,357,101,819,2026-12-23
-43,Salesforce,Practice,5%,348,79,829,2026-12-23
+42,Oracle,Database,5%,358,102,820,2026-12-23
+43,Salesforce,Practice,5%,349,80,830,2026-12-23
 44,PowerShell,Language,5%,343,77,790,2026-12-23
-45,SQL Server,Database,4%,341,74,822,2026-12-23
-46,ITIL,Certification,4%,338,85,689,2026-12-23
+45,SQL Server,Database,5%,342,75,823,2026-12-23
+46,ITIL,Certification,4%,339,86,690,2026-12-23
 47,Bash/Shell,Language,4%,335,81,751,2026-12-23
 48,SOC,Security,4%,333,65,678,2026-12-23
-49,Data visualization,Data & AI,4%,321,82,648,2026-12-23
-50,Tableau,Data & AI,4%,320,87,693,2026-12-23
-51,.NET,Framework,4%,314,85,727,2026-12-23
+49,Tableau,Data & AI,4%,321,88,694,2026-12-23
+50,Data visualization,Data & AI,4%,321,82,648,2026-12-23
+51,.NET,Framework,4%,315,86,728,2026-12-23
 52,Data structures & algorithms,Practice,4%,300,84,729,2026-12-23
 53,Google Workspace,IT support,4%,297,70,630,2026-12-23
 54,NIST / ISO 27001,Security,4%,297,66,622,2026-12-23
@@ -70,14 +70,14 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 69,CompTIA Security+,Certification,3%,205,43,415,2026-12-23
 70,MySQL,Database,3%,199,41,424,2026-12-23
 71,Microservices,Cloud & DevOps,3%,197,51,472,2026-12-23
-72,Snowflake,Data & AI,2%,189,47,403,2026-12-23
+72,Snowflake,Data & AI,3%,190,48,404,2026-12-23
 73,Jenkins,Cloud & DevOps,2%,185,41,434,2026-12-23
 74,SIEM,Security,2%,183,34,375,2026-12-23
 75,R,Language,2%,179,38,365,2026-12-23
 76,CompTIA Network+,Certification,2%,173,49,338,2026-12-23
 77,Object-oriented programming,Practice,2%,171,49,415,2026-12-23
 78,GitHub Actions,Cloud & DevOps,2%,164,36,350,2026-12-23
-79,Angular,Framework,2%,152,42,377,2026-12-23
+79,Angular,Framework,2%,153,43,378,2026-12-23
 80,Go,Language,2%,142,29,328,2026-12-23
 81,Cloud security,Security,2%,142,30,300,2026-12-23
 82,CISSP,Certification,2%,133,30,270,2026-12-23
@@ -100,8 +100,8 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 99,Azure certification,Certification,1%,78,16,168,2026-12-23
 100,GraphQL,Framework,1%,78,20,155,2026-12-23
 101,Penetration testing,Security,1%,77,22,156,2026-12-23
-102,Postman,Practice,1%,74,14,165,2026-12-23
-103,Elasticsearch,Database,1%,74,19,151,2026-12-23
+102,Postman,Practice,1%,75,15,166,2026-12-23
+103,Elasticsearch,Database,1%,75,20,152,2026-12-23
 104,Looker,Data & AI,1%,72,20,158,2026-12-23
 105,Airflow,Data & AI,1%,72,23,152,2026-12-23
 106,Figma,Practice,1%,66,14,144,2026-12-23
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,1,0,6,2026-12-23
 155,C#,Language,0%,0,0,4,2026-12-23
 
-,Based on 7587 postings in the last 30 days (16384 all time)
+,Based on 7590 postings in the last 30 days (16387 all time)
