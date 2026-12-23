@@ -1,6 +1,41 @@
 {
-"updated": "2026-12-23T18:10:13+00:00",
+"updated": "2026-12-23T18:29:52+00:00",
 "jobs": [
+{
+"title": "Site Reliability Engineer II",
+"company": "Pinecone",
+"location": "Remote · United States",
+"posted": "2026-12-23T18:20:20.401+00:00",
+"link": "https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992",
+"source": "Pinecone careers",
+"country": "US",
+"years": null,
+"salary": "$138",
+"quals": [
+"You should have:",
+"Strong Kubernetes experience, including deployments, networking, storage, secrets, and upgrades.",
+"Experience with at least one major cloud provider: AWS, GCP, or Azure.",
+"Experience operating production systems with clear reliability ownership."
+],
+"skills": [
+"Python",
+"Java",
+"Go",
+"Rust",
+"Machine learning",
+"Vector databases",
+"AWS",
+"Azure",
+"Google Cloud",
+"Kubernetes",
+"CI/CD",
+"Monitoring",
+"Incident response",
+"IAM",
+"System design"
+],
+"req": "We are looking for a Senior / Staff Enterprise Platform Reliability Engineer to help make Pinecone reliable, deployable, upgradeable, and operable across enterprise environments.\nStrong Kubernetes experience, including deployments, networking, storage, secrets, and upgrades.\nExperience with at least one major cloud provider: AWS, GCP, or Azure.\nExperience operating production systems with clear reliability ownership.\nExperience with monitoring, alerting, logging, incident response, and operational diagnostics.\nExperience designing or operating SaaS, BYOC, self-managed, or regulated enterprise environments.\nExperience with BYOC, self-managed, OEM, or air-gapped deployments.\nExperience with stateful distributed systems such as databases, search systems, storage systems, streaming systems, or ML infrastructure.\nExperience designing upgrade strategies for distributed or stateful systems.\nExperience with enterprise requirements such as SSO, private networking, audit logs, hardened images, compliance constraints, and customer-controlled infrastructure.\nExperience building deployment tooling, operators, controllers, or internal developer infrastructure.\nExperience turning production incidents or customer escalations into product improvements.\nDiversity, Equity, Inclusion and Belonging are part of how Pinecone builds teams. Studies have shown that women and people of color are less likely to apply for jobs unless they believe they meet ever\nAll qualified applicants will receive consi"
+},
 {
 "title": "Port-In Specialist",
 "company": "Community Phone",
