@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T18:39:51+00:00",
+"updated": "2026-12-24T18:49:56+00:00",
 "jobs": [
 {
 "title": "Technical Support Specialist - Bilingual Spanish",
@@ -9,7 +9,7 @@
 "link": "https://job-boards.greenhouse.io/geotab/jobs/5514009008",
 "source": "Geotab careers",
 "country": "CA",
-"years": null
+"years": 1
 },
 {
 "title": "Technical Support Specialist - Bilingual French",
@@ -1019,6 +1019,114 @@
 "source": "Job Bank",
 "country": "CA",
 "years": null
+},
+{
+"title": "Systems Remediation Engineer",
+"company": "Exchange Technology Services",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=2abef42a6cc41ed2",
+"source": "Indeed",
+"country": "CA",
+"years": 7,
+"apply": "https://jobs.dayforcehcm.com/en-US/exchangetech/alljobs/jobs/209",
+"skills": [
+"Python",
+"Bash/Shell",
+"PowerShell",
+"REST APIs",
+"Azure",
+"Git",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"SOC",
+"Incident response",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"EDR",
+"Encryption / PKI",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"VMware / virtualization",
+"Embedded systems",
+"Azure certification",
+"CompTIA Security+"
+],
+"req": "About Us: Exchange Technology Services is a leading IT consulting company in Winnipeg and part of the Exchange Income Corporation's family of companies. We provide a wide range of services, including \nSupport emergency response. Participate in critical security remediation outside scheduled coverage. Qualifications Required:  3–7+ years in a systems engineering, infrastructure or senior IT operatio\nEvidence-based troubleshooting. You isolate before you change, and you can show your reasoning. Considered an asset:  ServiceNow experience is a strong asset. We are planning a move to ServiceNow over\nExperience with a professional services automation and RMM platform — ConnectWise, or equivalent.\nCertifications: Microsoft AZ-104 / AZ-800 / MD-102, CompTIA Server+ or Security+, or vendor equivalents. Environments you will be working in AREA WHAT WE RUN Identity & productivity Microsoft 365, Ent"
+},
+{
+"title": "Pharmacist",
+"company": "Loblaw",
+"location": "Tracadie, NB, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=d04382e9c99acf40",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/pharmacist/job/R2000745023",
+"salary": "$54.80 - $70.95"
+},
+{
+"title": "Dietitian",
+"company": "Nova Scotia Health Authority",
+"location": "Truro, NS, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=b8944413b9a118ff",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.nshealth.ca/nsha/job/Truro-Dietitian-Nutrition-and-Food-Services-Nova-B2N-5A1/609258817/",
+"salary": "$37.27 - $51.62",
+"req": "Req ID: 231436 Location: Northern Zone, Colchester East Hants Health Centre Department: NFS Clinical Nutrition CEH Type of Employment: Permanent Hourly PT (40%) x 1 Union: CUPE Healthcare Position Pos"
+},
+{
+"title": "Helpdesk Technician - Tier 1",
+"company": "IntelliDyne",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=3332a314dcf10802",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://intellidynellc.isolvedhire.com/jobs/1927734-722051.html",
+"salary": "$21 - $26 USD per hour",
+"skills": [
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Help Desk Technician - Tier 1 Clearance: Secret Status: Non-Exempt Location:Fully Remote (MD, DC, VA preferred) Hours: Available to support a Monday-Friday work schedule (we have 1st and 2nd shift sch\nAdvise management of potential risks that may have impact on customer base and operating environment. QualificationsCertifications:  HS degree and 2 - 4 years relevant support experience or Bachelors \nSuperior customer service skills a must; strong desire to provide the highest quality of service to the customer required."
+},
+{
+"title": "Integration Archtect",
+"company": "Slalom Consulting",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=eb18dd557a85e5bb",
+"source": "Indeed",
+"country": "CA",
+"years": 7,
+"apply": "https://jobs.slalom.com/en_US/careersmarketplace/JobDetail?jobId=4497",
+"salary": "$130,000 to $162,000",
+"skills": [
+"Python",
+"Java",
+"REST APIs",
+"AWS",
+"Azure",
+"Google Cloud",
+"Docker",
+"Kubernetes",
+"Microservices",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"System design"
+],
+"req": "General Information ----------------------- Locations  Toronto, CAN Business Function Enterprise application platforms Date posted Thursday, December 24, 2026 Ref  JBR0002429 Description and Requireme\nAct as a subject matter expert in integration and API technologies, providing leading practices and recommendations.\nProactively escalate risks and issues to project and client teams What You’ll Bring  Bachelor’s degree in Computer Science, Information Technology, or a related field.\n7+ years of experience in integration development, architecture and design.\nProven experience in a consulting role, working directly with clients.\nExperience with integration strategy and architecture, including platform evaluation, integration rationalization, and supporting business transformation, OEM/B2B, or M&A integration initiatives.\nExperience designing end-to-end business process orchestration across systems and teams (e.g., Lead to Cash, Quote to Cash, Procure to Pay), including exposure to intelligent document processing.\nHands-on experience in building API specs, APIs on gateway and testing them using tools to validate the functionality.\nExperience with cloud integration platforms and services (AWS, Azure, Google Cloud).\nExperience with microservices architecture and containerization (Docker, Kubernetes).\nExperience modernizing legacy integration landscapes, including on-premise to cloud migration and EDI modernization.\nAll benefits are subject to eligibility requirements Slalom is an in"
 },
 {
 "title": "Software Engineer II, Backend",
@@ -5428,7 +5536,7 @@
 "Infrastructure as code",
 "Jira"
 ],
-"req": "Job Title: Data Platform & Integration Engineer (Contract) Location: Remote, USA Emplo Status: temporary, contract  Who We Are Impiricus is the first and only AI-powered HCP Engagement Engine. In 2025\nAbout the Project We are looking for a senior data/platform engineer to deliver a defined set of projects on our data platform: infrastructure and CI/CD, SaaS-to-Snowflake ingestion, analytical marts,\nExperience building and shipping AI agents that automate Ops workflows.\nExperience carrying out Snowflake housekeeping (access, cost, performance) as a bounded support engagement. Architecture documentation, configuration documentation, and runbooks are delivered with eac\nExperience delivering end-to-end ETL/ELT pipeline projects in production with Airbyte, Airflow (or Snowpark) and dbt.\nExperience successfully completing infrastructure projects using Terraform/IaC and CI/CD, from initial setup through staging deployment (Spacelift or similar preferred).\nExperience leading a business ontology and data catalog project from definition to final handoff.\nExperience wrapping up projects with documentation and runbooks that let client teams operate the finished work.\nPreferred  Experience closing out metric/semantic layer and dashboard projects in Sigma, Tableau, or Power BI."
+"req": "Job Title: Data Platform & Integration Engineer (Contract) Location: Remote, USA Emplo Status: temporary, contract NOTICE TO RECRUITING AGENCIES: This search is being managed exclusively by our intern\nWho We Are Impiricus is the first and only AI-powered HCP Engagement Engine. In 2025, Deloitte named Impiricus the 1 fastest growing company in North America for their prestigious Fast 500 list. Found\nAbout the Project We are looking for a senior data/platform engineer to deliver a defined set of projects on our data platform: infrastructure and CI/CD, SaaS-to-Snowflake ingestion, analytical marts,\nExperience building and shipping AI agents that automate Ops workflows.\nExperience carrying out Snowflake housekeeping (access, cost, performance) as a bounded support engagement. Architecture documentation, configuration documentation, and runbooks are delivered with eac\nExperience delivering end-to-end ETL/ELT pipeline projects in production with Airbyte, Airflow (or Snowpark) and dbt.\nExperience successfully completing infrastructure projects using Terraform/IaC and CI/CD, from initial setup through staging deployment (Spacelift or similar preferred).\nExperience leading a business ontology and data catalog project from definition to final handoff.\nExperience wrapping up projects with documentation and runbooks that let client teams operate the finished work.\nPreferred  Experience closing out metric/semantic layer and dashboard projects in Sigma, Tableau, or Power BI.\nImportant Noti"
 },
 {
 "title": "Scheduling Specialist, Ambulatory Contact Center",
@@ -9679,6 +9787,96 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4497046267",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Software Engineer - EA SPORTS™ FC",
+"company": "EA SPORTS",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4495199974",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data & Visual Insights Analyst",
+"company": "Fidelity Canada",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4471222434",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Business Systems Analyst, Summer 2027",
+"company": "Klick",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496689724",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Web Project Coordinator",
+"company": "Rexel Canada",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4506102049",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Pricing and Data Specialist (Toronto, Ontario) - Hybrid",
+"company": "Southern Glazer's Wine & Spirits",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505985383",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Revenue Policy Officer",
+"company": "Government of Nova Scotia",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505101365",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GRC Analyst",
+"company": "Latacora",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505622390",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst Intern",
+"company": "Ededge Groups",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504910802",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Desk Specialist",
+"company": "Manulife",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504902787",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
