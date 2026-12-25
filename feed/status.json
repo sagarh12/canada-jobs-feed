@@ -1,22 +1,30 @@
 {
- "updated": "2026-12-25T11:09:57+00:00",
- "mode": "quick",
- "last_full": "2026-12-25T10:49:51+00:00",
+ "updated": "2026-12-25T11:19:51+00:00",
+ "mode": "full",
+ "last_full": "2026-12-25T11:19:51+00:00",
  "searches_run": {
   "Tech company boards": 129,
+  "Employer career sites": 522,
   "Employer boards": 77,
-  "Employer career sites": 54
+  "Indeed": 234,
+  "Job Bank": 24,
+  "LinkedIn": 17,
+  "Indeed (US remote)": 26
  },
  "found_this_run": {
   "Tech company boards": 28,
-  "Employer boards": 105,
-  "Employer career sites": 115
+  "Employer career sites": 2310,
+  "Employer boards": 99,
+  "Indeed": 1553,
+  "Job Bank": 305,
+  "LinkedIn": 459,
+  "Indeed (US remote)": 398
  },
- "in_feed": 1589,
- "us_remote_in_feed": 415,
+ "in_feed": 1602,
+ "us_remote_in_feed": 416,
  "with_years": 503,
- "jobbank_postings_opened": 0,
- "alerts_sent": 0,
+ "jobbank_postings_opened": 24,
+ "alerts_sent": 6,
  "keyword_jobs_added": 0,
  "zero_streak": {
   "Indeed": 0,
@@ -26,5 +34,5 @@
   "Employer boards": 0,
   "Tech company boards": 0
  },
- "seconds": 124
+ "seconds": 559
 }
