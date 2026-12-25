@@ -1,57 +1,22 @@
 {
-"updated": "2026-12-25T14:19:47+00:00",
+"updated": "2026-12-25T14:29:51+00:00",
 "jobs": [
 {
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
+"title": "Research Analyst (Health Insurance Marketplace)",
+"company": "General Dynamics Information Technology",
+"location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Developer – Back End",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
+"link": "https://www.indeed.com/viewjob?jk=811601d047a9acb6",
 "source": "Indeed",
-"country": "CA",
-"years": 10,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
+"country": "US",
+"years": 5,
+"apply": "https://www.gdit.com/careers/job/607a8f8ae/research-analyst-health-insurance-marketplace/",
+"salary": "$86,798 - $103,500 USD per year",
 "skills": [
-"Help desk / troubleshooting",
-"Hardware setup",
-"Testing (unit, automated)",
-"SDLC"
+"Excel",
+"Vulnerability management"
 ],
-"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
-},
-{
-"title": "Software Developer",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/",
-"skills": [
-"Machine learning",
-"LLMs / GenAI",
-"RAG",
-"Oracle",
-"AWS",
-"Azure",
-"Google Cloud",
-"Help desk / troubleshooting",
-"Testing (unit, automated)",
-"SDLC"
-],
-"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+"req": "About Our Work We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and "
 },
 {
 "title": "Service Desk Analyst (Advanced Remote Support)",
@@ -78,21 +43,56 @@
 "req": "About us IT Pro Solution helps businesses work securely and efficiently through IT support, cybersecurity, AI and intelligent automation, and infrastructure services. We believe strong client relation\nComplete hardware triage before any on-site dispatch for laptops, desktops, docks, monitors and peripherals, including power checks, cable and port isolation, driver verification, and warranty and ass\nITIL v4 Foundation certification, or equivalent practical experience in incident, request, problem and knowledge management (an asset). Qualifications Required  2 to 4 years of progressive experience \nHands-on experience with Entra ID, Active Directory, multi-factor authentication (MFA) and enterprise VPN clients.\nExperience deploying software with Intune, SCCM or Software Center."
 },
 {
-"title": "Research Analyst (Health Insurance Marketplace)",
-"company": "General Dynamics Information Technology",
-"location": "Remote · United States",
+"title": "Software Developer",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=811601d047a9acb6",
+"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
 "source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://www.gdit.com/careers/job/607a8f8ae/research-analyst-health-insurance-marketplace/",
-"salary": "$86,798 - $103,500 USD per year",
+"country": "CA",
+"years": null,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/",
 "skills": [
-"Excel",
-"Vulnerability management"
+"Machine learning",
+"LLMs / GenAI",
+"RAG",
+"Oracle",
+"AWS",
+"Azure",
+"Google Cloud",
+"Help desk / troubleshooting",
+"Testing (unit, automated)",
+"SDLC"
 ],
-"req": "About Our Work We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and "
+"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+},
+{
+"title": "Software Developer – Back End",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
+"source": "Indeed",
+"country": "CA",
+"years": 10,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
+"skills": [
+"Help desk / troubleshooting",
+"Hardware setup",
+"Testing (unit, automated)",
+"SDLC"
+],
+"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+},
+{
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "AI Research Engineer",
