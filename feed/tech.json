@@ -1,33 +1,46 @@
 {
-"updated": "2026-12-25T13:39:53+00:00",
+"updated": "2026-12-25T13:49:53+00:00",
 "jobs": [
 {
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
+"title": "Research Analyst (Health Insurance Marketplace)",
+"company": "General Dynamics Information Technology",
+"location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"link": "https://www.indeed.com/viewjob?jk=811601d047a9acb6",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.gdit.com/careers/job/607a8f8ae/research-analyst-health-insurance-marketplace/",
+"salary": "$86,798 - $103,500 USD per year",
+"skills": [
+"Excel",
+"Vulnerability management"
+],
+"req": "About Our Work We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and "
 },
 {
-"title": "Software Developer – Back End",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
 "source": "Indeed",
 "country": "CA",
-"years": 10,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe",
+"salary": "$24.00 to $32.00 per hour",
 "skills": [
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"IAM",
+"Windows",
+"macOS",
+"Microsoft 365",
 "Help desk / troubleshooting",
 "Hardware setup",
-"Testing (unit, automated)",
-"SDLC"
+"ITIL"
 ],
-"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+"req": "About us IT Pro Solution helps businesses work securely and efficiently through IT support, cybersecurity, AI and intelligent automation, and infrastructure services. We believe strong client relation\nComplete hardware triage before any on-site dispatch for laptops, desktops, docks, monitors and peripherals, including power checks, cable and port isolation, driver verification, and warranty and ass\nITIL v4 Foundation certification, or equivalent practical experience in incident, request, problem and knowledge management (an asset). Qualifications Required  2 to 4 years of progressive experience \nHands-on experience with Entra ID, Active Directory, multi-factor authentication (MFA) and enterprise VPN clients.\nExperience deploying software with Intune, SCCM or Software Center."
 },
 {
 "title": "Software Developer",
@@ -54,28 +67,32 @@
 "req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
 },
 {
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Software Developer – Back End",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe",
-"salary": "$24.00 to $32.00 per hour",
+"years": 10,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
 "skills": [
-"Networking (TCP/IP, DNS)",
-"Cybersecurity",
-"IAM",
-"Windows",
-"macOS",
-"Microsoft 365",
 "Help desk / troubleshooting",
 "Hardware setup",
-"ITIL"
+"Testing (unit, automated)",
+"SDLC"
 ],
-"req": "About us IT Pro Solution helps businesses work securely and efficiently through IT support, cybersecurity, AI and intelligent automation, and infrastructure services. We believe strong client relation\nComplete hardware triage before any on-site dispatch for laptops, desktops, docks, monitors and peripherals, including power checks, cable and port isolation, driver verification, and warranty and ass\nITIL v4 Foundation certification, or equivalent practical experience in incident, request, problem and knowledge management (an asset). Qualifications Required  2 to 4 years of progressive experience \nHands-on experience with Entra ID, Active Directory, multi-factor authentication (MFA) and enterprise VPN clients.\nExperience deploying software with Intune, SCCM or Software Center."
+"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+},
+{
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "AI Research Engineer",
@@ -2993,6 +3010,96 @@
 "location": "",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4489626454",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Supply Chain IT Analyst",
+"company": "Saputo Inc.",
+"location": "Georgetown, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4489682981",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Zurich Canada",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4480755249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Deskside Support / Field Services in Ottawa",
+"company": "DXC Technology",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4489036976",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Process Engineering",
+"company": "Saputo Inc.",
+"location": "Port Coquitlam, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4489906249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Operations Center Analyst",
+"company": "BrothersTech",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504205734",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "CBTCS Engineering Service Delivery Analyst(Fixed Term)",
+"company": "Hitachi Rail",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495412762",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Systems & Continuous Improvement Specialist",
+"company": "Septodont",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4481274476",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Control Inspector (Afternoon Shift)",
+"company": "L3Harris Technologies",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506166569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer - DevOps - Bitnomial",
+"company": "Payward",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496936042",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -8864,7 +8971,7 @@
 "salary": "$40 - $55 USD per hour"
 },
 {
-"title": "Flexible Remote BCBA, Kent, WA, Newly Certified Welcome | $40-$60/hr",
+"title": "Flexible Remote BCBA, Kent, WA, Newly Certified Welcome | $40-$55/hr",
 "company": "OOS Management Corp.",
 "location": "Remote · United States",
 "posted": "2026-12-23",
@@ -8873,7 +8980,7 @@
 "country": "US",
 "years": null,
 "apply": "https://grnh.se/13551utg9us",
-"salary": "$40 - $60 USD per hour"
+"salary": "$40 - $55 USD per hour"
 },
 {
 "title": "Your First BCBA Job: Fully Remote, Tacoma, WA | $40-$55/hr",
@@ -13978,6 +14085,46 @@
 "location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4423696400",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant, Third Party Risk - Cyber, Strategy & Transformation",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4497210081",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant, Contracts & Technology Transformation",
+"company": "Deloitte",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4497210047",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant, Third Party Risk - Cyber, Strategy & Transformation",
+"company": "Deloitte",
+"location": "Saint John, New Brunswick, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4497096446",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Operations Specialist, Alberta Children's Hospital Research Institute",
+"company": "University of Calgary",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504188308",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
