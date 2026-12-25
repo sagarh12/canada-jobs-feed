@@ -1,46 +1,33 @@
 {
-"updated": "2026-12-25T14:09:51+00:00",
+"updated": "2026-12-25T14:19:47+00:00",
 "jobs": [
 {
-"title": "Research Analyst (Health Insurance Marketplace)",
-"company": "General Dynamics Information Technology",
-"location": "Remote · United States",
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=811601d047a9acb6",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://www.gdit.com/careers/job/607a8f8ae/research-analyst-health-insurance-marketplace/",
-"salary": "$86,798 - $103,500 USD per year",
-"skills": [
-"Excel",
-"Vulnerability management"
-],
-"req": "About Our Work We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and "
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Software Developer – Back End",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe",
-"salary": "$24.00 to $32.00 per hour",
+"years": 10,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
 "skills": [
-"Networking (TCP/IP, DNS)",
-"Cybersecurity",
-"IAM",
-"Windows",
-"macOS",
-"Microsoft 365",
 "Help desk / troubleshooting",
 "Hardware setup",
-"ITIL"
+"Testing (unit, automated)",
+"SDLC"
 ],
-"req": "About us IT Pro Solution helps businesses work securely and efficiently through IT support, cybersecurity, AI and intelligent automation, and infrastructure services. We believe strong client relation\nComplete hardware triage before any on-site dispatch for laptops, desktops, docks, monitors and peripherals, including power checks, cable and port isolation, driver verification, and warranty and ass\nITIL v4 Foundation certification, or equivalent practical experience in incident, request, problem and knowledge management (an asset). Qualifications Required  2 to 4 years of progressive experience \nHands-on experience with Entra ID, Active Directory, multi-factor authentication (MFA) and enterprise VPN clients.\nExperience deploying software with Intune, SCCM or Software Center."
+"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
 },
 {
 "title": "Software Developer",
@@ -67,32 +54,45 @@
 "req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
 },
 {
-"title": "Software Developer – Back End",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
 "source": "Indeed",
 "country": "CA",
-"years": 10,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe",
+"salary": "$24.00 to $32.00 per hour",
 "skills": [
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"IAM",
+"Windows",
+"macOS",
+"Microsoft 365",
 "Help desk / troubleshooting",
 "Hardware setup",
-"Testing (unit, automated)",
-"SDLC"
+"ITIL"
 ],
-"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+"req": "About us IT Pro Solution helps businesses work securely and efficiently through IT support, cybersecurity, AI and intelligent automation, and infrastructure services. We believe strong client relation\nComplete hardware triage before any on-site dispatch for laptops, desktops, docks, monitors and peripherals, including power checks, cable and port isolation, driver verification, and warranty and ass\nITIL v4 Foundation certification, or equivalent practical experience in incident, request, problem and knowledge management (an asset). Qualifications Required  2 to 4 years of progressive experience \nHands-on experience with Entra ID, Active Directory, multi-factor authentication (MFA) and enterprise VPN clients.\nExperience deploying software with Intune, SCCM or Software Center."
 },
 {
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
+"title": "Research Analyst (Health Insurance Marketplace)",
+"company": "General Dynamics Information Technology",
+"location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"link": "https://www.indeed.com/viewjob?jk=811601d047a9acb6",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.gdit.com/careers/job/607a8f8ae/research-analyst-health-insurance-marketplace/",
+"salary": "$86,798 - $103,500 USD per year",
+"skills": [
+"Excel",
+"Vulnerability management"
+],
+"req": "About Our Work We are GDIT. A global technology and professional services company that delivers technology solutions and mission services to every major agency across the U.S. government, defense and "
 },
 {
 "title": "AI Research Engineer",
@@ -2134,7 +2134,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194026_1004&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194026%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dece76175-ffd9-11f1-be4d-55fa223b4b34%26rx_job%3DR-0000194026_1004%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194026_1004&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194026%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dece76175-ffd9-11f1-be4d-55fa223b4b34%26rx_job%3DR-0000194026_1004%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T140408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "req": "Job Description What is the opportunity? Are you currently a 1st, 2nd or 3rd year student enrolled in a Post-Secondary Program, and would like to explore what a career at RBC could look like? We have \nProactively serve clients by delivering exceptional customer service through completing transactions, engaging in needs-based conversations, and communicating with clients throughout the branch  Focus\nLeaders who support your development through coaching and managing opportunities  Work in a dynamic, collaborative, progressive and high-performing team  A world-class training program in financial se"
 },
 {
@@ -3100,6 +3100,96 @@
 "location": "",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4496936042",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte infrastructure TI et réseaux",
+"company": "ALFACONSEIL.CA",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505207069",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Operations Specialist",
+"company": "Hays",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4503293068",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Gaming Threat Intelligence Analyst",
+"company": "Epic Games",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4488631261",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Analyst",
+"company": "Hays",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504805702",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Platform Operations (Kubernetes)",
+"company": "Planet",
+"location": "Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4371050788",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Strategy Associate",
+"company": "Jonas Software",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497838127",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Trade Promotion Management Business and Data Analyst",
+"company": "Saputo Inc.",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4490047630",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Specialist",
+"company": "IAMGOLD Corporation",
+"location": "Gogama, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496226003",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Learning System Specialist",
+"company": "BRP",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495433404",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7340,7 +7430,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3312&rx_jobId=JR-2026-01553185_20261222&rx_url=https%3A%2F%2Fjobs.chipotle.com%2Fen%2Fjob%2F-%2F-%2F282%2F104950331648%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D142364%26rx_id%3D01c131ee-fef0-11f1-a186-0d5a549c2b36%26rx_job%3DJR-2026-01553185_20261222%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T120414Z%26rx_vp%3Dcpc%26source%3DRecruiticsIndeedOrganic%26src%3DJB-10063",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3312&rx_jobId=JR-2026-01553185_20261222&rx_url=https%3A%2F%2Fjobs.chipotle.com%2Fen%2Fjob%2F-%2F-%2F282%2F104950331648%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D142364%26rx_id%3D01c131ee-fef0-11f1-a186-0d5a549c2b36%26rx_job%3DJR-2026-01553185_20261222%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T140409Z%26rx_vp%3Dcpc%26source%3DRecruiticsIndeedOrganic%26src%3DJB-10063",
 "salary": "$75,000 - $106,500 USD per year",
 "skills": [
 "REST APIs",
@@ -10271,7 +10361,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379470&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379470%2FTechnical-Support-Specialist-Trace-Elemental-Analysis-ICP-MS-ICP-OES-AA-REMOTE%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D549efe4f-ff11-11f1-b73f-37f4661a977e%26rx_job%3DR-01379470%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T120417Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379470&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379470%2FTechnical-Support-Specialist-Trace-Elemental-Analysis-ICP-MS-ICP-OES-AA-REMOTE%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D549efe4f-ff11-11f1-b73f-37f4661a977e%26rx_job%3DR-01379470%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T140411Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic",
 "skills": [
 "Windows",
 "Help desk / troubleshooting",
@@ -14125,6 +14215,16 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4504188308",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Strategist",
+"company": "Blue J",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4488486219",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
