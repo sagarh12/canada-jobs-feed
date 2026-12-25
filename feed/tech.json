@@ -1,33 +1,29 @@
 {
-"updated": "2026-12-25T12:39:52+00:00",
+"updated": "2026-12-25T12:50:12+00:00",
 "jobs": [
 {
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Developer – Back End",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
 "source": "Indeed",
 "country": "CA",
-"years": 10,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe",
+"salary": "$24.00 to $32.00 per hour",
 "skills": [
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"IAM",
+"Windows",
+"macOS",
+"Microsoft 365",
 "Help desk / troubleshooting",
 "Hardware setup",
-"Testing (unit, automated)",
-"SDLC"
+"ITIL"
 ],
-"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+"req": "About us IT Pro Solution helps businesses work securely and efficiently through IT support, cybersecurity, AI and intelligent automation, and infrastructure services. We believe strong client relation\nComplete hardware triage before any on-site dispatch for laptops, desktops, docks, monitors and peripherals, including power checks, cable and port isolation, driver verification, and warranty and ass\nITIL v4 Foundation certification, or equivalent practical experience in incident, request, problem and knowledge management (an asset). Qualifications Required  2 to 4 years of progressive experience \nHands-on experience with Entra ID, Active Directory, multi-factor authentication (MFA) and enterprise VPN clients.\nExperience deploying software with Intune, SCCM or Software Center."
 },
 {
 "title": "Software Developer",
@@ -54,28 +50,32 @@
 "req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
 },
 {
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Software Developer – Back End",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"link": "https://ca.indeed.com/viewjob?jk=e7fd5cda5051f792",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe",
-"salary": "$24.00 to $32.00 per hour",
+"years": 10,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq11991/",
 "skills": [
-"Networking (TCP/IP, DNS)",
-"Cybersecurity",
-"IAM",
-"Windows",
-"macOS",
-"Microsoft 365",
 "Help desk / troubleshooting",
 "Hardware setup",
-"ITIL"
+"Testing (unit, automated)",
+"SDLC"
 ],
-"req": "About us IT Pro Solution helps businesses work securely and efficiently through IT support, cybersecurity, AI and intelligent automation, and infrastructure services. We believe strong client relation\nComplete hardware triage before any on-site dispatch for laptops, desktops, docks, monitors and peripherals, including power checks, cable and port isolation, driver verification, and warranty and ass\nITIL v4 Foundation certification, or equivalent practical experience in incident, request, problem and knowledge management (an asset). Qualifications Required  2 to 4 years of progressive experience \nHands-on experience with Entra ID, Active Directory, multi-factor authentication (MFA) and enterprise VPN clients.\nExperience deploying software with Intune, SCCM or Software Center."
+"req": "Description Responsibilities  Required to translate technical systems specifications into working, tested applications. This includes:  developing detailed programming specifications  writing and/or g\nResolves and troubleshoots technical problems which arise during the use and operation of software packages, including technical assistance in implementation, conversion and migrations. General Skills"
+},
+{
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "AI Research Engineer",
@@ -2807,6 +2807,56 @@
 "location": "",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4481743140",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ratings Analytical Intern",
+"company": "S&P Global",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4480709987",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer - Database - Bitnomial",
+"company": "Payward",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496926452",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Future Opportunities at CoLab",
+"company": "CoLab",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4387882908",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Customer Analyst",
+"company": "Leap Recruitment Partners",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506153243",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer, Co-op",
+"company": "Clio",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4475467889",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13712,6 +13762,46 @@
 "location": "Markham, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4503858648",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op Accountant, Assurance and Accounting (Sept 2027)",
+"company": "MNP",
+"location": "Walkerton, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4488380453",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAS – Python Migration Specialist",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503847525",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Automation Engineer",
+"company": "Capgemini",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504694186",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Automation Engineer",
+"company": "JSG (Johnson Service Group, Inc.)",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504691524",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
