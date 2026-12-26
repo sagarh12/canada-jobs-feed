@@ -1,52 +1,27 @@
 {
-"updated": "2026-12-26T10:39:47+00:00",
+"updated": "2026-12-26T10:49:52+00:00",
 "jobs": [
 {
-"title": "AI Engineer – Backend Infrastructure",
-"company": "Chumie technologies inc",
-"location": "Toronto, ON, CA (remote)",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
+"location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
 "source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
-"salary": "$150,000",
-"skills": [
-"REST APIs",
-"Git",
-"Networking (TCP/IP, DNS)",
-"System design"
-],
-"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
+"country": "US",
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU=",
+"salary": "$64,890 - $173,040 USD per year"
 },
 {
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
+"title": "Marketing coordinator",
+"company": "Vintop Development Corporation",
+"location": "New Westminster, British Columbia, Canada",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
-"salary": "$20.00-$30.00 per hour",
-"skills": [
-"Python",
-"JavaScript",
-"TypeScript",
-"PHP",
-"HTML/CSS",
-"React",
-"Node.js",
-"REST APIs",
-"LLMs / GenAI",
-"Git",
-"Help desk / troubleshooting",
-"Figma",
-"Mobile (iOS / Android)"
-],
-"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
+"years": 3
 },
 {
 "title": "Full Stack Web Developer",
@@ -85,14 +60,51 @@
 "req": "Senior Full Stack Web Designer & Developer – Enterprise Applications Location: Canada (Remote) Working Hours: Preferably aligned with Pacific Time (PT) Experience: 10–12+ years Industry: Retail / Ente\nParticipate in code reviews, technical design reviews, and continuous improvement initiatives. Required Qualifications and Technical Skills  10–12+ years of professional software design and developmen\nStrong hands-on experience with:  Java  Spring Boot  React.js  JavaScript / TypeScript  HTML5 and CSS3  Oracle Database  MySQL  PostgreSQL  RESTful APIs  Microservices architecture  CI/CD pipelines  G\nExperience in enterprise application development and system integrations.\nExperience with Agile development methodologies.\nAbility to work predominantly during Pacific Time business hours. Preferred Qualifications  Experience developing enterprise applications for the retail industry.\nHands-on experience with Apache Kafka or other event-driven architectures.\nExperience with Docker, Kubernetes, and cloud-based deployment environments.\nExperience using Claude, Claude Code, or similar AI-assisted software development tools for application design, code generation, refactoring, debugging, and documentation."
 },
 {
-"title": "Marketing coordinator",
-"company": "Vintop Development Corporation",
-"location": "New Westminster, British Columbia, Canada",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
 "posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
+"salary": "$20.00-$30.00 per hour",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"PHP",
+"HTML/CSS",
+"React",
+"Node.js",
+"REST APIs",
+"LLMs / GenAI",
+"Git",
+"Help desk / troubleshooting",
+"Figma",
+"Mobile (iOS / Android)"
+],
+"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
+},
+{
+"title": "AI Engineer – Backend Infrastructure",
+"company": "Chumie technologies inc",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
+"salary": "$150,000",
+"skills": [
+"REST APIs",
+"Git",
+"Networking (TCP/IP, DNS)",
+"System design"
+],
+"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
 },
 {
 "title": "Professional, Project Engineering",
@@ -558,6 +570,86 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4478957229",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mgr Base Revenue and Analytics",
+"company": "Rogers Communications",
+"location": "Tillsonburg, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4505240607",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mgr Base Revenue and Analytics",
+"company": "Rogers Communications",
+"location": "Bowmanville, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4505255049",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Research Data Quality Analyst GEMINI Data Ops",
+"company": "St. Michael's Hospital",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4501838647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Desk Analyst - Tier 2",
+"company": "Yardstick Technologies Inc.",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498278230",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer",
+"company": "EvenUp",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4481154512",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Builder",
+"company": "Clarity (formerly Hiive)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4478981235",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DRE - Brakes and Pedals (Junior Level)",
+"company": "SEGULA Technologies",
+"location": "Windsor, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498254767",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Future Opportunities, Bilingual Early Talent – People (HR) Operations",
+"company": "Labatt Breweries of Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498208635",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -2663,7 +2755,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/Q4-BaC3hYXWpGCHBCFtFnjYb53y_leG_fwtMAIu-E1w#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/Yx6kEtBx1h4npGlwFJqTDj5ZoecLia7aLHeP4wb3Ia0#.job_boards.Indeed",
 "skills": [
 "Python",
 "SQL",
@@ -6352,6 +6444,16 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4506302417",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Project Coordinator - Bilingual (EN/FR)",
+"company": "Jonas Software",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4484481548",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
