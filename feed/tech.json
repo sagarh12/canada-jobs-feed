@@ -1,53 +1,6 @@
 {
-"updated": "2026-12-26T03:49:51+00:00",
+"updated": "2026-12-26T04:00:06+00:00",
 "jobs": [
-{
-"title": "AI Engineer – Backend Infrastructure",
-"company": "Chumie technologies inc",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
-"salary": "$150,000",
-"skills": [
-"REST APIs",
-"Git",
-"Networking (TCP/IP, DNS)",
-"System design"
-],
-"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
-},
-{
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
-"salary": "$20.00-$30.00 per hour",
-"skills": [
-"Python",
-"JavaScript",
-"TypeScript",
-"PHP",
-"HTML/CSS",
-"React",
-"Node.js",
-"REST APIs",
-"LLMs / GenAI",
-"Git",
-"Help desk / troubleshooting",
-"Figma",
-"Mobile (iOS / Android)"
-],
-"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
-},
 {
 "title": "Full Stack Web Developer",
 "company": "Mantrapoynt Inc",
@@ -83,6 +36,53 @@
 "SDLC"
 ],
 "req": "Senior Full Stack Web Designer & Developer – Enterprise Applications Location: Canada (Remote) Working Hours: Preferably aligned with Pacific Time (PT) Experience: 10–12+ years Industry: Retail / Ente\nParticipate in code reviews, technical design reviews, and continuous improvement initiatives. Required Qualifications and Technical Skills  10–12+ years of professional software design and developmen\nStrong hands-on experience with:  Java  Spring Boot  React.js  JavaScript / TypeScript  HTML5 and CSS3  Oracle Database  MySQL  PostgreSQL  RESTful APIs  Microservices architecture  CI/CD pipelines  G\nExperience in enterprise application development and system integrations.\nExperience with Agile development methodologies.\nAbility to work predominantly during Pacific Time business hours. Preferred Qualifications  Experience developing enterprise applications for the retail industry.\nHands-on experience with Apache Kafka or other event-driven architectures.\nExperience with Docker, Kubernetes, and cloud-based deployment environments.\nExperience using Claude, Claude Code, or similar AI-assisted software development tools for application design, code generation, refactoring, debugging, and documentation."
+},
+{
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
+"salary": "$20.00-$30.00 per hour",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"PHP",
+"HTML/CSS",
+"React",
+"Node.js",
+"REST APIs",
+"LLMs / GenAI",
+"Git",
+"Help desk / troubleshooting",
+"Figma",
+"Mobile (iOS / Android)"
+],
+"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
+},
+{
+"title": "AI Engineer – Backend Infrastructure",
+"company": "Chumie technologies inc",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
+"salary": "$150,000",
+"skills": [
+"REST APIs",
+"Git",
+"Networking (TCP/IP, DNS)",
+"System design"
+],
+"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
 },
 {
 "title": "Professional, Project Engineering",
@@ -343,6 +343,26 @@
 "years": 0
 },
 {
+"title": "Infrastructure Analyst (3 positions)",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-25",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-25",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8582",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "AI Research Engineer",
 "company": "Deloitte",
 "location": "Toronto, ON, CA, M5H 0A9",
@@ -429,16 +449,6 @@
 "posted": "2026-12-24T12:10:35-05:00",
 "link": "https://job-boards.greenhouse.io/geotab/jobs/5514027008",
 "source": "Geotab careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Infrastructure Analyst (3 positions)",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-24",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
-"source": "NAV CANADA careers",
 "country": "CA",
 "years": null
 },
@@ -3749,16 +3759,6 @@
 "posted": "2026-12-24",
 "link": "https://rbc.wd3.myworkdayjobs.com/rbcearlytalent1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Global-Credit-Intern--4-months-_R-0000195912",
 "source": "RBC careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Developer",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-24",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8582",
-"source": "NAV CANADA careers",
 "country": "CA",
 "years": null
 },
@@ -17608,6 +17608,26 @@
 "Windows"
 ],
 "req": "Department Information -------------------------- This position will be accepting applications from residents and non-residents of Colorado. This announcement is open to potential candidates who are l\nBe a minimum of 21 years of age, with no felony convictions or history of domestic violence.\nThis position requires State of Colorado residency at the time of application (unless otherwise identified in the posting), and residency within the state throughout the duration of employment in this\nMotor Vehicle Record (MVR) Check  Must possess a valid, non-restricted Colorado Driver’s License  Continued employment is contingent upon successful completion of the DYS Pre-service Training Academy,\nFormer State employees who were disciplinarily terminated or resigned in lieu of termination must: + Disclose that information on the application. + Explain why the prior termination or resignation sh\nPreferred Qualifications & Competencies: + Relevant years of state service experience. Minimum Qualification Screening Process: A Human Resources Analyst will review the work experience/job duties sec\nYou or your representative must sign and submit the official appeal form for review.\nCollaboration helps us rise together:We work together with all partners, employees, and clients to achieve the best outcomes for Coloradans. ADA Accommodations  CDHS is committed to a Colorado for ALL\nThis includes completing the application process, interviewing, completing any pre-employment testing, participating"
+},
+{
+"title": "Analyst, Securities Operations (12 Months Contract)",
+"company": "HOOPP",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Analyst--Securities-Operations--12-Months-Contract-_JR102684",
+"source": "HOOPP careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Consultant, Business Process Engineering (12 Month Contract)",
+"company": "HOOPP",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Business-Systems-Consultant--Business-Process-Engineering--12-Month-Contract-_JR102682",
+"source": "HOOPP careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "IT Systems Engineer",
