@@ -1,27 +1,52 @@
 {
-"updated": "2026-12-26T14:39:55+00:00",
+"updated": "2026-12-26T14:50:00+00:00",
 "jobs": [
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
-"location": "Remote · United States",
+"title": "AI Engineer – Backend Infrastructure",
+"company": "Chumie technologies inc",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
 "source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU=",
-"salary": "$64,890 - $173,040 USD per year"
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
+"salary": "$150,000",
+"skills": [
+"REST APIs",
+"Git",
+"Networking (TCP/IP, DNS)",
+"System design"
+],
+"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
 },
 {
-"title": "Marketing coordinator",
-"company": "Vintop Development Corporation",
-"location": "New Westminster, British Columbia, Canada",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
 "posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
+"salary": "$20.00-$30.00 per hour",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"PHP",
+"HTML/CSS",
+"React",
+"Node.js",
+"REST APIs",
+"LLMs / GenAI",
+"Git",
+"Help desk / troubleshooting",
+"Figma",
+"Mobile (iOS / Android)"
+],
+"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
 },
 {
 "title": "Full Stack Web Developer",
@@ -60,51 +85,26 @@
 "req": "Senior Full Stack Web Designer & Developer – Enterprise Applications Location: Canada (Remote) Working Hours: Preferably aligned with Pacific Time (PT) Experience: 10–12+ years Industry: Retail / Ente\nParticipate in code reviews, technical design reviews, and continuous improvement initiatives. Required Qualifications and Technical Skills  10–12+ years of professional software design and developmen\nStrong hands-on experience with:  Java  Spring Boot  React.js  JavaScript / TypeScript  HTML5 and CSS3  Oracle Database  MySQL  PostgreSQL  RESTful APIs  Microservices architecture  CI/CD pipelines  G\nExperience in enterprise application development and system integrations.\nExperience with Agile development methodologies.\nAbility to work predominantly during Pacific Time business hours. Preferred Qualifications  Experience developing enterprise applications for the retail industry.\nHands-on experience with Apache Kafka or other event-driven architectures.\nExperience with Docker, Kubernetes, and cloud-based deployment environments.\nExperience using Claude, Claude Code, or similar AI-assisted software development tools for application design, code generation, refactoring, debugging, and documentation."
 },
 {
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
+"title": "Marketing coordinator",
+"company": "Vintop Development Corporation",
+"location": "New Westminster, British Columbia, Canada",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
-"salary": "$20.00-$30.00 per hour",
-"skills": [
-"Python",
-"JavaScript",
-"TypeScript",
-"PHP",
-"HTML/CSS",
-"React",
-"Node.js",
-"REST APIs",
-"LLMs / GenAI",
-"Git",
-"Help desk / troubleshooting",
-"Figma",
-"Mobile (iOS / Android)"
-],
-"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
+"years": 3
 },
 {
-"title": "AI Engineer – Backend Infrastructure",
-"company": "Chumie technologies inc",
-"location": "Toronto, ON, CA (remote)",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
+"location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
 "source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
-"salary": "$150,000",
-"skills": [
-"REST APIs",
-"Git",
-"Networking (TCP/IP, DNS)",
-"System design"
-],
-"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
+"country": "US",
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU=",
+"salary": "$64,890 - $173,040 USD per year"
 },
 {
 "title": "Professional, Project Engineering",
@@ -1110,6 +1110,46 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4482169743",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supply Chain Intern",
+"company": "McCain Foods",
+"location": "Florenceville-Bristol, New Brunswick, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4482120029",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Aerospace Telecommunications and Information Systems Technician",
+"company": "Canadian Armed Forces | Forces armées canadiennes",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495703913",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Support Developer",
+"company": "Fidelity Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4462537415",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Planning & Stewardship Advisor",
+"company": "Imperial Oil",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498220430",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18793,27 +18833,6 @@
 "macOS"
 ],
 "req": "Design and build automation and internal tooling that eliminates manual work: onboarding and offboarding workflows, access lifecycle management, device enrollment and posture enforcement, and self-ser\nOwn technology for our San Francisco office end to end, including network and internet connectivity, Wi-Fi, A/V, and equipment, and coordinate with ISPs and vendors\n8+ years of experience in IT, systems engineering, or a similar role, with a track record of owning platforms rather than only operating them\nDeep expertise in at least one of: identity and access management (Okta, Entra ID), device management (MDM for macOS and Windows), or endpoint security and zero trust tooling\nStrong scripting and automation skills (for example Python, TypeScript, Bash, or PowerShell), including working with APIs and integrating SaaS systems, and hands-on experience using AI coding assistan\nExperience leading cross-functional projects to completion, including scoping, stakeholder alignment, and rollout\nHands-on experience with enterprise networking (switching, Wi-Fi, firewalls, ISP circuits) and with conference room and video conferencing systems\nComfort supporting senior executives: polished, discreet, and calm under pressure, with the ability to build trust quickly\nExperience with identity governance and access lifecycle automation (for example Okta Identity Governance, group rules, access certifications)\nExperience with zero trust networking (for example Cloudflare Zero Trust) and endpoint de"
-},
-{
-"title": "AI Product Support Specialist, SW Region",
-"company": "Snowflake",
-"location": "Remote · United States",
-"posted": "2026-12-23T14:56:22.937+00:00",
-"link": "https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374",
-"source": "Snowflake careers",
-"country": "US",
-"years": 10,
-"quals": [
-"10+ years of professional experience in go-to-market roles selling technical solutions and software products",
-"A strong track record of meeting or exceeding targets in highly competitive markets",
-"A familiarity with solution-based approach to selling, have experience managing a complex sales process and possess excellent presentation a",
-"Proven ability to independently manage, develop, and close new client relationships"
-],
-"skills": [
-"Machine learning",
-"Snowflake"
-],
-"req": "Become an expert in Snowflake’s Artificial Intelligence and Machine Learning solutions and provide executive-level insights to customers and partners, guiding strategic discussions that emphasize the \nWork with our Account Executives, Sales Engineers and Field CTOs to drive customer engagements from discovery and qualification through solution implementation and deployment\nQUALIFICATIONS:\n10+ years of professional experience in go-to-market roles selling technical solutions and software products\nA familiarity with solution-based approach to selling, have experience managing a complex sales process and possess excellent presentation and listening skills, organization and contact management cap\nStrong presentation and communication skills, capable of engaging with senior executives and key decision-makers at both technical and business levels.\nIn-depth knowledge of AI/ML and Transformation technologies, with proven expertise in driving successful sales initiatives within these domains\nBachelor’s Degree preferred"
 }
 ]
 }
