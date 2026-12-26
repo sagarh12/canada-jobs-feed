@@ -1,15 +1,52 @@
 {
-"updated": "2026-12-26T09:49:55+00:00",
+"updated": "2026-12-26T09:59:49+00:00",
 "jobs": [
 {
-"title": "Marketing coordinator",
-"company": "Vintop Development Corporation",
-"location": "New Westminster, British Columbia, Canada",
+"title": "AI Engineer – Backend Infrastructure",
+"company": "Chumie technologies inc",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": 3,
+"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
+"salary": "$150,000",
+"skills": [
+"REST APIs",
+"Git",
+"Networking (TCP/IP, DNS)",
+"System design"
+],
+"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
+},
+{
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
+"salary": "$20.00-$30.00 per hour",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"PHP",
+"HTML/CSS",
+"React",
+"Node.js",
+"REST APIs",
+"LLMs / GenAI",
+"Git",
+"Help desk / troubleshooting",
+"Figma",
+"Mobile (iOS / Android)"
+],
+"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
 },
 {
 "title": "Full Stack Web Developer",
@@ -48,51 +85,14 @@
 "req": "Senior Full Stack Web Designer & Developer – Enterprise Applications Location: Canada (Remote) Working Hours: Preferably aligned with Pacific Time (PT) Experience: 10–12+ years Industry: Retail / Ente\nParticipate in code reviews, technical design reviews, and continuous improvement initiatives. Required Qualifications and Technical Skills  10–12+ years of professional software design and developmen\nStrong hands-on experience with:  Java  Spring Boot  React.js  JavaScript / TypeScript  HTML5 and CSS3  Oracle Database  MySQL  PostgreSQL  RESTful APIs  Microservices architecture  CI/CD pipelines  G\nExperience in enterprise application development and system integrations.\nExperience with Agile development methodologies.\nAbility to work predominantly during Pacific Time business hours. Preferred Qualifications  Experience developing enterprise applications for the retail industry.\nHands-on experience with Apache Kafka or other event-driven architectures.\nExperience with Docker, Kubernetes, and cloud-based deployment environments.\nExperience using Claude, Claude Code, or similar AI-assisted software development tools for application design, code generation, refactoring, debugging, and documentation."
 },
 {
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
+"title": "Marketing coordinator",
+"company": "Vintop Development Corporation",
+"location": "New Westminster, British Columbia, Canada",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
-"salary": "$20.00-$30.00 per hour",
-"skills": [
-"Python",
-"JavaScript",
-"TypeScript",
-"PHP",
-"HTML/CSS",
-"React",
-"Node.js",
-"REST APIs",
-"LLMs / GenAI",
-"Git",
-"Help desk / troubleshooting",
-"Figma",
-"Mobile (iOS / Android)"
-],
-"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
-},
-{
-"title": "AI Engineer – Backend Infrastructure",
-"company": "Chumie technologies inc",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
-"salary": "$150,000",
-"skills": [
-"REST APIs",
-"Git",
-"Networking (TCP/IP, DNS)",
-"System design"
-],
-"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
+"years": 3
 },
 {
 "title": "Professional, Project Engineering",
@@ -6035,16 +6035,6 @@
 "years": null
 },
 {
-"title": "Research Engineer Intern",
-"company": "Thomson Reuters",
-"location": "Canada",
-"posted": "2026-12-24",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Project and Product Coordinator",
 "company": "Postmedia Network Inc.",
 "location": "Burlington, Ontario, Canada",
@@ -6457,6 +6447,16 @@
 "System design"
 ],
 "req": "We are looking for a Senior / Staff Enterprise Platform Reliability Engineer to help make Pinecone reliable, deployable, upgradeable, and operable across enterprise environments.\nStrong Kubernetes experience, including deployments, networking, storage, secrets, and upgrades.\nExperience with at least one major cloud provider: AWS, GCP, or Azure.\nExperience operating production systems with clear reliability ownership.\nExperience with monitoring, alerting, logging, incident response, and operational diagnostics.\nExperience designing or operating SaaS, BYOC, self-managed, or regulated enterprise environments.\nExperience with BYOC, self-managed, OEM, or air-gapped deployments.\nExperience with stateful distributed systems such as databases, search systems, storage systems, streaming systems, or ML infrastructure.\nExperience designing upgrade strategies for distributed or stateful systems.\nExperience with enterprise requirements such as SSO, private networking, audit logs, hardened images, compliance constraints, and customer-controlled infrastructure.\nExperience building deployment tooling, operators, controllers, or internal developer infrastructure.\nExperience turning production incidents or customer escalations into product improvements.\nDiversity, Equity, Inclusion and Belonging are part of how Pinecone builds teams. Studies have shown that women and people of color are less likely to apply for jobs unless they believe they meet ever\nAll qualified applicants will receive consi"
+},
+{
+"title": "Research Engineer Intern",
+"company": "Thomson Reuters",
+"location": "Canada",
+"posted": "2026-12-23",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Port-In Specialist",
