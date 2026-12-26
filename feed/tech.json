@@ -1,46 +1,52 @@
 {
-"updated": "2026-12-26T15:39:51+00:00",
+"updated": "2026-12-26T15:49:49+00:00",
 "jobs": [
 {
-"title": "Software Developer",
-"company": "ExaSystems Development Inc.",
-"location": "Mississauga, ON, CA (remote)",
+"title": "AI Engineer – Backend Infrastructure",
+"company": "Chumie technologies inc",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=4105a20a8af1fa64",
+"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/software-developer-4105a20a8af1fa64",
-"salary": "$23.00 per hour",
+"years": 3,
+"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
+"salary": "$150,000",
 "skills": [
-"SQL",
-".NET",
-"SQL Server",
-"Help desk / troubleshooting"
+"REST APIs",
+"Git",
+"Networking (TCP/IP, DNS)",
+"System design"
 ],
-"req": "JBuild Technology That Makes a Difference Are you a passionate software developer who enjoys turning ideas into functional, innovative applications? ExaSystems Development Inc. is looking for a Softwa\nContribute ideas to improve application functionality, performance and user experience.\nSupport ongoing software enhancements, updates and improvements. What You Bring Technical Qualifications  Minimum 2 years of hands-on ASP.NET development experience.\nMinimum 1 year of experience with Blazor.\nMinimum 2 years of experience working with SQL databases.\nExperience developing applications using .NET MAUI or Xamarin is an asset.\nExperience debugging, testing and maintaining applications. Beyond the Technical Skills  Strong analytical and problem-solving abilities.\nStrong customer service and interpersonal skills Why Join ExaSystems? Work on meaningful projects. Develop applications that help businesses improve their operations and achieve their goals. Expand yo"
+"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
 },
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
-"location": "Remote · United States",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
 "source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU=",
-"salary": "$64,890 - $173,040 USD per year"
-},
-{
-"title": "Marketing coordinator",
-"company": "Vintop Development Corporation",
-"location": "New Westminster, British Columbia, Canada",
-"posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
-"source": "Job Bank",
 "country": "CA",
-"years": 3
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
+"salary": "$20.00-$30.00 per hour",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"PHP",
+"HTML/CSS",
+"React",
+"Node.js",
+"REST APIs",
+"LLMs / GenAI",
+"Git",
+"Help desk / troubleshooting",
+"Figma",
+"Mobile (iOS / Android)"
+],
+"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
 },
 {
 "title": "Full Stack Web Developer",
@@ -79,51 +85,45 @@
 "req": "Senior Full Stack Web Designer & Developer – Enterprise Applications Location: Canada (Remote) Working Hours: Preferably aligned with Pacific Time (PT) Experience: 10–12+ years Industry: Retail / Ente\nParticipate in code reviews, technical design reviews, and continuous improvement initiatives. Required Qualifications and Technical Skills  10–12+ years of professional software design and developmen\nStrong hands-on experience with:  Java  Spring Boot  React.js  JavaScript / TypeScript  HTML5 and CSS3  Oracle Database  MySQL  PostgreSQL  RESTful APIs  Microservices architecture  CI/CD pipelines  G\nExperience in enterprise application development and system integrations.\nExperience with Agile development methodologies.\nAbility to work predominantly during Pacific Time business hours. Preferred Qualifications  Experience developing enterprise applications for the retail industry.\nHands-on experience with Apache Kafka or other event-driven architectures.\nExperience with Docker, Kubernetes, and cloud-based deployment environments.\nExperience using Claude, Claude Code, or similar AI-assisted software development tools for application design, code generation, refactoring, debugging, and documentation."
 },
 {
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
+"title": "Marketing coordinator",
+"company": "Vintop Development Corporation",
+"location": "New Westminster, British Columbia, Canada",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50993999",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d",
-"salary": "$20.00-$30.00 per hour",
-"skills": [
-"Python",
-"JavaScript",
-"TypeScript",
-"PHP",
-"HTML/CSS",
-"React",
-"Node.js",
-"REST APIs",
-"LLMs / GenAI",
-"Git",
-"Help desk / troubleshooting",
-"Figma",
-"Mobile (iOS / Android)"
-],
-"req": "Build dashboards, management systems and internal business tools.\nEdit and optimize images and other digital content. Qualifications  Experience in website development, software development and programming.\nExperience with responsive web design and UI/UX.\nExperience using artificial intelligence and AI-assisted development tools.\nAbility to work independently with minimal supervision. Experience With the Following Is an Asset  React, TypeScript, Node.js, PHP and Python  AI-assisted development and low-code/no-code platforms  C\nHands-on experience developing real-world software products."
+"years": 3
 },
 {
-"title": "AI Engineer – Backend Infrastructure",
-"company": "Chumie technologies inc",
-"location": "Toronto, ON, CA (remote)",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
+"location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU=",
+"salary": "$64,890 - $173,040 USD per year"
+},
+{
+"title": "Software Developer",
+"company": "ExaSystems Development Inc.",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=4105a20a8af1fa64",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca",
-"salary": "$150,000",
+"years": 2,
+"apply": "http://ca.indeed.com/job/software-developer-4105a20a8af1fa64",
+"salary": "$23.00 per hour",
 "skills": [
-"REST APIs",
-"Git",
-"Networking (TCP/IP, DNS)",
-"System design"
+"SQL",
+".NET",
+"SQL Server",
+"Help desk / troubleshooting"
 ],
-"req": "Build an agent harness with clear instructions, limits, automated checks and independent review. Read critical diffs, challenge agent conclusions and verify changes against real failure cases. What yo\nHands-on experience with at least one agentic development environment (ADE) such as Orca or a comparable product. You can delegate multi-step work, run checks and explain where human review matters."
+"req": "JBuild Technology That Makes a Difference Are you a passionate software developer who enjoys turning ideas into functional, innovative applications? ExaSystems Development Inc. is looking for a Softwa\nContribute ideas to improve application functionality, performance and user experience.\nSupport ongoing software enhancements, updates and improvements. What You Bring Technical Qualifications  Minimum 2 years of hands-on ASP.NET development experience.\nMinimum 1 year of experience with Blazor.\nMinimum 2 years of experience working with SQL databases.\nExperience developing applications using .NET MAUI or Xamarin is an asset.\nExperience debugging, testing and maintaining applications. Beyond the Technical Skills  Strong analytical and problem-solving abilities.\nStrong customer service and interpersonal skills Why Join ExaSystems? Work on meaningful projects. Develop applications that help businesses improve their operations and achieve their goals. Expand yo"
 },
 {
 "title": "Professional, Project Engineering",
@@ -1209,6 +1209,116 @@
 "location": "",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4472580821",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Engineer",
+"company": "HiredBuddy",
+"location": "Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4505264000",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security SOC Analyst",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498203690",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Engineer, Product Security",
+"company": "Chainlink Labs",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4482196161",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op Student",
+"company": "AutoTrader.ca",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489262251",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Validation Specialist",
+"company": "Jubilant Pharma Limited",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4490317987",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498262772",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consumer Operations Support Specialist",
+"company": "TransUnion",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4472346721",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technologist Specialist - NETE",
+"company": "Weir",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4478907957",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Incident Management Analyst",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498524537",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Analyst II",
+"company": "Alberta Health Services",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4505258196",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinator",
+"company": "Alberta Health Services",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4505247609",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -3302,7 +3412,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194026_1007&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194026%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dece7a540-ffd9-11f1-a578-55fa223b4b34%26rx_job%3DR-0000194026_1007%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261226T120406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194026_1007&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194026%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dece7a540-ffd9-11f1-a578-55fa223b4b34%26rx_job%3DR-0000194026_1007%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261226T140411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "req": "Job Description What is the opportunity? Are you currently a 1st, 2nd or 3rd year student enrolled in a Post-Secondary Program, and would like to explore what a career at RBC could look like? We have \nProactively serve clients by delivering exceptional customer service through completing transactions, engaging in needs-based conversations, and communicating with clients throughout the branch  Focus\nLeaders who support your development through coaching and managing opportunities  Work in a dynamic, collaborative, progressive and high-performing team  A world-class training program in financial se"
 },
 {
@@ -7153,6 +7263,36 @@
 "location": "Peterborough, Ontario, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4504235002",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Security Officer (OT & Customer Solutions)",
+"company": "Hays",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4498553679",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Test Engineer (35651)",
+"company": "Myticas Consulting",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505210839",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Full Stack Developer",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504216601",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
