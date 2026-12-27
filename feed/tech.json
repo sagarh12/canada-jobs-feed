@@ -1,6 +1,28 @@
 {
-"updated": "2026-12-27T02:59:55+00:00",
+"updated": "2026-12-27T03:09:55+00:00",
 "jobs": [
+{
+"title": "IT Administrator",
+"company": "Indigenous Consulting & Bookkeeping Corp.",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98",
+"salary": "$47,200.00-$88,500.00 per year",
+"skills": [
+"Cybersecurity",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Job Overview The IT Administrator maintains reliable, secure technology services and supports the systems, networks, and platforms colleagues depend on. This role combines infrastructure administratio\nMaintain equipment inventory, software licences and configuration records. IT Service Desk & Ticket Management  Manage the internal ticketing system, prioritize requests, assign or escalate issues and\nProvide remote and on-site support and training to community staff; coordinate with external IT vendors as needed. Requirements  Diploma or degree in Information Technology, Computer Science or a rela\nMinimum 3 years of relevant IT administration or technical support experience preferred.\nDemonstrated experience administering SharePoint Online and Microsoft 365, including permissions and user management.\nExperience with IT ticketing systems, cybersecurity practices and technical documentation.\nMicrosoft certifications and experience with Intune, Entra ID or Power Automate are considered assets."
+},
 {
 "title": "Mortgage Loan Originator / Loan Officer",
 "company": "Alpine Mortgage",
@@ -315,6 +337,35 @@
 "Unity",
 "Help desk / troubleshooting"
 ]
+},
+{
+"title": "Software Dev QA Specialist (FortiNDR)",
+"company": "Fortinet",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=2f51e6bbddf4068f",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/25502",
+"salary": "$80,000 - $110,000",
+"skills": [
+"Python",
+"C",
+"REST APIs",
+"Machine learning",
+"LLMs / GenAI",
+"Linux",
+"Networking (TCP/IP, DNS)",
+"Firewalls",
+"Threat intelligence",
+"Encryption / PKI",
+"Windows",
+"Help desk / troubleshooting",
+"VMware / virtualization",
+"Testing (unit, automated)"
+],
+"req": "JOB DESCRIPTION ------------------- Fortinet is looking for a detail-oriented Software Dev QA Specialist to join our team of experts to eliminate software defects. This team member will support the So\nReport on and track issues found in new software through the internal issue tracking system.\nHands-on verification of bug fixes in current products. Job Experience Required:  2+ years of QA/software testing experience, or equivalent operations experience in a Unix/Linux environment.\nExperience with packet capture and analysis tools (e.g., Wireshark, tcpdump).\nExperience using or building AI-assisted testing workflows (LLM-based tooling, AI-driven test generation or analysis) is a strong plus.\nFamiliar with system installations, configurations, and troubleshooting in Linux and Windows environments; VM/hypervisor experience (VMware/ESXi) an asset.\nExperience with an issue-tracking system and a test management tool."
 },
 {
 "title": "Professional, Project Engineering",
