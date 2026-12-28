@@ -1,21 +1,6 @@
 {
-"updated": "2026-12-28T02:59:51+00:00",
+"updated": "2026-12-28T03:09:50+00:00",
 "jobs": [
-{
-"title": "Section 508 and Quality Analyst - Contingent Hire (Contingent Upon Award)",
-"company": "Mission Support Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=8bb45d189409a884",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/section-508-and-quality-analyst-contingent-hire-contingent-upon-award-8bb45d189409a884",
-"salary": "$55 - $75 USD per hour",
-"skills": [
-"Excel"
-]
-},
 {
 "title": "Office Assistant",
 "company": "",
@@ -29,6 +14,21 @@
 "salary": "$19.00-$20.00 per hour",
 "skills": [
 "Google Workspace"
+]
+},
+{
+"title": "Section 508 and Quality Analyst - Contingent Hire (Contingent Upon Award)",
+"company": "Mission Support Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=8bb45d189409a884",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/section-508-and-quality-analyst-contingent-hire-contingent-upon-award-8bb45d189409a884",
+"salary": "$55 - $75 USD per hour",
+"skills": [
+"Excel"
 ]
 },
 {
@@ -449,6 +449,16 @@
 "location": "",
 "posted": "2026-12-27",
 "link": "https://www.linkedin.com/jobs/view/4505503615",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Account Development Representative II - Toronto",
+"company": "Samsara",
+"location": "East Gwillimbury, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4506617857",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -2894,6 +2904,47 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-26",
 "link": "https://www.linkedin.com/jobs/view/4498849839",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Deployed Engineer (FDE)",
+"company": "Lab.Computer",
+"location": "Remote · United States",
+"posted": "2026-12-26",
+"link": "https://www.indeed.com/viewjob?jk=82ff5f6623b03fc8",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/deployed-engineer-fde-82ff5f6623b03fc8",
+"salary": "$8,000 - $10,000 USD per month",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"SQL",
+"Node.js",
+"Django",
+"Flask",
+"FastAPI",
+"REST APIs",
+"LLMs / GenAI",
+"RAG",
+"AWS",
+"Azure",
+"Google Cloud",
+"Docker",
+"System design"
+],
+"req": "Collaborate with product and engineering teams. Requirements  3–5 years of software engineering experience.\nExperience with Django, FastAPI, Flask, or Node.js.\nHands-on experience with LLM APIs, RAG, and AI integrations."
+},
+{
+"title": "Technical Support Controls Specialist",
+"company": "Trojan Technologies",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4473978588",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
