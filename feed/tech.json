@@ -1,6 +1,40 @@
 {
-"updated": "2026-12-29T18:19:58+00:00",
+"updated": "2026-12-29T18:49:50+00:00",
 "jobs": [
+{
+"title": "Software Developer II",
+"company": "Benevity",
+"location": "Calgary, Alberta; Vancouver, British Columbia; Canada",
+"posted": "2026-12-29T18:49:01.379+00:00",
+"link": "https://jobs.ashbyhq.com/benevity/6e00cf7a-b465-4b83-b7c6-b6fa9cfb9dc3",
+"source": "Benevity careers",
+"country": "CA",
+"years": 3,
+"quals": [
+"Degree in Computer Science or equivalent professional experience",
+"3+ years of full-stack software development experience",
+"3+ years using OOP concepts and languages such as C#, Java, PHP or Python",
+"3+ years of professional experience with modern JavaScript frameworks such as Vue, Angular or React"
+],
+"skills": [
+"Python",
+"Java",
+"JavaScript",
+"C#",
+"PHP",
+"React",
+"Angular",
+"Vue",
+"REST APIs",
+"SQL Server",
+"AWS",
+"Azure",
+"Google Cloud",
+"CI/CD",
+"Object-oriented programming"
+],
+"req": "Degree in Computer Science or equivalent professional experience\n3+ years of full-stack software development experience\n3+ years using OOP concepts and languages such as C#, Java, PHP or Python\n3+ years of professional experience with modern JavaScript frameworks such as Vue, Angular or React\nSome experience with cloud-based services (AWS, Azure or GCP)\nPride in code quality and a thoughtful approach to testing, plus experience working with legacy code and optimizing existing systems\nWe know that diverse backgrounds, experiences, skills and passions are what move our business and our people forward, so we're committed to creating a culture of belonging with equal opportunities for"
+},
 {
 "title": "Software Developer",
 "company": "COVNEX",
@@ -1572,6 +1606,169 @@
 "source": "Job Bank",
 "country": "CA",
 "years": null
+},
+{
+"title": "Analyst, Service Desk",
+"company": "Allied Properties REIT",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=5cabd8f9f3ba5dbc",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.lever.co/alliedreit/7c6d4792-87ab-44b9-bb45-7a9681a74d5c?lever-source=Indeed",
+"skills": [
+"Azure",
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "About Allied Allied is a leading owner-operator of distinctive urban workspace in Canada’s major cities. Our work is grounded in a clear purpose: to provide knowledge-based organizations with distinct\nPurpose Drive technology excellence, enhance the employee experience, and ensure seamless IT operations across Allied’s national platform through technical expertise, proactive problem-solving, and st\nSoftware and Network Upgrades: Assists in software and network upgrades, as required, designed to enhance system functionality and software efficiency, consistency and security.\nWebsite Support: Receives and posts updates to content on the company internet/intranet site in order to maintain accurate and up to date information.\nQualifications  College diploma or undergraduate degree in relevant field (e.g. Computer Sciences) or equivalent.\nAt least 2 years of relevant experience performing a Service Desk role within a call centre or office environment.\nExperience in managing, troubleshooting and issue resolution of a Microsoft environment including: Windows 10; Office Suite; Microsoft Active Directory (Azure Active Directory); Microsoft 365.\nAbility to conduct research into a wide range of computing issues as required.\nExperience working in a team-oriented, collaborative environment.\nTotal Rewards and the Employee Experience At Allied, total rewards are designed with the same perspective that shapes our operations. They are intended to support sustained contribution, creativity an\nG"
+},
+{
+"title": "Temenos Architecture and Integration Configuration",
+"company": "Luxoft",
+"location": "Remote, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=f6a8fb8e8f9adc9f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career.luxoft.com/jobs/temenos-architecture-and-integration-configuration-31237",
+"skills": [
+"REST APIs",
+"Networking (TCP/IP, DNS)"
+],
+"req": "Project description DXC Luxoft operates a premier global Temenos practice, helping leading capital markets and financial institutions modernize their mission-critical platforms. We are a trusted Temen\nSkills Must have Technical Requirements: The consultant should have experience in Architecture and Integration Configuration, ideally with knowledge of the following:  Workbench  APIs  Outbox  Transac\nOther Languages English: C2 Proficient Seniority Senior Remote Canada, Canada Req. VR-126664 Temenos BCM Industry 29/12/2026 Req. VR-126664"
+},
+{
+"title": "Data Engineer, EDI",
+"company": "Personify Health",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=8ed31b2ca1f4953a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/data-engineer-edi-8ed31b2ca1f4953a",
+"salary": "$60,000 - $70,000 USD per year",
+"skills": [
+"SQL",
+"SQL Server",
+"Oracle",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Jira"
+],
+"req": "Who We Are: Because health is personal. That's why Personify Health created the first and only personalized health platform-bringing health plan administration, holistic wellbeing solutions, and compr\nDiagnose transaction-level errors: Dig into loops, segments, elements, and qualifiers to pinpoint exactly where a transaction broke, then partner with development teams to fix the mapping or programmi\nConnect the dots between teams: Act as the go-between for trading partners, clients, and internal technical and non-technical teams - gathering requirements and closing the loop on issue resolution."
+},
+{
+"title": "Data Scientist - Supply Chain",
+"company": "Grainger",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=bfd5ae4949b2d0ac",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://career8.successfactors.com/career?company=Grainger&career_ns=job_listing&career_job_req_id=337689&lang=en_US&jobPipeline=Indeed",
+"salary": "$87,200 - $145,300 USD per year",
+"skills": [
+"Python",
+"R",
+"SQL",
+"Machine learning",
+"Snowflake",
+"Statistics",
+"Oracle",
+"Data structures & algorithms"
+],
+"req": "6% company contribution to a 401(k) Retirement Savings Plan each pay period, no employee contribution required.\nEmployee discounts, tuition reimbursement, student loan refinancing and free access to financial counseling, education, and tools.\nMaternity support programs, nursing benefits, and up to 14 weeks paid leave for birth parents and up to 4 weeks paid leave for non-birth parents. For additional information and details regarding Grain\nCommunicate analytical methods, findings, limitations, and recommendations through visualizations, presentations, documentation, and knowledge sharing that translate complex technical concepts for tec\nExperience using data science programming languages such as Python, R, SPSS, or SAS and querying languages such as SQL to analyze structured and unstructured datasets and develop analytical solutions.\nExperience working with databases and analytical data environments such as Snowflake, Teradata, Oracle, or comparable platforms and applying data preparation, computational, and visualization techniqu\nExperience translating complex analytical methods and findings into clear visualizations, presentations, documentation, and recommendations for technical and non-technical stakeholders. Position is no"
+},
+{
+"title": "Full Stack Software Engineer",
+"company": "Tenna",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=ca1269e113ac77ad",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://jobs.lever.co/tenna/dec8e98d-b0e1-4799-b5b1-3344b2ffef3d?lever-source=Indeed",
+"quals": [
+"Proven experience as a Full Stack Software Engineer (front-end and back-end development), working on complex, large-scale platforms.",
+"Substantial experience with JavaScript, Node.js, and HTML/CSS is strongly preferred.",
+"Engineers with experience in C, .NET, or Python are encouraged to apply, provided they demonstrate a strong willingness to transition into a",
+"Demonstrated ability to solve complex technical and business problems across diverse and evolving software architectures."
+],
+"skills": [
+"Python",
+"JavaScript",
+"C",
+"SQL",
+"HTML/CSS",
+"Node.js",
+".NET",
+"REST APIs",
+"Elasticsearch",
+"NoSQL",
+"AWS",
+"Docker",
+"Microservices",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Why Tenna? We take pride that our roots are in the construction industry. With this experience and knowledge, we have built a platform that revolutionizes construction equipment fleet operations. We p\nQualifications  4+ years of professional development experience.\nProven experience as a Full Stack Software Engineer (front-end and back-end development), working on complex, large-scale platforms.\nSubstantial experience with JavaScript, Node.js, and HTML/CSS is strongly preferred.\nEngineers with experience in C, .NET, or Python are encouraged to apply, provided they demonstrate a strong willingness to transition into and develop expertise within Tenna’s JavaScript/Node.js-centr\nSubstantial experience with SQL; experience with NoSQL is a plus.\nExperience designing, developing, and maintaining microservices-based architectures.\nExperience with containerized application deployments, especially using Docker, is highly preferred.\nExperience with large-scale data systems is highly preferred.\nExperience with message queueing architectures, especially RabbitMQ, is preferred.\nExperience with Amazon Web Services, especially EC2, S3, VPC, Elasticsearch, and Kinesis.\nBachelor's Degree in Computer Science required or equivalent.\nAny IoT experience is a huge plus.\nTravel is required, 8 - 10%."
+},
+{
+"title": "Post Doctoral Research Fellow/Laxmi Prasad",
+"company": "North Dakota State College of Science",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=ba5f77f70ae86876",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://adminsys.ndus.edu/psc/recruit/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=2960386&SiteId=1&PostingSeq=1",
+"start": "May 1, 2027",
+"skills": [
+"Python",
+"R",
+"Machine learning",
+"Statistics",
+"SIEM"
+],
+"req": "Contribute to research proposal development and student mentoring.\nParticipate in Extension and outreach activities. Required Qualifications  Ph.D. in Agricultural Engineering, Soil Science, Hydrology, Environmental Engineering, Remote Sensing, Geospatial Science, En\nStrong quantitative skills and demonstrated experience in statistical analysis or machine learning.\nExcellent written and oral communication skills. Preferred Qualifications  Research experience in soil–water processes, agricultural hydrology, soil salinity, or soil and water conservation.\nExperience processing and analyzing satellite imagery and large-scale environmental datasets, such as Landsat, Sentinel, MODIS, SMAP, ERA5-Land, and the USDA Cropland Data Layer.\nExperience integrating field observations with remotely sensed and gridded environmental data.\nExperience developing and interpreting machine learning models, such as Random Forest and XGBoost, and applying explainable artificial intelligence techniques, such as SHAP.\nDemonstrated record of publishing research in peer-reviewed scientific journals. Applicant Materials Required  A two-page cover letter describing the applicant’s research background, qualifications, a\nAcademic transcripts for all university degrees.\nNames and contact information for two professional references. Application screening will begin on February 5, 2027. Potential start date: May 1, 2027. A potential later date could be negotiated. NDSU"
+},
+{
+"title": "Splunk Engineer",
+"company": "UltraViolet Cyber",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=00f6e7c5760f7daf",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://jobs.lever.co/uvcyber/e5f76a5d-74d6-4373-a562-9071e62f1402?lever-source=Indeed",
+"salary": "$80,000 - $900,000 USD per year",
+"quals": [
+"4+ years of experience in the cyber security field  Bachelor's degree required, ore equivalent years of experience (4 years, 8 years+ total)",
+"Experience with Splunk Enterprise or Splunk Cloud preferred.",
+"Experience with Red Hat Enterprise Linux administration.",
+"Experience with log management and analysis."
+],
+"skills": [
+"Linux",
+"Monitoring",
+"Cybersecurity",
+"SOC",
+"Help desk / troubleshooting"
+],
+"req": "Provide subject-matter expertise to support log monitoring and normalization.\nProvide regular reports to senior management and data owners on the status of monitoring and M-26-14 implementation.\nWhat You Have:  US Citizenship is Required.\n4+ years of experience in the cyber security field  Bachelor's degree required, ore equivalent years of experience (4 years, 8 years+ total)  Experience with Qmulos apps for Splunk a big plus.\nExperience with Splunk Enterprise or Splunk Cloud preferred.\nExperience with Red Hat Enterprise Linux administration.\nExperience with log management and analysis."
 },
 {
 "title": "Infrastructure Specialist",
@@ -6506,6 +6703,56 @@
 "location": "Richmond, British Columbia, Canada",
 "posted": "2026-12-28",
 "link": "https://www.linkedin.com/jobs/view/4506845203",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Global Revenue Assurance, FP&A",
+"company": "Ciena",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4469037282",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Lenovo Accelerated Sales Rotational Program Associate [LASR] Canada Full-time",
+"company": "Lenovo",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4465116480",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Building Envelope Engineer-in-Training (EIT)",
+"company": "Synectics Inc.",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4498759725",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Tech 1 Shop ULTCAD",
+"company": "Ulterra Drilling Technologies L.P.",
+"location": "Leduc, Alberta, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4499616816",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Azure Platform Engineer",
+"company": "Nityo Infotech",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4506811855",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
