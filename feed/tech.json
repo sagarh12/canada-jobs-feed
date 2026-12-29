@@ -1,28 +1,106 @@
 {
-"updated": "2026-12-29T05:49:48+00:00",
+"updated": "2026-12-29T06:00:05+00:00",
 "jobs": [
 {
-"title": "Service Desk Technician II",
-"company": "DAS Health",
+"title": "Technical Support Administrator",
+"company": "CorePark",
 "location": "Remote · United States",
 "posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=b8e0dbc9cfcc43af",
+"link": "https://www.indeed.com/viewjob?jk=619739f6efc6b60b",
 "source": "Indeed",
 "country": "US",
-"years": 1,
-"apply": "https://dashealth.applytojob.com/apply/bYq46OPNkn/Service-Desk-Technician-II?source=INDE&~",
+"years": 3,
+"apply": "http://www.indeed.com/job/technical-support-administrator-619739f6efc6b60b",
+"salary": "$50,000 - $90,000 USD per year",
 "skills": [
-"Networking (TCP/IP, DNS)",
-"Cybersecurity",
-"Windows",
-"Microsoft 365",
+"REST APIs",
+"Ticketing (ServiceNow, Jira)",
 "Help desk / troubleshooting",
-"Hardware setup",
-"CompTIA A+",
-"CompTIA Network+",
-"CompTIA Security+"
+"Hardware setup"
 ],
-"req": "Service Desk Technician II Location: Remote, U.S.-Based Employment Type: Full-Time Position Overview As part of the front line of our Managed Services team, the Service Desk Technician II provides rem\nPerform other duties as assigned. Required Qualifications High school diploma or GED equivalent.\nMinimum of 1–3 years of experience in a Service Desk or IT support position.\nAbility to work nights and weekends, as determined. Preferred Qualifications CompTIA A+, Network+, and Security+ certifications. Equal Employment Opportunity DAS Health is an Equal Opportunity Employe"
+"req": "Build & Maintain Documentation: Create and update help center articles, FAQs, and internal troubleshooting guides to help customers self-serve and streamline future support.\nOptimize Support Workflows: Manage and refine our ticketing system, response templates, and support metrics to ensure fast, reliable customer resolution. What We’re Looking For  3+ years of experience\nSystems-Minded: Experience working inside modern ticketing/CRM platforms (such as HubSpot, Zendesk, or Intercom) and building support processes from the ground up. Why Join Us?\nFull Ownership: Freedom to shape our support processes, documentation, and customer experience."
+},
+{
+"title": "Oracle HCM Consultant",
+"company": "OT Solutions Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2",
+"salary": "$49.42-$100.42 per hour",
+"skills": [
+"Oracle"
+]
+},
+{
+"title": "Receptionist",
+"company": "Pure Floors",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=7b4b3d9caee1b878",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/receptionist-7b4b3d9caee1b878",
+"salary": "$18.25-$28.27 per hour",
+"skills": [
+"Google Workspace"
+]
+},
+{
+"title": "Power BI Data Analyst",
+"company": "Technology & Bussiness Managment Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=0368bd4a29af529f",
+"source": "Indeed",
+"country": "US",
+"years": 7,
+"apply": "http://www.indeed.com/job/power-bi-data-analyst-0368bd4a29af529f",
+"salary": "$115,000 - $125,000 USD per year",
+"skills": [
+"Power BI",
+"Cybersecurity",
+"Ticketing (ServiceNow, Jira)"
+],
+"req": "US Based Position. Must be US Citizen. Company: Technology & Business Management, Inc. (TBM) Location: Remote – United States Industry: Federal Government / Information Technology Travel: None require"
+},
+{
+"title": "Paralegal & Commercial Ops Analyst (Fixed-Term Contract)",
+"company": "Thomson Reuters",
+"location": "Canada",
+"posted": "2026-12-29",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Paralegal---Commercial-Ops-Analyst--Fixed-Term-Contract-_JREQ206203",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development, Data and AI intern with communication, leadership, GenAI+ Vibecoding training",
+"company": "Dance4Healing",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=9648411f9f9032af",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-development-data-and-ai-intern-communication-leadership-genai-vibecoding-training-9648411f9f9032af",
+"salary": "$1.00 per year",
+"skills": [
+"Python",
+"JavaScript",
+"React",
+"Node.js",
+"REST APIs",
+"Machine learning",
+"LLMs / GenAI",
+"ETL / data pipelines",
+"AWS"
+],
+"req": "Software Development, Data & AI Intern (Remote) with communication, leadership, GenAI+ Vibecoding training APPLY HERE: https://dub.sh/D4HInternship Only applications submitted through this link will b\nFormat: 100% remote  Time commitment: ~10–15 hours/week (flexible)  This internship is designed to provide substantial training, mentorship, and leadership development."
 },
 {
 "title": "Data Engineer",
@@ -52,105 +130,27 @@
 "req": "Job Title: Data Engineer Location: Canada Experience: 2–4 Years Employment Type: Full-Time Work Mode: Onsite Job Overview We are looking for a skilled Data Engineer with 2–4 years of experience in dat\nTroubleshoot and resolve data pipeline and integration issues. Required Skills (Must Have)  2–4 years of experience in Data Engineering.\nStrong hands-on experience with Python and SQL.\nPractical experience developing ETL/ELT pipelines.\nExperience in data integration and data transformation.\nStrong analytical and problem-solving skills. Preferred Skills (Good to Have)  Experience with cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform (GCP).\nExperience with database performance optimization."
 },
 {
-"title": "Software Development, Data and AI intern with communication, leadership, GenAI+ Vibecoding training",
-"company": "Dance4Healing",
+"title": "Service Desk Technician II",
+"company": "DAS Health",
 "location": "Remote · United States",
 "posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=9648411f9f9032af",
+"link": "https://www.indeed.com/viewjob?jk=b8e0dbc9cfcc43af",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/software-development-data-and-ai-intern-communication-leadership-genai-vibecoding-training-9648411f9f9032af",
-"salary": "$1.00 per year",
+"years": 1,
+"apply": "https://dashealth.applytojob.com/apply/bYq46OPNkn/Service-Desk-Technician-II?source=INDE&~",
 "skills": [
-"Python",
-"JavaScript",
-"React",
-"Node.js",
-"REST APIs",
-"Machine learning",
-"LLMs / GenAI",
-"ETL / data pipelines",
-"AWS"
-],
-"req": "Software Development, Data & AI Intern (Remote) with communication, leadership, GenAI+ Vibecoding training APPLY HERE: https://dub.sh/D4HInternship Only applications submitted through this link will b\nFormat: 100% remote  Time commitment: ~10–15 hours/week (flexible)  This internship is designed to provide substantial training, mentorship, and leadership development."
-},
-{
-"title": "Paralegal & Commercial Ops Analyst (Fixed-Term Contract)",
-"company": "Thomson Reuters",
-"location": "Canada",
-"posted": "2026-12-29",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Paralegal---Commercial-Ops-Analyst--Fixed-Term-Contract-_JREQ206203",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Power BI Data Analyst",
-"company": "Technology & Bussiness Managment Inc.",
-"location": "Remote · United States",
-"posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=0368bd4a29af529f",
-"source": "Indeed",
-"country": "US",
-"years": 7,
-"apply": "http://www.indeed.com/job/power-bi-data-analyst-0368bd4a29af529f",
-"salary": "$115,000 - $125,000 USD per year",
-"skills": [
-"Power BI",
+"Networking (TCP/IP, DNS)",
 "Cybersecurity",
-"Ticketing (ServiceNow, Jira)"
-],
-"req": "US Based Position. Must be US Citizen. Company: Technology & Business Management, Inc. (TBM) Location: Remote – United States Industry: Federal Government / Information Technology Travel: None require"
-},
-{
-"title": "Receptionist",
-"company": "Pure Floors",
-"location": "Burnaby, BC, CA",
-"posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=7b4b3d9caee1b878",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/receptionist-7b4b3d9caee1b878",
-"salary": "$18.25-$28.27 per hour",
-"skills": [
-"Google Workspace"
-]
-},
-{
-"title": "Oracle HCM Consultant",
-"company": "OT Solutions Inc.",
-"location": "Remote, CA",
-"posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2",
-"salary": "$49.42-$100.42 per hour",
-"skills": [
-"Oracle"
-]
-},
-{
-"title": "Technical Support Administrator",
-"company": "CorePark",
-"location": "Remote · United States",
-"posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=619739f6efc6b60b",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/technical-support-administrator-619739f6efc6b60b",
-"salary": "$50,000 - $90,000 USD per year",
-"skills": [
-"REST APIs",
-"Ticketing (ServiceNow, Jira)",
+"Windows",
+"Microsoft 365",
 "Help desk / troubleshooting",
-"Hardware setup"
+"Hardware setup",
+"CompTIA A+",
+"CompTIA Network+",
+"CompTIA Security+"
 ],
-"req": "Build & Maintain Documentation: Create and update help center articles, FAQs, and internal troubleshooting guides to help customers self-serve and streamline future support.\nOptimize Support Workflows: Manage and refine our ticketing system, response templates, and support metrics to ensure fast, reliable customer resolution. What We’re Looking For  3+ years of experience\nSystems-Minded: Experience working inside modern ticketing/CRM platforms (such as HubSpot, Zendesk, or Intercom) and building support processes from the ground up. Why Join Us?\nFull Ownership: Freedom to shape our support processes, documentation, and customer experience."
+"req": "Service Desk Technician II Location: Remote, U.S.-Based Employment Type: Full-Time Position Overview As part of the front line of our Managed Services team, the Service Desk Technician II provides rem\nPerform other duties as assigned. Required Qualifications High school diploma or GED equivalent.\nMinimum of 1–3 years of experience in a Service Desk or IT support position.\nAbility to work nights and weekends, as determined. Preferred Qualifications CompTIA A+, Network+, and Security+ certifications. Equal Employment Opportunity DAS Health is an Equal Opportunity Employe"
 },
 {
 "title": "Advisor, AI Strategy and Governance",
