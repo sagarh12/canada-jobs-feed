@@ -1,9 +1,9 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
-1,Help desk / troubleshooting,IT support,41%,2764,386,7273,2026-12-29
-2,SQL,Language,24%,1606,247,4078,2026-12-29
+1,Help desk / troubleshooting,IT support,41%,2766,388,7275,2026-12-29
+2,SQL,Language,24%,1607,248,4079,2026-12-29
 3,Excel,Data & AI,23%,1558,216,3710,2026-12-29
 4,Python,Language,23%,1529,235,3840,2026-12-29
-5,REST APIs,Framework,22%,1458,205,3843,2026-12-29
+5,REST APIs,Framework,22%,1459,206,3844,2026-12-29
 6,Hardware setup,IT support,18%,1210,179,3079,2026-12-29
 7,System design,Practice,17%,1111,178,2936,2026-12-29
 8,Microsoft 365,IT support,16%,1076,167,2701,2026-12-29
@@ -18,10 +18,10 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 17,IAM,Security,11%,753,110,1896,2026-12-29
 18,"Ticketing (ServiceNow, Jira)",IT support,11%,704,100,1814,2026-12-29
 19,Statistics,Data & AI,10%,655,109,1615,2026-12-29
-20,Power BI,Data & AI,10%,635,90,1618,2026-12-29
+20,Power BI,Data & AI,9%,635,90,1618,2026-12-29
 21,"Testing (unit, automated)",Practice,9%,614,87,1590,2026-12-29
 22,Linux,Cloud & DevOps,9%,598,82,1525,2026-12-29
-23,LLMs / GenAI,Data & AI,8%,549,94,1472,2026-12-29
+23,LLMs / GenAI,Data & AI,8%,550,95,1473,2026-12-29
 24,JavaScript,Language,8%,546,83,1547,2026-12-29
 25,ETL / data pipelines,Data & AI,8%,519,72,1279,2026-12-29
 26,Java,Language,7%,469,58,1326,2026-12-29
@@ -39,17 +39,17 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 38,Google Cloud,Cloud & DevOps,5%,346,48,845,2026-12-29
 39,Oracle,Database,5%,325,55,850,2026-12-29
 40,Incident response,Security,5%,323,49,765,2026-12-29
-41,Salesforce,Practice,5%,319,48,856,2026-12-29
+41,Salesforce,Practice,5%,321,50,858,2026-12-29
 42,SQL Server,Database,5%,313,50,859,2026-12-29
 43,PowerShell,Language,5%,308,50,819,2026-12-29
-44,TypeScript,Language,5%,307,48,891,2026-12-29
-45,SOC,Security,5%,307,46,709,2026-12-29
-46,Bash/Shell,Language,5%,303,56,783,2026-12-29
-47,Embedded systems,Practice,5%,303,50,761,2026-12-29
+44,SOC,Security,5%,308,47,710,2026-12-29
+45,TypeScript,Language,5%,307,48,891,2026-12-29
+46,Embedded systems,Practice,5%,304,51,762,2026-12-29
+47,Bash/Shell,Language,5%,303,56,783,2026-12-29
 48,ITIL,Certification,4%,297,36,708,2026-12-29
-49,Tableau,Data & AI,4%,291,45,721,2026-12-29
+49,Tableau,Data & AI,4%,292,46,722,2026-12-29
 50,Data visualization,Data & AI,4%,287,47,676,2026-12-29
-51,NIST / ISO 27001,Security,4%,278,51,658,2026-12-29
+51,NIST / ISO 27001,Security,4%,279,52,659,2026-12-29
 52,Data structures & algorithms,Practice,4%,272,47,760,2026-12-29
 53,Google Workspace,IT support,4%,272,37,656,2026-12-29
 54,.NET,Framework,4%,264,45,753,2026-12-29
@@ -59,8 +59,8 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 58,SAP,Practice,4%,235,31,601,2026-12-29
 59,Databricks,Data & AI,3%,220,42,508,2026-12-29
 60,C++,Language,3%,217,27,619,2026-12-29
-61,Node.js,Framework,3%,216,34,565,2026-12-29
-62,Mobile (iOS / Android),Practice,3%,215,20,564,2026-12-29
+61,Mobile (iOS / Android),Practice,3%,216,21,565,2026-12-29
+62,Node.js,Framework,3%,216,34,565,2026-12-29
 63,macOS,IT support,3%,210,27,555,2026-12-29
 64,Spark,Data & AI,3%,206,30,479,2026-12-29
 65,VMware / virtualization,IT support,3%,201,33,526,2026-12-29
@@ -69,7 +69,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 68,CompTIA Security+,Certification,3%,193,31,436,2026-12-29
 69,Microservices,Cloud & DevOps,3%,190,38,503,2026-12-29
 70,EDR,Security,3%,188,27,445,2026-12-29
-71,Snowflake,Data & AI,3%,187,28,424,2026-12-29
+71,Snowflake,Data & AI,3%,188,29,425,2026-12-29
 72,MySQL,Database,3%,178,23,440,2026-12-29
 73,SIEM,Security,2%,167,22,388,2026-12-29
 74,Object-oriented programming,Practice,2%,161,21,428,2026-12-29
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,2,1,7,2026-12-29
 155,C#,Language,0%,0,0,4,2026-12-29
 
-,Based on 6683 postings in the last 30 days (16970 all time)
+,Based on 6686 postings in the last 30 days (16973 all time)
