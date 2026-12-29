@@ -1,7 +1,7 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,41%,2769,391,7278,2026-12-29
-2,SQL,Language,24%,1610,251,4082,2026-12-29
-3,Excel,Data & AI,23%,1559,217,3711,2026-12-29
+2,SQL,Language,24%,1611,252,4083,2026-12-29
+3,Excel,Data & AI,23%,1560,218,3712,2026-12-29
 4,Python,Language,23%,1531,237,3842,2026-12-29
 5,REST APIs,Framework,22%,1462,209,3847,2026-12-29
 6,Hardware setup,IT support,18%,1212,181,3081,2026-12-29
@@ -18,7 +18,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 17,IAM,Security,11%,755,112,1898,2026-12-29
 18,"Ticketing (ServiceNow, Jira)",IT support,11%,706,102,1816,2026-12-29
 19,Statistics,Data & AI,10%,655,109,1615,2026-12-29
-20,Power BI,Data & AI,9%,635,90,1618,2026-12-29
+20,Power BI,Data & AI,9%,636,91,1619,2026-12-29
 21,"Testing (unit, automated)",Practice,9%,614,87,1590,2026-12-29
 22,Linux,Cloud & DevOps,9%,600,84,1527,2026-12-29
 23,LLMs / GenAI,Data & AI,8%,550,95,1473,2026-12-29
@@ -37,7 +37,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 36,React,Framework,6%,370,65,978,2026-12-29
 37,Firewalls,Security,5%,353,51,845,2026-12-29
 38,Google Cloud,Cloud & DevOps,5%,346,48,845,2026-12-29
-39,Oracle,Database,5%,325,55,850,2026-12-29
+39,Oracle,Database,5%,326,56,851,2026-12-29
 40,Incident response,Security,5%,323,49,765,2026-12-29
 41,Salesforce,Practice,5%,321,50,858,2026-12-29
 42,SQL Server,Database,5%,313,50,859,2026-12-29
@@ -50,13 +50,13 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 49,Tableau,Data & AI,4%,292,46,722,2026-12-29
 50,Data visualization,Data & AI,4%,287,47,676,2026-12-29
 51,NIST / ISO 27001,Security,4%,279,52,659,2026-12-29
-52,Google Workspace,IT support,4%,274,39,658,2026-12-29
+52,Google Workspace,IT support,4%,275,40,659,2026-12-29
 53,Data structures & algorithms,Practice,4%,272,47,760,2026-12-29
 54,.NET,Framework,4%,266,47,755,2026-12-29
 55,Terraform,Cloud & DevOps,4%,255,40,655,2026-12-29
 56,Infrastructure as code,Cloud & DevOps,4%,255,40,619,2026-12-29
 57,PostgreSQL,Database,4%,238,41,614,2026-12-29
-58,SAP,Practice,4%,235,31,601,2026-12-29
+58,SAP,Practice,4%,236,32,602,2026-12-29
 59,Databricks,Data & AI,3%,220,42,508,2026-12-29
 60,C++,Language,3%,218,28,620,2026-12-29
 61,Node.js,Framework,3%,217,35,566,2026-12-29
@@ -89,7 +89,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 88,Selenium / Cypress,Practice,2%,104,11,295,2026-12-29
 89,NoSQL,Database,2%,104,20,280,2026-12-29
 90,Ansible,Cloud & DevOps,2%,101,15,285,2026-12-29
-91,VBA,Language,1%,98,17,250,2026-12-29
+91,VBA,Language,1%,99,18,251,2026-12-29
 92,Spring Boot,Framework,1%,93,10,262,2026-12-29
 93,Unity,Framework,1%,91,13,182,2026-12-29
 94,CCNA,Certification,1%,86,11,196,2026-12-29
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Google cert (Data / IT / Cyber),Certification,0%,2,1,7,2026-12-29
 155,C#,Language,0%,0,0,4,2026-12-29
 
-,Based on 6696 postings in the last 30 days (16983 all time)
+,Based on 6698 postings in the last 30 days (16985 all time)
