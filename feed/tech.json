@@ -1,6 +1,38 @@
 {
-"updated": "2026-12-30T00:47:47+00:00",
+"updated": "2026-12-30T00:50:13+00:00",
 "jobs": [
+{
+"title": "Customer Support Agent",
+"company": "Akshay granites and exports",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=f85ca6c10ab71b07",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/customer-support-agent-f85ca6c10ab71b07",
+"salary": "$26 - $31 USD per hour",
+"skills": [
+"REST APIs"
+],
+"req": "Escalate anything you can't resolve to a supervisor with a quick summary. Qualifications  You keep track of small details that others might miss, especially when three chats are open at once."
+},
+{
+"title": "Online Service Representative",
+"company": "D&A Engineering",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=9ec606a991701587",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/online-service-representative-9ec606a991701587",
+"salary": "$24 - $29 USD per hour",
+"skills": [
+"REST APIs"
+],
+"req": "Qualifications  You keep track of small details that others might miss, especially when the queue gets busy."
+},
 {
 "title": "Data Engineer",
 "company": "Vancouver City Savings Credit Union",
@@ -3780,7 +3812,6 @@
 "apply": "https://app.higherme.com/jobs/6b34466d19c4b?utm_source=indeed&utm_medium=job_board",
 "salary": "$20 - $31 USD per hour",
 "skills": [
-"REST APIs",
 "Ticketing (ServiceNow, Jira)",
 "Help desk / troubleshooting"
 ],
@@ -3819,6 +3850,83 @@
 "Help desk / troubleshooting"
 ],
 "req": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. \nFulfilling customer requests in a timely manner to meet Service Level Agreements (SLAs)  Researching customer request to ensure accurate information and resolutions are provided  Escalating customer r\nHDI Analyst Certification (e.g. CSA, SCA, DST, etc.) - required within 90 business days of hire Knowledge Requirements:  Critical thinking skills  Active listening skills and effective communication s"
+},
+{
+"title": "Business System Analyst",
+"company": "Infosys",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=4e6c975aa460e020",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157416BR?Codes=Indeed",
+"salary": "$92740 to $ 105007",
+"skills": [
+"Azure",
+"Jira",
+"Salesforce"
+],
+"req": "Infosys is hiring for Business System Analyst Required Qualifications: Candidate must be located within commuting distance of Mississauga , Canada or be willing to relocate to the area. This position \nBachelor’s degree or foreign equivalent required from an accredited institution. Will also consider three years of progressive experience in the specialty in lieu of every year of education.\nAt least 4 years of Information Technology experience.\nCandidates authorized to work for any employer in the Canada without employer-based visa sponsorship are welcome to apply. Infosys is unable to provide immigration sponsorship for this role at this ti\nExperience with one or more Salesforce products such as Sales Cloud, Service Cloud, Experience Cloud.\nExperience in developing user stories, acceptance criteria, process flows, functional requirements, and solution documentation.\nExperience with data migration, data mapping, and data-quality analysis.\nExperience using AI-assisted tools and Salesforce Agentforce/Einstein capabilities for requirements analysis, documentation, testing, or productivity."
+},
+{
+"title": "Business System Analyst",
+"company": "Infosys",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=a43454a6d0032f5b",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157408BR?Codes=Indeed",
+"salary": "$92740 to $ 105007",
+"skills": [
+"Azure",
+"Jira",
+"Salesforce"
+],
+"req": "Infosys is hiring for Business System Analyst. Required Qualifications: Candidate must be located within commuting distance of Mississauga , Canada or be willing to relocate to the area. This position\nBachelor’s degree or foreign equivalent required from an accredited institution. Will also consider three years of progressive experience in the specialty in lieu of every year of education.\nAt least 4 years of Information Technology experience.\nCandidates authorized to work for any employer in the Canada without employer-based visa sponsorship are welcome to apply. Infosys is unable to provide immigration sponsorship for this role at this ti\nExperience with one or more Salesforce products such as Sales Cloud, Service Cloud, Experience Cloud.\nExperience in developing user stories, acceptance criteria, process flows, functional requirements, and solution documentation.\nExperience with data migration, data mapping, and data-quality analysis.\nExperience using AI-assisted tools and Salesforce Agentforce/Einstein capabilities for requirements analysis, documentation, testing, or productivity."
+},
+{
+"title": "SaaS Developer",
+"company": "Marco Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=c52cbbece09e4d9f",
+"source": "Indeed",
+"country": "US",
+"years": 6,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001244651506&c=2195731&d=eSign_only&rb=INDEED&idUnique=5001244651506",
+"salary": "$109,855 - $175,768 USD per year",
+"skills": [
+"TypeScript",
+"SQL",
+"React",
+".NET",
+"REST APIs",
+"gRPC",
+"LLMs / GenAI",
+"PostgreSQL",
+"SQL Server",
+"Kubernetes",
+"Terraform",
+"Infrastructure as code",
+"Monitoring",
+"IAM",
+"Agile / Scrum",
+"System design"
+],
+"req": "Raise the operating standard of the team: pair, mentor, and convert other developers to agent-orchestrated delivery QUALIFICATIONS:  Bachelor's degree and six years of relevant experience, or equivale\nExpert in modular architecture and evolutionary design: module boundaries, contracts, and systems built to split when scale demands it.\nExperience in web API services including REST, gRPC and protobuf, JSON.\nExperience with Agile development methodologies."
+},
+{
+"title": "Everpro - Joist Activation & Payments Specialist (Remote Canada)",
+"company": "EverCommerce",
+"location": "(remote)",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4505110960",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Infrastructure Specialist",
@@ -9326,6 +9434,43 @@
 "location": "Cambridge, Ontario, Canada",
 "posted": "2026-12-28",
 "link": "https://www.linkedin.com/jobs/view/4505593823",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Marketing Intern",
+"company": "Nini",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4504062063",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Service -Tech Products (Remote)",
+"company": "Concentrix",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=26c4b66c32def826",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://concentrix.crew.talkpush.com/apply/concentrix/9VJNNPGTG1QZRGMC80RHWVZAC3FXM22B?source=Indeed",
+"salary": "$18.17/hr",
+"skills": [
+"macOS",
+"Mobile (iOS / Android)"
+],
+"req": "Join our award-winning “One Concentrix” team as a remote Customer Service / Tech Support Representative! We’re looking for passionate game-changers to deliver exceptional customer experiences and solu\nDailyPay enrollment option to access pay \"early,\" when you want it  Paid training and performance-based incentives  Lucrative employee referral bonus opportunities  Company networking opportunities wi"
+},
+{
+"title": "AI Implementation Analyst",
+"company": "Foamite",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4505594858",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
