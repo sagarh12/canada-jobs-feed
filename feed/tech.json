@@ -1,6 +1,107 @@
 {
-"updated": "2026-12-30T04:39:53+00:00",
+"updated": "2026-12-30T04:49:59+00:00",
 "jobs": [
+{
+"title": "IT Support Technician",
+"company": "Today's Technology Management Group",
+"location": "Saskatoon, SK, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=623d627341e6676e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-support-technician-623d627341e6676e",
+"skills": [
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"Vulnerability management",
+"IAM",
+"Firewalls",
+"EDR",
+"Windows",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "Take ownership of incidents through resolution and escalate when appropriate. Required mindset  Demonstrated willingness and ability to adopt emerging technologies.\nAbility to combine technical knowledge with AI-driven capabilities rather than blindly relying on AI-generated answers. Mandatory requirement The active and effective use of approved AI and automation"
+},
+{
+"title": "IT Technician (Tier 2/3)",
+"company": "IT Organizers Inc.",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=99531fd935562d35",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-technician-tier-23-99531fd935562d35",
+"salary": "$55,000 to $65,000 per year",
+"skills": [
+"PowerShell",
+"REST APIs",
+"Networking (TCP/IP, DNS)",
+"SIEM",
+"IAM",
+"Firewalls",
+"EDR",
+"Windows",
+"macOS",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Google Workspace",
+"Azure certification",
+"CompTIA Security+"
+]
+},
+{
+"title": "AI Tutor, Medicine - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=b242c9a658577e73",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/xr6h6fjw2us",
+"salary": "$45 - $100 USD per hour",
+"skills": [
+"Statistics",
+"Hardware setup"
+],
+"req": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi\nCreate and solve complex medical problems within your area of expertise, such as diagnostic reasoning, treatment planning, care coordination, or image interpretation, writing detailed reference answer\nLOCATION: Remote United States, please note that we are unable to hire in Wyoming and Illinois at this time. BASIC QUALIFICATIONS:  Doctor of Medicine (MD), Doctor of Osteopathic Medicine (DO), Bachel\nPrior data annotation or teaching experience (as a professor, teacher, or tutor).\nExperience in technical writing, medical writing, journalism, or another professional writing setting.\nPost-graduate clinical experience or equivalent real world experience. ADDITIONAL REQUIREMENTS:  This role may be offered as a full-time or part-time position depending on role/business needs and cand"
+},
+{
+"title": "Customer Support Agent",
+"company": "Akshay granites and exports",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=f85ca6c10ab71b07",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/customer-support-agent-f85ca6c10ab71b07",
+"salary": "$26 - $31 USD per hour",
+"skills": [
+"REST APIs"
+],
+"req": "Escalate anything you can't resolve to a supervisor with a quick summary. Qualifications  You keep track of small details that others might miss, especially when three chats are open at once."
+},
+{
+"title": "Online Service Representative",
+"company": "D&A Engineering",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=9ec606a991701587",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/online-service-representative-9ec606a991701587",
+"salary": "$24 - $29 USD per hour",
+"skills": [
+"REST APIs"
+],
+"req": "Qualifications  You keep track of small details that others might miss, especially when the queue gets busy."
+},
 {
 "title": "Data Engineer",
 "company": "Vancouver City Savings Credit Union",
@@ -37,55 +138,6 @@
 "Object-oriented programming"
 ],
 "req": "Our Story & Purpose: We’re Vancity, a member-owned credit union built on the principles of inclusion and social justice. Since 1946, our relentless commitment to these values has helped us challenge t\nDefined Benefit Pension: Our retirement plan provides a guaranteed income for life, recognizing that retirement looks different for everyone. Vancity Talent Programs: Vancity supports an inclusive hir\nEducation Required Post Secondary Education/Diploma or better in Related Discipline"
-},
-{
-"title": "Online Service Representative",
-"company": "D&A Engineering",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=9ec606a991701587",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/online-service-representative-9ec606a991701587",
-"salary": "$24 - $29 USD per hour",
-"skills": [
-"REST APIs"
-],
-"req": "Qualifications  You keep track of small details that others might miss, especially when the queue gets busy."
-},
-{
-"title": "Customer Support Agent",
-"company": "Akshay granites and exports",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=f85ca6c10ab71b07",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/customer-support-agent-f85ca6c10ab71b07",
-"salary": "$26 - $31 USD per hour",
-"skills": [
-"REST APIs"
-],
-"req": "Escalate anything you can't resolve to a supervisor with a quick summary. Qualifications  You keep track of small details that others might miss, especially when three chats are open at once."
-},
-{
-"title": "AI Tutor, Medicine - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=b242c9a658577e73",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://grnh.se/xr6h6fjw2us",
-"salary": "$45 - $100 USD per hour",
-"skills": [
-"Statistics",
-"Hardware setup"
-],
-"req": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologi\nCreate and solve complex medical problems within your area of expertise, such as diagnostic reasoning, treatment planning, care coordination, or image interpretation, writing detailed reference answer\nLOCATION: Remote United States, please note that we are unable to hire in Wyoming and Illinois at this time. BASIC QUALIFICATIONS:  Doctor of Medicine (MD), Doctor of Osteopathic Medicine (DO), Bachel\nPrior data annotation or teaching experience (as a professor, teacher, or tutor).\nExperience in technical writing, medical writing, journalism, or another professional writing setting.\nPost-graduate clinical experience or equivalent real world experience. ADDITIONAL REQUIREMENTS:  This role may be offered as a full-time or part-time position depending on role/business needs and cand"
 },
 {
 "title": "Operations Transformation Analyst",
@@ -4491,6 +4543,118 @@
 "req": "Summary ----------- This position is being recruited under 10 USC 1599f into the Cyber Excepted Service and does NOT convey eligibility to be converted to the Competitive Service. It has been identifi\nClarification from the agency Open to U.S. Citizens. Duties ----------  Determines, analyzes, and develops requirements for software systems by interpreting standards, specifications, and user needs a\nDesigns, develops, maintains, and executes test plans for formal qualification testing, system integration testing, regression testing, validation, and acceptance testing.\nDesigns, develops, maintains, and executes processes to manage software or database components,specifications, test plans, and revision histories. Requirements ----------------  Conditions of employme\nMales born after 12-31-59 must be registered or exempt from Selective Service.\nThis national security position, which may require access to classified information, requires a favorable suitability review and security clearance as a condition of employment. Failure to maintain se\nIn accordance with the DoD 8140 policy series, the position is subject to completing Foundational Qualifications in 9 months and completing Residential Qualification requirements overall in 12 months.\nMust be able to obtain and maintain a Top-Secret clearance as a condition of employment.\nQualifications In order to qualify for this position, you must meet the requirements described below. Applicants must have IT-related experience demonstrat"
 },
 {
+"title": "Engineering Data Analyst",
+"company": "ALSTOM",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=aec1447cdac07bdc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobsearch.alstom.com/job/Toronto-Engineering-Data-Analyst-ON/1469682233/",
+"salary": "$80,000 to $105,000 CAD per year",
+"skills": [
+"Agile / Scrum"
+],
+"req": "Req ID:537439 At Alstom, we understand transport networks and what moves people. From high-speed trains, metros, monorails, and trams, to turnkey systems, services, infrastructure, signalling and digi\nEngineering Onboarding and training coordination: Coordinate new joiners' integration, develop onboarding plans and checklists, and organize engineering training activities  Agile Coordination: Suppor\nFluent English Things you’ll enjoy Join us on a life-long transformative journey – the rail industry is here to stay, so you can grow and develop new skills and experiences throughout your career. You\nDevelop expertise in data analytics, Agile methodologies, and engineering performance management."
+},
+{
+"title": "Application Analyst (Digital Workplace)",
+"company": "Massachusetts Bay Transportation Authority",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=62d353bbc112c303",
+"source": "Indeed",
+"country": "US",
+"years": 7,
+"apply": "https://www.governmentjobs.com/careers/mbtama/jobs/5592960/application-analyst-digital-workplace",
+"skills": [
+"REST APIs",
+"Power BI",
+"Tableau",
+"Excel",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting"
+],
+"req": "At the MBTA, we envision a thriving region enabled by a best-in-class transit system. Our mission is to serve the public by providing safe, reliable, and accessible transportation. MBTA’s core values \nServe as subject matter expert (SME) for all functional and technical aspects of the applications and associated technical components.\nPerform all other duties and projects that may be assigned. Additional responsibilities may include focus on one or more departments or locations. See applicable addendum for department or location sp\nThree (3) years of experience in system analysis, including enterprise application design, configuration / development, implementation, and support.\nExperience identifying and documenting business rules and technical requirements.\nExperience with IT service management / ticketing systems.\nExcellent customer service and conflict resolution skills. Substitutions  A High School Diploma or GED with an additional seven (7) years of directly related experience substitutes for the Bachelor’s \nAn Associate’s degree from an accredited institution an additional three (3) years of directly related experience substitutes for the Bachelor’s degree requirement.\nA Master’s degree in a related subject substitute for two (2) years of general experience.\nA nationally recognized certification, or statewide/professional certification in a related field substitutes for one year of experience. Preferred Experience & Skills --------------------------------\nPower Platform "
+},
+{
+"title": "Automotive Maintenance Foreperson",
+"company": "Massachusetts Bay Transportation Authority",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=f9e287e5eaf7847a",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://www.governmentjobs.com/careers/mbtama/jobs/5562907/automotive-maintenance-foreperson",
+"skills": [
+"Excel"
+],
+"req": "Assume the duties of their supervisor, if needed. Document, maintain, and prepare required maintenance and personnel records on manual and computerized tracking systems.\nPerform all other duties and projects that may be assigned. Additional responsibilities may include focus on one or more departments or locations. See applicable addendum for department or location sp\nFour (4) years of experience in diesel or compressed natural gas (CNG) vehicle maintenance with hydraulic, electrical and/or mechanical skills.\nRelated experience in a supervisory capacity.\nThe ability to provide internal and external customers with a courteous and professional experience.\nSuccessful applicants must have English language skills required for the effective performance of the position. Substitutions  None Preferred Experience & Skills ----------------------------------  Ma\nAdditional years of related experience in a supervisor capacity. Job Conditions:  Ability to effectively read, comprehend, communicate, and respond to instructions, orders, signs, notices, inquiries, \nBe at least eighteen (18) years of age, except if participating in an approved high school internship / co-op program.\nAbility to commute to assigned work locations in the Boston, MA metro area, as required by the role.\nAbility to provide internal and external customers with courteous and professional experiences.\nAbility to work effectively, independently, and as part of a diverse workforce team (or supervise, if required).\nHave a "
+},
+{
+"title": "2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute",
+"company": "Genentech",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=15e10fc14fb929b6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.gene.com/us/en/job/GENEUS202612131036EXTERNALENUS/2027-Summer-Intern-Public-Affairs-Access-Evidence-for-Access-Technical-Institute",
+"salary": "$52.00 per hour",
+"skills": [
+"Python",
+"SQL",
+"Machine learning",
+"LLMs / GenAI",
+"RAG",
+"NLP",
+"Statistics"
+],
+"req": "The Position 2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute Department Summary Public Affairs & Access (PAA) is a multi-disciplinary organization that includes \nCo-author communications for dissemination at research conference(s) or peer-reviewed scientific journals. Program Highlights  Intensive 12-week, full-time (40 hours per week) paid internship.\nProgram start dates are in May/June  A stipend, based on location, will be provided to help alleviate costs associated with the internship.\nWork with some of the most talented people in the biotechnology industry. Who You Are (Requirements) ------------------------------ Required Education (you meet one of the following criteria):  Must b\nComplements our culture and the standards that guide our daily behavior & decisions: Integrity, Courage, and Passion. Preferred Skills  Experience designing evaluation metrics or benchmarking AI/ML me\nWorking knowledge of HEOR concepts, such as cost-effectiveness analysis, QALYs/ICERs, real-world evidence, and HTA, from coursework, research, or work experience."
+},
+{
+"title": "Go Microservices Engineer",
+"company": "BV Teck",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=75b69db6bdf558d5",
+"source": "Indeed",
+"country": "US",
+"years": 8,
+"apply": "https://brightvisiontechnologies.applytojob.com/apply/ifJicGQMWM/Go-Microservices-Engineer?source=INDE&~",
+"salary": "$95,000 - $750,000 USD per year",
+"skills": [
+"Python",
+"JavaScript",
+"TypeScript",
+"Bash/Shell",
+"HTML/CSS",
+"GraphQL",
+"REST APIs",
+"Pandas",
+"NumPy",
+"scikit-learn",
+"TensorFlow",
+"PyTorch",
+"Machine learning",
+"Statistics",
+"DynamoDB",
+"AWS",
+"CI/CD",
+"Git",
+"Linux",
+"Microservices",
+"Help desk / troubleshooting",
+"Agile / Scrum",
+"Testing (unit, automated)"
+],
+"req": "Build and maintain integrations, APIs, data flows or platform components required by the solution.\nDocument designs, configurations, test evidence, deployment steps and operational procedures; collaborate with cross-functional teams. Required Qualifications: Typically 8+ years of relevant professio\nHands-on experience with TypeScript/JavaScript, modern web frameworks, REST/GraphQL APIs, HTML/CSS, Git, automated testing and CI/CD.\nExperience delivering, supporting or improving production systems or business processes relevant to the position.\nAbility to collaborate with technical and non-technical stakeholders in an Agile or iterative environment. Preferred Qualifications Strong shell scripting skills in UNIX/Linux environments and comfort\nHands-on experience with the Python data and ML ecosystem, including NumPy, Pandas, SciPy, Scikit-Learn, TensorFlow, and PyTorch."
+},
+{
 "title": "Infrastructure Specialist",
 "company": "Rogers",
 "location": "Brampton, ON, CA",
@@ -7273,7 +7437,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://candidateportal.ceipal.com/job-details/5np6lx9ZfxaucoVhpIShr-jzEzzv6CyQnhGOwz4legQ#.job_boards.Indeed",
+"apply": "https://candidateportal.ceipal.com/job-details/t8k9eFmetIRO0_PC8EcPrAfekbDx6tpOWgdWGw4MZQU#.job_boards.Indeed",
 "skills": [
 "Cybersecurity",
 "System design",
