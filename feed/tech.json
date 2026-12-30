@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T19:59:53+00:00",
+"updated": "2026-12-30T20:09:53+00:00",
 "jobs": [
 {
 "title": "Front Desk Receptionist/AP",
@@ -1523,6 +1523,63 @@
 "Salesforce"
 ],
 "req": "About Nutrient ================== At Nutrient, we're revolutionizing how the world works with documents. Our tools transform static files into intelligent, secure workflows, empowering businesses to i\nWork as part of a small internal tools team: review each other’s code, share ownership of systems, and keep each other unblocked.\nStrong backend web development experience in a production framework (Ruby on Rails, Node, Python, Go or similar), plus shell scripting.\nExperience with managing and deploying backend services, including familiarity with containerization technologies and cloud platforms (Docker, Terraform, AWS).\nHands-on experience building with LLMs in production: tool use and function calling, MCP, context engineering, and using evals and transcript review to find and fix real problems. Nice to have:  Exper\nExperience with SOC 2 or other security compliance work. Who Thrives Here… ===================== At Nutrient, we’re not just hiring for skills. We’re hiring for mindset. The people who thrive here are\nStrong growth trajectory: having more than doubled revenue over the past three years, backed by Insight Partners. Nutrient believes in equal opportunity. We employ people from many cultures and countr"
+},
+{
+"title": "Term Data Engineer",
+"company": "Vanderbilt Health",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=e73294782ee588d8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://vumc.wd1.myworkdayjobs.com/en-US/vumccareers/job/Nashville-TN/Data-Engineer_R-73196",
+"skills": [
+"Python",
+"R",
+"SQL",
+"REST APIs",
+"ETL / data pipelines",
+"Statistics",
+"Help desk / troubleshooting",
+"Object-oriented programming"
+],
+"req": "Discover Vanderbilt Health : With eight hospitals and over 180 clinics, we are the region’s largest comprehensive academic health system. Vanderbilt Health has a long tradition of providing world-clas\nWith occasional guidance troubleshoot issues with production pipelines and work with internal stakeholders to deploy fixes.\nTECHNICAL CAPABILITIES:  CORPORATE SYSTEMS ARCH STANDARDS (PROFICIENT) : Has basic knowledge of the architecture of the systems which support more than one core business area. Demonstrates knowledge o\nBUSINESS ARCHITECTURE (PROFICIENT) : Has basic knowledge of the architecture of the business systems which support more than one core business area. Demonstrates knowledge of how the core business are\nCLOUD ARCHITECTURE (PROFICIENT) : Has basic knowledge of leveraging cloud-based architecture to support the life cycle of a data lake. Demonstrates an understanding of when and how to scale cloud comp\nDATA LAKES (PROFICIENT) : Demonstrates a basic understanding of the effective application, operation, or practice in complex data lakes. Experienced in all core features and functions. Demonstrates a \nDATA WAREHOUSING (PROFICIENT) : Demonstrates a foundational understanding of data warehousing and its role within an organization. Possesses knowledge of basic corporate data warehouse models and thei\nExperience preparing analytics reports and dashboards  Experience creating and working with visualization software (Python and R packages, etc.) Experience working collab"
+},
+{
+"title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+"company": "NVIDIA",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=b08b95d1ac67bf5f",
+"source": "Indeed",
+"country": "US",
+"years": 12,
+"apply": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cybersecurity-AI-Product-Engineer--Software-Enterprise-Products_JR2032392",
+"salary": "$217,500 - $507,000 USD per year",
+"skills": [
+"ETL / data pipelines",
+"Cybersecurity",
+"SOC",
+"Incident response",
+"Vulnerability management",
+"Cloud security",
+"Hardware setup"
+],
+"req": "NVIDIA’s Enterprise Products Group (EPG) is looking for a Cybersecurity AI Product Software Engineer to turn advances in AI into valuable new cybersecurity products, research, and field initiatives. Y\nWhat We Need To See:  12+ years of relevant experience  MSEE or Computer Science (or equivalent experience)  Deep cybersecurity expertise grounded in practical experience building, researching, deploy\nStrong AI-empowered software engineering skills, including experience building reliable services, data pipelines, integrations, and systems that support successful products.\nPractical experience applying AI to real problems, including integrating agents and models, designing evaluations, and understanding limitations. Entrepreneurial thinking and evidence of product defin\nWays To Stand Out From The Crowd:  Experience guiding multiple new cybersecurity capabilities through the full lifecycle, from initial concept through successful pilots, production deployments, and pr\nExperience with GPU-accelerated computing or NVIDIA AI software, or co-developing technology across industry, academia, and government. Recognized leadership and demonstrated technical excellence in o"
+},
+{
+"title": "B2B Sales Representative – Entry Level",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=c56f2136cb5ca02d",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "http://www.indeed.com/job/b2b-sales-representative-entry-level-c56f2136cb5ca02d",
+"salary": "$60,000 - $100,000 USD per year",
+"req": "Job Overview We are growing our U.S. sales team and seeking a motivated and customer-focused Entry-Level Sales Representatives to join our team. This is an excellent opportunity for someone who is int\n0–2 years of professional experience; recent college graduates are encouraged to apply.\nThis position is structured as an independent contractor (1099) opportunity rather than W-2 employment. Are you comfortable with this arrangement? Language:  Mandarin (Required) Willingness to travel:"
 },
 {
 "title": "Spares and RMA Analyst",
@@ -7898,6 +7955,26 @@
 "years": null
 },
 {
+"title": "Full Stack Engineer",
+"company": "Tamanna Technology",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4507095253",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior SOC Analyst",
+"company": "Campus4Tech",
+"location": "",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4507098193",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Infrastructure Specialist",
 "company": "Rogers",
 "location": "Brampton, ON, CA",
@@ -10518,7 +10595,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261230T180403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261230T200408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306",
 "salary": "$120,001 - $160,000 USD per year",
 "skills": [
 "SQL",
@@ -11777,7 +11854,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 6,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620314&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18606428-cyber-defense-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D595f0564-030f-11f2-98aa-49633bb102b9%26rx_job%3D2620314%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261230T180403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620314",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620314&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18606428-cyber-defense-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D595f0564-030f-11f2-98aa-49633bb102b9%26rx_job%3D2620314%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261230T200408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620314",
 "salary": "$100,001 - $140,000 USD per year",
 "skills": [
 "Linux",
