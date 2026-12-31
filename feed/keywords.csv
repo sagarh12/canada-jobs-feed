@@ -1,46 +1,46 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,41%,2787,347,7457,2026-12-31
-2,SQL,Language,24%,1634,192,4174,2026-12-31
-3,Excel,Data & AI,24%,1602,173,3800,2026-12-31
-4,Python,Language,23%,1546,171,3917,2026-12-31
-5,REST APIs,Framework,22%,1491,188,3951,2026-12-31
+2,SQL,Language,24%,1637,195,4177,2026-12-31
+3,Excel,Data & AI,24%,1603,174,3801,2026-12-31
+4,Python,Language,23%,1548,173,3919,2026-12-31
+5,REST APIs,Framework,22%,1492,189,3952,2026-12-31
 6,Hardware setup,IT support,18%,1228,133,3150,2026-12-31
 7,Microsoft 365,IT support,16%,1099,132,2765,2026-12-31
-8,System design,Practice,16%,1093,131,2988,2026-12-31
-9,Azure,Cloud & DevOps,15%,1036,127,2681,2026-12-31
+8,System design,Practice,16%,1094,132,2989,2026-12-31
+9,Azure,Cloud & DevOps,15%,1039,130,2684,2026-12-31
 10,Agile / Scrum,Practice,15%,993,136,2601,2026-12-31
-11,Git,Cloud & DevOps,13%,886,123,2322,2026-12-31
+11,Git,Cloud & DevOps,13%,888,125,2324,2026-12-31
 12,CI/CD,Cloud & DevOps,13%,876,118,2264,2026-12-31
 13,Cybersecurity,Security,12%,844,104,2051,2026-12-31
-14,AWS,Cloud & DevOps,12%,825,76,2155,2026-12-31
-15,Windows,IT support,12%,823,94,2178,2026-12-31
+14,AWS,Cloud & DevOps,12%,827,78,2157,2026-12-31
+15,Windows,IT support,12%,825,96,2180,2026-12-31
 16,"Networking (TCP/IP, DNS)",Cloud & DevOps,11%,772,89,2025,2026-12-31
-17,IAM,Security,11%,760,86,1940,2026-12-31
+17,IAM,Security,11%,761,87,1941,2026-12-31
 18,"Ticketing (ServiceNow, Jira)",IT support,11%,725,80,1862,2026-12-31
 19,Statistics,Data & AI,10%,665,65,1646,2026-12-31
-20,Power BI,Data & AI,10%,652,77,1657,2026-12-31
+20,Power BI,Data & AI,10%,653,78,1658,2026-12-31
 21,"Testing (unit, automated)",Practice,9%,630,87,1640,2026-12-31
 22,Linux,Cloud & DevOps,9%,608,67,1559,2026-12-31
 23,JavaScript,Language,8%,568,86,1592,2026-12-31
-24,LLMs / GenAI,Data & AI,8%,555,62,1500,2026-12-31
+24,LLMs / GenAI,Data & AI,8%,557,64,1502,2026-12-31
 25,ETL / data pipelines,Data & AI,8%,510,52,1295,2026-12-31
-26,Java,Language,7%,468,42,1345,2026-12-31
+26,Java,Language,7%,469,43,1346,2026-12-31
 27,Machine learning,Data & AI,7%,468,67,1159,2026-12-31
 28,Jira,Practice,6%,438,50,1205,2026-12-31
 29,HTML/CSS,Language,6%,429,67,1123,2026-12-31
 30,Docker,Cloud & DevOps,6%,428,48,1120,2026-12-31
 31,Vulnerability management,Security,6%,423,59,1061,2026-12-31
 32,Monitoring,Cloud & DevOps,6%,411,36,1059,2026-12-31
-33,C,Language,6%,409,50,1162,2026-12-31
+33,C,Language,6%,410,51,1163,2026-12-31
 34,SDLC,Practice,6%,393,46,954,2026-12-31
 35,Kubernetes,Cloud & DevOps,5%,373,35,1013,2026-12-31
-36,React,Framework,5%,369,42,992,2026-12-31
+36,React,Framework,5%,370,43,993,2026-12-31
 37,Firewalls,Security,5%,364,46,869,2026-12-31
-38,Google Cloud,Cloud & DevOps,5%,347,39,859,2026-12-31
+38,Google Cloud,Cloud & DevOps,5%,349,41,861,2026-12-31
 39,Incident response,Security,5%,328,41,786,2026-12-31
 40,SQL Server,Database,5%,327,47,883,2026-12-31
 41,Oracle,Database,5%,326,39,866,2026-12-31
-42,TypeScript,Language,5%,321,49,919,2026-12-31
+42,TypeScript,Language,5%,323,51,921,2026-12-31
 43,PowerShell,Language,5%,319,40,842,2026-12-31
 44,Salesforce,Practice,5%,318,27,871,2026-12-31
 45,SOC,Security,5%,316,38,728,2026-12-31
@@ -53,12 +53,12 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 52,Google Workspace,IT support,4%,277,34,670,2026-12-31
 53,.NET,Framework,4%,276,37,772,2026-12-31
 54,Data structures & algorithms,Practice,4%,274,38,774,2026-12-31
-55,Terraform,Cloud & DevOps,4%,265,31,673,2026-12-31
-56,Infrastructure as code,Cloud & DevOps,4%,243,30,632,2026-12-31
+55,Terraform,Cloud & DevOps,4%,267,33,675,2026-12-31
+56,Infrastructure as code,Cloud & DevOps,4%,245,32,634,2026-12-31
 57,PostgreSQL,Database,4%,241,30,627,2026-12-31
-58,SAP,Practice,3%,230,19,609,2026-12-31
+58,SAP,Practice,3%,231,20,610,2026-12-31
 59,C++,Language,3%,225,27,633,2026-12-31
-60,Node.js,Framework,3%,220,33,580,2026-12-31
+60,Node.js,Framework,3%,221,34,581,2026-12-31
 61,Mobile (iOS / Android),Practice,3%,220,22,578,2026-12-31
 62,Databricks,Data & AI,3%,219,25,514,2026-12-31
 63,macOS,IT support,3%,214,19,565,2026-12-31
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Solidity,Language,0%,2,0,7,2026-12-31
 155,C#,Language,0%,1,1,5,2026-12-31
 
-,Based on 6788 postings in the last 30 days (17370 all time)
+,Based on 6792 postings in the last 30 days (17374 all time)
