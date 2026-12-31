@@ -1,14 +1,14 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,41%,2757,317,7427,2026-12-31
 2,SQL,Language,24%,1624,182,4164,2026-12-31
-3,Excel,Data & AI,24%,1584,155,3782,2026-12-31
+3,Excel,Data & AI,24%,1586,157,3784,2026-12-31
 4,Python,Language,23%,1535,160,3906,2026-12-31
 5,REST APIs,Framework,22%,1476,173,3936,2026-12-31
 6,Hardware setup,IT support,18%,1216,121,3138,2026-12-31
 7,Microsoft 365,IT support,16%,1088,121,2754,2026-12-31
 8,System design,Practice,16%,1085,123,2980,2026-12-31
 9,Azure,Cloud & DevOps,15%,1029,120,2674,2026-12-31
-10,Agile / Scrum,Practice,15%,985,128,2593,2026-12-31
+10,Agile / Scrum,Practice,15%,986,129,2594,2026-12-31
 11,Git,Cloud & DevOps,13%,880,117,2316,2026-12-31
 12,CI/CD,Cloud & DevOps,13%,867,109,2255,2026-12-31
 13,Cybersecurity,Security,12%,839,99,2046,2026-12-31
@@ -18,7 +18,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 17,IAM,Security,11%,754,80,1934,2026-12-31
 18,"Ticketing (ServiceNow, Jira)",IT support,11%,719,74,1856,2026-12-31
 19,Statistics,Data & AI,10%,658,58,1639,2026-12-31
-20,Power BI,Data & AI,10%,650,75,1655,2026-12-31
+20,Power BI,Data & AI,10%,651,76,1656,2026-12-31
 21,"Testing (unit, automated)",Practice,9%,623,80,1633,2026-12-31
 22,Linux,Cloud & DevOps,9%,605,64,1556,2026-12-31
 23,JavaScript,Language,8%,564,82,1588,2026-12-31
@@ -46,7 +46,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 45,SOC,Security,5%,315,37,727,2026-12-31
 46,Embedded systems,Practice,5%,312,23,775,2026-12-31
 47,Bash/Shell,Language,5%,303,38,799,2026-12-31
-48,Tableau,Data & AI,4%,294,30,733,2026-12-31
+48,Tableau,Data & AI,4%,295,31,734,2026-12-31
 49,ITIL,Certification,4%,291,32,725,2026-12-31
 50,NIST / ISO 27001,Security,4%,287,43,676,2026-12-31
 51,Data visualization,Data & AI,4%,280,32,686,2026-12-31
@@ -54,8 +54,8 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 53,.NET,Framework,4%,274,35,770,2026-12-31
 54,Data structures & algorithms,Practice,4%,271,35,771,2026-12-31
 55,Terraform,Cloud & DevOps,4%,260,26,668,2026-12-31
-56,PostgreSQL,Database,4%,240,29,626,2026-12-31
-57,Infrastructure as code,Cloud & DevOps,4%,239,26,628,2026-12-31
+56,Infrastructure as code,Cloud & DevOps,4%,240,27,629,2026-12-31
+57,PostgreSQL,Database,4%,240,29,626,2026-12-31
 58,SAP,Practice,3%,229,18,608,2026-12-31
 59,C++,Language,3%,223,25,631,2026-12-31
 60,Databricks,Data & AI,3%,219,25,514,2026-12-31
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Solidity,Language,0%,2,0,7,2026-12-31
 155,C#,Language,0%,1,1,5,2026-12-31
 
-,Based on 6723 postings in the last 30 days (17305 all time)
+,Based on 6726 postings in the last 30 days (17308 all time)
