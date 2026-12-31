@@ -1,6 +1,22 @@
 {
-"updated": "2026-12-31T03:30:00+00:00",
+"updated": "2026-12-31T03:39:52+00:00",
 "jobs": [
+{
+"title": "Receptionist/Administrator",
+"company": "Cornwall Mitsubishi",
+"location": "Cornwall, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=72c6510e8f6edea7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/receptionistadministrator-72c6510e8f6edea7",
+"salary": "$17.60-$21.62 per hour",
+"skills": [
+"Google Workspace"
+],
+"req": "Job Summary The Receptionist/Administrator/Service Coordinator provides a welcoming front desk experience and dependable administrative support. This role combines customer service, phone handling, da"
+},
 {
 "title": "Business Analyst, Toronto",
 "company": "Scotiabank",
@@ -3134,16 +3150,6 @@
 "req": "About Symcor Symcor enables secure data exchanges and supporting business processes, to help clients succeed in an evolving digital world. Trusted by Canada's largest institutions for over 25 years to\nConduct IT risk assessments as per Symcor’s IT Risk Policy and risk assessment reports  Under the guidance of manager and/or senior IT Risk and Compliance analysts, prepare and evolve periodic IT Risk\nPerform ongoing review risk trends and report (as required) to applicable information custodians and manager.\nParticipate as IT representative to interface with Internal & External Audit, Assessors, Vendors and Client as per guidance provided by manager and/or senior IT Risk and Compliance analyst.\nInterface with the client, external third-party assessors and internal auditors to organize reviews/audits.\nCollect, review and organize evidence in preparation of the client/external internal audit compliance review meetings.\nReview the client/external/internal audit assessment reports and solicit responses/management plans from relevant internal teams.\nCommunicate the management responses to the applicable external/internal reviewers.\nCommunicate testing progress reports (as required) to applicable control owners, and manager.\nProvide updates to manager regarding the effectiveness and maturity of Symcor’s information security program, including external and internal security trends and IT risk posture.\nCoordinate execution of internal and external penetration testing.\nReview and approv"
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "Mercor",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-30",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51014542",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Organizational Development and Engagement Specialist",
 "company": "University of British Columbia",
 "location": "Vancouver, BC, CA",
@@ -3203,6 +3209,93 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "AI Data Engineer - Head Office",
+"company": "OpenRoad Auto",
+"location": "Richmond, BC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=706ea9b108b97889",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://orag.bamboohr.com/careers/5156?source=indeed&src=indeed&postedDate=2026-12-30",
+"salary": "$90,000 - $130,000 per annum",
+"skills": [
+"Python",
+"SQL",
+"REST APIs",
+"LLMs / GenAI",
+"RAG",
+"Spark",
+"Airflow",
+"ETL / data pipelines",
+"Vector databases",
+"BigQuery",
+"AWS",
+"Google Cloud",
+"Docker",
+"Kubernetes",
+"Terraform",
+"CI/CD",
+"Git",
+"Cloud security",
+"Microsoft 365",
+"Help desk / troubleshooting",
+"Testing (unit, automated)",
+"System design"
+],
+"req": "Collaborate with Business Technology and business stakeholders to deliver AI solutions that generate measurable business value. Qualifications/Skills/Job Requirements:  Bachelor's degree in Computer S\nMinimum 3 years of experience in data, cloud, software or AI engineering; 5+ years preferred.\nStrong hands-on experience with GCP and working knowledge of AWS.\nExperience with data architecture, data modelling, ETL/ELT pipelines, data warehouses and data lakes.\nExperience developing AI agents using frameworks such as Google ADK, LangGraph and MCP integrations.\nExperience with LLMs, RAG, embeddings, vector databases and platforms such as Vertex AI or Amazon Bedrock.\nExperience with cloud data technologies such as BigQuery, Dataflow, Airflow, Spark or equivalent.\nExperience with CI/CD, Git, Docker, Kubernetes, Terraform and production monitoring.\nAutomotive, retail or multi-location enterprise experience is considered an asset. Internal Candidates: To be considered, please complete and submit the Internal Endorsement Form available on SharePoi"
+},
+{
+"title": "IT Support Networking Assistant",
+"company": "Western Community College",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=a55dc2ac7159b3ba",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://wcc.bamboohr.com/careers/205?source=indeed&src=indeed&postedDate=2026-12-30",
+"skills": [
+"Excel",
+"Vulnerability management",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
+"Help desk / troubleshooting",
+"Hardware setup"
+],
+"req": "About WCC Western Community College is a privately held provider of post-secondary education in British Columbia, offering a Bachelor of Hospitality Management degree program and more than 60 career t\nEngage with students, staff and faculty in a collegial and professional manner. Network Support 1. End-User & Technical Support  Provide timely technical support to faculty, staff, and students for de\nCreate and update technical documentation, user guides, and internal knowledge base resources. 6. Training & Resource Development  Support delivery of workshops and training sessions to improve techni\nWork closely with the IT Director to support daily IT operations and departmental initiatives. 9. Online Course & Event Support  Create and manage Microsoft Teams links for online classes, meetings, e"
+},
+{
+"title": "Specialist, Network Security Engineering",
+"company": "McKesson",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=4fe945d278b0ed6c",
+"source": "Indeed",
+"country": "CA",
+"years": 10,
+"apply": "https://careers.mckesson.com/en/job/mississauga/specialist-network-security-engineering/733/105261894176",
+"salary": "$99,100 - $132,100",
+"skills": [
+"Python",
+"REST APIs",
+"AWS",
+"Azure",
+"Terraform",
+"Ansible",
+"Infrastructure as code",
+"Networking (TCP/IP, DNS)",
+"Cybersecurity",
+"Firewalls",
+"Help desk / troubleshooting",
+"Hardware setup",
+"CISSP"
+],
+"req": "Configure, support, and troubleshoot Zscaler Internet Access (ZIA), Zscaler Private Access (ZPA), Zero Trust Network Access (ZTNA), and application-specific access policies.\nEngineer and troubleshoot secure remote access, site-to-site VPN, internet egress, cloud connectivity, and security integrations with SD-WAN and other network infrastructure.\nProvide advanced L3/L4 engineering support, execute complex firewall changes and maintenance, and participate in after-hours deployments and engineering on-call escalations when required.\nValidate production readiness through testing, documentation, configuration reviews, and technical handover, collaborating with infrastructure, cloud, cybersecurity, application, and operations teams \nHands-on experience configuring, deploying, and troubleshooting Palo Alto NGFW and Panorama, including firewall policies, NAT, routing, threat prevention, upgrades, and high availability.\nHands-on engineering experience with Zscaler ZIA/ZPA, Zero Trust and ZTNA access controls, and enterprise network segmentation.\nPractical NAC implementation and troubleshooting experience, including device profiling, 802.1X/RADIUS, and access policy enforcement.\nExperience deploying and supporting cloud firewalls and secure network connectivity in AWS, Azure, or hybrid environments.\nStrong TCP/IP, routing, VPN, packet-analysis, incident diagnosis, change implementation, and technical documentation skills. Preferred Qualifications ----------------------------  Experien"
 },
 {
 "title": "Spares and RMA Analyst",
