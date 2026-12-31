@@ -1,11 +1,11 @@
 Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Postings (last 7 days),Postings (all time),Updated
 1,Help desk / troubleshooting,IT support,41%,2760,320,7430,2026-12-31
 2,SQL,Language,24%,1625,183,4165,2026-12-31
-3,Excel,Data & AI,24%,1587,158,3785,2026-12-31
+3,Excel,Data & AI,24%,1588,159,3786,2026-12-31
 4,Python,Language,23%,1537,162,3908,2026-12-31
 5,REST APIs,Framework,22%,1478,175,3938,2026-12-31
 6,Hardware setup,IT support,18%,1218,123,3140,2026-12-31
-7,Microsoft 365,IT support,16%,1090,123,2756,2026-12-31
+7,Microsoft 365,IT support,16%,1091,124,2757,2026-12-31
 8,System design,Practice,16%,1086,124,2981,2026-12-31
 9,Azure,Cloud & DevOps,15%,1030,121,2675,2026-12-31
 10,Agile / Scrum,Practice,15%,986,129,2594,2026-12-31
@@ -17,9 +17,9 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 16,"Networking (TCP/IP, DNS)",Cloud & DevOps,11%,762,79,2015,2026-12-31
 17,IAM,Security,11%,755,81,1935,2026-12-31
 18,"Ticketing (ServiceNow, Jira)",IT support,11%,720,75,1857,2026-12-31
-19,Statistics,Data & AI,10%,658,58,1639,2026-12-31
+19,Statistics,Data & AI,10%,660,60,1641,2026-12-31
 20,Power BI,Data & AI,10%,651,76,1656,2026-12-31
-21,"Testing (unit, automated)",Practice,9%,624,81,1634,2026-12-31
+21,"Testing (unit, automated)",Practice,9%,625,82,1635,2026-12-31
 22,Linux,Cloud & DevOps,9%,605,64,1556,2026-12-31
 23,JavaScript,Language,8%,564,82,1588,2026-12-31
 24,LLMs / GenAI,Data & AI,8%,554,61,1499,2026-12-31
@@ -27,8 +27,8 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 26,Java,Language,7%,466,40,1343,2026-12-31
 27,Machine learning,Data & AI,7%,466,65,1157,2026-12-31
 28,Jira,Practice,7%,438,50,1205,2026-12-31
-29,Docker,Cloud & DevOps,6%,425,45,1117,2026-12-31
-30,HTML/CSS,Language,6%,423,61,1117,2026-12-31
+29,HTML/CSS,Language,6%,425,63,1119,2026-12-31
+30,Docker,Cloud & DevOps,6%,425,45,1117,2026-12-31
 31,Vulnerability management,Security,6%,419,55,1057,2026-12-31
 32,Monitoring,Cloud & DevOps,6%,409,34,1057,2026-12-31
 33,C,Language,6%,408,49,1161,2026-12-31
@@ -45,7 +45,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 44,PowerShell,Language,5%,315,36,838,2026-12-31
 45,SOC,Security,5%,315,37,727,2026-12-31
 46,Embedded systems,Practice,5%,312,23,775,2026-12-31
-47,Bash/Shell,Language,5%,303,38,799,2026-12-31
+47,Bash/Shell,Language,4%,303,38,799,2026-12-31
 48,Tableau,Data & AI,4%,295,31,734,2026-12-31
 49,ITIL,Certification,4%,291,32,725,2026-12-31
 50,NIST / ISO 27001,Security,4%,287,43,676,2026-12-31
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Solidity,Language,0%,2,0,7,2026-12-31
 155,C#,Language,0%,1,1,5,2026-12-31
 
-,Based on 6730 postings in the last 30 days (17312 all time)
+,Based on 6734 postings in the last 30 days (17316 all time)
