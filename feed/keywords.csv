@@ -5,13 +5,13 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 4,Python,Language,23%,1535,160,3906,2026-12-31
 5,REST APIs,Framework,22%,1476,173,3936,2026-12-31
 6,Hardware setup,IT support,18%,1216,121,3138,2026-12-31
-7,Microsoft 365,IT support,16%,1087,120,2753,2026-12-31
+7,Microsoft 365,IT support,16%,1088,121,2754,2026-12-31
 8,System design,Practice,16%,1085,123,2980,2026-12-31
 9,Azure,Cloud & DevOps,15%,1029,120,2674,2026-12-31
 10,Agile / Scrum,Practice,15%,985,128,2593,2026-12-31
 11,Git,Cloud & DevOps,13%,880,117,2316,2026-12-31
 12,CI/CD,Cloud & DevOps,13%,867,109,2255,2026-12-31
-13,Cybersecurity,Security,12%,838,98,2045,2026-12-31
+13,Cybersecurity,Security,12%,839,99,2046,2026-12-31
 14,AWS,Cloud & DevOps,12%,818,69,2148,2026-12-31
 15,Windows,IT support,12%,814,85,2169,2026-12-31
 16,"Networking (TCP/IP, DNS)",Cloud & DevOps,11%,761,78,2014,2026-12-31
@@ -35,7 +35,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 34,SDLC,Practice,6%,392,45,953,2026-12-31
 35,Kubernetes,Cloud & DevOps,6%,370,32,1010,2026-12-31
 36,React,Framework,5%,368,41,991,2026-12-31
-37,Firewalls,Security,5%,359,41,864,2026-12-31
+37,Firewalls,Security,5%,360,42,865,2026-12-31
 38,Google Cloud,Cloud & DevOps,5%,345,37,857,2026-12-31
 39,Incident response,Security,5%,326,39,784,2026-12-31
 40,Oracle,Database,5%,325,38,865,2026-12-31
@@ -43,12 +43,12 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 42,TypeScript,Language,5%,320,48,918,2026-12-31
 43,Salesforce,Practice,5%,315,24,868,2026-12-31
 44,PowerShell,Language,5%,315,36,838,2026-12-31
-45,SOC,Security,5%,314,36,726,2026-12-31
+45,SOC,Security,5%,315,37,727,2026-12-31
 46,Embedded systems,Practice,5%,312,23,775,2026-12-31
 47,Bash/Shell,Language,5%,303,38,799,2026-12-31
 48,Tableau,Data & AI,4%,294,30,733,2026-12-31
 49,ITIL,Certification,4%,291,32,725,2026-12-31
-50,NIST / ISO 27001,Security,4%,286,42,675,2026-12-31
+50,NIST / ISO 27001,Security,4%,287,43,676,2026-12-31
 51,Data visualization,Data & AI,4%,280,32,686,2026-12-31
 52,Google Workspace,IT support,4%,275,32,668,2026-12-31
 53,.NET,Framework,4%,274,35,770,2026-12-31
@@ -68,7 +68,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 67,VMware / virtualization,IT support,3%,196,17,530,2026-12-31
 68,Microservices,Cloud & DevOps,3%,196,38,516,2026-12-31
 69,EDR,Security,3%,193,27,460,2026-12-31
-70,Encryption / PKI,Security,3%,190,18,506,2026-12-31
+70,Encryption / PKI,Security,3%,191,19,507,2026-12-31
 71,Snowflake,Data & AI,3%,187,17,430,2026-12-31
 72,MySQL,Database,3%,177,17,447,2026-12-31
 73,SIEM,Security,3%,177,24,405,2026-12-31
@@ -80,8 +80,8 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 79,Cloud security,Security,2%,136,21,328,2026-12-31
 80,Angular,Framework,2%,129,8,392,2026-12-31
 81,PHP,Language,2%,124,17,286,2026-12-31
-82,Go,Language,2%,123,7,340,2026-12-31
-83,CISSP,Certification,2%,123,9,283,2026-12-31
+82,CISSP,Certification,2%,124,10,284,2026-12-31
+83,Go,Language,2%,123,7,340,2026-12-31
 84,Kafka,Data & AI,2%,113,11,275,2026-12-31
 85,Threat intelligence,Security,2%,113,11,263,2026-12-31
 86,GitLab,Cloud & DevOps,2%,111,18,315,2026-12-31
@@ -102,8 +102,8 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 101,Ruby,Language,1%,70,8,188,2026-12-31
 102,Airflow,Data & AI,1%,65,7,160,2026-12-31
 103,Looker,Data & AI,1%,64,9,169,2026-12-31
-104,dbt,Data & AI,1%,63,5,136,2026-12-31
-105,Penetration testing,Security,1%,62,5,161,2026-12-31
+104,Penetration testing,Security,1%,63,6,162,2026-12-31
+105,dbt,Data & AI,1%,63,5,136,2026-12-31
 106,Elasticsearch,Database,1%,60,5,159,2026-12-31
 107,BigQuery,Database,1%,59,6,154,2026-12-31
 108,AWS certification,Certification,1%,57,9,148,2026-12-31
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Solidity,Language,0%,2,0,7,2026-12-31
 155,C#,Language,0%,1,1,5,2026-12-31
 
-,Based on 6722 postings in the last 30 days (17304 all time)
+,Based on 6723 postings in the last 30 days (17305 all time)
