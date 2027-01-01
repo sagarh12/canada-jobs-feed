@@ -1,27 +1,21 @@
 {
-"updated": "2027-01-01T05:29:48+00:00",
+"updated": "2027-01-01T05:39:46+00:00",
 "jobs": [
 {
-"title": "JUNIOR IT TECHNICIAN – MSP TECH",
-"company": "Forbes IT Solutions Ltd.",
-"location": "North Vancouver, BC, CA",
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916",
+"years": null,
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d",
 "salary": "$50,000.00 per year",
 "skills": [
-"Networking (TCP/IP, DNS)",
-"IAM",
-"Windows",
-"Microsoft 365",
-"Ticketing (ServiceNow, Jira)",
 "Help desk / troubleshooting",
 "Hardware setup"
-],
-"req": "Company Overview Forbes IT Solutions Ltd. is a fast-growing Managed Service Provider (MSP) based in North Vancouver, supporting dental clinics across Canada. We work in environments where uptime matte\nStrong problem-solving mindset  Willingness to Google, test, fail, and try again  Comfortable asking smart questions (not the same question twice)  Reliable, punctual, and accountable  Clear written a\nAre you a citizen or on a work visa?\nHow many years have you worked in an MSP environment?\nWhy should you be selected for this role? Experience:  IT technician: 1 year (required)  Office365 and email migration: 1 year (preferred)  AD server migration: 1 year (preferred) Language:  Fluent En"
+]
 },
 {
 "title": "IT Systems Administrator",
@@ -54,20 +48,26 @@
 "req": "Company Description Eurofins EAG Laboratories has almost 50 years of experience in engineering and materials testing services. Our parent company, Eurofins Scientific, is a multi-billion-dollar global\nAssist users with system problems. Qualifications Work Authorization and Export Control Requirements This position does not offer visa sponsorship, now or in the future. Candidates must be authorized \nHardware and Infrastructure: Experience installing, configuring, maintaining, and troubleshooting desktops, laptops, servers, and related hardware.\nNetwork Infrastructure: Experience supporting local area networks (LANs), including switches, wireless access points, network cabling, and related equipment.\nVirtualization: Experience administering virtual environments using Proxmox, VMware ESXi, and/or Microsoft Hyper-V.\nMicrosoft Active Directory: Experience administering Active Directory, including user and group management, permissions, and Group Policy.\nTravel: Willingness and ability to travel occasionally throughout the year to support remote locations. Experience with any of the following would be a plus:  Endpoint Management: Experience with Mana\nCloud Infrastructure: Experience managing virtual environments in Microsoft Azure or Amazon Web Services (AWS).\nMicrosoft Technologies: Experience administering Microsoft Entra ID (formerly Azure Active Directory) and Microsoft 365.\nNetworking: Experience configuring, managing, and troubleshooting Cisco switches.\nNetwork Security: Exp"
 },
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
+"title": "JUNIOR IT TECHNICIAN – MSP TECH",
+"company": "Forbes IT Solutions Ltd.",
+"location": "North Vancouver, BC, CA",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d",
+"years": 1,
+"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916",
 "salary": "$50,000.00 per year",
 "skills": [
+"Networking (TCP/IP, DNS)",
+"IAM",
+"Windows",
+"Microsoft 365",
+"Ticketing (ServiceNow, Jira)",
 "Help desk / troubleshooting",
 "Hardware setup"
-]
+],
+"req": "Company Overview Forbes IT Solutions Ltd. is a fast-growing Managed Service Provider (MSP) based in North Vancouver, supporting dental clinics across Canada. We work in environments where uptime matte\nStrong problem-solving mindset  Willingness to Google, test, fail, and try again  Comfortable asking smart questions (not the same question twice)  Reliable, punctual, and accountable  Clear written a\nAre you a citizen or on a work visa?\nHow many years have you worked in an MSP environment?\nWhy should you be selected for this role? Experience:  IT technician: 1 year (required)  Office365 and email migration: 1 year (preferred)  AD server migration: 1 year (preferred) Language:  Fluent En"
 },
 {
 "title": "Student Intern, Corporate Sustainability",
@@ -2259,6 +2259,68 @@
 "location": "Ontario, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4507532868",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "RPA Developer",
+"company": "Alberta Motor Association",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=a4c1131f0889e1e6",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://albertamotorassociation.wd3.myworkdayjobs.com/en-US/AMA/job/CA-AB-Edmonton-South/RPA-Developer_JR103107-1",
+"skills": [
+"JavaScript",
+"TypeScript",
+"React",
+"Node.js",
+".NET",
+"GraphQL",
+"REST APIs",
+"LLMs / GenAI",
+"NoSQL",
+"AWS",
+"Azure",
+"CI/CD",
+"Git",
+"Hardware setup",
+"Agile / Scrum",
+"Testing (unit, automated)",
+"Object-oriented programming",
+"System design"
+],
+"req": "Participate in a 24/7 on-call rotation backed by automated monitoring and an incident management platform. What You Bring to the Table  You have a university degree or technical diploma in a related f\nYou bring 3+ years of progressive software development experience and can contribute across the full development lifecycle, from solution design and architecture to development, testing, deployment, a\nYou have significant experience with most of the following: + .NET Framework and C + Object Oriented Programming + Working with on-premises systems + Developing full stack applications (front-end, bac"
+},
+{
+"title": "Quality Assurance Technician - Golden West Baking Company",
+"company": "C.H. Guenther",
+"location": "Delta, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4505717502",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Consultant",
+"company": "Makwa Resourcing Inc.",
+"location": "",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4507551533",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Analyst, Leasing & Innovation (Summer 2027, 4 Months, Vancouver)",
+"company": "Oxford Properties Group",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4505702707",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7514,6 +7576,206 @@
 "location": "",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4456506342",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "COOP Student, Engineering Assistant-Transit",
+"company": "City of Ottawa / Ville d’Ottawa",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4504169353",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Assistant Student- Summer 2027",
+"company": "RST Sunbury Transport",
+"location": "Saint John, New Brunswick, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507501326",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sustainability Technician",
+"company": "McCain Foods",
+"location": "Florenceville-Bristol, New Brunswick, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500073776",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electrical Designer",
+"company": "Motorola Solutions",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500081104",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Compliance Analyst",
+"company": "HighlightTA",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507504574",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Analyst",
+"company": "Collabera",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506524670",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, Financial Reporting & Insights - Kitchener-Waterloo Offices - May 2027",
+"company": "BDO Canada",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507529519",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supply Chain Systems and Compliance Specialist",
+"company": "Bayshore HealthCare",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505395770",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supplier Quality Engineer",
+"company": "Communications & Power Industries (CPI)",
+"location": "Georgetown, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491522734",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Automation Engineer",
+"company": "Actalent",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507515801",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Engineer",
+"company": "Robertson & Company Ltd.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4482997579",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer (Java)",
+"company": "Tundra Technical Solutions",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507523082",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Akamai Security Platform Engineer",
+"company": "isgSearch",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505376656",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Solutions Engineer",
+"company": "Connor, Clark & Lunn Private Capital Ltd. (CC&L)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491508782",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Pega Developer",
+"company": "Capgemini",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507364553",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Modeler - Mongodb",
+"company": "Confiar Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506553108",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Administrator",
+"company": "Government of Manitoba",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507535392",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solutions Consultant",
+"company": "Palo Alto Networks",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4490154318",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Intelligence Analyst (Contractor)",
+"company": "Mosaic North America",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506563553",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Financial Analyst",
+"company": "Dayforce",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499075095",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
