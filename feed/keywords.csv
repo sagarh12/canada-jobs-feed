@@ -8,7 +8,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 7,System design,Practice,16%,989,105,2998,2027-01-02
 8,Microsoft 365,IT support,16%,988,110,2782,2027-01-02
 9,Azure,Cloud & DevOps,15%,954,119,2702,2027-01-02
-10,Agile / Scrum,Practice,14%,892,114,2609,2027-01-02
+10,Agile / Scrum,Practice,14%,893,115,2610,2027-01-02
 11,Git,Cloud & DevOps,13%,814,109,2338,2027-01-02
 12,CI/CD,Cloud & DevOps,13%,809,103,2278,2027-01-02
 13,Cybersecurity,Security,13%,777,87,2061,2027-01-02
@@ -21,7 +21,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 20,Power BI,Data & AI,10%,600,65,1669,2027-01-02
 21,"Testing (unit, automated)",Practice,9%,588,76,1648,2027-01-02
 22,Linux,Cloud & DevOps,9%,549,58,1567,2027-01-02
-23,JavaScript,Language,8%,511,69,1598,2027-01-02
+23,JavaScript,Language,8%,512,70,1599,2027-01-02
 24,LLMs / GenAI,Data & AI,8%,506,52,1511,2027-01-02
 25,ETL / data pipelines,Data & AI,8%,471,37,1303,2027-01-02
 26,Java,Language,7%,441,34,1352,2027-01-02
@@ -34,20 +34,20 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 33,Monitoring,Cloud & DevOps,6%,371,27,1061,2027-01-02
 34,SDLC,Practice,6%,353,34,954,2027-01-02
 35,Kubernetes,Cloud & DevOps,6%,350,29,1016,2027-01-02
-36,React,Framework,5%,338,35,996,2027-01-02
+36,React,Framework,5%,339,36,997,2027-01-02
 37,Firewalls,Security,5%,334,38,873,2027-01-02
 38,Google Cloud,Cloud & DevOps,5%,305,29,863,2027-01-02
-39,TypeScript,Language,5%,301,48,925,2027-01-02
+39,TypeScript,Language,5%,302,49,926,2027-01-02
 40,Incident response,Security,5%,299,36,790,2027-01-02
 41,Oracle,Database,5%,296,28,867,2027-01-02
 42,SQL Server,Database,5%,295,34,885,2027-01-02
-43,Embedded systems,Practice,5%,292,19,779,2027-01-02
+43,Embedded systems,Practice,5%,293,20,780,2027-01-02
 44,PowerShell,Language,5%,287,33,847,2027-01-02
 45,SOC,Security,5%,283,30,731,2027-01-02
 46,Bash/Shell,Language,4%,279,30,805,2027-01-02
 47,Salesforce,Practice,4%,276,27,876,2027-01-02
-48,NIST / ISO 27001,Security,4%,269,42,683,2027-01-02
-49,Tableau,Data & AI,4%,268,25,738,2027-01-02
+48,Tableau,Data & AI,4%,269,26,739,2027-01-02
+49,NIST / ISO 27001,Security,4%,269,42,683,2027-01-02
 50,ITIL,Certification,4%,264,28,726,2027-01-02
 51,.NET,Framework,4%,256,31,777,2027-01-02
 52,Google Workspace,IT support,4%,255,30,673,2027-01-02
@@ -55,7 +55,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 54,Data structures & algorithms,Practice,4%,252,35,780,2027-01-02
 55,Terraform,Cloud & DevOps,4%,248,34,679,2027-01-02
 56,Infrastructure as code,Cloud & DevOps,4%,227,30,638,2027-01-02
-57,PostgreSQL,Database,4%,222,28,629,2027-01-02
+57,PostgreSQL,Database,4%,223,29,630,2027-01-02
 58,C++,Language,3%,209,19,635,2027-01-02
 59,Databricks,Data & AI,3%,206,20,518,2027-01-02
 60,Node.js,Framework,3%,203,31,583,2027-01-02
@@ -78,7 +78,7 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 77,Object-oriented programming,Practice,2%,144,14,439,2027-01-02
 78,CompTIA Network+,Certification,2%,140,9,356,2027-01-02
 79,Cloud security,Security,2%,128,17,329,2027-01-02
-80,Angular,Framework,2%,120,7,393,2027-01-02
+80,Angular,Framework,2%,121,8,394,2027-01-02
 81,CISSP,Certification,2%,115,12,287,2027-01-02
 82,Go,Language,2%,112,4,342,2027-01-02
 83,PHP,Language,2%,111,13,289,2027-01-02
@@ -96,17 +96,17 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 95,MongoDB,Database,1%,77,10,229,2027-01-02
 96,GraphQL,Framework,1%,77,20,180,2027-01-02
 97,Jest / PyTest,Practice,1%,73,8,238,2027-01-02
-98,Vue,Framework,1%,70,8,186,2027-01-02
+98,Vue,Framework,1%,71,9,187,2027-01-02
 99,Azure certification,Certification,1%,70,14,184,2027-01-02
-100,Ruby,Language,1%,68,11,191,2027-01-02
+100,Ruby,Language,1%,69,12,192,2027-01-02
 101,Postman,Practice,1%,66,9,181,2027-01-02
 102,Airflow,Data & AI,1%,65,8,162,2027-01-02
 103,dbt,Data & AI,1%,61,5,137,2027-01-02
 104,Elasticsearch,Database,1%,58,4,159,2027-01-02
 105,Looker,Data & AI,1%,56,9,172,2027-01-02
 106,Penetration testing,Security,1%,56,7,164,2027-01-02
-107,AWS certification,Certification,1%,53,6,148,2027-01-02
-108,Ruby on Rails,Framework,1%,53,12,134,2027-01-02
+107,Ruby on Rails,Framework,1%,54,13,135,2027-01-02
+108,AWS certification,Certification,1%,53,6,148,2027-01-02
 109,BigQuery,Database,1%,51,6,155,2027-01-02
 110,Serverless,Cloud & DevOps,1%,50,5,164,2027-01-02
 111,Swift,Language,1%,50,4,140,2027-01-02
@@ -155,4 +155,4 @@ Rank,Keyword,Category,% of postings (last 30 days),Postings (last 30 days),Posti
 154,Solidity,Language,0%,2,0,7,2027-01-02
 155,C#,Language,0%,1,1,5,2027-01-02
 
-,Based on 6202 postings in the last 30 days (17459 all time)
+,Based on 6203 postings in the last 30 days (17460 all time)
